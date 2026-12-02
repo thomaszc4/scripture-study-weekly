@@ -1,0 +1,456 @@
+{
+ "schema": 1,
+ "book": "Micah",
+ "overview": {
+  "tagline": "A country prophet from Judah condemns greedy leaders, then promises a ruler from Bethlehem and a God who delights in mercy.",
+  "facts": [
+   [
+    "Prophet",
+    "Micah of Moresheth, a small town in the Judean foothills (1:1)"
+   ],
+   [
+    "Spoken to",
+    "Both Samaria and Jerusalem"
+   ],
+   [
+    "When",
+    "The late 700s BC, under Jotham, Ahaz and Hezekiah of Judah (1:1), the same years as Isaiah"
+   ],
+   [
+    "Length",
+    "7 chapters"
+   ]
+  ],
+  "setting": "Assyria was swallowing the smaller nations, and Samaria fell in 722 BC. In Judah, wealthy landowners seized fields and houses (2:1-2) while judges, priests and prophets worked for pay (3:11). Micah, from the countryside, speaks for the people pushed off their land. A century later, Jeremiah's hearers remembered that Micah's warning moved King Hezekiah to repent (Jeremiah 26:18-19).",
+  "themes": [
+   "Justice for the poor: God sees those who take fields and homes (2:1-2; 3:1-3).",
+   "Leaders who sell their office: judges for bribes, priests for hire, prophets for money (3:11).",
+   "The mountain of the Lord's house in the last days (4:1-3), nearly the same words as Isaiah 2:2-4.",
+   "A ruler from little Bethlehem whose goings forth are from of old (5:2), quoted at Jesus' birth (Matthew 2:5-6).",
+   "What the Lord requires: do justly, love mercy, walk humbly with God (6:8).",
+   "A God who pardons, delights in mercy and casts sins into the depths of the sea (7:18-19)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "Judgment",
+    "The Lord comes down against Samaria and Jerusalem, and greedy landowners and corrupt leaders are named."
+   ],
+   [
+    4,
+    5,
+    "Hope",
+    "The Lord's house is raised above the mountains, a remnant is gathered, and a ruler comes from Bethlehem."
+   ],
+   [
+    6,
+    7,
+    "The Lord's case and Micah's trust",
+    "God brings His people to court, says what He really asks, and Micah waits for a God who pardons."
+   ]
+  ],
+  "expect": [
+   "Three sections, each opening with the word \"Hear\" (1:2; 3:1; 6:1), and each moving from judgment to hope.",
+   "Wordplay on town names in chapter 1 that is lost in English.",
+   "Passages you already know: the mountain of the Lord's house (4:1-3), Bethlehem (5:2) and 6:8.",
+   "Jesus quotes Micah 4 and 5 to the Nephites (3 Nephi 20:16-19; 21:12-18)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Micah, speaking for the Lord.",
+   "to": "All peoples, then Samaria and the towns of Judah.",
+   "where": "The Lord steps out of His holy place and the mountains melt under Him. Samaria will become a heap because of its idols, and the danger reaches the gate of Jerusalem. Micah mourns, naming town after town.",
+   "expect": [
+    "A courtroom opening: all the earth is called to listen (1:2).",
+    "A lament built on town names, each name sounding like the disaster coming to it."
+   ],
+   "key": [
+    2,
+    3,
+    9
+   ]
+  },
+  "2": {
+   "who": "Micah, quoting the Lord and the people's objections.",
+   "to": "Those who plot to seize fields and houses.",
+   "where": "Landowners lie awake planning to take their neighbors' fields and do it at dawn. The Lord plans disaster for them. The people tell Micah not to preach this way. The chapter ends with a promise that the Lord will gather the remnant like a shepherd.",
+   "expect": [
+    "Greed planned at night and done by morning (2:1-2).",
+    "People want a prophet who preaches wine and strong drink (2:11).",
+    "A sudden turn to hope: the Lord as shepherd and as the breaker who goes before them (2:12-13)."
+   ],
+   "key": [
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "3": {
+   "who": "Micah.",
+   "to": "The heads and rulers of Israel, and the false prophets.",
+   "where": "Micah accuses rulers who hate good and love evil, picturing them butchering the people. Prophets promise peace for pay. Micah says he is full of power by the Spirit of the Lord. Because of these leaders, Zion will be plowed like a field.",
+   "expect": [
+    "Some of the harshest images in the prophets for leaders who exploit the poor (3:2-3).",
+    "Micah sets his own calling against the paid prophets (3:8).",
+    "A warning still remembered a century later (3:12; Jeremiah 26:18)."
+   ],
+   "key": [
+    8,
+    11,
+    12
+   ]
+  },
+  "4": {
+   "who": "Micah, speaking for the Lord.",
+   "to": "Judah and the daughter of Zion.",
+   "where": "In the last days the mountain of the Lord's house rises above the hills, nations come to learn His ways, and swords become plowshares. The Lord gathers the lame and the scattered. Zion will go to Babylon and be rescued there, then thresh the nations.",
+   "expect": [
+    "Almost word for word the same as Isaiah 2:2-4 (4:1-3).",
+    "Every man under his vine and fig tree, and none afraid (4:4).",
+    "Babylon named a century early as the place of exile and rescue (4:10).",
+    "Jesus quotes 4:12-13 in 3 Nephi 20:18-19."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    10
+   ]
+  },
+  "5": {
+   "who": "Micah, speaking for the Lord.",
+   "to": "Judah and Bethlehem.",
+   "where": "The judge of Israel is struck on the cheek, but out of little Bethlehem comes a ruler whose goings forth are from of old. He will feed His flock in the strength of the Lord. The remnant of Jacob will be like dew among many peoples and like a lion among the beasts.",
+   "expect": [
+    "The prophecy the scribes gave Herod when the wise men asked where Christ would be born (5:2; Matthew 2:5-6).",
+    "The remnant as dew and as a young lion (5:7-8), which Jesus applies to the Nephites' descendants (3 Nephi 20:16; 21:12)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    8
+   ]
+  },
+  "6": {
+   "who": "The Lord and Micah, with the people's questions.",
+   "to": "Israel, called into court.",
+   "where": "The Lord calls the mountains as witnesses and asks what He has done to weary His people, recalling the Exodus. The people ask whether He wants burnt offerings, rivers of oil or a firstborn child. The answer is to do justly, love mercy and walk humbly with God. Then He names false weights and violence in the city.",
+   "expect": [
+    "A covenant lawsuit with the mountains as the jury (6:1-2).",
+    "A list of offerings that grows more extreme until the simple answer in 6:8.",
+    "Dishonest scales and bags of deceitful weights (6:10-11)."
+   ],
+   "key": [
+    3,
+    4,
+    8
+   ]
+  },
+  "7": {
+   "who": "Micah, then Israel speaking as one, then the Lord.",
+   "to": "The Lord, and Israel's enemy.",
+   "where": "Micah grieves that the faithful have vanished and even families turn on each other. Still, he will look to the Lord and wait. Israel confesses, and the book closes with praise for a God who pardons and casts all sins into the depths of the sea.",
+   "expect": [
+    "Family set against family (7:6), which Jesus quotes in Matthew 10:35-36.",
+    "A turn from grief to trust: \"I will look unto the Lord\" (7:7).",
+    "A closing hymn that plays on Micah's name, which means \"Who is like the Lord?\" (7:18)."
+   ],
+   "key": [
+    7,
+    18,
+    19,
+    20
+   ]
+  }
+ },
+ "insights": {
+  "Micah": [
+   {
+    "text": "Micah preached in Judah under Jotham, Ahaz and Hezekiah, warning both Samaria and Jerusalem of captivity and attacking idolatry, greed and hollow ritual. The authors single out his summary of true religion in Micah 6:8, his vision of nations streaming to the temple mountain in Micah 4, and his prophecy that the Messiah would come from Bethlehem.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   },
+   {
+    "text": "Davis begins with Micah's praise of a God who pardons sin and does not cling to anger, set against Micah's catalog of violence, deceit and exploitation by the powerful. He presents Micah 6:6-8 as the book's answer to what the Lord actually wants: just dealing, loving mercy and walking humbly with God.",
+    "title": "For the Love of Mercy: Reflections on Micah and Nahum",
+    "author": "Morgan Davis",
+    "source": "Neal A. Maxwell Institute (Old Testament Reflections)",
+    "url": "https://mi.byu.edu/old-testament-reflections/for-the-love-of-mercy"
+   },
+   {
+    "text": "Spencer traces the idea of a faithful remnant through Amos, Micah and Isaiah and argues that God's covenant with Israel stays in force rather than being replaced. He finds Micah more hopeful than Amos, with the promise to gather the remnant and the picture of the remnant as a light to the nations, and he notes that the dew and lion images may carry a sense of judgment as well as blessing.",
+    "title": "The Prophets' Remnant Theology: A Latter-day Saint Perspective",
+    "author": "Joseph M. Spencer",
+    "source": "Religious Studies Center (Prophets and Prophecies of the Old Testament)",
+    "url": "https://rsc.byu.edu/prophets-prophecies-old-testament/prophets-remnant-theology"
+   }
+  ],
+  "Micah 1": [
+   {
+    "text": "Pierce reads Micah 1:10-16 as a funeral lament whose puns on the names of towns in the Judean Shephelah drive home their coming destruction, most likely in Sennacherib's campaign of 701 BC. He uses excavations at sites such as Gath, Moresheth-gath and Lachish, along with the region's strategic geography, to show why Judah's fortified towns could not save it and why Micah's call to justice mattered.",
+    "title": "Understanding Micah's Lament for Judah (Micah 1:10-16) through Text, Archaeology, and Geography",
+    "author": "George A. Pierce",
+    "source": "Religious Studies Center (Prophets and Prophecies of the Old Testament)",
+    "url": "https://rsc.byu.edu/prophets-prophecies-old-testament/understanding-micahs-lament-judah-micah-110-16-through-text-archaeology-geography"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 48 - Jonah, Micah - Part 2 (2022)",
+    "guest": "Dr. Joshua Sears, a Hebrew Bible scholar (PhD, University of Texas at Austin) whose research covers Israelite prophecy",
+    "url": "https://followhim.co/show-note/2-227/"
+   }
+  ],
+  "items": {
+   "Micah 1": [
+    [
+     2,
+     2,
+     "Micah opens by summoning every people and the whole earth to listen as the Lord testifies against them.",
+     "Joshua Sears",
+     0,
+     "4:38"
+    ],
+    [
+     8,
+     8,
+     "The prophet himself grieves and mourns over the ruin he sees coming.",
+     "Joshua Sears",
+     0,
+     "6:02"
+    ],
+    [
+     10,
+     15,
+     "The list of Judean towns is a chain of puns, with each town's fate echoing the sound or meaning of its name.",
+     "Joshua Sears",
+     0,
+     "6:55"
+    ]
+   ],
+   "Micah 2": [
+    [
+     1,
+     1,
+     "Micah condemns people who lie awake scheming and then seize others' property at first light.",
+     "Joshua Sears",
+     0,
+     "8:42"
+    ],
+    [
+     6,
+     6,
+     "The people try to silence the prophets, telling them not to preach unwelcome messages.",
+     "Joshua Sears",
+     0,
+     "10:01"
+    ],
+    [
+     11,
+     11,
+     "A preacher who promises wine and strong drink is exactly the kind of prophet this people would welcome.",
+     "Joshua Sears",
+     0,
+     "10:42"
+    ],
+    [
+     12,
+     13,
+     "A ray of hope breaks in: the Lord will gather the remnant of Israel like sheep into a fold.",
+     "Joshua Sears",
+     0,
+     "17:08"
+    ]
+   ],
+   "Micah 3": [
+    [
+     5,
+     5,
+     "False prophets promise peace to those who feed them and declare war on those who do not.",
+     "Joshua Sears",
+     0,
+     "12:41"
+    ],
+    [
+     8,
+     8,
+     "Micah sets himself apart from hired prophets: he is filled with power by the Spirit to name Israel's sins.",
+     "Joshua Sears",
+     0,
+     "13:19"
+    ],
+    [
+     12,
+     12,
+     "The warning that Zion would be plowed like a field was remembered a century later and cited at Jeremiah's trial.",
+     "Joshua Sears",
+     0,
+     "16:04"
+    ]
+   ],
+   "Micah 4": [
+    [
+     6,
+     6,
+     "The Lord promises to gather the lame, the outcast and the afflicted.",
+     "Joshua Sears",
+     0,
+     "33:03"
+    ],
+    [
+     10,
+     10,
+     "Zion is pictured as a woman in labor who must go to Babylon and will be delivered there.",
+     "Joshua Sears",
+     0,
+     "33:45"
+    ],
+    [
+     11,
+     13,
+     "Nations gather to gloat over Zion, but the Lord gathers them like sheaves for the remnant to thresh.",
+     "Joshua Sears",
+     0,
+     "34:52"
+    ],
+    [
+     12,
+     13,
+     "When Jesus quotes the threshing imagery to the Nephites, he makes clear that God is the one who empowers the remnant.",
+     "Joshua Sears",
+     0,
+     "47:05"
+    ]
+   ],
+   "Micah 5": [
+    [
+     2,
+     2,
+     "The ruler who comes from little Bethlehem, of David's line, is the prophecy the scribes later cite to the wise men in Matthew.",
+     "Joshua Sears",
+     0,
+     "37:18"
+    ],
+    [
+     7,
+     7,
+     "The remnant scattered among the nations is likened to dew from the Lord.",
+     "Joshua Sears",
+     0,
+     "40:48"
+    ],
+    [
+     8,
+     8,
+     "The remnant is also pictured as a lion among flocks, an image the Savior later quotes.",
+     "Joshua Sears",
+     0,
+     "41:38"
+    ],
+    [
+     8,
+     9,
+     "In 3 Nephi 20, Jesus turns Micah's third-person description of the remnant into direct address to his listeners.",
+     "Joshua Sears",
+     0,
+     "46:06"
+    ],
+    [
+     10,
+     15,
+     "The Lord will strip Israel of the horses, chariots, sorcery and idols it trusted in place of him.",
+     "Joshua Sears",
+     0,
+     "42:25"
+    ],
+    [
+     15,
+     15,
+     "In Micah this vengeance targets only the heathen, and Jesus adjusts the wording when he quotes it.",
+     "Joshua Sears",
+     0,
+     "55:02"
+    ]
+   ],
+   "Micah 6": [
+    [
+     3,
+     3,
+     "Like a plaintiff in court, God invites his people to testify how he has ever wearied them.",
+     "Joshua Sears",
+     0,
+     "59:43"
+    ],
+    [
+     4,
+     5,
+     "The Lord recalls the Exodus and the leadership he gave through Moses, Aaron and Miriam.",
+     "Joshua Sears",
+     0,
+     "1:00:11"
+    ],
+    [
+     6,
+     7,
+     "The people ask what offering would satisfy God, escalating from calves to rivers of oil to their own firstborn.",
+     "Joshua Sears",
+     0,
+     "1:00:11"
+    ],
+    [
+     8,
+     8,
+     "Micah's answer: the Lord wants justice, a love of mercy and a humble walk with God.",
+     "Joshua Sears",
+     0,
+     "1:00:49"
+    ]
+   ],
+   "Micah 7": [
+    [
+     7,
+     7,
+     "Micah turns from lament to resolve, choosing to look to the Lord and wait for the God of his salvation.",
+     "Joshua Sears",
+     0,
+     "1:03:40"
+    ],
+    [
+     18,
+     18,
+     "Micah asks who is a God like the Lord, one who pardons sin and delights in mercy.",
+     "Joshua Sears",
+     0,
+     "1:05:33"
+    ],
+    [
+     19,
+     19,
+     "God will hurl all their sins into the depths of the sea.",
+     "Joshua Sears",
+     0,
+     "1:06:52"
+    ],
+    [
+     20,
+     20,
+     "The book closes on God's faithfulness to Jacob and mercy to Abraham, as promised to the fathers.",
+     "Joshua Sears",
+     0,
+     "1:07:31"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

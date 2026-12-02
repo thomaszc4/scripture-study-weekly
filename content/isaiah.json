@@ -1,0 +1,170 @@
+{
+ "schema": 1,
+ "book": "Isaiah",
+ "overview": {
+  "tagline": "The prophet Jesus and the Nephites quote most: judgment and hope for Israel, a suffering Servant, and a Redeemer who gathers His people.",
+  "facts": [
+   [
+    "Prophet",
+    "Isaiah son of Amoz, in Jerusalem (1:1)"
+   ],
+   [
+    "Spoken to",
+    "Judah and Jerusalem, and through them the nations"
+   ],
+   [
+    "When",
+    "About 740 to 700 BC, under Uzziah, Jotham, Ahaz and Hezekiah (1:1)"
+   ],
+   [
+    "Length",
+    "66 chapters"
+   ]
+  ],
+  "setting": "Assyria threatened the whole region. Isaiah counseled kings, saw the northern kingdom fall in 722 BC and Jerusalem spared in 701 BC. His prophecies reach past the Babylonian exile to the Messiah and the last days. Many scholars think chapters 40 to 66 come from later writers; the Book of Mormon quotes from both halves as Isaiah's words.",
+  "themes": [
+   "The Holy One of Israel, Isaiah's favorite title for God.",
+   "Immanuel, a child born, and a Branch from Jesse (7:14; 9:6-7; 11:1).",
+   "Comfort and redemption: the Lord makes bare His holy arm (40:1; 52:10).",
+   "The suffering Servant who bears our griefs (52:13 to 53:12).",
+   "The gathering of Israel and an ensign to the nations (5:26; 11:11-12; 49:22).",
+   "New heavens and a new earth (65:17)."
+  ],
+  "structure": [
+   [
+    1,
+    12,
+    "Judah's sin and the promised child",
+    "Calls to repent, Isaiah's call in the temple, Immanuel and the Branch of Jesse."
+   ],
+   [
+    13,
+    23,
+    "The nations",
+    "Burdens on Babylon, Moab, Egypt, Tyre and others."
+   ],
+   [
+    24,
+    27,
+    "The world judged and saved",
+    "The whole earth judged, then a feast for all peoples and death swallowed up."
+   ],
+   [
+    28,
+    35,
+    "Woes and a highway home",
+    "Warnings against trusting Egypt, then the desert blossoming and the redeemed returning."
+   ],
+   [
+    36,
+    39,
+    "Hezekiah's story",
+    "Jerusalem spared from Assyria, and Hezekiah's illness and healing."
+   ],
+   [
+    40,
+    55,
+    "Comfort my people",
+    "Return from exile, the Servant songs, and the suffering Servant."
+   ],
+   [
+    56,
+    66,
+    "Zion restored",
+    "True fasting, the Redeemer's coming, and new heavens and a new earth."
+   ]
+  ],
+  "expect": [
+   "Poetry in parallel lines; reading aloud and slowly helps.",
+   "Nephi's key: understand the Jews' way of prophesying and have the spirit of prophecy (2 Nephi 25:1-4).",
+   "Large blocks quoted in the Book of Mormon, often with differences (2 Nephi 12 to 24 parallels Isaiah 2 to 14)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "25": {
+   "who": "Isaiah.",
+   "to": "The Lord, then all peoples.",
+   "where": "Isaiah praises the Lord for wonderful things and for bringing down a proud city. On this mountain the Lord makes a feast for all people, removes the veil spread over all nations, swallows up death in victory and wipes away tears from every face.",
+   "expect": [
+    "A feast of rich food and fine wine for all nations (25:6), a picture of the Messiah's banquet.",
+    "Death swallowed up in victory (25:8), which Paul quotes about the Resurrection (1 Corinthians 15:54).",
+    "\"Lo, this is our God; we have waited for him\" (25:9), the line the Christmas week takes its title from."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    9
+   ]
+  },
+  "52": {
+   "who": "Isaiah, speaking for the Lord.",
+   "to": "Zion and Jerusalem, and scattered Israel.",
+   "where": "Awake, Zion. How beautiful upon the mountains are the feet of him that bringeth good tidings. Jesus quotes it in 3 Nephi 16 and 20."
+  },
+  "54": {
+   "who": "Isaiah, speaking for the Lord.",
+   "to": "Israel, pictured as a barren and forsaken wife.",
+   "where": "The Lord promises to enlarge her tents and gather her children with everlasting kindness. Jesus quotes it in 3 Nephi 22."
+  }
+ },
+ "insights": {
+  "Isaiah 25": [
+   {
+    "text": "Larsen shows that the Hebrew word netzach in Isaiah 25:8 can mean forever, victory, glory or splendor, which is why ancient translations render the verse differently and Paul reads it as victory. He argues that three Book of Mormon passages (Mosiah 16:8, Alma 22:14 and Alma 27:28) each pick up a different shade of the word, suggesting their writers understood its range.",
+    "title": "Death Being Swallowed Up in Netzach in the Bible and the Book of Mormon",
+    "author": "David J. Larsen",
+    "source": "BYU Studies (vol. 55, no. 4)",
+    "url": "https://byustudies.byu.edu/article/death-being-swallowed-up-in-netzach-in-the-bible-and-the-book-of-mormon"
+   },
+   {
+    "text": "Rappleye traces how Paul in 1 Corinthians 15 and Book of Mormon speakers Abinadi, Aaron and Mormon all build on Isaiah's promise that death will be swallowed up. Each Nephite version shifts the wording in ways that fit the meanings of netzach, so death is swallowed up in Christ, in the hope of glory, or in Christ's victory.",
+    "title": "\"Swallowing Up\" Death in Isaiah, 1 Corinthians, and the Book of Mormon",
+    "author": "Neal Rappleye",
+    "source": "Scripture Central (blog)",
+    "url": "https://scripturecentral.org/blog/swallowing-up-death-in-isaiah-1-corinthians-and-the-book-of-mormon"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 39 (2026) - Isaiah 13-35",
+    "guest": "Sis. Kathryn Daines Davis, a full-time institute teacher at Utah Valley University, author and podcaster",
+    "url": "https://followhim.co/show-note/old-testament-episode-39-2026-isaiah-13-35/"
+   }
+  ],
+  "items": {
+   "Isaiah 25": [
+    [
+     6,
+     6,
+     "The feast of fat things and refined wines is a gospel banquet the Lord prepares for all people.",
+     "Kathryn Davis",
+     0,
+     "1:21:38"
+    ],
+    [
+     8,
+     8,
+     "The Lord swallowing up death and wiping away tears is tied to his bringing justice.",
+     "Kathryn Davis",
+     0,
+     "1:23:37"
+    ],
+    [
+     9,
+     9,
+     "Waiting for the Lord and trusting his salvation prompts the question of what we ourselves are waiting on.",
+     "Kathryn Davis",
+     0,
+     "1:24:40"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

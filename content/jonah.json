@@ -1,0 +1,752 @@
+{
+ "schema": 1,
+ "book": "Jonah",
+ "overview": {
+  "tagline": "A reluctant prophet runs from God, is rescued, preaches to Israel's enemy, and is upset when God forgives them.",
+  "facts": [
+   [
+    "Prophet",
+    "Jonah son of Amittai, from Gath-hepher in Galilee (2 Kings 14:25)"
+   ],
+   [
+    "Sent to",
+    "Nineveh, a great city of Assyria, Israel's feared enemy"
+   ],
+   [
+    "When",
+    "Jonah lived in the 700s BC under Jeroboam II; many scholars think the book was written down later"
+   ],
+   [
+    "Length",
+    "4 chapters"
+   ]
+  ],
+  "setting": "Assyria was known for cruelty to the peoples it conquered, so a call to warn Nineveh was a call to help an enemy. Unlike other prophetic books, Jonah is almost all story, told with irony and a surprise ending.",
+  "themes": [
+   "God's mercy reaches every people, even enemies (4:2, 4:11).",
+   "Second chances: for Jonah (3:1) and for Nineveh (3:10).",
+   "Jesus called Jonah's three days in the fish a sign of His own death and resurrection (Matthew 12:39 to 41).",
+   "You can't outrun God's call, but He keeps pursuing you."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Running away",
+    "Jonah flees by ship, a storm comes, and he is thrown into the sea."
+   ],
+   [
+    2,
+    2,
+    "The prayer",
+    "A psalm of thanks from inside the great fish."
+   ],
+   [
+    3,
+    3,
+    "Nineveh repents",
+    "A short sermon and a whole city turns to God."
+   ],
+   [
+    4,
+    4,
+    "Jonah's anger",
+    "God uses a plant, a worm and a hot wind to teach compassion."
+   ]
+  ],
+  "expect": [
+   "A story that reads quickly and is full of irony: the pagan sailors and Ninevites act more faithfully than the prophet.",
+   "Words that repeat on purpose: 'went down' in chapter 1, 'prepared' for the fish, plant, worm and wind.",
+   "An ending with a question and no answer, left for the reader."
+  ],
+  "sources": [
+   {
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "who": "The Church of Jesus Christ of Latter-day Saints",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "title": "The Book of Jonah: Foreshadowings of Jesus as the Christ",
+    "who": "David R. Scott, BYU Studies",
+    "url": "https://byustudies.byu.edu/article/373"
+   },
+   {
+    "title": "To the Thousandth Generation: Reflections on Jonah",
+    "who": "Morgan Davis, BYU Maxwell Institute",
+    "url": "https://mi.byu.edu//old-testament-reflections/to-the-thousandth-generation"
+   }
+  ]
+ },
+ "chapters": {
+  "1": {
+   "expect": [
+    "Jonah goes 'down' step by step: to Joppa, into the ship, into the sea.",
+    "The pagan sailors pray, try to save him, and end up worshipping the Lord."
+   ],
+   "key": [
+    3,
+    12,
+    17
+   ],
+   "who": "The narrator; the Lord, Jonah, the sailors.",
+   "to": "Jonah.",
+   "where": "Called to preach to Nineveh, Jonah flees by ship from Joppa toward Tarshish. A storm comes, he is thrown into the sea, and a great fish swallows him."
+  },
+  "2": {
+   "expect": [
+    "A psalm of thanks from the depths, rich in temple imagery.",
+    "The turning point: 'I will look again toward thy holy temple.'"
+   ],
+   "key": [
+    2,
+    4,
+    9
+   ],
+   "who": "Jonah.",
+   "to": "The Lord, in prayer.",
+   "where": "From inside the fish, Jonah prays a psalm of thanks. The fish puts him on dry land."
+  },
+  "3": {
+   "expect": [
+    "The word of the Lord comes a second time.",
+    "A one-line sermon, and the whole city, king and animals included, repents in sackcloth."
+   ],
+   "key": [
+    1,
+    5,
+    10
+   ],
+   "who": "The Lord, Jonah, the king of Nineveh.",
+   "to": "The people of Nineveh.",
+   "where": "Called a second time, Jonah preaches. Nineveh repents in sackcloth, and God turns from the destruction He had spoken of."
+  },
+  "4": {
+   "expect": [
+    "Jonah admits why he ran: he knew God would forgive.",
+    "A plant, a worm and a hot wind, and God's closing question about caring for a great city."
+   ],
+   "key": [
+    2,
+    4,
+    11
+   ],
+   "who": "Jonah and the Lord.",
+   "to": "Each other.",
+   "where": "Jonah is angry that Nineveh was spared. The Lord uses a gourd that grows and withers to teach compassion for a city of 120,000 people."
+  }
+ },
+ "insights": {
+  "Jonah": [
+   {
+    "text": "Jonah's complaint in 4:2 quotes God's self-description to Moses in Exodus 34:6-7 ('gracious and merciful, slow to anger'), but as a grievance rather than praise. Davis also notes many parallels with Elijah: both retreat, are fed or sheltered by God, ask to die in near-identical words, and receive a question instead of an answer.",
+    "title": "To the Thousandth Generation: Reflections on Jonah (Old Testament Reflections, 2026)",
+    "author": "Morgan Davis",
+    "source": "BYU Neal A. Maxwell Institute",
+    "url": "https://mi.byu.edu//old-testament-reflections/to-the-thousandth-generation"
+   },
+   {
+    "text": "Jonah's name means 'dove' in Hebrew, and early Christian tombs painted his story as a hope of resurrection. The KnoWhy presents the fish-as-death reading as an interpretation that does not rule out a historical Jonah.",
+    "title": "What Is the Sign of Jonah? (KnoWhy #652)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/what-is-the-sign-of-jonah"
+   },
+   {
+    "text": "Scott proposes a chiastic structure centered on Jonah 2:4-6 and reads the book as foreshadowing Christ and God's love for all nations. He dates it roughly 450-300 BC, says its author is unknown, and cautions that no type is a perfect match.",
+    "title": "The Book of Jonah: Foreshadowings of Jesus as the Christ (BYU Studies 53, no. 3)",
+    "author": "David R. Scott",
+    "source": "BYU Studies",
+    "url": "https://byustudies.byu.edu/article/373"
+   }
+  ],
+  "Jonah 1": [
+   {
+    "text": "Tarshish, possibly Tartessus in Spain (its location is uncertain), lay in the opposite direction from Nineveh, which was over 500 miles from Jonah's home. Jonah was trying to get as far from his calling as he could.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Scott sees Jonah asleep in a storm-tossed ship as echoing Jesus asleep on the stormy sea. He reads Jonah's offer to be thrown overboard to save the sailors (1:12) as a type of Christ's willing sacrifice, and the Gentile sailors' failed rescue as echoing Pilate.",
+    "title": "The Book of Jonah: Foreshadowings of Jesus as the Christ (BYU Studies 53, no. 3)",
+    "author": "David R. Scott",
+    "source": "BYU Studies",
+    "url": "https://byustudies.byu.edu/article/373"
+   }
+  ],
+  "Jonah 2": [
+   {
+    "text": "Jonah's prayer is a thanksgiving psalm echoing many Psalms, and 'hell' in 2:2 translates Sheol, the realm of the dead. Jesus pointed to Jonah as a sign of his own death, burial and Resurrection (Matthew 12:39-40).",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Davies argues that the psalm's wording suggests Jonah speaks as one already in Sheol, so his three days in the fish picture death and his release a rebirth. He links this to the sign of Jonah while admitting it rests on his reading of the Hebrew.",
+    "title": "Jonah: Testimony of the Resurrection (Isaiah and the Prophets, 1984)",
+    "author": "LeGrande Davies",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/isaiah-prophets/jonah-testimony-resurrection"
+   }
+  ],
+  "Jonah 3": [
+   {
+    "text": "Scott reads the forty-day warning to Nineveh as a symbol of probation. He notes that archaeology does not support a city 'three days' journey' across and that no record confirms a mass conversion, so he treats three and forty as symbolic numbers.",
+    "title": "The Book of Jonah: Foreshadowings of Jesus as the Christ (BYU Studies 53, no. 3)",
+    "author": "David R. Scott",
+    "source": "BYU Studies",
+    "url": "https://byustudies.byu.edu/article/373"
+   }
+  ],
+  "Jonah 4": [
+   {
+    "text": "Jonah, who had received mercy himself, resented its extension to Nineveh. His concern for a shade plant over a whole city exposed his misplaced priorities.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "The book ends with God's question about caring for a plant but not a great city (4:10-11), and Jonah never answers. Davis suggests God's patience challenges our own wish for swift judgment.",
+    "title": "To the Thousandth Generation: Reflections on Jonah (Old Testament Reflections, 2026)",
+    "author": "Morgan Davis",
+    "source": "BYU Neal A. Maxwell Institute",
+    "url": "https://mi.byu.edu//old-testament-reflections/to-the-thousandth-generation"
+   },
+   {
+    "text": "Davies notes the plant (kikion) is more precisely a castor bean than a gourd. He reads its quick withering as a lesson about inner spiritual wholeness that depends on the Atonement.",
+    "title": "Jonah: Testimony of the Resurrection (Isaiah and the Prophets, 1984)",
+    "author": "LeGrande Davies",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/isaiah-prophets/jonah-testimony-resurrection"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 48 (2026) - Amos; Obadiah; Jonah",
+    "guest": "Robbie Taggart, BYU religion faculty (hosts Hank Smith and John Bytheway)",
+    "url": "https://followhim.co/show-note/old-testament-episode-48-2026-amos-obadiah-jonah/"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "Amos; Obadiah; Jonah (Nov 23-29), Season 7 Episode 48 (2026)",
+    "guest": "Host Tammy Uzelac Hall; guests Guy and Karen Schiessl",
+    "url": "https://www.ldsliving.com/som-transcript-s7e48"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "48: 'He Delighteth in Mercy' (Jonah, Micah) (2022)",
+    "guest": "Host Tammy Uzelac Hall; guests Ben Schilaty and Jalyn Peterson",
+    "url": "https://www.ldsliving.com/sunday-on-monday/48-he-delighteth-in-mercy-jonah-micah"
+   },
+   {
+    "podcast": "Abide (Maxwell Institute Podcast, BYU)",
+    "title": "Abide: Jonah and Micah",
+    "guest": "Host Joseph Stuart; Dori Cameron (Jonah) and Kristian Heal (Micah)",
+    "url": "https://mi.byu.edu/podcasts/abide-jonah-and-micah"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 48 (2026) - Amos; Obadiah; Jonah - Favorites",
+    "guest": "No guest; hosts Hank Smith and John Bytheway",
+    "url": "https://followhim.co/show-note/old-testament-episode-48-2026-amos-obadiah-jonah-favorites/"
+   }
+  ],
+  "items": {
+   "Jonah 1": [
+    [
+     1,
+     1,
+     "2 Kings 14:25 mentions a prophet Jonah son of Amittai from Gath-hepher; scholars debate whether this is the same man and whether the book is history. Unlike other prophetic books it is almost all story, and Assyria's brutality makes the mission shocking.",
+     "Robbie Taggart",
+     0,
+     "1:05:09"
+    ],
+    [
+     1,
+     1,
+     "Jonah means \"dove,\" suggesting a peacemaker, yet his message is a bare threat. The irony is deliberate.",
+     "Robbie Taggart",
+     0,
+     "1:08:03"
+    ],
+    [
+     1,
+     1,
+     "Jews read the whole book of Jonah in synagogue on Yom Kippur, the Day of Atonement, a fitting setting for a story about God's forgiveness.",
+     "Tammy Uzelac Hall",
+     1,
+     "~42:16"
+    ],
+    [
+     1,
+     1,
+     "Jonah, son of Amittai, was from Gath-hepher in Zebulun and served around Jeroboam II's reign (about 790-749 BC). The book is a later narrative about him by an unknown author, not a collection of his prophecies.",
+     "Tammy Uzelac Hall",
+     2,
+     "~7:00"
+    ],
+    [
+     1,
+     1,
+     "Hebrew yonah means 'dove,' a symbol of peace. Jalyn reads Jonah as a type of Christ, since Jesus calls him a sign (Matthew 12:39-40; Luke 11:29-30).",
+     "Tammy Uzelac Hall and Jalyn Peterson",
+     2,
+     "~7:00"
+    ],
+    [
+     1,
+     1,
+     "Jonah is a third-person literary narrative, probably written after the exile by an unknown author. Its prophet may be the Jonah mentioned in 2 Kings 14.",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     1,
+     1,
+     "Jonah means 'dove,' which Dori connects to the Holy Ghost.",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     1,
+     3,
+     "Jonah is sent to Nineveh and heads the opposite direction toward Tarshish, about as far from his assignment as he could get. Tammy also explains the meaning of his father's name, Amittai.",
+     "Tammy Uzelac Hall",
+     1,
+     "~42:16"
+    ],
+    [
+     2,
+     2,
+     "Assyria was known for brutal cruelty toward captives, which helps explain Jonah's reluctance. Tammy likens it to opening a mission call to your people's worst enemy.",
+     "Tammy Uzelac Hall",
+     2,
+     "~11:57"
+    ],
+    [
+     2,
+     3,
+     "Jonah is almost a parody of the prophetic call story: he refuses and runs where Amos obeyed. Robbie learned from Steve Walker (\"Jonah as Joke\") to read it as a crafted short story full of exaggeration, irony and humor.",
+     "Robbie Taggart",
+     0,
+     "1:06:18"
+    ],
+    [
+     3,
+     3,
+     "Jonah goes down to Joppa, down into the ship, then down into the sea, while prophets normally ascend toward God. Tarshish was west (probably Spain), the opposite direction from Nineveh in the northeast.",
+     "Robbie Taggart",
+     0,
+     "1:10:04"
+    ],
+    [
+     3,
+     3,
+     "One commentator likens the assignment to being sent to preach in Berlin during the Holocaust, but Robbie argues fear was not Jonah's main motive for running; chapter 4 reveals the real reason.",
+     "Robbie Taggart",
+     0,
+     "1:10:57"
+    ],
+    [
+     3,
+     3,
+     "Tarshish appears three times in this one verse, stressing how far Jonah meant to run; it is often placed far west, possibly on the Iberian Peninsula.",
+     "Ben Schilaty",
+     2,
+     "~14:29"
+    ],
+    [
+     3,
+     3,
+     "Jonah may be a deliberate parody of prophetic call stories: instead of answering 'Here am I' like Samuel or Isaiah, he runs. Dori finds his character, not the fish, the real puzzle.",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     3,
+     5,
+     "Track the direction words: Jonah 'went down' to Joppa, down into the ship, down into the hold. Moving away from God is always downward; later he 'arose' (3:3), and going up takes more effort.",
+     "Tammy Uzelac Hall and Jalyn Peterson and Ben Schilaty",
+     2,
+     "~28:34"
+    ],
+    [
+     4,
+     4,
+     "The great wind is the Lord pursuing Jonah and turning him back before he ever reaches Tarshish, an example of the episode's theme of God's relentless pursuit of His children.",
+     "Karen Schiessl",
+     1,
+     "~45:00"
+    ],
+    [
+     4,
+     6,
+     "The Gentile sailors pray and work to save the ship while the Israelite prophet sleeps below: outsiders act more righteously than the prophet. The captain's \"arise\" echoes God's original call.",
+     "Robbie Taggart",
+     0,
+     "1:11:57"
+    ],
+    [
+     5,
+     6,
+     "Jonah asleep in the storm parallels Jesus asleep in the boat, where the disciples ask whether He cares that they perish (Mark 4:38).",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     5,
+     16,
+     "The pagan sailors try everything (lightening the ship, praying, rowing for shore) and are reluctant to throw Jonah over. Guy highlights their reverence for God, in contrast to Jonah asleep below deck.",
+     "Guy and Karen Schiessl",
+     1,
+     "~45:00"
+    ],
+    [
+     7,
+     7,
+     "Casting lots looks like a game of chance to us, but that culture took it seriously as a way of discovering divine will.",
+     "Tammy Uzelac Hall",
+     2,
+     "~16:11"
+    ],
+    [
+     9,
+     10,
+     "Jonah professes fear of the God who made \"the sea and the dry land\" while trying to escape him by sea. The sailors' stunned reaction highlights the irony.",
+     "Robbie Taggart",
+     0,
+     "1:12:55"
+    ],
+    [
+     12,
+     12,
+     "Jonah offering himself to save the crew points to Christ, \"a greater than Jonas\" (Matthew 12:41). Robbie cites Kim Matheson on the Greek tupos (type), the mark left by a blow: Christ-shaped impressions throughout history.",
+     "John Bytheway and Robbie Taggart",
+     0,
+     "1:18:12"
+    ],
+    [
+     13,
+     16,
+     "The sailors try to row back, then cry to Yahweh, and after Jonah goes overboard they sacrifice and make vows. The runaway prophet has made converts without meaning to.",
+     "Robbie Taggart",
+     0,
+     "1:14:42"
+    ],
+    [
+     14,
+     15,
+     "The once-pagan sailors end up praying to Jehovah. Jonah offering himself so the sea grows calm is where he starts to look like a type of Christ.",
+     "Ben Schilaty and Jalyn Peterson",
+     2,
+     "~17:20"
+    ],
+    [
+     15,
+     17,
+     "Being thrown into the sea parallels Christ's death, and three days in the fish point both to Israel's exile and to Christ's three days in the tomb.",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     17,
+     17,
+     "Israelites saw the temple mount as nearest to God and the ocean depths as farthest from him. The fish's belly is chaos and death, like Sheol, which Jesus used as the sign of his own three days (Matthew 12:40).",
+     "Robbie Taggart",
+     0,
+     "1:15:39"
+    ],
+    [
+     17,
+     17,
+     "Watch the word 'prepared': a fish here, then a gourd, a worm and an east wind in chapter 4. The Lord arranges our circumstances, but we still choose how we respond.",
+     "Guy Schiessl",
+     1,
+     "~45:00"
+    ],
+    [
+     17,
+     17,
+     "Recommended resource: Donald Parry's 'Jesus Christ in Scripture' explains Hebrew wordplay linking Jonah's three days in the fish to the spirit world and a return to life.",
+     "Speaker not labeled in transcript",
+     1,
+     "~48:00"
+    ],
+    [
+     17,
+     17,
+     "The Lord 'prepared' the fish: trials can be divinely prepared, humbling rescues rather than failures. Ben shares delaying a book, repenting and finishing it in seven weeks: God prepares a way when we return.",
+     "Jalyn Peterson and Ben Schilaty",
+     2,
+     "~19:15"
+    ]
+   ],
+   "Jonah 2": [
+    [
+     1,
+     9,
+     "Most scholars see chapter 2 as a psalm set into the story. It reads as thanksgiving rather than confession; Jonah never plainly admits he was wrong.",
+     "Robbie Taggart",
+     0,
+     "1:19:33"
+    ],
+    [
+     2,
+     7,
+     "Mark each time Jonah prays or cries out. God hears him even right after his disobedience, which raises the question of whether Jonah wondered if he was still worthy to pray.",
+     "Likely Tammy Uzelac Hall (label missing)",
+     1,
+     "~48:00"
+    ],
+    [
+     3,
+     5,
+     "These verses form a chiasmus with verse 4 at the center: cast out of God's sight, yet I will look again toward thy holy temple. However far we run, we can turn back toward God's house.",
+     "Ben Schilaty",
+     2,
+     "~23:34"
+    ],
+    [
+     4,
+     4,
+     "\"I will look again toward thy holy temple\" is the turning point, the repentance piece of the prayer.",
+     "Robbie Taggart",
+     0,
+     "1:19:33"
+    ],
+    [
+     5,
+     5,
+     "Waters closing in, weeds wrapped around the head, and the nefesh (Hebrew for soul, also throat) all picture drowning distress. God shows up even in the most hopeless places.",
+     "Robbie Taggart",
+     0,
+     "1:20:23"
+    ],
+    [
+     7,
+     7,
+     "At his lowest point, when his soul fainted, Jonah remembered the Lord and his prayer reached God's holy temple.",
+     "Jalyn Peterson",
+     2,
+     "~24:51"
+    ],
+    [
+     8,
+     8,
+     "Those who cling to \"lying vanities\" forsake their own mercy: walking away from offered mercy means living with the consequences of that choice.",
+     "Robbie Taggart",
+     0,
+     "1:21:14"
+    ],
+    [
+     8,
+     8,
+     "'Lying vanities' can include social media and false self-images, and 'forsake' is an active choice. The Hebrew word for mercy, racham, is related to 'womb,' suggesting protective, motherly love.",
+     "Jalyn Peterson and Tammy Uzelac Hall",
+     2,
+     "~30:36"
+    ],
+    [
+     10,
+     10,
+     "\"Vomited\" is a deliberately intense verb (Robert Alter's translation keeps it) marking a rough new start. The way to God can feel like descent; new life may require an old self to die.",
+     "Robbie Taggart",
+     0,
+     "1:21:14"
+    ],
+    [
+     10,
+     10,
+     "The fish was a rescue meant to transform Jonah, not punish him. Hank links this to Elder Kearon's teaching that God is in relentless pursuit of us.",
+     "Robbie Taggart and Hank Smith",
+     0,
+     "1:22:08"
+    ],
+    [
+     10,
+     10,
+     "Jonah comes out of the fish whole and ready to go, which Dori reads as a picture of resurrection.",
+     "Dori Cameron",
+     3,
+     null
+    ]
+   ],
+   "Jonah 3": [
+    [
+     1,
+     1,
+     "'The word of the Lord came unto Jonah the second time': one of several second chances in the story, for Jonah and for Nineveh.",
+     "Speaker not labeled in transcript",
+     1,
+     "~51:00"
+    ],
+    [
+     4,
+     4,
+     "Jonah's whole sermon is about five words in Hebrew (eight in English), with no condition, no way out and no mention of God. Yet the Ninevites believe: every prophet's dream except Jonah's.",
+     "Robbie Taggart and Hank Smith",
+     0,
+     "1:26:47"
+    ],
+    [
+     4,
+     4,
+     "Jonah's whole recorded sermon is one line, with no conditional 'if,' and 'overthrown' can also be rendered 'overturned.' Yet Nineveh repents almost immediately.",
+     "Ben Schilaty",
+     2,
+     "~32:03"
+    ],
+    [
+     4,
+     10,
+     "God works through an imperfect, reluctant prophet and still gives Nineveh, and Jonah, repeated chances. Dori finds hope in that for her own imperfections.",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     5,
+     9,
+     "Everyone fasts \"from the greatest even to the least\"; the king trades his robe for sackcloth and even animals wear it, an over-the-top humility. They expect nothing, only hoping God \"will turn and repent.\"",
+     "Robbie Taggart",
+     0,
+     "1:27:58"
+    ],
+    [
+     5,
+     10,
+     "Nineveh, Israel's enemy, repents and fasts from the greatest to the least. God sees their works and turns away the punishment, showing that repentance opens the way to mercy.",
+     "Guy Schiessl",
+     1,
+     "~51:00"
+    ],
+    [
+     10,
+     10,
+     "The Hebrew verb shuv (turn) is the root of teshuvah, repentance. Nineveh turns from evil, and God turns from the destruction he announced.",
+     "Robbie Taggart",
+     0,
+     "1:28:55"
+    ],
+    [
+     10,
+     10,
+     "Jews read all of Jonah on Yom Kippur, asking whether we can accept God's mercy for everyone. Hank quotes Elder Holland that what God loves most about being God is \"the thrill of being merciful.\"",
+     "Robbie Taggart and John Bytheway and Hank Smith",
+     0,
+     "1:29:58"
+    ]
+   ],
+   "Jonah 4": [
+    [
+     1,
+     2,
+     "Jonah admits he fled because he knew God would forgive, quoting Exodus 34:6 (gracious, merciful, slow to anger). His problem was a God whose mercy reached Israel's enemies; Israel's calling was meant to be inclusive.",
+     "Robbie Taggart",
+     0,
+     "1:31:26"
+    ],
+    [
+     1,
+     3,
+     "John admits wanting justice for others and mercy for himself. Hank compares the elder brother (Luke 15) and the vineyard laborers (Matthew 20), quoting Elder Holland's question: why are you jealous because I am kind?",
+     "John Bytheway and Hank Smith",
+     0,
+     "1:34:16"
+    ],
+    [
+     1,
+     5,
+     "Jonah sulking because God showed mercy resembles the older brother in the parable of the prodigal son. Compare Matthew 21:28-32: doing the Father's will matters more than our first response.",
+     "Ben Schilaty and Jalyn Peterson",
+     2,
+     "~34:12"
+    ],
+    [
+     3,
+     3,
+     "Jonah would rather die than see enemies forgiven. Robbie shares a forgiveness practice: list those who hurt you, start by wishing good on the smallest offender, and build the \"muscle\" outward. Reconciliation isn't required, and it takes Christ's grace.",
+     "Robbie Taggart",
+     0,
+     "1:34:50"
+    ],
+    [
+     4,
+     4,
+     "God gently asks if Jonah's anger is doing him any good; John's modern paraphrase is \"How's that anger working for you?\"",
+     "Robbie Taggart and John Bytheway",
+     0,
+     "1:36:48"
+    ],
+    [
+     5,
+     5,
+     "Hank tells of grudgingly finding a lost retainer in a mountain of trash right after a prayer, and only years later realizing it was a miracle. Jonah sat watching a whole city repent and missed it; a bad attitude hides God's hand.",
+     "Hank Smith",
+     4,
+     "5:47"
+    ],
+    [
+     5,
+     8,
+     "Jonah camps east of the city to watch it fall, yet God gives him a shady gourd he neither deserves nor asked for. Then come a worm, a scorching east wind and sun: escalating object lessons.",
+     "Robbie Taggart and Hank Smith",
+     0,
+     "1:37:06"
+    ],
+    [
+     6,
+     10,
+     "The gourd that springs up and then withers can be read as a symbol of Christ, the true vine (compare John 15).",
+     "Dori Cameron",
+     3,
+     null
+    ],
+    [
+     10,
+     11,
+     "The Ninevites are God's children too; anyone who hasn't grasped God's love for every people cannot truly speak for him. John links this to King Benjamin's \"are we not all beggars?\" (Mosiah 4:19).",
+     "Robbie Taggart and John Bytheway",
+     0,
+     "1:38:48"
+    ],
+    [
+     11,
+     11,
+     "Like a good folktale, the book ends on a punchline and an open question: God cares for a city that can't tell right from left, \"and also much cattle.\" The hosts note the wink of humor.",
+     "Robbie Taggart and John Bytheway and Hank Smith",
+     0,
+     "1:09:10"
+    ],
+    [
+     11,
+     11,
+     "'Sixscore thousand' is about 120,000 people, though the Hebrew word for thousand can also simply mean 'many.' God's closing question shows His concern for a whole city of outsiders.",
+     "Tammy Uzelac Hall",
+     2,
+     "~38:18"
+    ],
+    [
+     11,
+     11,
+     "The book ends abruptly on God's question, with no reply from Jonah. That open ending invites each reader to ask what they would do in Jonah's place.",
+     "Dori Cameron",
+     3,
+     null
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

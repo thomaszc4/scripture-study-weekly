@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "book": "Zephaniah",
+ "overview": {
+  "tagline": "The day of the Lord is near: judgment sweeps Judah and the nations, then a humble remnant sings, and God rejoices over them.",
+  "facts": [
+   [
+    "Prophet",
+    "Zephaniah, great-great-grandson of Hizkiah, probably King Hezekiah (1:1)"
+   ],
+   [
+    "Spoken to",
+    "Judah and Jerusalem, then the nations"
+   ],
+   [
+    "When",
+    "Under King Josiah, between about 640 and 609 BC (1:1)"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "Before or early in Josiah's reforms, Jerusalem still worshipped Baal and bowed to the stars on its rooftops (1:4-5). Zephaniah warns that the day of the Lord is near, then turns to a humble remnant that will seek the Lord.",
+  "themes": [
+   "The great day of the Lord, a day of wrath and darkness (1:14-15).",
+   "Seek righteousness, seek meekness (2:3).",
+   "Judgment on the nations all around: Philistia, Moab, Ammon, Ethiopia and Assyria (chapter 2).",
+   "A pure language given to the peoples so all can call on the Lord (3:9).",
+   "The Lord in the midst of His people, rejoicing over them with singing (3:17)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The day of the Lord on Judah",
+    "Idolatry and complacency in Jerusalem; the great day is near."
+   ],
+   [
+    2,
+    2,
+    "Seek the Lord; the nations judged",
+    "A call to seek meekness, then warnings to nations west, east, south and north."
+   ],
+   [
+    3,
+    3,
+    "Jerusalem judged, then restored",
+    "The city's leaders fail, but a humble remnant is gathered and God sings over them."
+   ]
+  ],
+  "expect": [
+   "An opening that undoes Creation: people, animals, birds and fish swept away (1:2-3).",
+   "The medieval hymn \"Dies Irae\" (Day of Wrath) grew out of 1:15.",
+   "One of the most joyful endings in the prophets (3:14-20)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Lord, through Zephaniah.",
+   "to": "Judah and Jerusalem.",
+   "where": "The Lord will sweep everything from the land and stretch out His hand against Jerusalem's idol worshippers and those who say the Lord will do nothing. The great day of the Lord is near, a day of wrath, trouble and darkness.",
+   "expect": [
+    "The Lord searching Jerusalem with lamps for the complacent (1:12).",
+    "The \"day of the Lord\" passage (1:14-18) that later shaped the hymn \"Dies Irae\"."
+   ],
+   "key": [
+    12,
+    14,
+    15
+   ]
+  },
+  "2": {
+   "who": "Zephaniah, then the Lord.",
+   "to": "Judah, then the nations.",
+   "where": "Gather before the decree takes effect; seek the Lord, all you meek. Then come warnings to Philistia, Moab and Ammon, Ethiopia, and finally Assyria, whose capital Nineveh will become a wasteland.",
+   "expect": [
+    "The key call of the book: seek righteousness, seek meekness, it may be ye shall be hid (2:3).",
+    "Nations named around the compass, ending with proud Nineveh as a home for wild animals (2:13-15)."
+   ],
+   "key": [
+    3,
+    13,
+    15
+   ]
+  },
+  "3": {
+   "who": "The Lord, through Zephaniah.",
+   "to": "Jerusalem, then the daughter of Zion.",
+   "where": "Jerusalem rebels: its princes, judges, prophets and priests have all failed. Then the Lord promises a pure language to the peoples and a humble remnant that trusts Him. Zion is told to sing, because the Lord is in her midst and rejoices over her.",
+   "expect": [
+    "A turn from woe to joy within one chapter.",
+    "A pure language so all can call on the Lord (3:9), often read as the reverse of Babel.",
+    "God Himself singing over His people (3:17)."
+   ],
+   "key": [
+    9,
+    12,
+    14,
+    17,
+    20
+   ]
+  }
+ },
+ "insights": {
+  "Zephaniah": [
+   {
+    "text": "The authors date Zephaniah early in Josiah's reign, before the reforms of 622 BC, when Judah still bore the effects of Manasseh's and Amon's apostasy. He condemned worldliness, idolatry and spiritual complacency and warned of the day of the Lord, but promised that a humble, faithful remnant would be sheltered and restored, a message the authors apply to Saints preparing for the Second Coming.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   },
+   {
+    "text": "Rasmussen presents Zephaniah as a prophet in a time of crisis who looked past Judah's captivity to a day when the complacent rich, sure the Lord would do nothing, would lose what they had. He highlights Zephaniah's plea for the humble to seek righteousness and meekness, and his hope of a future when the nations would share a pure language and serve the Lord together.",
+    "title": "Zephaniah, Obadiah, and Micah: Prophets During Times of Crises",
+    "author": "Ellis T. Rasmussen",
+    "source": "Scripture Central (reprint from The Instructor, 1963)",
+    "url": "https://scripturecentral.org/archive/periodicals/magazine-article/zephaniah-obadiah-and-micah-prophets-during-times-crises"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 49 - Nahum; Habakkuk; Zephaniah - Part 2 (2022)",
+    "guest": "Dr. Joshua M. Matson, a religious educator with Seminaries and Institutes and a scholar of the minor prophets and the Dead Sea Scrolls",
+    "url": "https://followhim.co/show-note/2-230/"
+   }
+  ],
+  "items": {
+   "Zephaniah 1": [
+    [
+     2,
+     9,
+     "The opening section announces coming doom on Judah.",
+     "Joshua Matson",
+     0,
+     "50:14"
+    ],
+    [
+     7,
+     7,
+     "The Lord has prepared a sacrifice and invited guests, an idea that connects to the parable of the wedding feast.",
+     "Joshua Matson",
+     0,
+     "54:45"
+    ]
+   ],
+   "Zephaniah 2": [
+    [
+     1,
+     4,
+     "A final invitation to repent and seek the Lord before the day of his anger arrives.",
+     "Joshua Matson",
+     0,
+     "50:40"
+    ],
+    [
+     13,
+     13,
+     "Since Nineveh is still standing in this prophecy, Zephaniah likely predates Josiah's reforms and Nahum.",
+     "Joshua Matson",
+     0,
+     "48:34"
+    ]
+   ],
+   "Zephaniah 3": [
+    [
+     1,
+     13,
+     "A woe on the proud, oppressive city.",
+     "Joshua Matson",
+     0,
+     "51:11"
+    ],
+    [
+     14,
+     20,
+     "A song of rejoicing for Jerusalem, the city of peace, set against the oppressive city.",
+     "Joshua Matson",
+     0,
+     "51:50"
+    ],
+    [
+     15,
+     15,
+     "The Lord removes the judgments and evil is seen no more, answering Habakkuk's complaint.",
+     "Joshua Matson",
+     0,
+     "52:58"
+    ],
+    [
+     19,
+     19,
+     "The Lord will deal with Israel's oppressors and gather the outcast, turning their shame into praise.",
+     "Hank Smith",
+     0,
+     "54:29"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

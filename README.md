@@ -12,3 +12,7 @@ reinstalling anything.
 
 This is a personal study project. It is not made, approved or endorsed by The Church of Jesus
 Christ of Latter-day Saints.
+
+## Study content (version 0.9 and later)
+
+The `content` folder holds book overviews, chapter summaries, insights and podcast notes, one file per book. See `content/README.md`.

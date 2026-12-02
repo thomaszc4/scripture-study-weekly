@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "book": "Habakkuk",
+ "overview": {
+  "tagline": "A prophet argues with God about why evil wins, waits for an answer, and ends with a song of trust even if everything fails.",
+  "facts": [
+   [
+    "Prophet",
+    "Habakkuk (1:1); little else is known about him"
+   ],
+   [
+    "Spoken to",
+    "The Lord, in prayer and dialogue"
+   ],
+   [
+    "When",
+    "The late 600s BC, as Babylon (the Chaldeans) rose to power (1:6)"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "After King Josiah, Judah slid back into violence and injustice. Habakkuk asks God how long He will allow it. God's answer, that He is raising up the Babylonians, raises a harder question: how can a holy God use a people worse than Judah?",
+  "themes": [
+   "Honest questions to God: \"O Lord, how long shall I cry?\" (1:2).",
+   "Waiting on the Lord: write the vision, and though it tarry, wait for it (2:2-3).",
+   "The just shall live by his faith (2:4), quoted by Paul in Romans 1:17 and Galatians 3:11.",
+   "The earth filled with the knowledge of the glory of the Lord (2:14).",
+   "Joy in the Lord even when the fig tree does not blossom (3:17-18)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Habakkuk's complaints",
+    "Why does God allow injustice? God answers that Babylon is coming, and Habakkuk asks again."
+   ],
+   [
+    2,
+    2,
+    "God's answer and five woes",
+    "Wait for the vision; the proud will fall. Five woes against greed, violence and idols."
+   ],
+   [
+    3,
+    3,
+    "Habakkuk's prayer",
+    "A psalm remembering how God came to save His people, ending in quiet trust."
+   ]
+  ],
+  "expect": [
+   "A conversation rather than a sermon: the prophet speaks to God more than to the people.",
+   "Lines that turn up in the New Testament and in hymns (2:4; 2:14; 2:20).",
+   "Chapter 3 is a psalm, with musical notes like Selah and a closing note for the choir director."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Habakkuk, then the Lord, then Habakkuk again.",
+   "to": "The Lord.",
+   "where": "Habakkuk cries out over violence and twisted justice in Judah. The Lord answers that He is raising up the Chaldeans, swift and terrible. Habakkuk objects: how can the Holy One let the wicked swallow people more righteous than they?",
+   "expect": [
+    "A complaint (1:2-4), God's answer (1:5-11) and a second complaint (1:12-17).",
+    "Babylon pictured as a fisherman catching nations in a net (1:14-17).",
+    "1:5 is quoted by Paul in Acts 13:41."
+   ],
+   "key": [
+    2,
+    5,
+    13
+   ]
+  },
+  "2": {
+   "who": "The Lord, answering Habakkuk.",
+   "to": "Habakkuk, and through him the proud conqueror.",
+   "where": "Habakkuk stands on his watchtower to see God's reply. The Lord tells him to write the vision plainly; it will come. The just will live by faith. Five woes follow against the proud. The chapter ends: the Lord is in His holy temple, let all the earth keep silence.",
+   "expect": [
+    "The watchman waiting for an answer (2:1).",
+    "Five woes (2:6, 9, 12, 15, 19) against the greedy and violent.",
+    "A promise that knowledge of the Lord will fill the earth (2:14), like Isaiah 11:9."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    14,
+    20
+   ]
+  },
+  "3": {
+   "who": "Habakkuk.",
+   "to": "The Lord.",
+   "where": "A prayer set to music. Habakkuk asks the Lord to revive His work and in wrath remember mercy. He pictures God coming from Teman and Paran with power over mountains and seas, as at the Exodus. He trembles, then rejoices in God even if crops and flocks fail.",
+   "expect": [
+    "Musical notes such as Shigionoth and Selah (3:1, 3, 9, 13).",
+    "God marching from the south, as at Sinai.",
+    "One of the strongest statements of faith in scripture (3:17-19)."
+   ],
+   "key": [
+    2,
+    17,
+    18,
+    19
+   ]
+  }
+ },
+ "insights": {
+  "Habakkuk": [
+   {
+    "text": "The authors set Habakkuk in Judah after Josiah's death as Babylon rose, and describe his struggle over why God would use a more wicked nation to punish his people. God's answer is that Babylon too will fall, and the book's central teaching is Habakkuk 2:4, that the just shall live by faith, along with the call for all the earth to be silent before the Lord in his temple.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   },
+   {
+    "text": "This study episode follows Habakkuk from his complaint about unchecked injustice, to his decision to stand watch for the Lord's answer, to the promise that the righteous live by faith. It ends with his closing resolve to rejoice in God as his strength even when the harvest fails.",
+    "title": "49: \"His Ways Are Everlasting\" (Nahum, Habakkuk, Zephaniah)",
+    "author": "Tammy Uzelac Hall with Aliah Hall",
+    "source": "LDS Living (Sunday on Monday)",
+    "url": "https://www.ldsliving.com/sunday-on-monday/49-his-ways-are-everlasting-nahum-habakkuk-zephaniah"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 49 - Nahum; Habakkuk; Zephaniah - Part 2 (2022)",
+    "guest": "Dr. Joshua M. Matson, a religious educator with Seminaries and Institutes and a scholar of the minor prophets and the Dead Sea Scrolls",
+    "url": "https://followhim.co/show-note/2-230/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 49 - Nahum; Habakkuk; Zephaniah - Part 1 (2022)",
+    "guest": "Dr. Joshua M. Matson, a religious educator with Seminaries and Institutes (PhD in religion, Florida State University) who wrote his dissertation on the minor prophets and works on the Dead Sea Scrolls",
+    "url": "https://followhim.co/show-note/2-231/"
+   }
+  ],
+  "items": {
+   "Habakkuk 1": [
+    [
+     2,
+     4,
+     "Habakkuk's first prayer asks why God seems silent while injustice goes unchecked.",
+     "Joshua Matson",
+     0,
+     "9:25"
+    ],
+    [
+     3,
+     3,
+     "His complaint about having to watch iniquity is answered later by Zephaniah's promise of a city where evil is seen no more.",
+     "Joshua Matson",
+     0,
+     "53:37"
+    ],
+    [
+     14,
+     14,
+     "Habakkuk wrestles with how God could use Babylon against the covenant people who were meant to have dominion.",
+     "Joshua Matson",
+     0,
+     "19:20"
+    ],
+    [
+     2,
+     2,
+     "The book moves from the opening cry that God does not hear to a closing assurance that he has heard.",
+     "Hank Smith",
+     0,
+     "46:54"
+    ]
+   ],
+   "Habakkuk 2": [
+    [
+     1,
+     1,
+     "The chapter break hides that this verse finishes Habakkuk's prayer, showing his willingness to stand watch for the Lord's answer.",
+     "Joshua Matson",
+     0,
+     "23:10"
+    ],
+    [
+     14,
+     14,
+     "The promise of the earth filled with knowledge of the Lord seems out of place here, and some scholars place it with chapter 3.",
+     "Joshua Matson",
+     0,
+     "38:43"
+    ],
+    [
+     15,
+     15,
+     "The woe on getting a neighbor drunk to exploit him addresses a sin that is still relevant today.",
+     "Joshua Matson",
+     1,
+     "1:04:27"
+    ],
+    [
+     20,
+     20,
+     "A Dead Sea Scrolls commentary ends at this verse, read as God eventually silencing all rival voices.",
+     "Joshua Matson",
+     0,
+     "41:44"
+    ],
+    [
+     20,
+     20,
+     "Matson's interest in Habakkuk began with this verse inscribed at a temple entrance in Idaho Falls.",
+     "Joshua Matson",
+     0,
+     "0:10"
+    ]
+   ],
+   "Habakkuk 3": [
+    [
+     1,
+     1,
+     "The closing chapter is a prayer that is really a song, complete with a musical notation.",
+     "Joshua Matson",
+     0,
+     "43:00"
+    ],
+    [
+     13,
+     13,
+     "God goes forth to save his people and his anointed, which Matson applies to covenant members and temple ordinances.",
+     "Joshua Matson",
+     0,
+     "44:23"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

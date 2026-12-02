@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "book": "Obadiah",
+ "overview": {
+  "tagline": "The shortest book in the Old Testament: Edom will fall for turning on its brother, and saviours will come up on Mount Zion.",
+  "facts": [
+   [
+    "Prophet",
+    "Obadiah, whose name means servant of the Lord; nothing else is known of him"
+   ],
+   [
+    "Spoken about",
+    "Edom, the descendants of Esau, Jacob's brother"
+   ],
+   [
+    "When",
+    "Most likely soon after Babylon destroyed Jerusalem in 586 BC"
+   ],
+   [
+    "Length",
+    "1 chapter, 21 verses"
+   ]
+  ],
+  "setting": "When Babylon took Jerusalem, Edom stood by, looted the city, gloated and handed fleeing people of Judah to the enemy. Obadiah answers that betrayal of a brother nation.",
+  "themes": [
+   "Pride deceives: Edom trusted its high, rocky strongholds (verses 3 to 4).",
+   "As you have done, it shall be done to you (verse 15).",
+   "The day of the Lord brings deliverance to Zion (verse 17).",
+   "Saviours on Mount Zion, which Joseph Smith taught refers to temple work for the dead (verse 21)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Whole book",
+    "Edom's fall (1 to 9), the charges against Edom (10 to 14), the day of the Lord (15 to 16) and Israel restored (17 to 21)."
+   ]
+  ],
+  "expect": [
+   "Read it in one sitting; it takes about five minutes.",
+   "Keep the Jacob and Esau story from Genesis in mind; this is its long sequel.",
+   "Watch the last verse, which Latter-day Saints read as a call to temple and family history work."
+  ],
+  "sources": [
+   {
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "who": "The Church of Jesus Christ of Latter-day Saints",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "title": "Obadiah's Vision of Saviors on Mount Zion",
+    "who": "Gary P. Gillum, BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/archived/sperry-symposium-classics-old-testament/obadiahs-vision-saviors-mount-zion"
+   },
+   {
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "who": "Blair G. Van Dyke and D. Kelly Ogden, BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ]
+ },
+ "chapters": {
+  "1": {
+   "expect": [
+    "Edom's pride and fall (1 to 9), its betrayal of Judah (10 to 14), the day of the Lord (15 to 16), and Israel restored (17 to 21)."
+   ],
+   "key": [
+    3,
+    15,
+    21
+   ],
+   "who": "Obadiah, speaking for the Lord.",
+   "to": "Edom, descended from Esau.",
+   "where": "After Edom stood by and joined in when Jerusalem fell. Edom will fall, and saviours shall come up on Mount Zion."
+  }
+ },
+ "insights": {
+  "Obadiah": [
+   {
+    "text": "Obadiah, the shortest Old Testament book, was likely written after Babylon took Jerusalem in 586 BC. Edom, Esau's descendants, gloated, looted and handed fleeing Judahites to the enemy (1:11-14). Joseph Smith taught that Saints become 'saviours on mount Zion' (1:21) by building temples and doing ordinances for the dead.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Gillum traces the Edom-Israel feud back to Jacob and Esau struggling in the womb. He notes that Latter-day Saints often read Edom as a symbol of worldliness (D&C 1:36), and that the name Obadiah ('servant of Yahweh') might be a title rather than a name, which he thinks possible but less likely.",
+    "title": "Obadiah's Vision of Saviors on Mount Zion (Sperry Symposium Classics: The Old Testament, 2005)",
+    "author": "Gary P. Gillum",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/archived/sperry-symposium-classics-old-testament/obadiahs-vision-saviors-mount-zion"
+   },
+   {
+    "text": "Obadiah charges Edom with pride and with blocking escape routes for the Babylonians, then turns to the last days, with the temple as a place of refuge and latter-day Israel as 'a fire and a flame' that burns the wicked like stubble.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets (Religious Educator 4, no. 3, 2003)",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "Amos; Obadiah; Jonah (Nov 23-29), Season 7 Episode 48 (2026)",
+    "guest": "Host Tammy Uzelac Hall; guests Guy and Karen Schiessl",
+    "url": "https://www.ldsliving.com/som-transcript-s7e48"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "47: 'Seek the Lord, and Ye Shall Live' (Amos, Obadiah) (2022)",
+    "guest": "Host Tammy Uzelac Hall; guests Jennifer Brinkerhoff Platt and Ross Baron",
+    "url": "https://www.ldsliving.com/sunday-on-monday/47-seek-the-lord-and-ye-shall-live-amos-obadiah"
+   },
+   {
+    "podcast": "Abide (Maxwell Institute Podcast, BYU)",
+    "title": "Abide: Amos and Obadiah",
+    "guest": "Host Joseph Stuart; Kristian Heal and Joanna Olson",
+    "url": "https://mi.byu.edu/podcasts/abide-amos-and-obadiah"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 48 (2026) - Amos; Obadiah; Jonah",
+    "guest": "Robbie Taggart, BYU religion faculty (hosts Hank Smith and John Bytheway)",
+    "url": "https://followhim.co/show-note/old-testament-episode-48-2026-amos-obadiah-jonah/"
+   }
+  ],
+  "items": {
+   "Obadiah 1": [
+    [
+     1,
+     1,
+     "Edom is Esau's descendants, so this continues the Jacob and Esau story. Edom sided with Babylon and turned hatefully on Israel. Tammy's study tip: when a verse confuses you, slow down and study it.",
+     "Tammy Uzelac Hall",
+     0,
+     "~25:41"
+    ],
+    [
+     1,
+     1,
+     "Edom, Esau's line, becomes a symbol for the world (compare Idumea in D&C 1:36). Ross finds hope in Jacob and Esau's eventual reconciliation despite the family rivalry.",
+     "Ross Baron and Tammy Uzelac Hall and Jennifer Brinkerhoff Platt",
+     1,
+     "~1:02:47"
+    ],
+    [
+     1,
+     1,
+     "Obadiah means 'servant of the Lord.' Tammy's application: every disciple can become an Obadiah by serving God.",
+     "Tammy Uzelac Hall",
+     1,
+     "~1:21:48"
+    ],
+    [
+     3,
+     4,
+     "Living in the clefts of the rock and setting a nest among the stars picture Edom's pride and self-exaltation, which God promises to bring down.",
+     "Tammy Uzelac Hall and Guy Schiessl",
+     0,
+     "~27:00"
+    ],
+    [
+     10,
+     12,
+     "The setting is Jerusalem's destruction in 586 BC. Edom, Israel's cousin through Esau, stood aloof and then gloated over Judah's calamity; the prophet's rhetorical questions condemn that glee.",
+     "Kristian Heal",
+     2,
+     null
+    ],
+    [
+     10,
+     14,
+     "Edom, descended from Esau, stood by, looted and gloated when Babylon took Judah: a betrayal of a brother. Robbie contrasts this with Esau himself, who earlier gave one of scripture's most beautiful examples of forgiveness.",
+     "Robbie Taggart",
+     3,
+     "58:35"
+    ],
+    [
+     15,
+     15,
+     "The day of the Lord is near, and the law of the harvest applies: what Edom did to others will be done to Edom.",
+     "Kristian Heal",
+     2,
+     null
+    ],
+    [
+     17,
+     18,
+     "'House of Jacob' means Israel, since Jacob was renamed Israel. Mount Zion is the place of deliverance, and the fire and flame imagery can be read as cleansing and light.",
+     "Tammy Uzelac Hall",
+     0,
+     "~28:00"
+    ],
+    [
+     18,
+     18,
+     "The fire-and-stubble destruction falls on those who choose to remain with the world. Ross stresses this is about agency, not predestination.",
+     "Ross Baron",
+     1,
+     "~1:08:06"
+    ],
+    [
+     21,
+     21,
+     "Latter-day Saints read \"saviours on mount Zion\" as temple work, which treats every person as a brother or sister. Those redeemed become \"gathered gatherers\" and \"healed healers.\"",
+     "Robbie Taggart",
+     3,
+     "1:01:46"
+    ],
+    [
+     21,
+     21,
+     "Notice the plural 'saviours.' Karen identifies them as temple patrons doing ordinances for those who cannot, including youth doing baptisms for ancestors; Tammy adds we can be saviors in other ways too.",
+     "Tammy Uzelac Hall and Karen Schiessl",
+     0,
+     "~30:00"
+    ],
+    [
+     21,
+     21,
+     "Temple-worker stories as everyday 'saviours on mount Zion': welcoming an anxious first-time patron who later became a regular, and solving paperwork so a family who drove hours could still be sealed.",
+     "Guy and Karen Schiessl",
+     0,
+     "~33:00"
+    ],
+    [
+     21,
+     21,
+     "'Saviours on mount Zion' points to temple and family history work, as Joseph Smith taught about saving the dead. Jennifer suggests small daily FamilySearch tasks as a way to take part.",
+     "Jennifer Brinkerhoff Platt",
+     1,
+     "~1:11:17"
+    ],
+    [
+     21,
+     21,
+     "The closing line, that the kingdom is the Lord's, is the book's central message. Nations mistook Israel's weakness for their own strength; God's restoration came through Cyrus, and the message held after the temple fell in AD 70.",
+     "Kristian Heal",
+     2,
+     null
+    ],
+    [
+     21,
+     21,
+     "Application: a warning against betraying family, exploiting the abandoned and trusting the arm of flesh, and a reminder that God keeps covenants. Olson pairs it with D&C 80:3, those on the covenant path 'cannot go amiss.'",
+     "Kristian Heal and Joanna Olson",
+     2,
+     null
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

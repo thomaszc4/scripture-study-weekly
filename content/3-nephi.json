@@ -1,0 +1,3251 @@
+{
+ "schema": 1,
+ "book": "3 Nephi",
+ "overview": {
+  "tagline": "The heart of the Book of Mormon: the signs of Christ's birth and death, then the risen Lord's own ministry among the Nephites.",
+  "facts": [
+   [
+    "Written by",
+    "Nephi, son of Nephi, son of Helaman; abridged by Mormon, who adds his own words"
+   ],
+   [
+    "Covers",
+    "About 1 BC to AD 35"
+   ],
+   [
+    "Where",
+    "The Nephite lands, then the temple at Bountiful"
+   ],
+   [
+    "Length",
+    "30 chapters"
+   ]
+  ],
+  "setting": "The book opens with believers facing death if the sign of Christ's birth does not come. Thirty-three years of pride, robber armies and broken government follow, then storms and darkness at His death, and then Jesus Christ Himself descends at the temple.",
+  "themes": [
+   "Christ fulfills every prophecy and the law of Moses (chapters 1, 9, 15).",
+   "His doctrine and gospel in His own words (11:31 to 41; 27:13 to 21).",
+   "Ministering one by one: He invites each person to feel His wounds, heals, blesses children (11, 17).",
+   "The sacrament and prayer (18 to 19).",
+   "The covenant and the gathering of Israel in the last days (16, 20 to 22, 29)."
+  ],
+  "structure": [
+   [
+    1,
+    7,
+    "Signs and decline",
+    "The sign of His birth, then pride, the Gadianton war, and the collapse of the government."
+   ],
+   [
+    8,
+    10,
+    "Destruction and the voice",
+    "Storms at His death, three days of darkness, and the voice of Christ inviting all to return."
+   ],
+   [
+    11,
+    18,
+    "The first day",
+    "Christ appears at the temple, teaches His doctrine and the Sermon at the Temple, heals, blesses children and gives the sacrament."
+   ],
+   [
+    19,
+    26,
+    "The second day",
+    "The twelve teach, Christ prays, and He expounds the covenant, Isaiah and Malachi."
+   ],
+   [
+    27,
+    28,
+    "The church and the twelve",
+    "He names His church, defines His gospel, and grants the twelve their desires, including the three who remain."
+   ],
+   [
+    29,
+    30,
+    "Mormon to the Gentiles",
+    "Mormon's closing call to the latter-day Gentiles."
+   ]
+  ],
+  "expect": [
+   "Most of the book's words are spoken by Jesus Christ Himself.",
+   "Chapters 12 to 14 parallel the Sermon on the Mount (Matthew 5 to 7) with meaningful changes.",
+   "Long quotations of Isaiah, Micah and Malachi in chapters 16 and 20 to 25; Jesus says to search them."
+  ],
+  "sources": [
+   {
+    "title": "\"This Is My Gospel\": Jesus' Discourse in 3 Nephi",
+    "who": "Andrew C. Skinner, BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-11-no-3-2010/my-gospel-jesus-discourse-3-nephi"
+   },
+   {
+    "title": "The Sermon on the Mount in the Light of the Temple",
+    "who": "John W. Welch, BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-12-no-1-2011/sermon-mount-light-temple"
+   },
+   {
+    "title": "Why Did Jesus Quote All of Isaiah 54? (KnoWhy #216)",
+    "who": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-quote-all-of-isaiah-54"
+   }
+  ]
+ },
+ "chapters": {
+  "1": {
+   "expect": [
+    "A deadline: believers will be killed if the sign does not come.",
+    "Nephi prays all day, the voice answers, and a night without darkness follows."
+   ],
+   "key": [
+    9,
+    13,
+    15
+   ],
+   "who": "Mormon tells the story; the Lord's voice comes to Nephi.",
+   "to": "Nephi, who prays for his people.",
+   "where": "Among the Nephites, about the time of Christ's birth. Unbelievers set a day to kill those who believe Samuel the Lamanite's prophecy, and the sign comes: a night without darkness."
+  },
+  "2": {
+   "expect": [
+    "People soon explain the sign away.",
+    "The Nephites begin counting time from the sign of Christ's birth."
+   ],
+   "key": [
+    1,
+    8
+   ],
+   "who": "Mormon narrates.",
+   "to": "The reader.",
+   "where": "The years after the sign. People begin to forget it, wickedness and the Gadianton robbers grow, and converted Lamanites join the Nephites."
+  },
+  "3": {
+   "expect": [
+    "Giddianhi's flattering, threatening letter.",
+    "Lachoneus gathers the people, calls them to repent and pray, and appoints Gidgiddoni."
+   ],
+   "key": [
+    2,
+    12,
+    25
+   ],
+   "who": "Giddianhi, the robber leader, writes; Lachoneus answers by acting.",
+   "to": "Lachoneus, the Nephite chief judge.",
+   "where": "Giddianhi demands surrender. Lachoneus gathers all the people into one place and appoints Gidgiddoni as chief captain."
+  },
+  "4": {
+   "expect": [
+    "The robbers attack in lamb skins dyed in blood and are defeated.",
+    "The people weep for joy and give God the credit."
+   ],
+   "key": [
+    7,
+    10,
+    33
+   ],
+   "who": "Mormon narrates.",
+   "to": "The reader.",
+   "where": "The robbers attack the gathered Nephites, are defeated, and their leader Zemnarihah is hanged. The people praise God for their deliverance."
+  },
+  "5": {
+   "expect": [
+    "Peace and preaching after the war.",
+    "Mormon introduces himself: 'I am a disciple of Jesus Christ.'"
+   ],
+   "key": [
+    12,
+    13,
+    26
+   ],
+   "who": "Mormon speaks in his own voice.",
+   "to": "Later readers.",
+   "where": "The Nephites repent and preach. Mormon introduces himself as a disciple of Jesus Christ and explains how he keeps the record."
+  },
+  "6": {
+   "expect": [
+    "Pride, wealth and unequal learning divide the church into ranks.",
+    "Secret combinations kill the prophets and plot against the government."
+   ],
+   "key": [
+    12,
+    15,
+    18
+   ],
+   "who": "Mormon narrates.",
+   "to": "The reader.",
+   "where": "Peace and wealth bring pride and class divisions. Prophets who testify of Christ are secretly put to death, and secret combinations work to overthrow the government."
+  },
+  "7": {
+   "expect": [
+    "The government breaks into tribes.",
+    "Nephi ministers with great power and even raises his brother from the dead."
+   ],
+   "key": [
+    2,
+    18,
+    19
+   ],
+   "who": "Mormon narrates; Nephi ministers.",
+   "to": "The divided Nephites.",
+   "where": "The government breaks into tribes. Nephi preaches with great power, casts out devils and raises his brother from the dead."
+  },
+  "8": {
+   "expect": [
+    "Storm, earthquake, fire and whirlwinds at the time of Christ's death.",
+    "Three days of darkness so thick no fire can be lit."
+   ],
+   "key": [
+    5,
+    20,
+    23
+   ],
+   "who": "Mormon narrates.",
+   "to": "The reader.",
+   "where": "The thirty-fourth year: a great storm, earthquakes and fires at the time of Christ's death, then three days of thick darkness."
+  },
+  "9": {
+   "expect": [
+    "The Lord names the destroyed cities, then invites all to come to Him.",
+    "The law of sacrifice ends; He asks for a broken heart and a contrite spirit."
+   ],
+   "key": [
+    13,
+    15,
+    20
+   ],
+   "who": "The voice of Jesus Christ, heard in the darkness.",
+   "to": "All the people who were spared.",
+   "where": "In the darkness after the destruction. He names the destroyed cities and invites the survivors to return to Him with a broken heart and a contrite spirit."
+  },
+  "10": {
+   "expect": [
+    "Silence, then the image of a hen gathering her chickens.",
+    "The darkness lifts and mourning turns to praise."
+   ],
+   "key": [
+    4,
+    6,
+    10
+   ],
+   "who": "The voice of Jesus Christ, then Mormon.",
+   "to": "The house of Israel who were spared; then the reader.",
+   "where": "Silence, then the voice again: how often He would have gathered them as a hen gathers her chickens. The darkness lifts."
+  },
+  "11": {
+   "expect": [
+    "A voice heard three times, then the Father introduces His Son.",
+    "The people feel His wounds one by one; He teaches baptism and His doctrine."
+   ],
+   "key": [
+    7,
+    14,
+    15
+   ],
+   "who": "The Father's voice, then the risen Jesus Christ.",
+   "to": "About 2,500 people gathered at the temple in Bountiful, then Nephi and the twelve disciples.",
+   "where": "At the temple in Bountiful. Jesus descends, invites the people to feel the prints of the nails, gives authority to baptize and teaches His doctrine."
+  },
+  "12": {
+   "expect": [
+    "The Beatitudes, opening with blessings for heeding the twelve.",
+    "Higher laws about anger, lust, oaths and loving enemies, ending 'even as I.'"
+   ],
+   "key": [
+    3,
+    6,
+    48
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude and the twelve at the temple.",
+   "where": "At the temple in Bountiful. This sermon parallels the Sermon on the Mount (Matthew 5), with changes for this people."
+  },
+  "13": {
+   "expect": [
+    "The Lord's Prayer, and doing good in secret.",
+    "Treasures in heaven and seeking first the kingdom of God."
+   ],
+   "key": [
+    9,
+    20,
+    33
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude; from verse 25 the twelve in particular.",
+   "where": "At the temple in Bountiful. Parallels Matthew 6: prayer, fasting, treasures in heaven."
+  },
+  "14": {
+   "expect": [
+    "Judge not; ask, seek and knock.",
+    "Know them by their fruits; build on the rock."
+   ],
+   "key": [
+    7,
+    20,
+    24
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude.",
+   "where": "At the temple in Bountiful. Parallels Matthew 7: judge not, ask and receive, the wise and foolish builders."
+  },
+  "15": {
+   "expect": [
+    "The law of Moses is fulfilled in Him.",
+    "These people are the 'other sheep' He spoke of in John 10."
+   ],
+   "key": [
+    5,
+    9,
+    21
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude, then the twelve.",
+   "where": "At the temple. He explains that the law of Moses is fulfilled in Him and that these people are the other sheep of John 10."
+  },
+  "16": {
+   "expect": [
+    "Still other sheep He will visit.",
+    "The Gentiles, the gathering of Israel, and Isaiah 52:8 to 10."
+   ],
+   "key": [
+    1,
+    7,
+    18
+   ],
+   "who": "Jesus Christ.",
+   "to": "The twelve and the multitude.",
+   "where": "At the temple. He speaks of still other sheep, of the Gentiles, and quotes Isaiah 52:8 to 10."
+  },
+  "17": {
+   "expect": [
+    "He sees they are weak and asks them to ponder, then stays out of compassion.",
+    "He heals the sick and blesses the children one by one while angels encircle them."
+   ],
+   "key": [
+    3,
+    7,
+    21
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude, their sick and their little children.",
+   "where": "At the temple at the end of the first day. He heals their sick, prays for them, and blesses their children one by one while angels encircle them."
+  },
+  "18": {
+   "expect": [
+    "The sacrament is given.",
+    "Watch and pray always, pray in your families, and hold up His light."
+   ],
+   "key": [
+    7,
+    15,
+    24
+   ],
+   "who": "Jesus Christ.",
+   "to": "The twelve and the multitude.",
+   "where": "At the temple at the end of the first day. He gives the sacrament, teaches them to pray and to watch always, then ascends to heaven."
+  },
+  "19": {
+   "expect": [
+    "The twelve teach, are baptized and are encircled by fire.",
+    "Jesus prays three times, words too great to be written."
+   ],
+   "key": [
+    9,
+    23,
+    25
+   ],
+   "who": "The twelve disciples, then Jesus Christ.",
+   "to": "The multitude the next day, then the Father in prayer.",
+   "where": "The second day. The twelve teach and are baptized, the Holy Ghost falls on them, and Jesus prays for them."
+  },
+  "20": {
+   "expect": [
+    "Bread and wine provided by miracle.",
+    "The covenant with Israel, Micah's remnant, and Isaiah 52."
+   ],
+   "key": [
+    8,
+    25,
+    40
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude on the second day.",
+   "where": "He provides the sacrament bread and wine and teaches the covenant with Israel, quoting Micah, Moses (as in Acts 3) and Isaiah 52."
+  },
+  "21": {
+   "expect": [
+    "The sign that the gathering has begun: these words coming forth among the Gentiles.",
+    "A 'great and marvelous work' and the New Jerusalem."
+   ],
+   "key": [
+    1,
+    7,
+    9
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude.",
+   "where": "He gives the sign of when the gathering of Israel will begin: the coming forth of these words among the Gentiles. He quotes Micah 5."
+  },
+  "22": {
+   "expect": [
+    "All of Isaiah 54: Israel as a wife restored to her Maker.",
+    "Enlarge your tent; great kindness and a covenant of peace that will not be removed."
+   ],
+   "key": [
+    2,
+    8,
+    10
+   ],
+   "who": "Jesus Christ, quoting Isaiah.",
+   "to": "The multitude, as part of His teaching on the covenant.",
+   "where": "He recites Isaiah 54: Israel as a wife and mother restored to the Lord with everlasting kindness."
+  },
+  "23": {
+   "expect": [
+    "Search Isaiah, for great are his words.",
+    "Jesus checks the records and has Samuel's fulfilled prophecy written."
+   ],
+   "key": [
+    1,
+    5,
+    13
+   ],
+   "who": "Jesus Christ.",
+   "to": "The multitude and Nephi.",
+   "where": "He commands them to search the words of Isaiah, then has Nephi bring the records and add Samuel the Lamanite's fulfilled prophecy."
+  },
+  "24": {
+   "expect": [
+    "Malachi 3, which the Nephites did not have: the messenger and the refiner's fire.",
+    "Tithes and offerings, and a book of remembrance."
+   ],
+   "key": [
+    1,
+    3,
+    10
+   ],
+   "who": "Jesus Christ, quoting Malachi.",
+   "to": "The multitude.",
+   "where": "He gives them Malachi 3, which they did not have: the messenger, the refiner's fire, tithes and offerings."
+  },
+  "25": {
+   "expect": [
+    "Malachi 4: the Sun of Righteousness.",
+    "Elijah sent before the great and dreadful day."
+   ],
+   "key": [
+    2,
+    5,
+    6
+   ],
+   "who": "Jesus Christ, quoting Malachi.",
+   "to": "The multitude.",
+   "where": "He gives them Malachi 4: the Sun of Righteousness, and Elijah sent before the great day of the Lord."
+  },
+  "26": {
+   "expect": [
+    "Jesus expounds all things from the beginning.",
+    "Mormon wrote less than a hundredth part; children speak marvelous things."
+   ],
+   "key": [
+    6,
+    9,
+    14
+   ],
+   "who": "Mormon, describing what Jesus did.",
+   "to": "The reader.",
+   "where": "Jesus expounds all things from the beginning. Mormon says he wrote less than a hundredth part, and that children spoke marvelous things."
+  },
+  "27": {
+   "expect": [
+    "The church is to be called in His name.",
+    "His own definition of His gospel, and 'what manner of men ought ye to be.'"
+   ],
+   "key": [
+    7,
+    13,
+    27
+   ],
+   "who": "Jesus Christ.",
+   "to": "The twelve disciples, while they are praying and fasting.",
+   "where": "He names His church, defines His gospel, and asks what manner of men they ought to be."
+  },
+  "28": {
+   "expect": [
+    "He grants each disciple's desire, one by one.",
+    "Three ask to stay and minister until He comes again."
+   ],
+   "key": [
+    1,
+    7,
+    9
+   ],
+   "who": "Jesus Christ, then Mormon.",
+   "to": "The twelve.",
+   "where": "He grants each disciple's desire. Three ask to remain on the earth until He comes again."
+  },
+  "29": {
+   "expect": [
+    "Mormon tells the Gentiles that when these words come forth, the Lord is keeping His covenant with Israel."
+   ],
+   "key": [
+    1,
+    9
+   ],
+   "who": "Mormon.",
+   "to": "The Gentiles of the latter days.",
+   "where": "Mormon warns that when these words come forth, the Lord's covenant with Israel is being fulfilled."
+  },
+  "30": {
+   "expect": [
+    "A short command from Jesus through Mormon: Gentiles, turn and come unto Him."
+   ],
+   "key": [
+    1,
+    2
+   ],
+   "who": "Mormon, at the command of Jesus Christ.",
+   "to": "The Gentiles.",
+   "where": "A short call to the Gentiles to repent and come unto Christ."
+  }
+ },
+ "insights": {
+  "3 Nephi 11": [
+   {
+    "text": "The Nephites came 'one by one' to feel the Savior's wounds (11:15). The KnoWhy contrasts this with the Mosaic law, under which only the high priest entered God's presence, and sees access to Christ at the Bountiful temple as now open to about 2,500 people. It ties the pattern to ordinances given person by person.",
+    "title": "Why Did Jesus Minister to the People One by One? (KnoWhy #209)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-minister-to-the-people-one-by-one"
+   },
+   {
+    "text": "Skinner distinguishes the 'doctrine' Jesus teaches in chapter 11 (faith, repentance, baptism, the Holy Ghost, called a rock foundation) from the broader 'gospel' he defines in chapter 27.",
+    "title": "\"This Is My Gospel\": Jesus' Discourse in 3 Nephi (Religious Educator 11, no. 3, 2010)",
+    "author": "Andrew C. Skinner",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-11-no-3-2010/my-gospel-jesus-discourse-3-nephi"
+   }
+  ],
+  "3 Nephi 12": [
+   {
+    "text": "Welch calls 3 Nephi 11-14 the 'Sermon at the Temple' because it was given to faithful, committed people gathered at the Bountiful temple. Matthew sets it on a mountain, which Welch links to Moses at Sinai, and he sees the sermon preparing the people for the covenant-making in 3 Nephi 18.",
+    "title": "The Sermon on the Mount in the Light of the Temple (Religious Educator 12, no. 1, 2011)",
+    "author": "John W. Welch, interviewed by Alan Taylor Farnes",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-12-no-1-2011/sermon-mount-light-temple"
+   },
+   {
+    "text": "Phrases from the sermon recur later in 3 Nephi in reversed order (Seidel's law), a pattern that signals quotation. For example, the salt metaphor of 12:13 is applied to the Gentiles in 16:6-15, and the repetition reinforced the people's covenant to keep these teachings.",
+    "title": "Why is the Sermon at the Temple Echoed throughout the Rest of 3 Nephi? (KnoWhy #208)",
+    "author": "Scripture Central (drawing on John W. Welch)",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-is-the-sermon-at-the-temple-echoed-throughout-the-rest-of-3-nephi"
+   }
+  ],
+  "3 Nephi 17": [
+   {
+    "text": "In the blessing of the children, the children were placed nearest Christ with angels encircling them in fire and the adults farther out. Wells reads this arrangement as a visual message about children's special place to the Savior.",
+    "title": "The Savior and the Children in 3 Nephi (Journal of Book of Mormon Studies 14, no. 1, 2005)",
+    "author": "M. Gawain Wells",
+    "source": "Scripture Central archive (Journal of Book of Mormon Studies)",
+    "url": "https://scripturecentral.org/archive/periodicals/journal-article/savior-and-children-3-nephi"
+   },
+   {
+    "text": "Jesus healed every sick person brought to him (17:9) and blessed the children one by one (17:21), part of a pattern of personal touch running through his Nephite ministry.",
+    "title": "Why Did Jesus Minister to the People One by One? (KnoWhy #209)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-minister-to-the-people-one-by-one"
+   }
+  ],
+  "3 Nephi 18": [
+   {
+    "text": "The New Testament presents the bread as Christ's body broken in sacrifice, but 3 Nephi 18:7 asks the Nephites to remember the body he had 'shown' them, his risen and glorified body. The sacrament prayers Latter-day Saints hear weekly trace back to this account.",
+    "title": "Why Did the Savior Emphasize His Risen Body in the Nephite Sacrament? (KnoWhy #211)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-the-savior-emphasize-his-risen-body-in-the-nephite-sacrament"
+   },
+   {
+    "text": "Welch sees the Sermon at the Temple as preparation for the covenant-making in 3 Nephi 18.",
+    "title": "The Sermon on the Mount in the Light of the Temple (Religious Educator 12, no. 1, 2011)",
+    "author": "John W. Welch, interviewed by Alan Taylor Farnes",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-12-no-1-2011/sermon-mount-light-temple"
+   }
+  ],
+  "3 Nephi 22": [
+   {
+    "text": "Jesus closed his covenant discourse by quoting all of Isaiah 54, much as ancient Near Eastern covenants ended with promised blessings. Its images of a barren woman enlarging her tent and a restored, remarried people would have comforted Nephites just emerging from destruction, modeling how to liken scripture.",
+    "title": "Why Did Jesus Quote All of Isaiah 54? (KnoWhy #216)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-quote-all-of-isaiah-54"
+   },
+   {
+    "text": "Stenson notes that Jesus' second discourse (3 Nephi 20-23) expounds Isaiah 52:7-10 and then cites Isaiah 54 at length. He reads that as confirming God's mercy and covenant will become universal.",
+    "title": "The Lord Hath Made Bare His Holy Arm: Nephite Treatments of Isaiah 52:7-10 (Religious Educator 22, no. 3, 2021)",
+    "author": "M. Scott Stenson",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-22-no-3-2021/lord-hath-made-bare-his-holy-arm"
+   }
+  ],
+  "3 Nephi 24": [
+   {
+    "text": "The Nephites did not have Malachi before (3 Nephi 26:2), and the risen Lord had it written down. It answers who can endure his coming (24:2) and fit a people who had just lived through the destruction and then his presence. A footnote speculates, as a possibility only, that some early Malachi material may have been on the brass plates.",
+    "title": "Why Did Jesus Give the Nephites Malachi's Prophecies? (KnoWhy #218)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-give-the-nephites-malachis-prophecies"
+   },
+   {
+    "text": "Malachi 3-4 in 3 Nephi 24-25 centers on temples, covenants and the bonds between generations, culminating in Elijah's promised return, which was fulfilled in the Kirtland Temple (D&C 110). The KnoWhy also notes Elijah-like echoes in Nephite prophets, such as Nephi son of Helaman's power to seal the heavens (Helaman 10-11), which parallels 1 Kings 17:1.",
+    "title": "Why Did Jesus Quote the Words of Malachi 3-4 in 3 Nephi 24-25? (KnoWhy #370)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-did-jesus-quote-the-words-of-malachi-3-4-in-3-nephi-24-25"
+   }
+  ],
+  "3 Nephi 27": [
+   {
+    "text": "Jesus resolved the disciples' dispute over the Church's name by pointing to scripture's call to take his name. A church named for Moses or another man is that man's; a church named for Christ is his if it is built on his gospel (27:7-8). The KnoWhy connects this to President Nelson's 2018 emphasis on the Church's full name.",
+    "title": "Why Must Christ's True Church Be Called after His Name? (KnoWhy #482)",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-must-christs-true-church-be-called-after-his-name"
+   },
+   {
+    "text": "Skinner calls 3 Nephi 27:13-21 unique in scripture because Jesus himself defines 'my gospel,' centered on being lifted up on the cross to draw all people to him. Justification (declared guiltless through repentance, baptism and enduring) precedes sanctification by the Holy Ghost.",
+    "title": "\"This Is My Gospel\": Jesus' Discourse in 3 Nephi (Religious Educator 11, no. 3, 2010)",
+    "author": "Andrew C. Skinner",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-11-no-3-2010/my-gospel-jesus-discourse-3-nephi"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 17-19 (Season 5, Episode 41) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Amy Stokes, Penny Taylor",
+    "url": "https://www.ldsliving.com/som-transcript-s5e41"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 41 - 3 Nephi 17-19 - Part 2",
+    "guest": "Dr. Matt Townsend, relationship and family coach (former bishop and EMT)",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-41-3-nephi-17-19-part-2/"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 290 | 3 Nephi 17-19, Come Follow Me 2024 (October 7-13)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://ldsscriptureteachings.org/?p=29616"
+   },
+   {
+    "podcast": "Come, Follow Me with FAIR",
+    "title": "3 Nephi 17-19: Experiencing Christ (2024)",
+    "guest": "Autumn Dickson",
+    "url": "https://www.fairlatterdaysaints.org/blog/2024/10/09/come-follow-me-with-fair-3-nephi-17-19-autumn-dickson"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 42 - 3 Nephi 20-26 - Part 1",
+    "guest": "Dr. Ross Baron, PhD in religion and social ethics (USC), former BYU and BYU-Idaho religion instructor",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-42-3-nephi-20-26-part-1/"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 20-26 (Season 5, Episode 42) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Jalyn Peterson, Diane Gerdy Iman",
+    "url": "https://ldsliving.com/som-transcript-s5e42"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 291 | 3 Nephi 20-26, Come Follow Me 2024 (October 14-20)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://ldsscriptureteachings.org/?p=29763"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 42 - 3 Nephi 20-26 - Part 2",
+    "guest": "Dr. Ross Baron",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-42-3-nephi-20-26-part-2/"
+   },
+   {
+    "podcast": "Come, Follow Me with FAIR",
+    "title": "3 Nephi 20-26: Keeping a Sacred Record (2024)",
+    "guest": "Autumn Dickson",
+    "url": "https://www.fairlatterdaysaints.org/blog/2024/10/14/come-follow-me-with-fair-3-nephi-20-26-autumn-dickson"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 27 to 4 Nephi (Season 5, Episode 43) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Natalie Baugh, Brooke Baugh",
+    "url": "https://ldsliving.com/som-transcript-s5e43"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 43 - 3 Nephi 27-4 Nephi - Part 1",
+    "guest": "Dr. Rebecca Clarke, BYU Religious Education (teaches the Eternal Family course)",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-43-3-nephi-27-4-nephi-part-1/"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 292 | 3 Nephi 27-4 Nephi, Come Follow Me 2024 (October 21-27)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://www.ldsscriptureteachings.org/2024/10/ep-292-3-nephi-27-4-nephi-come-follow-me-2024-october-21-27/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 43 - 3 Nephi 27-4 Nephi - Part 2",
+    "guest": "Dr. Rebecca Clarke",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-43-3-nephi-27-4-nephi-part-2/"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 287 | 3 Nephi 1-7, Come Follow Me 2024 (September 16-22)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://www.ldsscriptureteachings.org/2024/09/ep-287-3-nephi-1-7-come-follow-me-2024-september-16-22/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 38 - 3 Nephi 1-7 - Part 1",
+    "guest": "Dr. Craig Manning, performance psychologist",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-38-3-nephi-1-7-part-1/"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 1-7 (Season 5, Episode 38 transcript) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Abe Mills, Tyler Collet",
+    "url": "https://www.ldsliving.com/som-transcript-s5e38"
+   },
+   {
+    "podcast": "Come, Follow Me with FAIR",
+    "title": "3 Nephi 1-7: Nephi Waited All Day (2024)",
+    "guest": "Autumn Dickson",
+    "url": "https://www.fairlatterdaysaints.org/blog/2024/09/14/come-follow-me-with-fair-3-nephi-1-7-autumn-dickson"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 38 - 3 Nephi 1-7 - Part 2",
+    "guest": "Dr. Craig Manning, performance psychologist",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-38-3-nephi-1-7-part-2/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 39 - 3 Nephi 8-11 - Part 1",
+    "guest": "Dr. Eric D. Huntsman, BYU Religious Education professor (New Testament / Gospel of John scholar)",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-39-3-nephi-8-11-part-1/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 40 - 3 Nephi 12-16 - Part 1",
+    "guest": "Dr. Brad (Bradley R.) Wilcox, First Counselor in the Young Men General Presidency",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-40-3-nephi-12-16-part-1/"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 288 | 3 Nephi 8-11, Come Follow Me 2024 (September 23-29)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://ldsscriptureteachings.org/?p=29581"
+   },
+   {
+    "podcast": "Come, Follow Me with FAIR",
+    "title": "3 Nephi 8-11: Giving Your Broken Heart (2024)",
+    "guest": "Autumn Dickson",
+    "url": "https://www.fairlatterdaysaints.org/blog/2024/09/21/come-follow-me-with-fair-3-nephi-8-11-autumn-dickson"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 39 - 3 Nephi 8-11 - Part 2",
+    "guest": "Dr. Eric D. Huntsman, BYU Religious Education professor",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-39-3-nephi-8-11-part-2/"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 8-11: Christ Is Coming (Season 5, Episode 39) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Jan Pinborough, Paul Romeri-Grass, Hunter Evans, Hilary Weeks",
+    "url": "https://www.ldsliving.com/som-transcript-s5e39"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "3 Nephi 12-16: Blessed (Season 5, Episode 40) (2024)",
+    "guest": "Host Tammy Uzelac Hall; guests Sharon Staples, Amanda Herring",
+    "url": "https://www.ldsliving.com/som-transcript-s5e40"
+   },
+   {
+    "podcast": "Talking Scripture",
+    "title": "Ep 289 | 3 Nephi 12-16, Come Follow Me 2024 (September 30-October 6)",
+    "guest": "Talking Scripture hosts (not named on the page)",
+    "url": "https://www.ldsscriptureteachings.org/2024/09/ep-289-3-nephi-12-16-come-follow-me-2024-september-30-october-6/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 40 - 3 Nephi 12-16 - Part 2",
+    "guest": "Dr. Brad (Bradley R.) Wilcox, First Counselor in the Young Men General Presidency",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-40-3-nephi-12-16-part-2/"
+   },
+   {
+    "podcast": "Come, Follow Me with FAIR",
+    "title": "3 Nephi 12-16: Be Perfect (2024)",
+    "guest": "Autumn Dickson",
+    "url": "https://www.fairlatterdaysaints.org/blog/2024/09/28/come-follow-me-with-fair-3-nephi-12-16-autumn-dickson"
+   }
+  ],
+  "items": {
+   "3 Nephi 17": [
+    [
+     1,
+     1,
+     "\"Behold\" is an attention-getter, like a teacher calling the class back. Amy notes the urgency in \"my time is at hand.\"",
+     "Tammy Uzelac Hall, Penny Taylor, Amy Stokes",
+     0,
+     null
+    ],
+    [
+     1,
+     25,
+     "Townsend coaches people to picture a one-on-one moment with the Savior, ask what He would have them do, and keep that one commitment. He believes the Savior's look would be encouragement, not scolding.",
+     "Matt Townsend",
+     1,
+     "24:55"
+    ],
+    [
+     3,
+     3,
+     "A study pattern: go home, ponder, ask the Father, prepare your mind, and come back. The hosts apply it to getting more from the temple and scriptures.",
+     "Talking Scripture hosts",
+     2,
+     "20:26"
+    ],
+    [
+     3,
+     3,
+     "Tammy reads \"my time is at hand\" as a question for us: what will we do with the time we have?",
+     "Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     5,
+     5,
+     "The people's tearful gaze shows they wanted to soak in His presence and not let the feeling end, like wanting a dying loved one to stay a little longer.",
+     "Penny Taylor and Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     5,
+     7,
+     "The people's longing for Jesus to stay sets up chapter 18: the sacrament becomes His way of staying with them, so they can keep His Spirit after He leaves.",
+     "John Bytheway",
+     1,
+     "23:17"
+    ],
+    [
+     6,
+     6,
+     "\"Bowels\" means the inner core of a person, not digestion. Compassion is loving the whole person and suffering alongside them, not pity.",
+     "Tammy Uzelac Hall, Amy Stokes, Penny Taylor",
+     0,
+     null
+    ],
+    [
+     7,
+     9,
+     "\"Afflicted in any manner\" includes emotional and spiritual wounds, and He healed them one by one, showing He knows each person.",
+     "Penny Taylor and Amy Stokes",
+     0,
+     null
+    ],
+    [
+     14,
+     14,
+     "Jesus groaning over Israel's wickedness is a sobering reminder for parents about the world their children face.",
+     "Talking Scripture hosts",
+     2,
+     "44:05"
+    ],
+    [
+     14,
+     14,
+     "Christ's distress is real emotion. Grieving over others' suffering, such as children in war, is itself Christlike.",
+     "Autumn Dickson",
+     3,
+     null
+    ],
+    [
+     16,
+     16,
+     "Baron suggests each person may have felt Jesus praying for them personally, which would explain why the joy could not be put into words.",
+     "Ross Baron",
+     4,
+     "14:28"
+    ],
+    [
+     18,
+     18,
+     "The people are overcome with joy after a prayer too sacred to write, showing the emotional power of His presence.",
+     "Autumn Dickson",
+     3,
+     null
+    ],
+    [
+     20,
+     20,
+     "His joy is full because He is close to His people, not because He is admired; worship is about connection, not abasement.",
+     "Autumn Dickson",
+     3,
+     null
+    ],
+    [
+     21,
+     21,
+     "The resurrected Savior still weeps, so He is a living Being who feels. Tammy pairs it with John 11:35: He weeps with those who weep even when He knows the outcome.",
+     "Penny Taylor, Amy Stokes, Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     23,
+     24,
+     "After the Savior tells them to behold their little ones and angels encircle the children in fire, Townsend sees both sides of the veil working together for families, including ancestors who may be praying for their descendants.",
+     "Matt Townsend",
+     1,
+     "4:08"
+    ],
+    [
+     24,
+     25,
+     "About 2,500 people were present, each blessed individually, and angels encircled by fire ministered to the children. Amy wonders how often such unseen protection happens today.",
+     "Tammy Uzelac Hall and Amy Stokes",
+     0,
+     null
+    ],
+    [
+     25,
+     25,
+     "The crowd of about 2,500 was counted, men, women and children, a sign that God knows each person individually, not just the group.",
+     "Matt Townsend",
+     1,
+     "5:17"
+    ],
+    [
+     25,
+     25,
+     "Every person saw, heard and could testify for themselves. Bytheway compares this to Joseph Smith telling his mother he had learned for himself.",
+     "John Bytheway",
+     1,
+     "5:48"
+    ]
+   ],
+   "3 Nephi 18": [
+    [
+     1,
+     5,
+     "Citing Elder Holland's talk on the sacrament, Townsend urges thinking about the pain of others while partaking, turning our attention outward to what the Father and the people around us need instead of inward on ourselves.",
+     "Matt Townsend",
+     1,
+     "6:25"
+    ],
+    [
+     1,
+     11,
+     "The sacrament is a shared ritual. Drawing on the book The Power of Ritual and 1 Nephi 8:30, they argue that partaking together builds unity, which is the foundation of Zion.",
+     "Matt Townsend",
+     1,
+     "10:57"
+    ],
+    [
+     3,
+     4,
+     "The bread passes from Jesus to the disciples to the multitude, a pattern that parallels the feeding of the 5,000 in the Gospels and suggests a temple-like order.",
+     "Ross Baron",
+     4,
+     "8:10"
+    ],
+    [
+     4,
+     4,
+     "Townsend looked up \"filled\" in the Oxford English Dictionary and concludes they were filled with the Spirit. As in EMT work (check vitals, then treat), Eyring taught that the Spirit is the witness the Atonement is working.",
+     "Matt Townsend",
+     1,
+     "17:39"
+    ],
+    [
+     4,
+     5,
+     "The disciples partake and are filled before serving the multitude, like putting on your own oxygen mask first; the ordinance also requires proper authority.",
+     "Amy Stokes and Penny Taylor",
+     0,
+     null
+    ],
+    [
+     6,
+     7,
+     "\"Always observe\" is read as a promise: remembering Him brings His Spirit.",
+     "Amy Stokes and Penny Taylor",
+     0,
+     null
+    ],
+    [
+     7,
+     7,
+     "The promise to have His Spirit if we always remember Him ties to President Eyring's teaching that the Spirit's presence shows the Atonement is taking effect in us.",
+     "Matt Townsend",
+     1,
+     "20:52"
+    ],
+    [
+     7,
+     7,
+     "The sacrament has a dual nature: it is both a memorial of Him and a testimony we bear to the Father.",
+     "Talking Scripture hosts",
+     2,
+     "29:06"
+    ],
+    [
+     9,
+     9,
+     "Whatever size vessel we bring, the Lord fills it and gives more; the hosts add Haggai on the gospel filling us as nothing else can.",
+     "Talking Scripture hosts",
+     2,
+     "26:08"
+    ],
+    [
+     10,
+     10,
+     "Note the word \"willing.\" We cannot keep every commitment perfectly, but we can be willing, and the Lord invites us back every week to renew that willingness.",
+     "John Bytheway",
+     1,
+     "21:32"
+    ],
+    [
+     11,
+     13,
+     "The core asks are simple: repent, be baptized, remember. Tammy's mission president taught that obedience, not doing more, is the point; \"more doesn't do more.\"",
+     "Tammy Uzelac Hall and Amy Stokes",
+     0,
+     null
+    ],
+    [
+     15,
+     15,
+     "Smith links \"watch and pray always\" to Elder Bednar's 2008 talk on morning prayer as a spiritual creation of the day and evening prayer as a review of it.",
+     "Hank Smith",
+     1,
+     "36:23"
+    ],
+    [
+     15,
+     39,
+     "A marking challenge: highlight each \"behold\" in these verses and circle \"Father\" in chapters 18 and 19 to see what the Savior emphasizes.",
+     "Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     19,
+     19,
+     "Praying in Christ's name is like a beggar admitted because of a friend's name (Paul Miller's analogy). Romans 8:26 adds that the Spirit intercedes when we don't know what to ask.",
+     "Matt Townsend",
+     1,
+     "30:59"
+    ],
+    [
+     21,
+     21,
+     "Praying aloud for a spouse helps you learn their needs and makes you vulnerable to each other. Townsend suggests kneeling for family prayer when tempers flare.",
+     "Matt Townsend",
+     1,
+     "37:07"
+    ],
+    [
+     21,
+     25,
+     "Lifting the light means praying for people in your circle one by one, then doing all you can to include them.",
+     "Talking Scripture hosts",
+     2,
+     "37:19"
+    ],
+    [
+     24,
+     24,
+     "Townsend tells Elder Steven Lund's story of his dying son Tanner insisting on passing the sacrament. Bytheway notes Jesus says both \"I am the light\" and that we hold up His light.",
+     "Matt Townsend",
+     1,
+     "43:15"
+    ],
+    [
+     24,
+     24,
+     "Christ is the light; we are the ones who hold it up so others can find Him. Penny credits her father's quiet example.",
+     "Penny Taylor",
+     0,
+     null
+    ]
+   ],
+   "3 Nephi 19": [
+    [
+     1,
+     3,
+     "After Jesus leaves, the people work through the night to bring others the next day, a model of ministering that Townsend connects to President Monson's call to serve.",
+     "Matt Townsend",
+     1,
+     "49:47"
+    ],
+    [
+     4,
+     4,
+     "Timothy, one of the Twelve, is the brother Nephi had earlier raised from the dead (3 Nephi 7:19).",
+     "Talking Scripture hosts",
+     2,
+     "19:44"
+    ],
+    [
+     4,
+     13,
+     "The Twelve divide the crowd into twelve groups, pray for the Holy Ghost, are baptized and receive the Spirit as fire. Townsend ties this to Elder Christofferson's teaching on becoming holy.",
+     "Matt Townsend",
+     1,
+     "50:57"
+    ],
+    [
+     6,
+     8,
+     "The disciples teach the multitude exactly what Jesus taught, a demonstration of how He speaks through His chosen servants.",
+     "Talking Scripture hosts",
+     2,
+     "00"
+    ],
+    [
+     9,
+     15,
+     "The order of day two (pray for the Holy Ghost, angels minister, then Jesus appears) is a pattern Baron credits to Elder Holland, and it previews how the Second Coming will unfold.",
+     "Ross Baron",
+     4,
+     "5:44"
+    ],
+    [
+     13,
+     15,
+     "Fire around the disciples suggests protection, glory, desire and sacredness; Tammy links it to the Shekinah, the bright cloud marking the Lord's presence, and to the First Vision.",
+     "Penny Taylor, Amy Stokes, Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     18,
+     22,
+     "The people pray directly to Jesus, but He turns that prayer toward the Father, modeling His own submission to the Father.",
+     "Ross Baron",
+     4,
+     "12:42"
+    ],
+    [
+     18,
+     22,
+     "The disciples pray directly to Jesus here because He is physically present with them, a special case the hosts explain.",
+     "Talking Scripture hosts",
+     2,
+     "17:21"
+    ],
+    [
+     25,
+     25,
+     "When Jesus returns on day two, the disciples take on His likeness. Townsend quotes Elder Christofferson that keeping commandments leads us to the tree of life.",
+     "Matt Townsend",
+     1,
+     "54:06"
+    ],
+    [
+     25,
+     25,
+     "Jesus smiles on the disciples while they pray, a detail Tammy highlights: He is pleased when His people pray.",
+     "Tammy Uzelac Hall",
+     0,
+     null
+    ],
+    [
+     28,
+     29,
+     "Jesus prays that people will believe the Twelve's words and be one with Him. Baron reads \"one\" as unity with Christ and His servants that still leaves room for diversity.",
+     "Ross Baron",
+     4,
+     "10:01"
+    ],
+    [
+     29,
+     29,
+     "Jesus prays that His followers be one with Him as He is one with the Father, evidence that He wants everything for us.",
+     "Amy Stokes",
+     0,
+     null
+    ],
+    [
+     35,
+     35,
+     "Jesus could not show such great miracles at Jerusalem because of unbelief, echoing Matthew 13. Baron suggests the prayer itself was a miracle on the level of raising the dead.",
+     "Ross Baron",
+     4,
+     "15:19"
+    ]
+   ],
+   "3 Nephi 20": [
+    [
+     10,
+     10,
+     "Count the references: the Father is mentioned about 20 times in chapter 20 and 19 in chapter 21. Jesus is stressing that this covenant work is the Father's work.",
+     "Ross Baron",
+     4,
+     "17:27"
+    ],
+    [
+     10,
+     14,
+     "Jesus speaks to four audiences: the remnant (Lehi's people), the whole house of Israel, the Gentiles, and \"my people\" (the Jews). Tracking who He addresses makes these chapters much clearer.",
+     "Ross Baron",
+     4,
+     "24:18"
+    ],
+    [
+     10,
+     21,
+     "Mark \"house of Israel\" and, beneath it, \"Gentile\" through these verses. Tammy distinguishes Hebrew, Israelite and Jew (a nested Venn diagram) and notes patriarchal blessings declare our tribe.",
+     "Tammy Uzelac Hall and Jalyn Peterson",
+     5,
+     null
+    ],
+    [
+     13,
+     13,
+     "Gathering is God's favorite work; Tammy ties it to President Nelson's call to gather Israel on both sides of the veil.",
+     "Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     16,
+     16,
+     "Jesus quotes Micah 5; the hosts read the lion among the sheep as a millennial prophecy of victory at His return.",
+     "Talking Scripture hosts",
+     6,
+     "25:32"
+    ],
+    [
+     16,
+     17,
+     "The remnant as a lion among flocks conveys the power of covenant people; Tammy notes \"house of Jacob\" equals house of Israel and that they \"shall be many.\"",
+     "Jalyn Peterson and Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     16,
+     18,
+     "Jesus weaves in Micah. Baron reads the lion among the flocks and the sheaves on the threshing floor as harvest images of gathering, not violence.",
+     "Ross Baron",
+     4,
+     "26:35"
+    ],
+    [
+     18,
+     18,
+     "The threshing floor was historically tied to the site of the Holy of Holies; the hosts connect gathering sheaves to the floor with family exaltation.",
+     "Talking Scripture hosts",
+     6,
+     "23:20"
+    ],
+    [
+     19,
+     19,
+     "In Hebrew a horn (keren) symbolizes strength. Like Joseph's horns in Deuteronomy 33:17 pushing people together, iron horns and \"beat in pieces\" describe threshing and gathering people to Christ through priesthood power.",
+     "Ross Baron",
+     4,
+     "28:41"
+    ],
+    [
+     25,
+     27,
+     "The Abrahamic promise to bless all families of the earth carries duties (live the gospel, care for the needy, unite families, invite all to Christ). Bytheway ties the blessing of all families to temple work.",
+     "Ross Baron and John Bytheway",
+     4,
+     "34:55"
+    ],
+    [
+     25,
+     29,
+     "Tammy summarizes the Abrahamic covenant with an acronym, LDS: Land, Deliverance, Seed, blessings that apply in this life and the next.",
+     "Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     29,
+     31,
+     "\"My people\" here means the Jews, Jesus' own tribe of Judah. They will receive the fulness of the gospel and pray to the Father in His name.",
+     "Ross Baron",
+     4,
+     "31:28"
+    ],
+    [
+     31,
+     33,
+     "The watchmen who lift up their voices are linked to the living prophet.",
+     "Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     35,
+     37,
+     "Isaiah 52's \"bare his holy arm\" shows the Father's power to all nations. Per D&C 113, \"awake\" and \"put on thy strength\" mean priesthood power and return from scattering.",
+     "Ross Baron",
+     4,
+     "49:48"
+    ],
+    [
+     36,
+     37,
+     "\"Put on thy strength\" means priesthood authority (D&C 113:7-8), and \"beautiful garments\" evokes the temple garment; the guests discuss women's access to priesthood power through the endowment.",
+     "Diane Gerdy Iman, Tammy Uzelac Hall, Jalyn Peterson",
+     5,
+     null
+    ],
+    [
+     39,
+     40,
+     "Revelation follows the return to covenant: people will know He is the one speaking. \"How beautiful upon the mountains\" describes Christ and also everyone who publishes peace.",
+     "Ross Baron",
+     4,
+     "57:16"
+    ],
+    [
+     40,
+     40,
+     "The Hebrew word for \"beautiful\" can work like a verb: we become beautiful by declaring the good news and keeping covenants.",
+     "Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     43,
+     45,
+     "The marred servant who will \"sprinkle many nations\" (Isaiah 52-53). Baron notes the Joseph Smith Translation renders \"sprinkle\" as \"gather.\"",
+     "Ross Baron",
+     4,
+     "59:18"
+    ],
+    [
+     46,
+     46,
+     "The Father's covenant with the Jews will be fulfilled and Jerusalem will be inhabited again.",
+     "Ross Baron",
+     4,
+     "32:24"
+    ]
+   ],
+   "3 Nephi 21": [
+    [
+     1,
+     7,
+     "The sign that the gathering has begun is the coming forth of the Book of Mormon, so scattered Israel has a way to know the work is underway.",
+     "Ross Baron",
+     4,
+     "59:58"
+    ],
+    [
+     4,
+     4,
+     "Chapters 20 to 22 form a chiasm with this verse's covenant at the center, pointing to the Book of Mormon coming forth in the latter days.",
+     "Talking Scripture hosts",
+     6,
+     "17:31"
+    ],
+    [
+     9,
+     10,
+     "The \"great and marvelous work\" is tied to a latter-day servant, read as Joseph Smith, whose life is held in God's hand even when marred.",
+     "Ross Baron and John Bytheway",
+     4,
+     "1:02:09"
+    ],
+    [
+     11,
+     18,
+     "Those who reject His words are cut off from the covenant people. Micah's threshing imagery separates those who accept the word from those who don't, a spiritual cutting off rather than violence.",
+     "Ross Baron",
+     4,
+     "1:02:52"
+    ]
+   ],
+   "3 Nephi 22": [
+    [
+     1,
+     17,
+     "Read Isaiah 54 as a husband caring for his wife (Christ and His Church): children (1-3), love (4-8), commitment (9-10), comfort and riches (11-12), protection (13-17).",
+     "Ross Baron",
+     7,
+     "1:49"
+    ],
+    [
+     2,
+     2,
+     "\"Enlarge the place of thy tent\" fits the Church's growth today, such as the many temples announced under President Nelson. \"Spare not\" calls for bold, faster work.",
+     "Ross Baron",
+     7,
+     "2:18"
+    ],
+    [
+     5,
+     10,
+     "The Maker as husband and the bridegroom imagery connect to eternal marriage. His kindness outlasts even mountains and hills. Smith says a student unmoved by this chapter should read it again.",
+     "John Bytheway and Hank Smith",
+     7,
+     "4:44"
+    ],
+    [
+     8,
+     11,
+     "God's withdrawal \"for a moment\" is like a parent stepping back and returning; His kindness and covenant of peace never leave. Tammy calls these verses the foundation of the house of Israel.",
+     "Jalyn Peterson, Diane Gerdy Iman, Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     13,
+     13,
+     "Tammy applies the promise that children will be taught of the Lord and have great peace to her own family, tied to keeping covenants.",
+     "Tammy Uzelac Hall",
+     5,
+     null
+    ],
+    [
+     13,
+     17,
+     "Children taught of the Lord and no weapon prospering are covenant protections. As a YSA stake president, Baron counseled couples to build marriages \"in righteousness\" (v. 14).",
+     "Ross Baron",
+     7,
+     "5:30"
+    ],
+    [
+     17,
+     17,
+     "The promise that no weapon against Christ's followers will prosper is read from an eternal perspective rather than as protection from every mortal harm.",
+     "Talking Scripture hosts",
+     6,
+     "32:58"
+    ]
+   ],
+   "3 Nephi 23": [
+    [
+     1,
+     2,
+     "\"Search these things diligently\" is a commandment, not a suggestion. Since Isaiah spoke of Israel, he also spoke to the Gentiles.",
+     "Ross Baron",
+     7,
+     "10:28"
+    ],
+    [
+     6,
+     13,
+     "Jesus checks Nephi's records and finds Samuel's prophecy of risen saints missing. Smith imagines the Lord asking why our sacred experiences went unrecorded. Unrecorded experiences can be lost to later generations.",
+     "Ross Baron and Hank Smith",
+     7,
+     "11:12"
+    ],
+    [
+     9,
+     10,
+     "Baron proposes the resurrected saints ministered information so the living could do ordinances for their ancestors, citing Parley P. Pratt's 1853 temple cornerstone address on communication across the veil.",
+     "Ross Baron",
+     7,
+     "12:25"
+    ],
+    [
+     9,
+     11,
+     "Jesus asks why the saints who rose and ministered were not recorded; the hosts see Him pausing to stress His presence in dark times.",
+     "Talking Scripture hosts",
+     6,
+     "40:54"
+    ],
+    [
+     12,
+     13,
+     "Christ personally makes sure Samuel the Lamanite's fulfilled prophecy gets written, showing how much He values sacred record keeping, including our own.",
+     "Autumn Dickson",
+     8,
+     null
+    ]
+   ],
+   "3 Nephi 24": [
+    [
+     1,
+     1,
+     "Malachi means \"my messenger\" in Hebrew. The messenger fits John the Baptist and Joseph Smith. The Lord comes suddenly to His temple: no temple, no Zion, no Second Coming.",
+     "Ross Baron",
+     7,
+     "17:16"
+    ],
+    [
+     2,
+     2,
+     "\"Who may abide the day of his coming?\" recurs in Malachi 3:2, Revelation 6:17, D&C 128:24, and Joseph Smith History 1:36, where Moroni quotes Malachi 3.",
+     "Ross Baron",
+     7,
+     "18:17"
+    ],
+    [
+     2,
+     3,
+     "Fuller's soap was a harsh lye cleanser. Purifying the sons of Levi links to D&C 84:33-34 and President Oaks's 2018 priesthood talk. Bytheway notes John the Baptist echoed this when restoring the Aaronic Priesthood.",
+     "Ross Baron and John Bytheway",
+     7,
+     "19:22"
+    ],
+    [
+     3,
+     3,
+     "Refining is painful but purposeful. Bytheway points to the hymn \"How Firm a Foundation,\" whose verses describe trials as the fire that refines us.",
+     "Hank Smith and John Bytheway",
+     7,
+     "22:08"
+    ],
+    [
+     3,
+     4,
+     "The latter-day \"offering in righteousness\" is people, not animals (Isaiah 66:19-21): those brought to the Lord. Doing God's work makes us more like Him.",
+     "Ross Baron",
+     7,
+     "19:48"
+    ],
+    [
+     7,
+     7,
+     "\"Return unto me\" is a call to repent. The first attitude to avoid is thinking you have nothing to change.",
+     "Ross Baron",
+     7,
+     "26:15"
+    ],
+    [
+     8,
+     10,
+     "From his priesthood service, Baron says tithing is often what keeps endowed members from a recommend. Smith says the curse is self-inflicted, not imposed, and tithing mainly blesses the payer.",
+     "Ross Baron and Hank Smith",
+     7,
+     "27:00"
+    ],
+    [
+     13,
+     15,
+     "A third attitude to avoid: thinking serving God is pointless because the wicked prosper. Psalm 73 shows David regaining perspective in the temple.",
+     "Ross Baron",
+     7,
+     "33:02"
+    ],
+    [
+     16,
+     18,
+     "The book of remembrance (cited with President Nelson's 2023 talk) and the Lord sparing His own as a father spares a son. Discerning righteous from wicked is God's job; we judge only ourselves.",
+     "Ross Baron",
+     7,
+     "34:00"
+    ]
+   ],
+   "3 Nephi 25": [
+    [
+     1,
+     1,
+     "Burning as stubble is the natural result of pride and wickedness, not divine temper. Smith adds that pride destroys families, while humility brings the opposite.",
+     "Ross Baron and Hank Smith",
+     7,
+     "36:44"
+    ],
+    [
+     5,
+     5,
+     "Hebrew gadol means big or huge. Jews set a place for Elijah at Passover; Elijah came to the Kirtland Temple on April 3, 1836, during Passover, restoring keys. The prophecy is fulfilled.",
+     "Ross Baron",
+     7,
+     "37:53"
+    ],
+    [
+     5,
+     6,
+     "Jesus gives the Nephites Malachi's words, which they lacked; the hosts focus on their purpose of binding families for eternity.",
+     "Talking Scripture hosts",
+     6,
+     "48:44"
+    ],
+    [
+     5,
+     6,
+     "Elijah came to the Kirtland Temple (D&C 110) on April 3, during Passover, when Jews look for Elijah. Diane feels her late parents still invested in her life.",
+     "Jalyn Peterson, Tammy Uzelac Hall, Diane Gerdy Iman",
+     5,
+     null
+    ],
+    [
+     6,
+     6,
+     "Baron shares explaining this verse at a family dinner. Bytheway cites President Nelson's teaching that the gathering happens on both sides of the veil.",
+     "Ross Baron and John Bytheway",
+     7,
+     "41:30"
+    ]
+   ],
+   "3 Nephi 26": [
+    [
+     2,
+     2,
+     "Jesus gives them Malachi, who wrote after Lehi left Jerusalem, so these scriptures were new to the Nephites.",
+     "John Bytheway",
+     7,
+     "49:22"
+    ],
+    [
+     6,
+     11,
+     "Mormon wrote less than a hundredth of what Jesus taught, so take seriously what was included. Giving the lesser part first tests whether people will believe before receiving more.",
+     "Ross Baron",
+     7,
+     "46:31"
+    ],
+    [
+     14,
+     16,
+     "Jesus let children speak things greater than He had taught, and those words were not allowed to be written, a glimpse of His character.",
+     "Ross Baron",
+     7,
+     "47:04"
+    ]
+   ],
+   "3 Nephi 27": [
+    [
+     1,
+     2,
+     "Jesus appears after the disciples are united in mighty prayer and fasting; Brooke links it to Christ pleading for us (Jacob 3:1).",
+     "Tammy Uzelac Hall and Brooke Baugh",
+     9,
+     null
+    ],
+    [
+     3,
+     3,
+     "Smith asks why people would dispute over a name and links it to the Savior's warning against contention in 3 Nephi 11.",
+     "Hank Smith",
+     10,
+     "29:24"
+    ],
+    [
+     5,
+     7,
+     "Taking His name is like a family member showing up for life's big moments; Natalie, who served where name tags were not worn, valued saying the Church's full name.",
+     "Tammy Uzelac Hall and Natalie Baugh",
+     9,
+     null
+    ],
+    [
+     7,
+     8,
+     "Clarke treats the name as a relationship, not admin. In D&C 115:4 the capital \"The\" signals one church, and the two \"of\" phrases say it belongs to Christ and to its members.",
+     "Rebecca Clarke",
+     10,
+     "21:08"
+    ],
+    [
+     8,
+     8,
+     "Since 3 Nephi 26:21 says they were already called the church of Christ, Clarke suspects someone pushed to name it after a man. Jesus doesn't single out who started it.",
+     "Rebecca Clarke",
+     10,
+     "30:11"
+    ],
+    [
+     10,
+     10,
+     "A church built on His gospel shows forth the Father's works. We shouldn't invent our own terms for salvation or happiness.",
+     "Rebecca Clarke",
+     10,
+     "26:22"
+    ],
+    [
+     10,
+     12,
+     "A test for any work: if it is truly built on His gospel, it will grow.",
+     "Talking Scripture hosts",
+     11,
+     "17:58"
+    ],
+    [
+     13,
+     13,
+     "The gospel starts with Jesus doing the Father's will. Clarke calls obedience the first fork in the road, illustrated with staying in your driving lane.",
+     "Rebecca Clarke",
+     10,
+     "35:20"
+    ],
+    [
+     13,
+     21,
+     "Verses 13 and 21 form an inclusio (matching bookends) around Christ's definition of His gospel. Clarke recommends reading the passage straight through as one unit.",
+     "Rebecca Clarke",
+     10,
+     "33:23"
+    ],
+    [
+     13,
+     21,
+     "Jesus's own definition of His gospel is simple: faith, repentance, baptism, the Holy Ghost, and enduring to the end.",
+     "Talking Scripture hosts",
+     11,
+     "00"
+    ],
+    [
+     14,
+     14,
+     "Being lifted on the cross was cruel, yet its purpose is to draw all people to Him. Citing Daniel Becerra, Clarke reflects on a resurrected Christ who still bears His wounds.",
+     "Rebecca Clarke",
+     10,
+     "36:31"
+    ],
+    [
+     16,
+     17,
+     "Repentance is turning toward God; baptism brings us into a family, connecting us to God and each other. Smith says \"endure\" means staying in that state; the 4 Nephi people declined when they stopped.",
+     "Rebecca Clarke and Hank Smith",
+     10,
+     "38:12"
+    ],
+    [
+     20,
+     20,
+     "Repenting is continually turning back to God, not only fixing big sins (Elder Holland). The word \"spotless\" appears on both the title page and the last page of the Book of Mormon.",
+     "John Bytheway",
+     10,
+     "44:15"
+    ],
+    [
+     20,
+     20,
+     "Jesus is our stain remover: He cleans us, and the Spirit's sanctifying work keeps going.",
+     "Natalie Baugh and Tammy Uzelac Hall",
+     9,
+     null
+    ],
+    [
+     22,
+     22,
+     "Being lifted up at the last day echoes Christ's own lifting up in verse 14. We can rise because He went first and conquered pain and loss.",
+     "Rebecca Clarke",
+     10,
+     "40:06"
+    ],
+    [
+     27,
+     27,
+     "The call to be as He is gets learned and practiced inside a community of imperfect believers, not in isolation.",
+     "Rebecca Clarke",
+     10,
+     "54:48"
+    ],
+    [
+     27,
+     27,
+     "\"Even as I am\" points to the joy of becoming like Christ and serving with pure intent.",
+     "Natalie Baugh",
+     9,
+     null
+    ],
+    [
+     30,
+     31,
+     "Christ ties His own joy to His relationship with His people, none of whom are lost. Clarke sees this as showing that happiness depends on relationships.",
+     "Rebecca Clarke",
+     12,
+     "10:02"
+    ],
+    [
+     32,
+     32,
+     "Christ warns against valuing silver and gold over people. Clarke notes research linking materialism to lower marital satisfaction and sees this as the root of the Nephites' later loss of unity.",
+     "Rebecca Clarke",
+     12,
+     "58:50"
+    ]
+   ],
+   "3 Nephi 28": [
+    [
+     1,
+     1,
+     "Jesus speaks to the disciples one by one. Clarke applies this to relationships: research suggests group praise rarely lands personally, so treat loved ones as individuals.",
+     "Rebecca Clarke",
+     10,
+     "57:45"
+    ],
+    [
+     1,
+     1,
+     "He asks each disciple one by one what they desire, continuing the individual pattern of His whole ministry.",
+     "Talking Scripture hosts",
+     11,
+     "41:33"
+    ],
+    [
+     1,
+     3,
+     "He asks what they desire though He already knows. Citing John Tanner on the Lord's questions, Clarke says His questions invite self-examination. Asking loved ones similar questions helps us understand them.",
+     "Rebecca Clarke",
+     10,
+     "58:51"
+    ],
+    [
+     1,
+     3,
+     "The nine who ask to come to Him at 72 still give their whole lives first; the group ties this to urgency in ministry and to the joy of following promptings (D&C 11:12-13).",
+     "Tammy Uzelac Hall, Natalie Baugh, Brooke Baugh",
+     9,
+     null
+    ],
+    [
+     1,
+     7,
+     "We are judged partly by our desires, and Elder Bednar taught that natural appetites can be overcome through the Atonement. Clarke suggests singing \"More Holiness Give Me\" to lift desires in the moment.",
+     "Rebecca Clarke",
+     10,
+     "1:00:24"
+    ],
+    [
+     4,
+     12,
+     "The Lord honored each disciple's different righteous desire rather than ranking them. Bytheway compares this to Job's trust in God, an ideal he is still working toward.",
+     "John Bytheway",
+     10,
+     "1:07:20"
+    ],
+    [
+     5,
+     6,
+     "The three wanted what John the Beloved wanted (D&C 7); Natalie suggests their sorrow may also come from His leaving.",
+     "Tammy Uzelac Hall and Natalie Baugh",
+     9,
+     null
+    ],
+    [
+     6,
+     9,
+     "Jesus gives three Nephite disciples the same power He gave John; the hosts also survey legends about John in early Christian tradition.",
+     "Talking Scripture hosts",
+     11,
+     "25:35"
+    ],
+    [
+     9,
+     9,
+     "The Three Nephites want to bring souls to Christ, which Clarke calls the highest motive, love, compared with fear of punishment or hope of reward (Becerra and moral development theory).",
+     "Rebecca Clarke",
+     10,
+     "1:05:54"
+    ],
+    [
+     9,
+     9,
+     "The three feel no physical pain but still sorrow for the world's sins, and their wish was simply to keep ministering.",
+     "Natalie Baugh",
+     9,
+     null
+    ],
+    [
+     19,
+     22,
+     "Connected to Christ, the Three Nephites survive prisons, pits, furnaces and wild beasts. Clarke applies this to despair: a saving relationship with Christ can lift us out of our own pits.",
+     "Rebecca Clarke",
+     12,
+     "1:20"
+    ],
+    [
+     27,
+     27,
+     "The three minister unknown among the Gentiles, a reminder that God sends both heavenly and earthly \"angels\" to help us.",
+     "Brooke Baugh",
+     9,
+     null
+    ]
+   ],
+   "3 Nephi 29": [
+    [
+     9,
+     9,
+     "No one can turn the Lord's right hand to the left. Nothing can stop God from keeping His covenants, which is why a covenant relationship with Him makes His promises trustworthy.",
+     "Rebecca Clarke",
+     12,
+     "6:03"
+    ]
+   ],
+   "3 Nephi 30": [
+    [
+     1,
+     1,
+     "The shortest chapter in the Book of Mormon. Here Mormon shifts from historian to prophet and seems to speak directly to Gentile readers today.",
+     "Hank Smith and Rebecca Clarke",
+     12,
+     "6:49"
+    ],
+    [
+     1,
+     2,
+     "The closing warnings in chapters 29 and 30 still carry hope: the Atonement is greater than any evil, and the Gentiles are invited to turn and be numbered with His people.",
+     "Talking Scripture hosts",
+     11,
+     "44:50"
+    ],
+    [
+     2,
+     2,
+     "\"Hearken\" means to hear and obey, like a parent asking a child to clean their room. Clarke reads the verse as a direct invitation to come to Christ, imperfections and all, and enter a covenant relationship.",
+     "John Bytheway and Rebecca Clarke",
+     12,
+     "7:07"
+    ],
+    [
+     2,
+     2,
+     "The repeated \"your\" before each sin is a Hebraism (compare Genesis 10:20, Exodus 20:10); Tammy argues keeping the awkward repetition shows faithful translation.",
+     "Tammy Uzelac Hall",
+     9,
+     null
+    ]
+   ],
+   "3 Nephi 1": [
+    [
+     1,
+     1,
+     "Lachoneus is a Greek-sounding name; the hosts connect it to cultural mixing between the Greek world and the eastern Mediterranean, drawing on historian Eric Cline.",
+     "Talking Scripture hosts",
+     13,
+     "48:01"
+    ],
+    [
+     2,
+     2,
+     "The sacred records pass from the chief judge's line to the priestly line through Nephi's son, which the hosts suggest may hint at the start of societal breakdown.",
+     "Talking Scripture hosts",
+     13,
+     "11:52"
+    ],
+    [
+     5,
+     9,
+     "Samuel gave a specific five-year window (Helaman 14:2). John suggests Gadianton control of the judgment seats explains how a deadline to kill believers could become law.",
+     "John Bytheway",
+     14,
+     "12:54"
+    ],
+    [
+     5,
+     9,
+     "Both believers and unbelievers were afraid. Craig explains fear as reactive self-talk that pushes people into survival mode, where civility and cooperation collapse; learning, recalling past experiences and calm awareness are his antidotes.",
+     "Craig Manning",
+     14,
+     "14:04"
+    ],
+    [
+     7,
+     7,
+     "Doubt is named as one of the attitudes that erodes testimony and conversion, set against the believers who trusted the prophets.",
+     "Tyler Collet",
+     15,
+     null
+    ],
+    [
+     8,
+     12,
+     "Nephi never doubts the sign; his concern is timing. John connects Nephi praying all day to Michael Wilcox's \"fourth watch\" idea that the Lord's help often comes late, but comes.",
+     "John Bytheway",
+     14,
+     "25:19"
+    ],
+    [
+     9,
+     9,
+     "Hank contrasts Alma 30:7, where no law could punish belief, with a decree to execute believers only about 75 years later, showing how quickly religious liberty eroded.",
+     "Hank Smith",
+     14,
+     "12:21"
+    ],
+    [
+     9,
+     13,
+     "Jesus's birth arrives just in time to spare the righteous from the execution date set by unbelievers; the hosts use it to build confidence that He fulfills every promise.",
+     "Talking Scripture hosts",
+     13,
+     "1:09"
+    ],
+    [
+     12,
+     12,
+     "Nephi cried to the Lord all day while a death date hung over the believers. The essay asks whether we can keep trusting a Lord who sometimes answers at the last second.",
+     "Autumn Dickson",
+     16,
+     null
+    ],
+    [
+     12,
+     14,
+     "Craig notes how specific the answer is (the time is at hand, the sign comes tonight) and teaches that precise, specific prayer tends to bring specific answers.",
+     "Craig Manning",
+     14,
+     "26:15"
+    ],
+    [
+     13,
+     13,
+     "Craig reads \"be of good cheer\" as choosing good energy when answers arrive at the breaking point, an act of faith and emotional regulation. John calls the Savior's promise the first Christmas gift.",
+     "Craig Manning",
+     14,
+     "30:43"
+    ],
+    [
+     13,
+     13,
+     "Study idea: trace \"be of good cheer\" through the scriptures and note the reason given each time. Craig adds that gratitude anchors us in what is real, which is why it leads President Hinckley's list of \"Be's.\"",
+     "Hank Smith",
+     14,
+     "33:06"
+    ],
+    [
+     13,
+     13,
+     "The long wait before the voice came is framed as a purposeful stretch of patience and faith, not abandonment; the answer \"be of good cheer\" arrived in time and showed the Lord keeps His word on His timing.",
+     "Autumn Dickson",
+     16,
+     null
+    ],
+    [
+     16,
+     16,
+     "John contrasts the unbelievers' \"plan of destruction,\" which collapses when the sign comes, with the plan of salvation.",
+     "John Bytheway",
+     14,
+     "42:32"
+    ],
+    [
+     19,
+     19,
+     "The night as bright as day at Christ's birth mirrors, in reverse, the three days of darkness at His death; Tyler reads the light symbolically.",
+     "Tyler Collet",
+     15,
+     null
+    ],
+    [
+     22,
+     22,
+     "Spreading lies so people doubt what they plainly saw is what we now call gaslighting. The answer modeled here is to calmly hold to what you know you saw.",
+     "Craig Manning",
+     14,
+     "43:52"
+    ],
+    [
+     29,
+     29,
+     "The Lamanite youth led off by flattery \"became for themselves.\" Abe reads that as selfishness versus selflessness; Tammy cites the idea that apostasy can take only one generation.",
+     "Abe Mills and Tammy Uzelac Hall",
+     15,
+     null
+    ]
+   ],
+   "3 Nephi 2": [
+    [
+     1,
+     2,
+     "Once signs become commonplace, people forget them. Making the doctrine of Christ seem foolish is the same tactic Korihor used.",
+     "Hank Smith",
+     14,
+     "46:12"
+    ],
+    [
+     1,
+     2,
+     "Forgetting signs leads to hard hearts. Tammy notes that when we stop moving spiritually, something else starts leading us; Tyler links calling miracles coincidence to \"imagining up some vain thing.\"",
+     "Tammy Uzelac Hall, Abe Mills, Tyler Collet",
+     15,
+     null
+    ],
+    [
+     1,
+     2,
+     "A warning against doubting light you have already received: the hosts stress how quickly people explained away the sign once it passed.",
+     "Talking Scripture hosts",
+     13,
+     "20:38"
+    ],
+    [
+     1,
+     3,
+     "Using a BYU devotional on doubt, Hank traces a progression in these verses: hearts hardened, then deceived, then led away, showing how doubt takes hold step by step.",
+     "Hank Smith",
+     14,
+     "52:49"
+    ],
+    [
+     2,
+     2,
+     "Citing Bill George, Craig says money, fame and power pull people off course. Truth-based cultures are flatter and less hierarchical, and the remedy for deception is consistently restating the facts.",
+     "Craig Manning",
+     14,
+     "46:57"
+    ],
+    [
+     2,
+     2,
+     "Cross-reference Joseph Smith History 1:25: Joseph kept affirming what he had seen despite persecution, the opposite of these people who came to disbelieve what they had heard and seen.",
+     "Hank Smith",
+     14,
+     "50:13"
+    ],
+    [
+     5,
+     8,
+     "The Nephites kept time three ways: from the end of the judges' start, from Lehi's departure, and from the sign of Christ's birth. Tammy cross-references Moroni 10:1 for dating from the sign.",
+     "Tammy Uzelac Hall",
+     15,
+     null
+    ],
+    [
+     15,
+     16,
+     "The hosts see the converted Lamanites joining the Nephites as the end of an old cultural divide, with former outsiders united by faith in Jesus.",
+     "Talking Scripture hosts",
+     13,
+     "25:27"
+    ]
+   ],
+   "3 Nephi 3": [
+    [
+     2,
+     5,
+     "Giddianhi's letter follows the pattern of earlier antichrists (Sherem, Nehor, Korihor, Amalickiah): mockery, a backhanded compliment, false pity, then intimidation, which is how the adversary still works.",
+     "Hank Smith",
+     17,
+     "1:34"
+    ],
+    [
+     2,
+     5,
+     "Craig calls Giddianhi a classic narcissist who shifts blame to Lachoneus. Manipulation comes from a need for control, and yielding your locus of control means yielding your agency.",
+     "Craig Manning",
+     17,
+     "2:25"
+    ],
+    [
+     2,
+     10,
+     "Giddianhi's letter is studied as a pattern of the adversary's tactics: flattery, false concern, and intimidation aimed at getting the righteous to surrender.",
+     "Talking Scripture hosts",
+     13,
+     "28:28"
+    ],
+    [
+     7,
+     7,
+     "The invitation to join their \"secret works\" promises freedom and partnership from someone with nothing to give. Secrecy breeds deception; transparency is the remedy.",
+     "Craig Manning",
+     17,
+     "5:01"
+    ],
+    [
+     9,
+     9,
+     "Giddianhi calls his robbers' works \"good,\" reversing good and evil. The real danger is being confused about who your friends and enemies are.",
+     "Hank Smith",
+     17,
+     "7:01"
+    ],
+    [
+     11,
+     12,
+     "Lachoneus is astonished but not frightened. His calm, factual response, naming Giddianhi a robber, cuts through manipulation; Giddianhi's accusations are projection.",
+     "Craig Manning",
+     17,
+     "7:58"
+    ],
+    [
+     12,
+     25,
+     "Lachoneus mirrors Captain Moroni: spiritual preparation first, prayer, fortifications, a call to repent, reliance on prophecy, defending at home, and gathering the people into one body.",
+     "John Bytheway",
+     17,
+     "8:51"
+    ],
+    [
+     12,
+     26,
+     "Lachoneus's response, gathering and fortifying his people while calling them to repent and pray, is offered as a model for protecting families today.",
+     "Talking Scripture hosts",
+     13,
+     "36:00"
+    ],
+    [
+     20,
+     21,
+     "Gidgiddoni refuses to go on the attack. Craig distinguishes aggression (invading someone else's space) from assertiveness (owning your own space), and says aggression does not lead to blessing.",
+     "Craig Manning",
+     17,
+     "10:26"
+    ],
+    [
+     20,
+     21,
+     "Gidgiddoni refuses to go on the offensive into robber territory; the hosts highlight the principle of not being the aggressor in war.",
+     "Talking Scripture hosts",
+     13,
+     "43:38"
+    ]
+   ],
+   "3 Nephi 4": [
+    [
+     4,
+     4,
+     "Gathering provisions for seven years: the footnote links this to Joseph's seven years of storage in Egypt.",
+     "John Bytheway",
+     17,
+     "25:49"
+    ],
+    [
+     5,
+     6,
+     "The robbers could only survive by plunder and could not farm. John contrasts the instant gratification of hunting and taking with the patient work of farming.",
+     "John Bytheway",
+     17,
+     "26:31"
+    ],
+    [
+     7,
+     8,
+     "The robbers wore lambskins dyed in blood; the hosts suggest this may have been a taunt mocking the Nephites' faith in the Lamb of God.",
+     "Talking Scripture hosts",
+     13,
+     "45:40"
+    ],
+    [
+     7,
+     10,
+     "The robbers looked terrifying, but the Nephites feared God rather than them. Craig: don't be intimidated by aggressive people; stay grounded in truth and their power proves empty.",
+     "Hank Smith",
+     17,
+     "27:35"
+    ],
+    [
+     11,
+     11,
+     "This was the worst slaughter since Lehi left Jerusalem; Tammy connects the heaviness of that moment to the weight people feel in our own day.",
+     "Tammy Uzelac Hall",
+     15,
+     null
+    ],
+    [
+     28,
+     28,
+     "Zemnarihah is hanged and the tree felled so no monument to a bad example remains, which John compares to bin Laden's burial at sea.",
+     "John Bytheway",
+     17,
+     "32:21"
+    ],
+    [
+     33,
+     33,
+     "The people weep for joy and credit their repentance and humility for their deliverance, giving the victory to God rather than themselves.",
+     "Hank Smith",
+     17,
+     "33:20"
+    ]
+   ],
+   "3 Nephi 5": [
+    [
+     4,
+     5,
+     "Captured robbers who repented and covenanted were set free, which the hosts read as a picture of order, justice and fairness in God's kingdom.",
+     "Talking Scripture hosts",
+     13,
+     "1:00:14"
+    ],
+    [
+     12,
+     13,
+     "Mormon is named for the land where Alma founded the church, and introduces himself first as \"a disciple of Jesus Christ.\" John links this to Preach My Gospel's call to become lifelong disciples.",
+     "John Bytheway",
+     17,
+     "35:33"
+    ],
+    [
+     12,
+     20,
+     "Mormon's repeated \"I am\" statements declare his identity as a disciple and descendant of Lehi. Tammy invites listeners to write their own \"I am\" statements.",
+     "Abe Mills, Tyler Collet, Tammy Uzelac Hall",
+     15,
+     null
+    ],
+    [
+     12,
+     26,
+     "Mormon steps in as both scribe and prophet here, and the hosts note his promise of Israel's restoration and gathering.",
+     "Talking Scripture hosts",
+     13,
+     "1:06:19"
+    ],
+    [
+     13,
+     13,
+     "Discipleship implies discipline and a clear mission. Craig adds that knowing who you are and steadily becoming like Christ is the deepest, most lasting kind of happiness.",
+     "Hank Smith",
+     17,
+     "39:51"
+    ],
+    [
+     25,
+     25,
+     "Remembering God in all things and keeping covenants is named as a path that builds conversion.",
+     "Tyler Collet",
+     15,
+     null
+    ]
+   ],
+   "3 Nephi 6": [
+    [
+     12,
+     13,
+     "The split into ranks came from unequal chances for learning, not ability. John contrasts this with the earlier unity under Lachoneus and points to the Perpetual Education Fund as a Zion-like answer.",
+     "John Bytheway",
+     17,
+     "42:44"
+    ],
+    [
+     15,
+     16,
+     "Satan stirs up pride and class division. Tammy links iniquity with inequality; Abe extends it to comparing ourselves with others, as in the parable of the talents.",
+     "Tammy Uzelac Hall and Abe Mills",
+     15,
+     null
+    ],
+    [
+     18,
+     18,
+     "Tammy stresses that these people sinned willfully, knowing God's will, not in ignorance.",
+     "Tammy Uzelac Hall",
+     15,
+     null
+    ],
+    [
+     20,
+     20,
+     "Preaching and testifying are listed as actions that build conversion in a hostile time.",
+     "Tyler Collet",
+     15,
+     null
+    ]
+   ],
+   "3 Nephi 7": [
+    [
+     6,
+     6,
+     "Secret combinations grow from believing you have \"arrived,\" which breeds complacency, territoriality and aggression. Stopping learning is a red flag.",
+     "Craig Manning",
+     17,
+     "45:30"
+    ],
+    [
+     6,
+     6,
+     "Secret combinations tear down the government; the guests connect this to how secretive groups operate and how warnings about them get dismissed today.",
+     "Tyler Collet and Abe Mills",
+     15,
+     null
+    ],
+    [
+     8,
+     8,
+     "The \"dog to his vomit\" image is about relapse; John compares it to reinstalling an app you deleted, or an athlete sliding back after progress.",
+     "John Bytheway",
+     17,
+     "45:10"
+    ],
+    [
+     18,
+     20,
+     "Nephi's faith (v. 18) is a conversion-building attitude, while anger at those with authority or miracles (v. 20) is a testimony-destroying one.",
+     "Tyler Collet",
+     15,
+     null
+    ],
+    [
+     21,
+     21,
+     "Converts testify they were visited by the Spirit. Asked how he knows, Craig says deliberate, specific prayer brings specific answers, and faith takes real mental effort.",
+     "Craig Manning",
+     17,
+     "49:20"
+    ]
+   ],
+   "3 Nephi 8": [
+    [
+     1,
+     2,
+     "Mormon vouches that Nephi's record is just and true, much like the closing verses added to John's Gospel. Reliable records answer the people's doubts and disputes about the sign.",
+     "Eric D. Huntsman",
+     18,
+     "12:18"
+    ],
+    [
+     5,
+     18,
+     "Ancient readers would see wind, fire, water and earth, the four classical elements, coming undone. Christ holds creation together (Colossians 1:17, D&C 88), so his death unravels it.",
+     "Eric D. Huntsman",
+     18,
+     "14:47"
+    ],
+    [
+     13,
+     13,
+     "Broken highways and leveled roads reverse Isaiah 40:4, where the way of the Lord is prepared and made straight.",
+     "Eric D. Huntsman",
+     18,
+     "17:45"
+    ],
+    [
+     19,
+     23,
+     "The three days of darkness echo the ninth plague of Egypt (Exodus 10) and the three hours of darkness at the crucifixion (Matthew 27:45).",
+     "Eric D. Huntsman",
+     18,
+     "20:45"
+    ],
+    [
+     20,
+     22,
+     "Sun, moon and stars reflect Christ's light (D&C 88), so without him all light fails. John links the mist of darkness to Lehi's dream; the dry wood that won't ignite shows human resources failing without Christ.",
+     "Eric D. Huntsman",
+     18,
+     "22:58"
+    ],
+    [
+     24,
+     25,
+     "The cry of \"if only we had repented\" echoes Old Testament laments like Joel's, and fulfills Samuel the Lamanite's warning of exactly this regret (Helaman 13).",
+     "Eric D. Huntsman",
+     18,
+     "20:45"
+    ]
+   ],
+   "3 Nephi 9": [
+    [
+     1,
+     2,
+     "The triple \"wo\" echoes Revelation 8:13 and Jesus' woes in Matthew 11 and 23, yet the Old Testament's main description of Jehovah is hesed, covenant lovingkindness, not judgment.",
+     "Eric D. Huntsman",
+     18,
+     "31:58"
+    ],
+    [
+     2,
+     2,
+     "The devil laughing recalls Enoch's vision of Satan laughing over the earth (Moses 7:26), a reminder that real spiritual warfare is underway.",
+     "Eric D. Huntsman",
+     18,
+     "34:50"
+    ],
+    [
+     3,
+     12,
+     "From an Andrew Smith article on divine violence: scholars like Fretheim and Brueggemann argue God's violence opposes human violence and aims to end it, perhaps clearing the way for the Zion of 4 Nephi.",
+     "Hank Smith",
+     18,
+     "35:35"
+    ],
+    [
+     3,
+     13,
+     "Christ claims the destructions (the arm of justice) before inviting all to return (the arm of mercy). John cautions against reading every disaster as punishment, citing the tower of Siloam (Luke 13).",
+     "John Bytheway",
+     18,
+     "32:54"
+    ],
+    [
+     13,
+     13,
+     "Four key verbs: return, repent, be converted, be healed. Hebrew shuv means to turn back; Greek metanoeo means a change of mind, as President Nelson has taught.",
+     "Eric D. Huntsman",
+     18,
+     "37:37"
+    ],
+    [
+     13,
+     13,
+     "Drawing on Andrew C. Smith, Brad sees justice, mercy, and the choice between them: without justice no order, without mercy no hope, without choice no growth.",
+     "Brad Wilcox",
+     19,
+     "7:38"
+    ],
+    [
+     14,
+     14,
+     "\"Verily\" renders the Greek \"amen, amen,\" a formula distinctive to Jesus. The open-armed invitation to come unto him parallels Matthew 11:28, a kind of Nephite beatitude.",
+     "Eric D. Huntsman",
+     18,
+     "39:06"
+    ],
+    [
+     14,
+     14,
+     "\"Mine arm of mercy is extended\" is read as an image of God's embrace, reaching out to pull people in.",
+     "Talking Scripture hosts",
+     20,
+     "14:04"
+    ],
+    [
+     15,
+     15,
+     "Brad notes a claim that in the Bible others call Jesus the Son of God but he rarely says it of himself; here he plainly testifies of his own divinity.",
+     "Brad Wilcox",
+     19,
+     "8:28"
+    ],
+    [
+     15,
+     16,
+     "Christ names himself: Jesus (Yeshua, Joshua), Christ, Creator, Son of God. \"Came unto my own\" echoes John 1:11, where Greek idia means his own things: creation obeyed him though his people did not.",
+     "Eric D. Huntsman",
+     18,
+     "39:55"
+    ],
+    [
+     17,
+     17,
+     "Becoming \"sons of God\" echoes John 1:12; Mosiah 5:7 and Ether 3:14 widen it to sons and daughters. The law of Moses is fulfilled and deepened, not simply discarded.",
+     "Eric D. Huntsman",
+     18,
+     "42:28"
+    ],
+    [
+     17,
+     20,
+     "Jesus ends the law of sacrifice; the new offering of a broken heart means yielding ourselves to God.",
+     "Talking Scripture hosts",
+     20,
+     "14:48"
+    ],
+    [
+     19,
+     20,
+     "Animal sacrifice gives way to a broken heart and contrite spirit (Psalm 51:17). \"Contrite\" means crushed, and the parallel second phrase deepens the first.",
+     "Eric D. Huntsman",
+     18,
+     "43:30"
+    ],
+    [
+     19,
+     20,
+     "Calling a broken heart a sacrifice implies it is something we value and hold onto. Handing it over (pride, the wish for quick fixes, staying safe) can take years, and the Lord gives back more than He asks.",
+     "Autumn Dickson",
+     21,
+     null
+    ],
+    [
+     20,
+     20,
+     "Some Lamanites received fire and the Holy Ghost \"and they knew it not\" (Helaman 5). President Benson taught most conversions are gradual; Elder Christofferson called rebirth more a process than an event.",
+     "John Bytheway",
+     18,
+     "46:21"
+    ],
+    [
+     20,
+     20,
+     "The essay points to the Lamanites who were baptized with fire and the Holy Ghost and did not know it, showing the Spirit can work before we recognize it.",
+     "Autumn Dickson",
+     21,
+     null
+    ],
+    [
+     21,
+     22,
+     "He came to redeem the world from \"sin,\" singular: the fallen condition itself (John 1:29). Coming as a little child echoes Matthew 19:14, and his death was voluntary (John 10:18).",
+     "Eric D. Huntsman",
+     18,
+     "53:34"
+    ]
+   ],
+   "3 Nephi 10": [
+    [
+     1,
+     2,
+     "The silence after the destruction is linked to the half hour of silence before the Second Coming in D&C 88.",
+     "Talking Scripture hosts",
+     20,
+     "49:01"
+    ],
+    [
+     4,
+     6,
+     "The hen gathering her chicks echoes Matthew 23:37, one of several maternal images for God in scripture. The repeated \"how oft\" shows a love that keeps trying, like a persistent parent.",
+     "Eric D. Huntsman",
+     18,
+     "56:39"
+    ],
+    [
+     4,
+     6,
+     "Being gathered under the hen's wings is read as being brought into God's presence and protection.",
+     "Talking Scripture hosts",
+     20,
+     "52:45"
+    ],
+    [
+     4,
+     7,
+     "The gathering is described in past, present and future tense (have gathered, would gather, will gather), showing a Savior who is relentless and unchanging.",
+     "John Bytheway",
+     18,
+     "1:01:02"
+    ],
+    [
+     9,
+     10,
+     "Mourning turns to joy and lamentation to praise, like John 16:21's woman whose labor pain gives way to joy at the birth.",
+     "Eric D. Huntsman",
+     18,
+     "59:28"
+    ],
+    [
+     14,
+     14,
+     "\"Whoso readeth, let him understand\" parallels Mark 13:14. Like John 5:39, the point is to read scripture as testifying of Christ, not just to study it.",
+     "Eric D. Huntsman",
+     18,
+     "1:01:53"
+    ],
+    [
+     18,
+     18,
+     "Following President Oaks, John now says Christ appeared to \"the righteous,\" not \"the Nephites\": righteousness, not lineage, was the dividing line. Eric prefers the more inclusive \"people of Nephi.\"",
+     "John Bytheway",
+     18,
+     "1:07:07"
+    ],
+    [
+     18,
+     19,
+     "The visit after the Ascension fits Acts 1:11's promise of a return \"in like manner,\" a type of the Second Coming. \"Showing his body\" previews chapter 11 and the sacrament of chapter 18.",
+     "Eric D. Huntsman",
+     18,
+     "1:04:21"
+    ]
+   ],
+   "3 Nephi 11": [
+    [
+     1,
+     1,
+     "The appearance came near the end of the year (3 Nephi 8:5, 10:18), so months had passed. Brad suggests the \"great and marvelous change\" was in people's hearts, not only the land.",
+     "Brad Wilcox",
+     19,
+     "9:59"
+    ],
+    [
+     1,
+     1,
+     "The people gather at the temple in Bountiful; the hosts give ancient temple-rededication context and note five things that happened at such rededications.",
+     "Talking Scripture hosts",
+     20,
+     "24:58"
+    ],
+    [
+     1,
+     2,
+     "They gather at the temple in Bountiful, a place of refuge where heaven and earth meet, and revelation comes while they are talking about Jesus, as it often does when people are seeking.",
+     "Eric D. Huntsman",
+     22,
+     "10:25"
+    ],
+    [
+     2,
+     7,
+     "Imagine the survivors talking about Jesus after the destruction, hearing a voice they did not understand until the third time, ending with \"hear ye him.\"",
+     "Tammy Uzelac Hall",
+     23,
+     "33:25"
+    ],
+    [
+     3,
+     3,
+     "A small voice that still pierces and makes hearts burn recalls Elijah's still small voice (1 Kings 19) and the Emmaus disciples (Luke 24:32). The Spirit often reaches feelings before understanding.",
+     "Eric D. Huntsman",
+     22,
+     "11:04"
+    ],
+    [
+     3,
+     3,
+     "The footnote points to 1 Kings 19:12. Brad recalls President Hinckley on 60 Minutes describing God's voice, and President Packer's teaching that the Spirit whispers rather than shouts.",
+     "Brad Wilcox",
+     19,
+     "14:26"
+    ],
+    [
+     3,
+     5,
+     "Hank parallels Helaman 5, where Aminadab, a dissenter, tells prisoners in darkness to cry unto the voice. John finds hope there: those who drift away may still know the way back.",
+     "Hank Smith",
+     19,
+     "13:29"
+    ],
+    [
+     4,
+     5,
+     "The voice came three times before they understood. Brad offers consistency as one way to discern the Spirit, citing Joseph Smith on revelation pressing upon the feelings.",
+     "Brad Wilcox",
+     19,
+     "16:17"
+    ],
+    [
+     5,
+     5,
+     "Opening their ears is partly a choice. God keeps speaking until we hear, which Eric ties to Elder Kearon's talk on God's relentless pursuit; John notes a father praising his child in public is a model.",
+     "Eric D. Huntsman",
+     22,
+     "16:17"
+    ],
+    [
+     5,
+     7,
+     "Understood the third time, the Father introduces his Beloved Son, paralleling Jesus' baptism, the Transfiguration, John 12, and the First Vision.",
+     "Eric D. Huntsman",
+     22,
+     "12:18"
+    ],
+    [
+     8,
+     8,
+     "They think he is an angel: they had never seen the mortal Jesus and knew him only as Jehovah. Citing Daniel Becerra, Eric says Mormon wants readers not to limit Jesus to their expectations.",
+     "Eric D. Huntsman",
+     22,
+     "17:56"
+    ],
+    [
+     8,
+     10,
+     "Hunter's drawing \"Behold the Man,\" inspired by Elder Uchtdorf's talk, frames this descent; he notes the people understood the voice before they saw Him, and that beholding Christ helps us become like Him.",
+     "Hunter Evans and Tammy Uzelac Hall",
+     23,
+     "35:56"
+    ],
+    [
+     10,
+     11,
+     "\"Light and life of the world\" echoes John 8. The \"bitter cup\" points to Gethsemane. Citing Jeffrey R. Holland (1989), the risen Lord's first emphasis is submission to the Father, not his power.",
+     "Eric D. Huntsman",
+     22,
+     "19:22"
+    ],
+    [
+     14,
+     14,
+     "A wounded God is unexpected, yet Mormon presents the wounds as proof of his divinity. Acts 1:3's Greek tekmerion, a sure token, is like two halves of a token that fit together.",
+     "Eric D. Huntsman",
+     22,
+     "22:14"
+    ],
+    [
+     14,
+     14,
+     "Why do the wounds remain? D&C 45 and Isaiah's palms engraved (1 Nephi 21:15-16) answer in part. John cites Elder Holland: the wounds show that pain does not mean God is absent.",
+     "John Bytheway",
+     22,
+     "29:33"
+    ],
+    [
+     14,
+     15,
+     "The pattern of the people's witness: they see, feel, know, and then bear record.",
+     "Talking Scripture hosts",
+     20,
+     "29:57"
+    ],
+    [
+     15,
+     15,
+     "One by one: the Savior values a personal encounter over efficiency. Eric applies it to the temple, where ordinances shouldn't be rushed at the expense of the person receiving them.",
+     "Hank Smith",
+     22,
+     "33:12"
+    ],
+    [
+     15,
+     15,
+     "Each person came carrying their own wounds and was invited to feel His; Jan connects this to being graven on the palms of His hands (Isaiah 49:16).",
+     "Jan Pinborough",
+     23,
+     "15:21"
+    ],
+    [
+     15,
+     15,
+     "Paul's painting \"One by One\" shows three women going forth, to emphasize that each person, women included, came individually.",
+     "Paul Romeri-Grass",
+     23,
+     "23:34"
+    ],
+    [
+     15,
+     16,
+     "Jan explores what \"witness\" means: both to testify and to know for yourself. She ties the multitude to the \"cloud of witnesses\" in Hebrews 12:1.",
+     "Jan Pinborough",
+     23,
+     "6:20"
+    ],
+    [
+     17,
+     17,
+     "\"Hosanna\" is a plea meaning \"save now,\" heard on Palm Sunday and in Sukkot psalms sung while waving branches. Eric cites Elder Gong's 2020 talk; the moment also anticipates the Second Coming.",
+     "Eric D. Huntsman",
+     22,
+     "34:01"
+    ],
+    [
+     17,
+     17,
+     "The Hosanna Shout continues at temple dedications, with white handkerchiefs in place of palm branches. Lorenzo Snow taught the same shout will greet the Savior, so each dedication is a rehearsal for the Second Coming.",
+     "Brad Wilcox",
+     19,
+     "24:59"
+    ],
+    [
+     18,
+     19,
+     "Nephi bows and kisses the Lord's feet as someone who already knew him. Brad pairs it with Elder McConkie's final 1985 testimony that he would one day feel the wounds yet know no more surely than he did then.",
+     "Brad Wilcox",
+     19,
+     "27:27"
+    ],
+    [
+     21,
+     22,
+     "The people cry \"save now\" and Christ answers by teaching baptism. Per John Hilton, about half of Christ's words in the Book of Mormon are in 3 Nephi, and he speaks of baptizing more than anyone else.",
+     "Brad Wilcox",
+     19,
+     "29:53"
+    ],
+    [
+     22,
+     28,
+     "Baptism now brings people into Christ's own church, not just a baptism of repentance (compare Paul rebaptizing in Acts 19), and a fixed form ends the disputes about how to baptize.",
+     "Eric D. Huntsman",
+     22,
+     "44:48"
+    ],
+    [
+     22,
+     28,
+     "Jesus gives exact instructions for baptism and tells the people to stop disputing over His doctrine.",
+     "Talking Scripture hosts",
+     20,
+     "42:46"
+    ],
+    [
+     23,
+     25,
+     "The Book of Mormon frames baptism as entering a covenant relationship more than cleansing. \"Having authority given me of Jesus Christ\" stresses the line of authority; John notes baptism, not an altar call, follows preaching.",
+     "Brad Wilcox",
+     19,
+     "30:42"
+    ],
+    [
+     25,
+     25,
+     "The hosts point out that the baptismal words name the Father, the Son, and the Holy Ghost together in a single verse.",
+     "Talking Scripture hosts",
+     20,
+     "43:24"
+    ],
+    [
+     27,
+     27,
+     "The oneness of Father, Son and Holy Ghost echoes John 10 and 17; baptism is how we come to the Father. Hank describes baptism as a birth into the Lord's family.",
+     "Eric D. Huntsman",
+     22,
+     "47:11"
+    ],
+    [
+     29,
+     29,
+     "Contention is of the devil. Hank ties this to the peacemakers beatitude and President Nelson's April 2023 \"Peacemakers Needed,\" including his vow never again to lose his temper after a surgeon's outburst.",
+     "Hank Smith",
+     19,
+     "50:51"
+    ],
+    [
+     29,
+     30,
+     "Contention is of the devil, so we should not answer contention with contention.",
+     "Talking Scripture hosts",
+     20,
+     "46:57"
+    ],
+    [
+     32,
+     38,
+     "Brad maps the doctrine of Christ: faith and repentance (32), baptism (33), the Holy Ghost and fire (35), becoming as a little child (38), all pointing to enduring to the end.",
+     "Brad Wilcox",
+     19,
+     "37:59"
+    ],
+    [
+     39,
+     40,
+     "The hosts explain how early Christians understood \"the gates of hell\" to give this promise more meaning.",
+     "Talking Scripture hosts",
+     20,
+     "57:03"
+    ]
+   ],
+   "3 Nephi 12": [
+    [
+     1,
+     2,
+     "These opening verses are not in Matthew: give heed to the Twelve, believe, humble yourselves, be baptized. The Beatitudes are framed by the doctrine of Christ; Harold B. Lee called the sermon Christ's autobiography.",
+     "Brad Wilcox",
+     19,
+     "40:17"
+    ],
+    [
+     1,
+     2,
+     "Unlike Matthew, these beatitudes begin with blessings for heeding the Twelve. Tammy asks why apostles matter; Sharon says inspired leaders keep us on course among competing voices.",
+     "Tammy Uzelac Hall and Sharon Staples",
+     24,
+     null
+    ],
+    [
+     2,
+     2,
+     "Amanda focuses on baptism by fire, linking it to the burning in the bosom and the First Vision, and suggests adding \"fire\" by doing simple habits more fully, like praying aloud.",
+     "Amanda Herring",
+     24,
+     null
+    ],
+    [
+     3,
+     3,
+     "\"Blessed\" is Greek makarios, a happiness fully realized later; Andrew Skinner ties the Hebrew sense to being exalted or holy. So the Beatitudes are doctrine about becoming, not just ethics.",
+     "Brad Wilcox",
+     19,
+     "43:41"
+    ],
+    [
+     3,
+     5,
+     "Poor in spirit means recognizing spiritual need; mourning here is for sin, not at funerals; meekness shows in returning to the sacrament table for strength and grace.",
+     "Brad Wilcox",
+     19,
+     "41:25"
+    ],
+    [
+     3,
+     11,
+     "\"Blessed\" (Latin beatitudo) carries the sense of happy, making the Beatitudes a blueprint for happiness. Everyone can find themselves in at least one of them.",
+     "Tammy Uzelac Hall, Sharon Staples, Amanda Herring",
+     24,
+     null
+    ],
+    [
+     3,
+     11,
+     "The hosts tie the Beatitudes to language and themes found in the Psalms.",
+     "Talking Scripture hosts",
+     25,
+     "22:27"
+    ],
+    [
+     3,
+     12,
+     "The Beatitudes' \"shall be\" future tense makes them promises, which gives hope to anyone still in the process.",
+     "John Bytheway",
+     26,
+     "9:37"
+    ],
+    [
+     4,
+     4,
+     "Being comforted is more than consolation; the hosts frame divine comfort as being strengthened and empowered.",
+     "Talking Scripture hosts",
+     25,
+     "33:32"
+    ],
+    [
+     6,
+     6,
+     "\"Filled with the Holy Ghost\" is not in the Bible. John loves that this verse counts desire: we can hunger for righteousness before we have arrived.",
+     "Brad Wilcox",
+     19,
+     "43:14"
+    ],
+    [
+     6,
+     6,
+     "Sharon's favorite beatitude, because hungering for righteousness carries the promise of being filled with the Holy Ghost.",
+     "Sharon Staples",
+     24,
+     null
+    ],
+    [
+     7,
+     12,
+     "The Bible Dictionary treats the Beatitudes as interrelated and progressive. Brad links mercy, purity and peacemaking to covenants, including temple covenants, as traits Christ helps us develop.",
+     "Brad Wilcox",
+     19,
+     "46:15"
+    ],
+    [
+     8,
+     8,
+     "A Lego maze artwork: the pure in heart persist toward the center. The two red dots (Christ and us) share a color, and unlike a corn maze, every path leads to Him.",
+     "Sharon Staples, Amanda Herring, Tammy Uzelac Hall",
+     24,
+     null
+    ],
+    [
+     9,
+     9,
+     "Contention over spiritual things is more serious than ordinary conflict. John recalls President Nelson's 1989 \"canker of contention\" warning about the habitual \"devil's advocate.\"",
+     "Brad Wilcox",
+     19,
+     "54:09"
+    ],
+    [
+     9,
+     9,
+     "Being a peacemaker, or publishing peace, means returning good for evil.",
+     "Talking Scripture hosts",
+     25,
+     "37:41"
+    ],
+    [
+     13,
+     13,
+     "Salt preserves, flavors and melts ice; \"salary\" relates to salt. Salt only loses its savor when it is contaminated, so disciples guard against mixing with the world.",
+     "Brad Wilcox",
+     19,
+     "58:13"
+    ],
+    [
+     14,
+     16,
+     "John shares Elder Bruce C. Hafen's story of a visiting professor who noticed a light in BYU students' eyes. Hank: the motive is glorifying the Father, not ourselves.",
+     "John Bytheway",
+     19,
+     "59:36"
+    ],
+    [
+     19,
+     30,
+     "The hosts read the sermon's higher law in temple terms, seeing covenants of sacrifice, obedience and chastity in these teachings.",
+     "Talking Scripture hosts",
+     25,
+     "42:33"
+    ],
+    [
+     21,
+     22,
+     "Not killing is easy; not being angry stretches us. The sermon is meant to stretch rather than comfort, describing who we are becoming, and it is fine to have a long way to go.",
+     "Hank Smith",
+     26,
+     "1:48"
+    ],
+    [
+     21,
+     30,
+     "Christ moves the law from behavior to motive and heart. Brad applies it to For the Strength of Youth: principles invite a higher way, and hunting for loopholes misses the point.",
+     "Brad Wilcox",
+     19,
+     "1:00:44"
+    ],
+    [
+     31,
+     32,
+     "Brad reads \"divorce\" here as a legal separation, citing Chile, where divorce was illegal until 2004. He sees the aim as keeping people from being blocked from covenant relationships.",
+     "Brad Wilcox",
+     26,
+     "3:02"
+    ],
+    [
+     33,
+     37,
+     "A call to be people whose word is enough, keeping oaths and promises without needing to swear.",
+     "Talking Scripture hosts",
+     25,
+     "46:38"
+    ],
+    [
+     38,
+     42,
+     "Celestial people do not seek revenge; turning the other cheek moves beyond the old eye-for-eye law.",
+     "Talking Scripture hosts",
+     25,
+     "47:50"
+    ],
+    [
+     48,
+     48,
+     "Greek teleios means complete or fully formed; Brad playfully reads it as \"perfect at a distance\" and cites Elder Holland's \"perfect eventually.\" Unlike Matthew, Jesus adds \"even as I,\" pointing to himself.",
+     "Brad Wilcox",
+     26,
+     "5:11"
+    ],
+    [
+     48,
+     48,
+     "Am I doing enough? If you are honest and trying, not rebelliously quitting, grace is sufficient. Worrying about it is itself a sign of hungering after righteousness.",
+     "Brad Wilcox",
+     26,
+     "7:52"
+    ],
+    [
+     48,
+     48,
+     "Becoming perfect is both an invitation and a promise, with Jesus leading the way.",
+     "Talking Scripture hosts",
+     25,
+     "49:06"
+    ],
+    [
+     48,
+     48,
+     "Read after the fulfilled Law of Moses (a stepping stone), the command to be perfect is a direction to grow toward, not a worthiness test or reason for self-condemnation; the Atonement already provides the way.",
+     "Autumn Dickson",
+     27,
+     null
+    ]
+   ],
+   "3 Nephi 13": [
+    [
+     1,
+     6,
+     "Celestial people do good for the right reasons, not to be seen by others.",
+     "Talking Scripture hosts",
+     25,
+     "52:01"
+    ],
+    [
+     6,
+     7,
+     "Praying in secret and avoiding vain repetition: Brad says repetition itself is not the problem; insincerity is.",
+     "Brad Wilcox",
+     26,
+     "22:36"
+    ],
+    [
+     9,
+     13,
+     "Research Brad cites finds prayer is the subject Jesus taught most. Prayer builds relationship and trust with God rather than functioning as a transaction.",
+     "Brad Wilcox",
+     26,
+     "13:48"
+    ],
+    [
+     22,
+     23,
+     "Artwork of an eye amid chaos: Amanda sees light radiating outward (light upon light); Tammy notices that focusing on the eye makes the chaos around it fade.",
+     "Amanda Herring, Sharon Staples, Tammy Uzelac Hall",
+     24,
+     null
+    ],
+    [
+     25,
+     34,
+     "Linked to the covenant of consecration: we need not fear letting go of lesser things when we seek God's kingdom first.",
+     "Talking Scripture hosts",
+     25,
+     "1:01:36"
+    ]
+   ],
+   "3 Nephi 14": [
+    [
+     1,
+     5,
+     "The mote and the beam invite us to see others with celestial eyes rather than judging them.",
+     "Talking Scripture hosts",
+     25,
+     "1:05:22"
+    ],
+    [
+     1,
+     6,
+     "President Oaks distinguishes forbidden final judgments from required intermediate judgments. Remove your own beam first; the dogs and swine verse calls for discernment without deciding anyone's final outcome.",
+     "Brad Wilcox",
+     26,
+     "33:04"
+    ],
+    [
+     7,
+     11,
+     "Bread, fish and serpent are read as messianic symbols exchanged as we approach God's throne; the hosts warn that we sometimes turn the bread He gives into stone.",
+     "Talking Scripture hosts",
+     25,
+     "1:10:23"
+    ],
+    [
+     16,
+     20,
+     "Fruit needs sugar made by leaves using sunlight, like Christ's light sweetening us. Tammy adds that some plants draw nourishment from others' roots, as we can strengthen struggling loved ones through temple covenants.",
+     "Amanda Herring and Tammy Uzelac Hall",
+     24,
+     null
+    ],
+    [
+     21,
+     23,
+     "The Joseph Smith Translation reads \"ye never knew me.\" Citing Robert Millet, salvation hinges on knowing Jesus, a covenant relationship rather than a cold contract (Truman and Ann Madsen).",
+     "Brad Wilcox",
+     26,
+     "25:32"
+    ],
+    [
+     24,
+     27,
+     "Building on the rock means actually doing what He taught, which is how we come into God's presence.",
+     "Talking Scripture hosts",
+     25,
+     "1:16:18"
+    ]
+   ],
+   "3 Nephi 15": [
+    [
+     1,
+     1,
+     "Blueprints exist to raise buildings; living these sayings is how we are \"raised up\" at the last day, as God builds something in each of us.",
+     "Tammy Uzelac Hall",
+     24,
+     null
+    ],
+    [
+     12,
+     21,
+     "The listeners are the remnant of Israel and the \"other sheep\" Jerusalem was never told about. John ties this to the title page's purpose of showing Jesus manifesting himself to all nations.",
+     "Brad Wilcox",
+     26,
+     "35:53"
+    ]
+   ],
+   "3 Nephi 16": [
+    [
+     4,
+     13,
+     "\"Gentile\" means outsider. Brad pictures concentric circles of inclusion (covenant members, Israel scattered among the Gentiles, the Jews, then all God's children) and reminds hearers they share Abraham's covenant.",
+     "Brad Wilcox",
+     26,
+     "41:25"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

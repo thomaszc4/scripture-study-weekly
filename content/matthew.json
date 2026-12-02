@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "book": "Matthew",
+ "overview": null,
+ "chapters": {
+  "5": {
+   "who": "Jesus.",
+   "to": "His disciples and the multitudes.",
+   "where": "On a mountain in Galilee: the Sermon on the Mount begins. Compare 3 Nephi 12."
+  },
+  "6": {
+   "who": "Jesus.",
+   "to": "His disciples and the multitudes.",
+   "where": "The Sermon on the Mount continues. Compare 3 Nephi 13."
+  },
+  "7": {
+   "who": "Jesus.",
+   "to": "His disciples and the multitudes.",
+   "where": "The Sermon on the Mount ends. Compare 3 Nephi 14."
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-02"
+}

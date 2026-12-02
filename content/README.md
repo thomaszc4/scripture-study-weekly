@@ -1,0 +1,41 @@
+# Study content for Scripture Study Links
+
+Version 0.9 and later of the extension read this folder about twice a day. Each book has one
+file (`micah.json`, `3-nephi.json`, `doctrine-and-covenants.json`), and `index.json` lists every
+book with the date its file last changed. The extension downloads a book again only when that
+date changes, so **always update the book's date in `index.json` when you change its file.**
+
+## A book file
+
+```json
+{
+ "schema": 1,
+ "book": "Micah",
+ "updated": "2026-12-02",
+ "overview": {
+  "tagline": "One sentence on what the book is.",
+  "facts": [["Prophet", "..."], ["Spoken to", "..."], ["When", "..."], ["Length", "7 chapters"]],
+  "setting": "A short paragraph of history and setting.",
+  "themes": ["Theme with a reference (6:8)."],
+  "structure": [[1, 3, "Part name", "One sentence on the part."]],
+  "expect": ["What a first-time reader will notice."],
+  "sources": [{"title": "...", "who": "...", "url": "https://..."}]
+ },
+ "chapters": {
+  "6": {"who": "Who is speaking.", "to": "To whom.", "where": "Two to four sentences on what happens.",
+        "expect": ["One to three things to watch for."], "key": [3, 4, 8]}
+ },
+ "insights": {"Micah": [{"text": "2 to 3 sentences in our own words.", "title": "...", "author": "...", "source": "...", "url": "https://..."}],
+              "Micah 6": []},
+ "podcasts": {"episodes": [{"podcast": "Follow Him", "title": "...", "guest": "...", "url": "https://followhim.co/show-note/..."}],
+              "items": {"Micah 6": [[6, 8, "One or two sentences in our own words.", "Speaker", 0, "12:34"]]}}
+}
+```
+
+- Book names must match the Church's English names exactly ("1 Nephi", "Doctrine and Covenants", "Joseph Smith History").
+- Podcast items are `[first verse, last verse, summary, speaker, episode number in this file's list, timestamp or ""]`.
+- Links are kept only on these sites: churchofjesuschrist.org, followhim.co, rsc.byu.edu, scripturecentral.org,
+  scriptures.byu.edu, byustudies.byu.edu, mi.byu.edu, fairlatterdaysaints.org, ldsscriptureteachings.org,
+  ldsliving.com, interpreterfoundation.org, archive.bookofmormoncentral.org, bsw.org, youtube.com.
+- Write everything in your own words, with no em dashes. Summaries of a source must come from reading it.
+- Key verses and verse numbers must be checked against the text.

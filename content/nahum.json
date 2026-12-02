@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "book": "Nahum",
+ "overview": {
+  "tagline": "A poem announcing the fall of Nineveh, the cruel Assyrian capital, and praising the Lord as a refuge for those who trust Him.",
+  "facts": [
+   [
+    "Prophet",
+    "Nahum the Elkoshite (1:1); his name means \"comfort\""
+   ],
+   [
+    "Spoken about",
+    "Nineveh, capital of Assyria"
+   ],
+   [
+    "When",
+    "Between the fall of Thebes in 663 BC (3:8) and the fall of Nineveh in 612 BC"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "About a century after Jonah, Assyria had destroyed Israel's northern kingdom and terrorized Judah. Nahum announces that Nineveh, the city that once repented at Jonah's preaching, will now fall. It did, to the Babylonians and Medes in 612 BC.",
+  "themes": [
+   "The Lord is slow to anger, yet will not clear the guilty (1:3).",
+   "The Lord is good, a stronghold in the day of trouble (1:7).",
+   "Good tidings of peace for Judah (1:15), much like Isaiah 52:7.",
+   "Pride and cruelty don't last: Nineveh's fall answers its violence (3:1, 19).",
+   "Read with Jonah: God's mercy to Nineveh (Jonah 4:11), then His justice when it returned to cruelty."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The Lord who judges",
+    "A hymn to God's power over nature and His care for those who trust Him."
+   ],
+   [
+    2,
+    2,
+    "The fall of Nineveh",
+    "Chariots in the streets, the city overrun and its treasure carried off."
+   ],
+   [
+    3,
+    3,
+    "Woe to the bloody city",
+    "Why Nineveh falls: lies, plunder, sorcery and endless cruelty."
+   ]
+  ],
+  "expect": [
+   "Fast-moving war poetry with no call to repentance.",
+   "The other side of Jonah: the same city, a century later.",
+   "A messenger on the mountains with good tidings (1:15), close to Isaiah 52:7."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Nahum, speaking for the Lord.",
+   "to": "Nineveh and Judah, in turn.",
+   "where": "A hymn describes the Lord's power over sea, rivers and mountains. He is jealous and just, yet slow to anger and a stronghold for those who trust Him. Nineveh's plotting will end, and Judah will hear good tidings.",
+   "expect": [
+    "An opening hymn (1:2-8) that may once have followed the Hebrew alphabet line by line.",
+    "The words switch between Nineveh and Judah, so watch who \"thee\" is in each verse."
+   ],
+   "key": [
+    3,
+    7,
+    15
+   ]
+  },
+  "2": {
+   "who": "Nahum.",
+   "to": "Nineveh.",
+   "where": "Attackers with red shields and racing chariots fill the streets. The river gates open, the palace melts away, and Nineveh's silver and gold are taken. The lions' den is empty.",
+   "expect": [
+    "Short, breathless lines that put you in the battle.",
+    "The lion image (2:11-12): Assyria's kings liked to picture themselves as lions."
+   ],
+   "key": [
+    6,
+    13
+   ]
+  },
+  "3": {
+   "who": "Nahum, speaking for the Lord.",
+   "to": "Nineveh.",
+   "where": "Woe to the bloody city, full of lies and plunder. The Lord will shame it. Thebes in Egypt fell despite its rivers, and Nineveh will too. Its officials scatter like locusts, and everyone who hears of its fall claps their hands.",
+   "expect": [
+    "A comparison with No (Thebes), the great Egyptian city Assyria itself had sacked (3:8-10).",
+    "The book ends with a question about Assyria's endless cruelty (3:19), the way Jonah ends with God's question."
+   ],
+   "key": [
+    1,
+    8,
+    19
+   ]
+  }
+ },
+ "insights": {
+  "Nahum": [
+   {
+    "text": "Davis notes that Nahum reverses the Jonah story: Nineveh's earlier reprieve has run out and judgment now falls, described as storm and upheaval. He stresses that the Lord remains a refuge for those who trust him, that divine mercy does not erase divine justice, and that these accounts of destruction warn readers against seeking vengeance themselves.",
+    "title": "For the Love of Mercy: Reflections on Micah and Nahum",
+    "author": "Morgan Davis",
+    "source": "Neal A. Maxwell Institute (Old Testament Reflections)",
+    "url": "https://mi.byu.edu/old-testament-reflections/for-the-love-of-mercy"
+   },
+   {
+    "text": "The authors place Nahum in the late seventh century BC as Assyria was collapsing, with a message of judgment on Nineveh and no promise of its restoration, while Judah is invited to rejoice at the oppressor's fall. They treat Nineveh as a type of the wicked at the Second Coming and highlight Nahum 1:7, where the Lord is a stronghold in the day of trouble.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 49 - Nahum; Habakkuk; Zephaniah - Part 1 (2022)",
+    "guest": "Dr. Joshua M. Matson, a religious educator with Seminaries and Institutes (PhD in religion, Florida State University) who wrote his dissertation on the minor prophets and works on the Dead Sea Scrolls",
+    "url": "https://followhim.co/show-note/2-231/"
+   }
+  ],
+  "items": {
+   "Nahum 1": [
+    [
+     2,
+     10,
+     "The opening poem portrays Jehovah as a divine warrior who fights for his covenant people.",
+     "Joshua Matson",
+     0,
+     "29:34"
+    ],
+    [
+     3,
+     3,
+     "God's power is shown in whirlwind and storm.",
+     "Joshua Matson",
+     0,
+     "30:36"
+    ],
+    [
+     6,
+     6,
+     "The verse asks who could possibly withstand the Lord's indignation.",
+     "Joshua Matson",
+     0,
+     "32:54"
+    ],
+    [
+     7,
+     7,
+     "Amid the destruction comes a comforting note: the Lord is good and knows those who trust him.",
+     "John Bytheway",
+     0,
+     "34:51"
+    ],
+    [
+     8,
+     8,
+     "The overrunning flood turns Assyria's own boasts about its armies back against Nineveh.",
+     "Joshua Matson",
+     0,
+     "35:54"
+    ],
+    [
+     14,
+     14,
+     "A decree against the Assyrian king foretells the end of his line and his idols.",
+     "Joshua Matson",
+     0,
+     "41:27"
+    ],
+    [
+     15,
+     15,
+     "The messenger bringing good tidings offers Judah hope and a call to keep its feasts again.",
+     "John Bytheway",
+     0,
+     "42:49"
+    ]
+   ],
+   "Nahum 2": [
+    [
+     6,
+     6,
+     "The river gates likely refer to waterworks built by Sennacherib, which Nineveh relied on for protection.",
+     "Joshua Matson",
+     0,
+     "47:41"
+    ],
+    [
+     8,
+     8,
+     "Nineveh, once like a pool of water, drains away as its people flee.",
+     "Joshua Matson",
+     0,
+     "50:03"
+    ],
+    [
+     11,
+     11,
+     "A new section of the poem begins here, built on images of lions and their den.",
+     "Joshua Matson",
+     0,
+     "53:13"
+    ],
+    [
+     13,
+     13,
+     "The Lord declares himself against Assyria: its chariots will burn and its messengers will be heard no more.",
+     "Joshua Matson",
+     0,
+     "55:06"
+    ]
+   ],
+   "Nahum 3": [
+    [
+     4,
+     4,
+     "The harlot and witchcraft imagery likely alludes to Ishtar, Nineveh's patron goddess.",
+     "Joshua Matson",
+     0,
+     "57:47"
+    ],
+    [
+     6,
+     7,
+     "A Dead Sea Scrolls commentary applies these verses to 'flattery seekers', a veiled reference to the Pharisees.",
+     "Joshua Matson",
+     0,
+     "1:00:37"
+    ],
+    [
+     8,
+     10,
+     "The fall of Thebes described here helps date Nahum to after that event and before Nineveh fell.",
+     "Joshua Matson",
+     0,
+     "23:55"
+    ],
+    [
+     18,
+     19,
+     "Assyria's shepherds abandon their people, in contrast with trusting the true Shepherd.",
+     "Joshua Matson",
+     0,
+     "1:05:40"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

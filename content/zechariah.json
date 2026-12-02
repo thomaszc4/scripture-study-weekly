@@ -1,0 +1,459 @@
+{
+ "schema": 1,
+ "book": "Zechariah",
+ "overview": {
+  "tagline": "Night visions, a crowned priest and a humble King on a donkey: Zechariah encourages the temple builders and looks ahead to the Messiah and the last days.",
+  "facts": [
+   [
+    "Prophet",
+    "Zechariah son of Berechiah, son of Iddo (1:1), from a priestly family (Nehemiah 12:16)"
+   ],
+   [
+    "Spoken to",
+    "The returned exiles in Jerusalem"
+   ],
+   [
+    "When",
+    "Beginning in 520 BC, the same year as Haggai (1:1)"
+   ],
+   [
+    "Length",
+    "14 chapters"
+   ]
+  ],
+  "setting": "Like Haggai, Zechariah spoke to Jews who had come back from Babylon and stalled on the temple. His first eight chapters encourage the builders with visions. Chapters 9 to 14 look much further ahead: a King who comes on a donkey, a rejected shepherd, and the Lord standing on the Mount of Olives.",
+  "themes": [
+   "Turn unto me, and I will turn unto you (1:3).",
+   "Not by might, nor by power, but by my spirit (4:6).",
+   "Joshua the high priest given clean garments, a sign of the coming Branch (3:3-8; 6:12-13).",
+   "True fasting means justice and mercy (7:9-10).",
+   "The King coming lowly on a donkey (9:9), fulfilled when Jesus entered Jerusalem (Matthew 21:4-5).",
+   "Thirty pieces of silver and the one who was pierced (11:12-13; 12:10).",
+   "The Lord on the Mount of Olives, and Holiness to the Lord on everything (14:4, 20-21)."
+  ],
+  "structure": [
+   [
+    1,
+    6,
+    "Eight night visions",
+    "Horses, horns, a measuring line, clean garments, a lampstand, a flying scroll, a woman in a basket and chariots, then a crown for Joshua."
+   ],
+   [
+    7,
+    8,
+    "Fasting and Jerusalem's future",
+    "A question about fasting leads to a call for justice and a picture of Jerusalem full of children and old people."
+   ],
+   [
+    9,
+    11,
+    "The coming King and the shepherds",
+    "A humble King on a donkey, the scattered flock gathered, and a shepherd valued at thirty pieces of silver."
+   ],
+   [
+    12,
+    14,
+    "That day",
+    "Jerusalem defended, mourning for the one they pierced, a fountain for sin, and the Lord as King over all the earth."
+   ]
+  ],
+  "expect": [
+   "Visions explained by an angel, much like Daniel and Revelation.",
+   "More passages quoted in the Gospels' account of Jesus' last week than almost any other prophet.",
+   "Last-days prophecies that latter-day scripture ties to the Second Coming (D&C 45:48-53 echoes 12:10, 13:6 and 14:4)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Lord through Zechariah, and an interpreting angel.",
+   "to": "Zechariah and the returned exiles.",
+   "where": "A call to return to the Lord, unlike their fathers. In the first night vision a rider among myrtle trees reports that the earth is at rest; the Lord is jealous for Jerusalem and will build His house there. Four horns that scattered Judah are thrown down by four craftsmen.",
+   "expect": [
+    "\"Turn ye unto me ... and I will turn unto you\" (1:3).",
+    "The first of eight visions, each explained by an angel."
+   ],
+   "key": [
+    3,
+    16,
+    17
+   ]
+  },
+  "2": {
+   "who": "Zechariah and the angels, speaking for the Lord.",
+   "to": "Zion and the exiles still in Babylon.",
+   "where": "A man sets out to measure Jerusalem, but the city will be too large for walls; the Lord will be a wall of fire around it and the glory inside it. Exiles are called to flee Babylon, and many nations will join themselves to the Lord.",
+   "expect": [
+    "A city without walls because the Lord protects it (2:4-5).",
+    "\"The apple of his eye\" (2:8)."
+   ],
+   "key": [
+    5,
+    8,
+    10,
+    11
+   ]
+  },
+  "3": {
+   "who": "The Lord, His angel and Satan.",
+   "to": "Joshua the high priest.",
+   "where": "Joshua stands before the angel in filthy garments while Satan accuses him. The Lord rebukes Satan, takes away Joshua's iniquity and clothes him in clean garments and a clean turban. Joshua and his companions are a sign of the coming Branch.",
+   "expect": [
+    "A courtroom scene of forgiveness: filthy garments exchanged for clean ones (3:3-5).",
+    "\"A brand plucked out of the fire\" (3:2).",
+    "My servant the Branch (3:8), a title for the Messiah."
+   ],
+   "key": [
+    2,
+    4,
+    8,
+    9
+   ]
+  },
+  "4": {
+   "who": "Zechariah and the angel.",
+   "to": "Zerubbabel, through Zechariah.",
+   "where": "A golden lampstand with seven lamps is fed by two olive trees. The message to Zerubbabel: not by might, nor by power, but by my spirit. He laid the temple's foundation and he will finish it. Who has despised the day of small things?",
+   "expect": [
+    "Two olive trees as the anointed ones who stand by the Lord (4:11-14), an image Revelation 11:4 reuses.",
+    "Comfort for small beginnings (4:10)."
+   ],
+   "key": [
+    6,
+    9,
+    10,
+    14
+   ]
+  },
+  "5": {
+   "who": "Zechariah and the angel.",
+   "to": "Zechariah.",
+   "where": "A huge flying scroll carries a curse against thieves and liars. Then a woman called Wickedness is shut in a measuring basket and carried off to Shinar, the land of Babylon.",
+   "expect": [
+    "Two strange visions with one message: sin is removed from the land."
+   ],
+   "key": [
+    3,
+    8
+   ]
+  },
+  "6": {
+   "who": "Zechariah, the angel and the Lord.",
+   "to": "Zechariah and Joshua.",
+   "where": "Four chariots go out to the four winds. Zechariah is told to make crowns and set one on Joshua the high priest: the man whose name is the Branch will build the temple and be a priest on his throne.",
+   "expect": [
+    "The last night vision (6:1-8).",
+    "A priest crowned as a sign of one who will be both priest and king (6:12-13)."
+   ],
+   "key": [
+    12,
+    13,
+    15
+   ]
+  },
+  "7": {
+   "who": "The Lord through Zechariah.",
+   "to": "People sent from Bethel, and the priests.",
+   "where": "People ask whether they should keep fasting for the temple's destruction. The Lord asks whether their fasts were really for Him, and repeats the earlier prophets: judge truly, show mercy, and don't oppress the widow, the fatherless, the stranger or the poor. Their fathers refused and were scattered.",
+   "expect": [
+    "A question about fasting answered with a question (7:5-6).",
+    "A summary of what all the former prophets said (7:9-10)."
+   ],
+   "key": [
+    5,
+    9,
+    10,
+    12
+   ]
+  },
+  "8": {
+   "who": "The Lord through Zechariah.",
+   "to": "The returned exiles.",
+   "where": "The Lord is returning to Zion. Old men and women will sit in Jerusalem's streets and children will play there. He will bring His people home and bless them. Speak truth and judge for peace. Fasts will become feasts, and people from many nations will hold on to a Jew's robe to go and seek the Lord.",
+   "expect": [
+    "Ten promises, each opening with \"Thus saith the Lord of hosts\".",
+    "A tender picture of a safe city (8:4-5)."
+   ],
+   "key": [
+    3,
+    5,
+    16,
+    23
+   ]
+  },
+  "9": {
+   "who": "The Lord through Zechariah.",
+   "to": "The nations, then Zion.",
+   "where": "Judgment comes on Israel's neighbors. Then Zion is told to rejoice: her King comes, just and bringing salvation, lowly and riding on a donkey. He will speak peace to the nations, and the prisoners of hope are called home.",
+   "expect": [
+    "The prophecy fulfilled when Jesus rode into Jerusalem (9:9; Matthew 21:5; John 12:15).",
+    "\"Prisoners of hope\" (9:12)."
+   ],
+   "key": [
+    9,
+    10,
+    12,
+    16
+   ]
+  },
+  "10": {
+   "who": "The Lord through Zechariah.",
+   "to": "Judah and the house of Joseph.",
+   "where": "Ask the Lord for rain, not idols. The people wander like sheep without a shepherd, but the Lord will care for His flock, strengthen Judah, save the house of Joseph and whistle to gather them from far countries.",
+   "expect": [
+    "The scattered house of Joseph gathered (10:6-10), a theme Latter-day Saints watch for."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    9
+   ]
+  },
+  "11": {
+   "who": "The Lord, and Zechariah acting as a shepherd.",
+   "to": "Zechariah and the flock.",
+   "where": "Zechariah is told to shepherd a flock marked for slaughter. He breaks two staffs called Beauty and Bands. When he asks for his wages, they weigh out thirty pieces of silver, and he throws it to the potter in the house of the Lord. A worthless shepherd follows.",
+   "expect": [
+    "Prophecy acted out like a parable.",
+    "Thirty pieces of silver thrown to the potter (11:12-13), which Matthew connects to Judas (Matthew 27:9-10)."
+   ],
+   "key": [
+    12,
+    13,
+    17
+   ]
+  },
+  "12": {
+   "who": "The Lord through Zechariah.",
+   "to": "Jerusalem and Judah.",
+   "where": "Nations gather against Jerusalem, but the Lord makes it a heavy stone and strengthens even the weakest. He pours out a spirit of grace and prayer, and they look on Him whom they pierced and mourn as for an only son.",
+   "expect": [
+    "\"They shall look upon me whom they have pierced\" (12:10), quoted at the Crucifixion (John 19:37) and echoed in D&C 45:51-53.",
+    "\"In that day\" repeats through chapters 12 to 14."
+   ],
+   "key": [
+    8,
+    10
+   ]
+  },
+  "13": {
+   "who": "The Lord through Zechariah.",
+   "to": "Jerusalem.",
+   "where": "A fountain is opened for sin and uncleanness. Idols and false prophets are removed. Someone asked about wounds in his hands answers that he received them in the house of his friends. Strike the shepherd and the sheep will scatter; a third will be refined like silver.",
+   "expect": [
+    "A fountain for cleansing (13:1).",
+    "Wounds in the hands (13:6), which D&C 45:51-52 applies to Christ.",
+    "\"Smite the shepherd\" (13:7), quoted by Jesus the night before He died (Matthew 26:31)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    9
+   ]
+  },
+  "14": {
+   "who": "The Lord through Zechariah.",
+   "to": "Jerusalem.",
+   "where": "Nations fight against Jerusalem, then the Lord goes out to fight for it. His feet stand on the Mount of Olives, which splits in two. Living waters flow from Jerusalem, and the Lord becomes King over all the earth. Survivors come every year to worship, and even horses' bells and cooking pots read Holiness to the Lord.",
+   "expect": [
+    "The Mount of Olives split in two (14:4), echoed in D&C 45:48 and 133:20.",
+    "\"Holiness to the Lord\" on everyday things (14:20-21), the same words placed on Latter-day Saint temples."
+   ],
+   "key": [
+    4,
+    8,
+    9,
+    20,
+    21
+   ]
+  }
+ },
+ "insights": {
+  "Zechariah": [
+   {
+    "text": "The authors note that Zechariah began two months after Haggai and taught that only a holy people could make Jerusalem holy again, as shown in the cleansing of Joshua the high priest. They stress that faithful people, not buildings, make a place holy, and they highlight the Lord as a wall of fire around Jerusalem and the prophecies of the Messiah entering the city.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   },
+   {
+    "text": "This KnoWhy shows how Doctrine and Covenants 45, received during Joseph Smith's Bible revision, draws on Zechariah without naming him. It links the splitting Mount of Olives in Zechariah 14:4, the wounds of Zechariah 13:6 (reapplied to the crucified Jesus), and the mourning for the pierced one in Zechariah 12:10 to the Second Coming, encouraging persecuted Saints that the Lord would remember his covenant.",
+    "title": "Why Does Doctrine and Covenants 45 Quote the Book of Zechariah?",
+    "author": "Scripture Central",
+    "source": "Scripture Central (KnoWhy #790)",
+    "url": "https://scripturecentral.org/knowhy/why-does-doctrine-and-covenants-45-quote-the-book-of-zechariah"
+   }
+  ],
+  "Zechariah 7": [
+   {
+    "text": "Heal pairs Haggai's call to rebuild with Zechariah 7's demand for true judgment, mercy and care for widows, orphans, strangers and the poor. He argues that discipleship centered on Christ shows itself in exactly this kind of ethical living.",
+    "title": "Something's Missing: Reflections on Haggai 1 and Zechariah 7",
+    "author": "Kristian S. Heal",
+    "source": "Neal A. Maxwell Institute (Old Testament Reflections)",
+    "url": "https://mi.byu.edu/old-testament-reflections/somethings-missing"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 50 - Haggai; Zechariah - Part 2 (2022)",
+    "guest": "Dr. Anthony Sweat, professor of Church History and Doctrine at Brigham Young University and author",
+    "url": "https://followhim.co/show-note/3-11/"
+   }
+  ],
+  "items": {
+   "Zechariah 1": [
+    [
+     1,
+     1,
+     "Zechariah began prophesying about two months after Haggai.",
+     "Anthony Sweat",
+     0,
+     "0:11"
+    ]
+   ],
+   "Zechariah 3": [
+    [
+     1,
+     1,
+     "Joshua the high priest stands accused by Satan and has his filthy garments replaced, a picture of atonement and temple clothing.",
+     "Anthony Sweat",
+     0,
+     "3:37"
+    ],
+    [
+     8,
+     8,
+     "Joshua and his fellow priests are 'men wondered at', a sign of being set apart.",
+     "Anthony Sweat",
+     0,
+     "4:41"
+    ]
+   ],
+   "Zechariah 7": [
+    [
+     9,
+     9,
+     "Execute true judgment and show mercy and compassion, which Sweat compares to temple covenants.",
+     "Anthony Sweat",
+     0,
+     "8:59"
+    ],
+    [
+     9,
+     10,
+     "Hank applies mercy, compassion and refusing to imagine evil against others to life in the home.",
+     "Hank Smith",
+     0,
+     "30:54"
+    ]
+   ],
+   "Zechariah 8": [
+    [
+     3,
+     3,
+     "The Lord returns to Zion and dwells in Jerusalem, fulfilling the temple promise.",
+     "Anthony Sweat",
+     0,
+     "10:11"
+    ],
+    [
+     8,
+     8,
+     "The scattered will be gathered and God will be their God in truth and righteousness.",
+     "Anthony Sweat",
+     0,
+     "10:11"
+    ],
+    [
+     16,
+     17,
+     "Speak truth to your neighbor, plot no evil, and love no false oath.",
+     "Anthony Sweat",
+     0,
+     "10:58"
+    ],
+    [
+     21,
+     21,
+     "Peoples will urge one another to go and pray before the Lord of hosts.",
+     "Anthony Sweat",
+     0,
+     "11:37"
+    ]
+   ],
+   "Zechariah 9": [
+    [
+     9,
+     11,
+     "The king coming humbly on a donkey is a messianic prophecy fulfilled in Jesus's entry into Jerusalem in Matthew 21.",
+     "Anthony Sweat",
+     0,
+     "14:26"
+    ]
+   ],
+   "Zechariah 11": [
+    [
+     12,
+     13,
+     "The thirty pieces of silver cast to the potter point to Judas's betrayal and the potter's field.",
+     "Anthony Sweat",
+     0,
+     "18:06"
+    ]
+   ],
+   "Zechariah 12": [
+    [
+     10,
+     10,
+     "Looking on the one they pierced and mourning for him is echoed in John 19:37 and Revelation 1:7.",
+     "Anthony Sweat",
+     0,
+     "20:00"
+    ]
+   ],
+   "Zechariah 13": [
+    [
+     6,
+     7,
+     "The question about the wounds in his hands connects to Doctrine and Covenants 45.",
+     "Anthony Sweat",
+     0,
+     "20:50"
+    ],
+    [
+     6,
+     6,
+     "A footnote in Isaiah 49 points to this verse, tying the wounded hands to the Savior's palms.",
+     "John Bytheway",
+     0,
+     "23:00"
+    ]
+   ],
+   "Zechariah 14": [
+    [
+     20,
+     20,
+     "'Holiness to the Lord' written even on the horses' bells shows a people prepared for the Lord.",
+     "Anthony Sweat",
+     0,
+     "25:40"
+    ],
+    [
+     20,
+     20,
+     "Joseph Smith used this same phrase when describing the gathering of Zion.",
+     "Anthony Sweat",
+     0,
+     "26:57"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

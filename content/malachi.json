@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "book": "Malachi",
+ "overview": {
+  "tagline": "The last voice of the Old Testament: the Lord says \"I have loved you,\" answers His people's doubts, and promises Elijah's return.",
+  "facts": [
+   [
+    "Prophet",
+    "Malachi, whose name means \"my messenger\" (1:1; 3:1)"
+   ],
+   [
+    "Spoken to",
+    "Judah after the temple was rebuilt, especially the priests"
+   ],
+   [
+    "When",
+    "About 450 to 430 BC, near the time of Ezra and Nehemiah"
+   ],
+   [
+    "Length",
+    "4 chapters (3 in Hebrew Bibles, which join chapters 3 and 4)"
+   ]
+  ],
+  "setting": "The temple stood again, but worship had grown careless: blemished animals on the altar, broken marriages, tithes held back. The book is built as a debate. The Lord makes a statement, the people ask \"Wherein?\" and the Lord answers.",
+  "themes": [
+   "God's love for His people (1:2).",
+   "Honest worship: give the Lord your best, not your leftovers (1:8).",
+   "Faithfulness to the marriage covenant (2:14-16).",
+   "A messenger prepares the way, and the Lord suddenly comes to His temple (3:1).",
+   "Tithes and offerings, and the windows of heaven (3:8-10).",
+   "Elijah sent before the great day to turn the hearts of fathers and children (4:5-6)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Careless priests and broken covenants",
+    "Blemished sacrifices, priests who fail to teach, and husbands who deal treacherously."
+   ],
+   [
+    3,
+    3,
+    "The Lord comes to His temple",
+    "A refiner's fire, a call to return, tithing, and a book of remembrance."
+   ],
+   [
+    4,
+    4,
+    "The great day and Elijah",
+    "The day that burns like an oven, the Sun of Righteousness, and Elijah's promised return."
+   ]
+  ],
+  "expect": [
+   "Six short debates, each with the people's question \"Wherein?\" or something like it.",
+   "Two chapters the risen Christ gave the Nephites word for word (3 Nephi 24 to 25).",
+   "Moroni quoted Malachi 4:5-6 to Joseph Smith with changes (D&C 2; Joseph Smith History 1:36-39)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Lord through Malachi.",
+   "to": "Israel and the priests.",
+   "where": "The Lord says He has loved Jacob, and the people ask how. He then accuses the priests of despising His name by offering blind, lame and sick animals, gifts they would never give their governor. His name will be great among the nations.",
+   "expect": [
+    "The debate pattern begins: the Lord speaks and the people ask \"Wherein?\" (1:2, 6, 7).",
+    "A sharp test: offer it to your governor and see whether he is pleased (1:8)."
+   ],
+   "key": [
+    2,
+    6,
+    8,
+    11
+   ]
+  },
+  "2": {
+   "who": "The Lord through Malachi.",
+   "to": "The priests, then the men of Judah.",
+   "where": "The priests are warned: Levi's covenant was life and peace, and a priest's lips should keep knowledge. Men of Judah have married worshippers of other gods and dealt treacherously with the wives of their youth. The people weary the Lord by saying evildoers please Him.",
+   "expect": [
+    "What a true priest is like (2:5-7).",
+    "The Lord as witness to the marriage covenant (2:14)."
+   ],
+   "key": [
+    7,
+    10,
+    14,
+    17
+   ]
+  },
+  "3": {
+   "who": "The Lord through Malachi.",
+   "to": "Judah.",
+   "where": "The Lord will send His messenger, then suddenly come to His temple like a refiner's fire and a launderer's soap. He does not change. Return to me: they have robbed God in tithes and offerings, and He promises to open the windows of heaven. Those who fear Him are written in a book of remembrance and will be His jewels.",
+   "expect": [
+    "The messenger who prepares the way (3:1), applied to John the Baptist (Matthew 11:10).",
+    "The refiner's fire (3:2-3).",
+    "Tithing and the windows of heaven (3:10).",
+    "Jesus gave this chapter to the Nephites (3 Nephi 24)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    7,
+    10,
+    16,
+    17
+   ]
+  },
+  "4": {
+   "who": "The Lord through Malachi.",
+   "to": "Judah.",
+   "where": "The day comes that burns like an oven and leaves the proud neither root nor branch. For those who fear His name, the Sun of Righteousness rises with healing in His wings. Remember the law of Moses. The Lord will send Elijah before the great and dreadful day to turn the hearts of fathers and children.",
+   "expect": [
+    "The last words of the Old Testament.",
+    "Elijah's promised coming (4:5-6), fulfilled in the Kirtland Temple in 1836 (D&C 110:13-16).",
+    "Moroni's version to Joseph Smith speaks of planting in the children's hearts the promises made to the fathers (D&C 2:2)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    6
+   ]
+  }
+ },
+ "insights": {
+  "Malachi": [
+   {
+    "text": "The authors place Malachi around 450 BC, when priests and people had corrupted worship through blemished sacrifices, broken marriages and neglected tithes. They sum up his message in Malachi 3:7, return to me and I will return to you, and identify his promise of Elijah's coming as fulfilled in the Kirtland Temple in 1836.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "Religious Studies Center (Religious Educator 4, no. 3)",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ],
+  "Malachi 4": [
+   {
+    "text": "LeBaron shows how Malachi 4:5-6, the last words of the Old Testament, lead into the first revelation in the Doctrine and Covenants, with Moroni's wording stressing that Elijah would plant the promises made to the fathers in the children's hearts. He traces the prophecy through the Savior's quotation to the Nephites and concludes that the sealing keys restored in 1836 are what allow ordinances to bind beyond this life.",
+    "title": "Elijah's Mission: His Keys, Powers, and Blessings from the Old Testament to the Latter Days",
+    "author": "E. Dale LeBaron",
+    "source": "Religious Studies Center (Sperry Symposium Classics: The Old Testament)",
+    "url": "https://rsc.byu.edu/sperry-symposium-classics-old-testament/elijahs-mission"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 51 - Malachi - Part 1 (2022)",
+    "guest": "Dr. Barbara Morgan Gardner, Associate Professor of Church History and Doctrine at Brigham Young University and former institute director in Boston",
+    "url": "https://followhim.co/show-note/2-236/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 51 - Malachi - Part 2 (2022)",
+    "guest": "Dr. Barbara Morgan Gardner, Associate Professor of Church History and Doctrine at Brigham Young University",
+    "url": "https://followhim.co/show-note/2-233/"
+   }
+  ],
+  "items": {
+   "Malachi 1": [
+    [
+     1,
+     1,
+     "The 'burden' of the word conveys the weight a prophet carries in delivering God's message.",
+     "Barbara Morgan Gardner",
+     0,
+     "25:58"
+    ],
+    [
+     2,
+     2,
+     "The people's reply, asking how God has loved them, shows they feel unloved because they have drifted from him.",
+     "Barbara Morgan Gardner",
+     0,
+     "7:08"
+    ],
+    [
+     2,
+     2,
+     "Hank pairs the verse with President Oaks's account of a woman who asked what Christ had done for her.",
+     "Hank Smith",
+     0,
+     "8:57"
+    ],
+    [
+     7,
+     7,
+     "The altar was sacred, and blemished offerings showed contempt for it.",
+     "John Bytheway",
+     0,
+     "15:38"
+    ],
+    [
+     8,
+     8,
+     "They would never offer their governor what they were offering God, a plain double standard.",
+     "Hank Smith",
+     0,
+     "18:39"
+    ],
+    [
+     14,
+     14,
+     "Claiming to give everything while holding back the best is called deception.",
+     "Barbara Morgan Gardner",
+     0,
+     "20:07"
+    ]
+   ],
+   "Malachi 2": [
+    [
+     2,
+     2,
+     "The people's hearts are not in their offerings, a theme running through the chapter.",
+     "Barbara Morgan Gardner",
+     0,
+     "16:50"
+    ],
+    [
+     9,
+     9,
+     "Being partial in the law cost the priests their covenant blessings.",
+     "Barbara Morgan Gardner",
+     0,
+     "33:46"
+    ],
+    [
+     9,
+     9,
+     "Hank ties partiality to the impossibility of serving two masters.",
+     "Hank Smith",
+     0,
+     "37:17"
+    ]
+   ],
+   "Malachi 3": [
+    [
+     1,
+     2,
+     "The Lord's coming will refine and purify his people, though it will be hard on the wicked.",
+     "Barbara Morgan Gardner",
+     0,
+     "50:52"
+    ],
+    [
+     6,
+     6,
+     "Because the Lord does not change, he keeps his promises and will not give up on his people.",
+     "Barbara Morgan Gardner",
+     0,
+     "52:35"
+    ],
+    [
+     8,
+     8,
+     "Robbing God is about withholding ourselves, not only our tithing.",
+     "Barbara Morgan Gardner",
+     0,
+     "49:39"
+    ],
+    [
+     14,
+     15,
+     "Some doubt it is worth serving God when the proud seem to prosper.",
+     "John Bytheway",
+     0,
+     "22:56"
+    ],
+    [
+     16,
+     16,
+     "A book of remembrance is kept for those who fear the Lord and speak often to one another.",
+     "John Bytheway",
+     0,
+     "22:56"
+    ],
+    [
+     16,
+     16,
+     "Recording faith-building experiences, like that book of remembrance, helps later generations trust the Lord.",
+     "Barbara Morgan Gardner",
+     1,
+     "18:03"
+    ]
+   ],
+   "Malachi 4": [
+    [
+     1,
+     1,
+     "Being left with neither root nor branch pictures how sin can cut off families.",
+     "Hank Smith",
+     1,
+     "30:12"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

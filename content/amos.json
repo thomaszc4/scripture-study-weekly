@@ -1,0 +1,719 @@
+{
+ "schema": 1,
+ "book": "Amos",
+ "overview": {
+  "tagline": "A shepherd from Judah warns a rich, comfortable Israel that God cares how they treat the poor.",
+  "facts": [
+   [
+    "Prophet",
+    "Amos, a herdsman and tender of sycamore figs from Tekoa in Judah"
+   ],
+   [
+    "Spoken to",
+    "The northern kingdom of Israel, mostly at Bethel"
+   ],
+   [
+    "When",
+    "The mid 700s BC, under Jeroboam II of Israel and Uzziah of Judah"
+   ],
+   [
+    "Length",
+    "9 chapters"
+   ]
+  ],
+  "setting": "Israel was at peace and wealthy. Large houses rose beside small ones, worship at Bethel was busy, and the poor were cheated in the markets. Within about 30 years Assyria would conquer the northern kingdom (722 BC), as Amos warned.",
+  "themes": [
+   "Justice and righteousness matter more than ritual (5:21 to 24).",
+   "The Lord reveals His plans to His prophets (3:7).",
+   "Seek the Lord and live (5:4 to 6).",
+   "A famine of hearing the word of the Lord (8:11 to 12).",
+   "After judgment, the Lord will rebuild and replant Israel (9:11 to 15)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Judgments on the nations",
+    "A circle of oracles against Israel's neighbors that closes on Judah and then Israel itself."
+   ],
+   [
+    3,
+    6,
+    "Messages to Israel",
+    "Warnings, laments and calls to repent: hear this word, seek the Lord, woe to those at ease in Zion."
+   ],
+   [
+    7,
+    9,
+    "Five visions",
+    "Locusts, fire, a plumb line, summer fruit and the Lord at the altar, with Amaziah's challenge in the middle and hope at the end."
+   ]
+  ],
+  "expect": [
+   "Repeated refrains you can mark: 'for three transgressions, and for four' (chapters 1 and 2) and 'yet have ye not returned unto me' (chapter 4).",
+   "Vivid farm and herding images from a man who worked the land.",
+   "A hard book that ends in restoration: read chapter 9 to the end."
+  ],
+  "sources": [
+   {
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "who": "The Church of Jesus Christ of Latter-day Saints",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets",
+    "who": "Blair G. Van Dyke and D. Kelly Ogden, BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ]
+ },
+ "chapters": {
+  "1": {
+   "expect": [
+    "Seven nations are named in turn, each with the same opening formula.",
+    "Every oracle ends with the Lord sending fire."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ],
+   "who": "Amos, a herdsman from Tekoa in Judah.",
+   "to": "The northern kingdom of Israel and its neighbors.",
+   "where": "In the days of Uzziah of Judah and Jeroboam son of Joash of Israel, two years before the earthquake. Judgments on Damascus, Gaza, Tyre, Edom and Ammon."
+  },
+  "2": {
+   "expect": [
+    "Judah is judged for despising the law, then Israel for selling the poor.",
+    "The Lord recalls everything He did for Israel, yet they silenced the prophets."
+   ],
+   "key": [
+    4,
+    6,
+    12
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "Moab, Judah and Israel.",
+   "where": "The circle of judgment closes on Israel itself, for selling the righteous for silver and oppressing the poor."
+  },
+  "3": {
+   "expect": [
+    "A chain of questions about cause and effect that builds to verse 7.",
+    "A shepherd rescuing scraps from a lion pictures a small surviving remnant."
+   ],
+   "key": [
+    2,
+    7,
+    8
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "The children of Israel.",
+   "where": "Because the Lord chose Israel, He will hold them to account. He reveals His secret to His servants the prophets (verse 7)."
+  },
+  "4": {
+   "expect": [
+    "The wealthy women of Samaria are called the kine (cows) of Bashan.",
+    "Five disasters, each followed by 'yet have ye not returned unto me.'"
+   ],
+   "key": [
+    1,
+    6,
+    12
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "The wealthy women of Samaria and all Israel.",
+   "where": "The Lord lists warnings Israel ignored, each ending 'yet have ye not returned unto me.' Prepare to meet thy God."
+  },
+  "5": {
+   "expect": [
+    "A funeral lament for Israel, then the call to seek the Lord and live.",
+    "God rejects feasts and offerings without justice."
+   ],
+   "key": [
+    4,
+    14,
+    24
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "The house of Israel.",
+   "where": "A lament. Seek the Lord and live; let judgment run down as waters and righteousness as a mighty stream."
+  },
+  "6": {
+   "expect": [
+    "Woe to leaders at ease in Zion who lounge on ivory beds and do not grieve for Joseph."
+   ],
+   "key": [
+    1,
+    6
+   ],
+   "who": "Amos.",
+   "to": "Those at ease in Zion and secure in Samaria.",
+   "where": "Woe to leaders who live in luxury and do not grieve for the affliction of Joseph."
+  },
+  "7": {
+   "expect": [
+    "Three visions: locusts and fire, where Amos pleads and the Lord relents, then the plumb line.",
+    "Amaziah the priest tells Amos to go home; Amos tells how the Lord called him from the flock."
+   ],
+   "key": [
+    3,
+    8,
+    15
+   ],
+   "who": "Amos; Amaziah the priest of Bethel.",
+   "to": "The Lord, King Jeroboam and Amos.",
+   "where": "Visions of locusts, fire and a plumb line. Amaziah tells Amos to go home to Judah, and Amos answers that the Lord called him."
+  },
+  "8": {
+   "expect": [
+    "A basket of summer fruit: the end has come.",
+    "Cheating merchants and a coming famine of the word of the Lord."
+   ],
+   "key": [
+    2,
+    4,
+    11
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "Israel, especially those who cheat the poor.",
+   "where": "A basket of summer fruit: the end has come. A famine not of bread but of hearing the words of the Lord."
+  },
+  "9": {
+   "expect": [
+    "No one can hide from judgment, and Israel will be sifted like grain.",
+    "The book ends in hope: David's fallen tabernacle is raised and Israel is planted again."
+   ],
+   "key": [
+    9,
+    11,
+    14
+   ],
+   "who": "Amos, speaking for the Lord.",
+   "to": "Israel.",
+   "where": "None can escape judgment, but the Lord will raise up the fallen tabernacle of David and bring His people home."
+  }
+ },
+ "insights": {
+  "Amos": [
+   {
+    "text": "Amos, a shepherd and farmer from Judah, prophesied mainly to the Northern Kingdom in the 8th century BC under Uzziah and Jeroboam II, warning that rejecting prophets and oppressing the poor would bring judgment (Assyria conquered Israel in 722 BC). The book moves from judgments on the nations (1-2) to warnings (3-6) to visions and a closing hope of restoration (7-9).",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Amos ministered in a prosperous era that bred pride, idolatry and mistreatment of the poor. The authors note his self-image of being 'pressed' under Israel's sins like a loaded cart of sheaves (Amos 2:13) and his hopeful ending that the gate of repentance stays open.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets (Religious Educator 4, no. 3, 2003)",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ],
+  "Amos 3": [
+   {
+    "text": "In Amos 3:7 the Joseph Smith Translation changes 'but' to 'until,' and the Hebrew word for 'secret' can also mean 'council' or 'plan.' The surrounding rhetorical questions (3:2-8) show that telling prophets to 'prophesy not' (2:12) would not spare Israel.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Sears cites Amos 3:7 to explain why Amos is shown the visions of chapters 7 and 8: God reveals his plans to his prophets beforehand, which gives the prophet a chance to intercede.",
+    "title": "O Lord God, Forgive! Prophetic Intercession in Amos (Prophets and Prophecies of the Old Testament, 2017)",
+    "author": "Joshua M. Sears",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/prophets-prophecies-old-testament/o-lord-god-forgive"
+   }
+  ],
+  "Amos 5": [
+   {
+    "text": "Many Israelites expected the 'day of the Lord' to bring them victory, but Amos 5:18-20 warns it would be darkness, not light, for an unrepentant people, since it is a day when God judges the wicked and saves the righteous.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Van Dyke and Ogden read Amos 5:24-26 against the backdrop of worship God rejected: ritual without justice and loyalty, at a time when idolatry and oppression of the poor were Israel's main sins.",
+    "title": "Amos through Malachi: Major Teachings of the Twelve Prophets (Religious Educator 4, no. 3, 2003)",
+    "author": "Blair G. Van Dyke and D. Kelly Ogden",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets"
+   }
+  ],
+  "Amos 7": [
+   {
+    "text": "In the first two visions (locusts, fire) Amos intercedes and God relents. In the plumbline and summer-fruit visions he does not, and God says he will no longer 'pass by' Israel. Sears suggests the shift from 'forgive' to 'cease' may signal a retreat in Amos's plea, and notes debate over whether the 'plumbline' word means 'tin.'",
+    "title": "O Lord God, Forgive! Prophetic Intercession in Amos (Prophets and Prophecies of the Old Testament, 2017)",
+    "author": "Joshua M. Sears",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/prophets-prophecies-old-testament/o-lord-god-forgive"
+   },
+   {
+    "text": "A plumbline is a weighted cord used to keep walls vertical; symbolically God measures Israel against his standard. Where the KJV says 'the Lord repented' (7:3, 6), the Joseph Smith Translation says judgment was withheld because 'Jacob shall repent.'",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   }
+  ],
+  "Amos 8": [
+   {
+    "text": "After physical famines failed to turn Israel back (Amos 4:6-12), Amos foretold a famine of hearing the word of the Lord (8:11-14). The manual sees fulfillments in the 400+ years after Malachi and in the apostasy after the Apostles died, ended by the Restoration.",
+    "title": "Amos; Obadiah; Jonah (Scripture Helps: Old Testament)",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "churchofjesuschrist.org",
+    "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng"
+   },
+   {
+    "text": "Sears argues, against most commentaries by his own account, that the closing 'Silence!' of Amos 8:3 is God's command to Amos himself, cutting off further intercession and marking Israel's destruction as settled.",
+    "title": "O Lord God, Forgive! Prophetic Intercession in Amos (Prophets and Prophecies of the Old Testament, 2017)",
+    "author": "Joshua M. Sears",
+    "source": "BYU Religious Studies Center",
+    "url": "https://rsc.byu.edu/prophets-prophecies-old-testament/o-lord-god-forgive"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 48 (2026) - Amos; Obadiah; Jonah",
+    "guest": "Robbie Taggart, BYU religion faculty (hosts Hank Smith and John Bytheway)",
+    "url": "https://followhim.co/show-note/old-testament-episode-48-2026-amos-obadiah-jonah/"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "Amos; Obadiah; Jonah (Nov 23-29), Season 7 Episode 48 (2026)",
+    "guest": "Host Tammy Uzelac Hall; guests Guy and Karen Schiessl",
+    "url": "https://www.ldsliving.com/som-transcript-s7e48"
+   },
+   {
+    "podcast": "Sunday on Monday (LDS Living)",
+    "title": "47: 'Seek the Lord, and Ye Shall Live' (Amos, Obadiah) (2022)",
+    "guest": "Host Tammy Uzelac Hall; guests Jennifer Brinkerhoff Platt and Ross Baron",
+    "url": "https://www.ldsliving.com/sunday-on-monday/47-seek-the-lord-and-ye-shall-live-amos-obadiah"
+   },
+   {
+    "podcast": "Abide (Maxwell Institute Podcast, BYU)",
+    "title": "Abide: Amos and Obadiah",
+    "guest": "Host Joseph Stuart; Kristian Heal and Joanna Olson",
+    "url": "https://mi.byu.edu/podcasts/abide-amos-and-obadiah"
+   }
+  ],
+  "items": {
+   "Amos 1": [
+    [
+     1,
+     1,
+     "Amos, whose name means \"burden,\" is counted the first of the writing prophets (8th century BC). A herdsman and sycamore-fruit gatherer from Tekoa in Judah, he was sent north to Israel under Jeroboam II, a militarily successful but unrighteous king.",
+     "Robbie Taggart",
+     0,
+     "9:29"
+    ],
+    [
+     1,
+     1,
+     "Amos was a herdsman, and that humble background lends weight to his message. He answered God's call without hesitating, which Karen compares to accepting callings we feel unqualified for.",
+     "Karen Schiessl",
+     1,
+     "~6:00"
+    ],
+    [
+     1,
+     1,
+     "Amos dates his message 'two years before the earthquake.' Guy describes it as the first recorded quake in the region and suggests it may have been at least part of the punishment the prophets warned about.",
+     "Guy Schiessl",
+     1,
+     "~51:00"
+    ],
+    [
+     1,
+     1,
+     "Amos means 'burdened' or 'troubled,' fitting a prophet's heavy calling. 'Saw' translates Hebrew chazah, to see in vision, which marks this herdsman of Tekoa as a seer.",
+     "Ross Baron and Tammy Uzelac Hall",
+     2,
+     "~10:16"
+    ],
+    [
+     3,
+     3,
+     "The repeated 'three transgressions, and for four' formula: three signals fullness and four signals excess, so each nation's sin had overflowed. The Lord's long restraint was never a sign of approval.",
+     "Tammy Uzelac Hall",
+     1,
+     "~11:46"
+    ],
+    [
+     3,
+     3,
+     "The 'three, and four' formula shows sin at an overflowing level, and every one of these oracles against the nations ends in fire imagery.",
+     "Tammy Uzelac Hall",
+     2,
+     "~15:51"
+    ],
+    [
+     3,
+     15,
+     "These are \"doom oracles against the nations,\" a genre making up about 13% of the writing prophets; Hosea is the only one without any. The repeated \"three transgressions and four\" refrain works like an incantation that makes the message stick.",
+     "Robbie Taggart",
+     0,
+     "10:24"
+    ],
+    [
+     4,
+     14,
+     "Through a story of a teenage prank where a couch fire got out of control, Robbie illustrates the \"I will send a fire\" refrain: the fire is the natural result of Israel's own choices, a consequence God honors agency by allowing, not a trap God springs.",
+     "Robbie Taggart",
+     0,
+     "33:17"
+    ],
+    [
+     6,
+     11,
+     "Violence is the common thread in the nations' sins, and verse 9 names a broken 'brotherly covenant.' Jennifer applies this to how easily we grow desensitized to violence in media and entertainment.",
+     "Ross Baron and Jennifer Brinkerhoff Platt",
+     2,
+     "~20:26"
+    ]
+   ],
+   "Amos 2": [
+    [
+     4,
+     4,
+     "Ross compares Judah despising the law to Nathan's rebuke of David (2 Samuel 12). Jennifer contrasts despising the law with loving it, which she calls the real foundation of obedience.",
+     "Ross Baron and Jennifer Brinkerhoff Platt",
+     2,
+     "~26:21"
+    ],
+    [
+     4,
+     6,
+     "Amos circles ever closer: Damascus, Gaza and other neighbors, then his own Judah, then Israel, which gets the longest oracle. Listeners nod along until the circle closes on them, much like an entrapment parable (John cites The Bible Project's visual of this).",
+     "Robbie Taggart and John Bytheway",
+     0,
+     "12:14"
+    ],
+    [
+     6,
+     6,
+     "Selling the righteous for silver and the poor for shoes shows Israel neglecting the needy, a failure of the Abrahamic covenant duty to bless others.",
+     "Tammy Uzelac Hall and Ross Baron",
+     2,
+     "~33:03"
+    ],
+    [
+     6,
+     8,
+     "Selling the righteous for silver and the poor for shoes shows Israel's core failure: neglecting the vulnerable. Robbie cites Elder Holland that the Lord has given no more persistent call than to relieve the poor; to the prophets this neglect ranks with violence.",
+     "Robbie Taggart",
+     0,
+     "13:09"
+    ],
+    [
+     7,
+     7,
+     "God pays special attention to the widow, fatherless, poor and stranger. John cross-references Alma 33:11, where Alma says God heard him because of his afflictions: the prayers of the afflicted rise to God.",
+     "John Bytheway and Robbie Taggart",
+     0,
+     "25:33"
+    ],
+    [
+     12,
+     12,
+     "Telling prophets not to prophesy is a kind of arrogance, like keeping the comfortable parts of the gospel and rejecting the hard ones. Ross adds that following God's chosen servant shapes the blessings we receive.",
+     "Jennifer Brinkerhoff Platt and Ross Baron",
+     2,
+     "~34:09"
+    ]
+   ],
+   "Amos 7": [
+    [
+     1,
+     6,
+     "In the locust and fire visions Amos pleads \"forgive\" and \"cease,\" and the Lord relents. Robbie, drawing on Abraham Heschel's The Prophets, says prophets feel fiercely and voice God's own grief over human suffering.",
+     "Robbie Taggart",
+     0,
+     "16:06"
+    ],
+    [
+     1,
+     6,
+     "Twice Amos sees coming destruction (locusts, then fire), pleads for Israel, and the Lord relents: 'It shall not be.' Amos's intercession mattered, like Moses, Enos and Christ praying for others.",
+     "Joanna Olson",
+     3,
+     null
+    ],
+    [
+     2,
+     3,
+     "When Amos asks how Jacob can survive, the Joseph Smith Translation adds that Jacob will repent and not be utterly destroyed. Cross-reference 2 Nephi 26:24.",
+     "Ross Baron",
+     2,
+     "~49:36"
+    ],
+    [
+     2,
+     6,
+     "Cross-reference Alma 10:22-23: the prayers of the righteous spare a people. Stuart adds President Eyring's teaching that praying for others widens our circle of concern and changes our own hearts.",
+     "Kristian Heal and Joseph Stuart",
+     3,
+     null
+    ],
+    [
+     7,
+     9,
+     "The plumb line shows Israel measured and found out of true; this time Amos does not intercede, reluctantly accepting judgment. Amos spoke around 750 BC, just before Assyria rose as the superpower that fulfilled the warning.",
+     "Robbie Taggart",
+     0,
+     "17:09"
+    ],
+    [
+     7,
+     9,
+     "The plumbline is a dividing standard between righteous and wicked, similar to measuring imagery in Revelation. Verse 9 foretells the fall of Israel's false high places and sanctuaries.",
+     "Ross Baron",
+     2,
+     "~51:37"
+    ],
+    [
+     10,
+     13,
+     "Amaziah, the priest at Bethel, reports Amos to King Jeroboam and tells him to go back to Judah, setting up Amos's defense of his calling.",
+     "Robbie Taggart",
+     0,
+     "41:56"
+    ],
+    [
+     10,
+     15,
+     "Context: Amos was a shepherd from Judah sent to preach at Bethel in the north. Jeroboam's military success had brought wealth, and wealth brought pride, injustice toward the poor and idolatry.",
+     "Joanna Olson",
+     3,
+     null
+    ],
+    [
+     12,
+     17,
+     "When the priest Amaziah orders him to stop, Amos refuses and prophesies again. 'Thus saith the Lord' marks a divine declaration; Ross explains the two Hebrew forms of that formula.",
+     "Tammy Uzelac Hall and Ross Baron",
+     2,
+     "~52:25"
+    ],
+    [
+     14,
+     15,
+     "\"I was no prophet\": Amos was a herdsman taken from the flock and felt compelled to speak, like the roaring lion of 3:8. Hank adds Elder Holland (2003) on sustaining imperfect leaders who accept callings they did not seek.",
+     "Robbie Taggart and Hank Smith",
+     0,
+     "44:30"
+    ]
+   ],
+   "Amos 4": [
+    [
+     1,
+     1,
+     "\"Kine of Bashan\" pictures wealthy women as fattened cows consuming the land. Archaeology shows large houses rising beside small ones in this era, a growing class divide. Filling up on material things leaves a person spiritually empty.",
+     "Robbie Taggart",
+     0,
+     "23:26"
+    ],
+    [
+     6,
+     11,
+     "The repeated line \"yet have ye not returned unto me\" shows God continuing to invite Israel back after every rejection.",
+     "Robbie Taggart",
+     0,
+     "28:26"
+    ]
+   ],
+   "Amos 8": [
+    [
+     4,
+     4,
+     "Israel's two recurring problems, forgetting God and forgetting the poor, mirror the two great commandments (Matthew 22:37-40). Hank also ties this to James 1:27 on pure religion.",
+     "Hank Smith",
+     0,
+     "26:23"
+    ],
+    [
+     4,
+     6,
+     "Shrinking the ephah (a dry measure) and making the shekel weight heavy describes cheating in trade. Economics that crush the poor violate God's intent that blessings be shared.",
+     "Robbie Taggart",
+     0,
+     "24:42"
+    ],
+    [
+     11,
+     12,
+     "The famine of hearing the word is the consequence of Israel repeatedly rejecting its prophets, not mainly a prophecy of a later general apostasy. John sums it up: prophetic silence follows repeated rejection of the prophetic message.",
+     "Robbie Taggart and John Bytheway",
+     0,
+     "40:52"
+    ],
+    [
+     11,
+     12,
+     "A famine of hearing the Lord's word, not of bread. Stuart once applied it only to people he taught as a missionary, but later saw everyone, including caregivers and people facing big decisions, needs ongoing revelation.",
+     "Joseph Stuart",
+     3,
+     null
+    ]
+   ],
+   "Amos 5": [
+    [
+     4,
+     6,
+     "\"Seek ye me, and ye shall live\" is the heart of the call. The Abrahamic covenant (Genesis 12:3) promised blessing to all the earth, so Israel's goodness was meant to be generous, not hoarded.",
+     "Robbie Taggart",
+     0,
+     "27:21"
+    ],
+    [
+     4,
+     6,
+     "Cross-reference Jeremiah 29:11-14 on seeking God with the whole heart. Together they show a two-way relationship: the Lord pursues us through prophets, and we pursue Him by seeking.",
+     "Karen Schiessl and Tammy Uzelac Hall",
+     1,
+     "~21:00"
+    ],
+    [
+     4,
+     14,
+     "Mark every 'seek' in Amos 5 (five times). The chapter's invitation is to seek the Lord and seek good rather than evil; Karen and Guy share how they first learned to seek God through Primary, prayer and scripture.",
+     "Tammy Uzelac Hall",
+     1,
+     "~15:00"
+    ],
+    [
+     7,
+     7,
+     "Wormwood is a bitter, toxic plant: Israel made justice poisonous. Robbie explains two Hebrew words: mishpat (justice that sets society right) and tzedakah (righteousness, often charity toward the vulnerable), crediting Ross Baron.",
+     "Robbie Taggart",
+     0,
+     "28:26"
+    ],
+    [
+     14,
+     15,
+     "'Seek good' is the book's theme. God wants hearts that love what He loves, not obedience driven by fear. 'Judgment' here is Hebrew mishpat, meaning justice.",
+     "Tammy Uzelac Hall and Ross Baron",
+     2,
+     "~29:45"
+    ],
+    [
+     21,
+     24,
+     "Burnt offerings were meant to be a \"sweet savour\" to God, but Israel's feasts, sacrifices and music were empty. God wants justice flowing like waters instead of hypocritical worship.",
+     "Robbie Taggart",
+     0,
+     "30:34"
+    ],
+    [
+     24,
+     24,
+     "Scripture uses four kinds of justice: punitive, social or distributive, procedural (agency honored, consequences allowed) and restorative (healing). Prophets usually mean the last two. Robbie cites Elder Renlund: sin is leaving the path; lost blessings are its consequence, not God's punishment.",
+     "Robbie Taggart",
+     0,
+     "31:35"
+    ]
+   ],
+   "Amos 3": [
+    [
+     3,
+     6,
+     "These rhetorical questions have obvious answers (two walk together only if agreed; a lion roars only with prey). Each builds the argument that every effect has a cause, leading up to verse 7.",
+     "Robbie Taggart",
+     0,
+     "42:43"
+    ],
+    [
+     3,
+     6,
+     "The lion, trap and trumpet questions are a chain of cause and effect building toward verse 7. Tammy suggests reading the passage side by side in the NIV and ESV to see the logic more clearly.",
+     "Tammy Uzelac Hall",
+     1,
+     "~12:00"
+    ],
+    [
+     7,
+     7,
+     "Read in context, the verse concludes the chain of questions: coming disaster is from a God who reveals his purposes to prophets first. Ancient Israelites attributed all events to the Lord. Latter-day Saints often lift it out as a standalone proof text.",
+     "Robbie Taggart and Hank Smith",
+     0,
+     "43:29"
+    ],
+    [
+     7,
+     7,
+     "Tammy points to the footnote's sense that the Lord acts only after revealing His plan to prophets. Guy notes this week's pattern: Israel warned through Amos, Edom through Obadiah, Nineveh through Jonah.",
+     "Tammy Uzelac Hall and Guy Schiessl",
+     1,
+     "~12:00"
+    ],
+    [
+     7,
+     7,
+     "In an 1843 letter, Joseph Smith used this verse to rebut a claim that Christ's coming was imminent: the Lord would reveal such a thing through His prophet first.",
+     "Ross Baron and Jennifer Brinkerhoff Platt",
+     2,
+     "~41:51"
+    ],
+    [
+     12,
+     12,
+     "A shepherd rescuing just two legs or a piece of an ear from a lion pictures a remnant that survives judgment. Destruction aims at preparing a people able to receive God's blessings.",
+     "Robbie Taggart",
+     0,
+     "47:21"
+    ]
+   ],
+   "Amos 9": [
+    [
+     7,
+     7,
+     "God also led the Philistines from Caphtor and the Syrians from Kir, and asks if Israel is not like the Ethiopians to him. Israel's election is for service, not exclusivity, which lays the groundwork for Jonah.",
+     "Robbie Taggart",
+     0,
+     "1:02:56"
+    ],
+    [
+     9,
+     9,
+     "Sifting grain in a sieve, separating out the chaff, is another image of a faithful remnant preserved through the scattering.",
+     "Robbie Taggart",
+     0,
+     "47:21"
+    ],
+    [
+     11,
+     15,
+     "The book completes the \"prophetic arc\" of covenant failure, destruction, then restoration: David's fallen tabernacle is raised, the plowman overtakes the reaper, mountains drip sweet wine. The ending is often more beautiful than the beginning.",
+     "Robbie Taggart",
+     0,
+     "46:14"
+    ]
+   ],
+   "Amos 6": [
+    [
+     1,
+     6,
+     "'At ease in Zion' describes wealthy northern Israelites trusting their mountain strongholds while ignoring the afflicted. Jennifer warns that comfort in a sheltered, faithful community can breed the same complacency.",
+     "Ross Baron and Jennifer Brinkerhoff Platt",
+     2,
+     "~44:23"
+    ],
+    [
+     7,
+     7,
+     "Israel's pride means it will be first into captivity. Ross ties this to forgetting the covenant calling of Exodus 19 to be a kingdom of priests.",
+     "Ross Baron",
+     2,
+     "~46:39"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-02"
+}

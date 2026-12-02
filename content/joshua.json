@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "book": "Joshua",
+ "overview": null,
+ "chapters": {
+  "4": {
+   "who": "The narrator; the Lord and Joshua.",
+   "to": "The twelve men chosen from the tribes.",
+   "where": "After crossing the Jordan, twelve stones are taken from the riverbed, one for each tribe, as a memorial at Gilgal."
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-02"
+}
