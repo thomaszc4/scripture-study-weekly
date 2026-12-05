@@ -1,0 +1,381 @@
+{
+ "schema": 1,
+ "book": "1 Nephi",
+ "overview": {
+  "tagline": "Nephi's own account of how the Lord led his family out of Jerusalem, across the wilderness and the sea, to a promised land.",
+  "facts": [
+   [
+    "Written by",
+    "Nephi, son of Lehi, about thirty years after leaving Jerusalem (2 Nephi 5:28 to 31)"
+   ],
+   [
+    "Covers",
+    "About 600 to 588 BC"
+   ],
+   [
+    "Where",
+    "Jerusalem, the Arabian wilderness, Bountiful by the sea, and the promised land"
+   ],
+   [
+    "Length",
+    "22 chapters"
+   ]
+  ],
+  "setting": "Jerusalem is about to fall to Babylon. Lehi, warned in vision, leads his family into the wilderness, and his sons return twice: once for the brass plates and once for Ishmael's family. Eight years of travel bring them to the sea, where Nephi builds a ship. Nephi writes this record years later, on the small plates, to show how the Lord's tender mercies carried them.",
+  "themes": [
+   "The tender mercies of the Lord over all whom He has chosen (1:20).",
+   "Faith that the Lord prepares a way to keep His commandments (3:7; 17:3).",
+   "Seeking revelation for oneself, as Nephi does after his father's vision (10:17 to 19; 11:1).",
+   "The scriptures as a guide: the brass plates, Isaiah, and the records to come (5:21; 13:40; 19:23).",
+   "Family conflict and the choice between murmuring and faith (2:11 to 16; 17:17 to 55)."
+  ],
+  "structure": [
+   [
+    1,
+    7,
+    "Leaving Jerusalem",
+    "Lehi's call, the departure, the brass plates and Ishmael's family."
+   ],
+   [
+    8,
+    15,
+    "Visions",
+    "Lehi's dream of the tree of life, then Nephi's vision of Christ, the future and its meaning."
+   ],
+   [
+    16,
+    18,
+    "Wilderness and sea",
+    "The Liahona, the broken bow, Bountiful, the ship and the voyage."
+   ],
+   [
+    19,
+    22,
+    "Nephi teaches from Isaiah",
+    "Nephi likens Isaiah to his people and explains the scattering and gathering of Israel."
+   ]
+  ],
+  "expect": [
+   "Nephi often pauses to tell why he writes.",
+   "And thus we see summaries that draw the lesson (17:3).",
+   "Isaiah chapters 48 and 49 quoted in full as chapters 20 and 21."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Nephi writes in first person.",
+   "to": "Future readers.",
+   "where": "Nephi introduces himself and his record. Lehi prays for his people, sees a pillar of fire, and in vision sees God on His throne and reads a book of Jerusalem's coming destruction. He preaches repentance and the coming Messiah, and the people seek his life.",
+   "expect": [
+    "Nephi's promise to show the Lord's tender mercies (verse 20).",
+    "Lehi praising God even after a vision of destruction (verse 14)."
+   ],
+   "key": [
+    1,
+    8,
+    14,
+    20
+   ]
+  },
+  "2": {
+   "who": "Nephi writes in first person; the Lord speaks to Lehi and Nephi.",
+   "to": "Lehi's family.",
+   "where": "Warned in a dream, Lehi leaves his house and wealth and takes his family into the wilderness near the Red Sea. Laman and Lemuel murmur, but Nephi prays, his heart is softened, and the Lord promises that if he keeps the commandments he will be led to a land of promise.",
+   "expect": [
+    "Lehi naming a river and valley for his sons (verses 9 to 10).",
+    "Nephi's heart softened before he tries to persuade his brothers (verse 16)."
+   ],
+   "key": [
+    16,
+    19,
+    20
+   ]
+  },
+  "3": {
+   "who": "Nephi writes in first person.",
+   "to": "Lehi's sons.",
+   "where": "Lehi asks his sons to return for the brass plates held by Laban. Nephi answers that the Lord gives no commandment without preparing a way. Laman's request fails, then Laban steals their family's wealth, and when the older brothers beat Nephi and Sam, an angel stops them.",
+   "expect": [
+    "Two failed attempts before success.",
+    "An angel rebuking the brothers, who still doubt (verses 29 to 31)."
+   ],
+   "key": [
+    7,
+    20,
+    29
+   ]
+  },
+  "4": {
+   "who": "Nephi writes in first person; the Spirit speaks to Nephi.",
+   "to": "Laban and his servant Zoram.",
+   "where": "Nephi goes back alone, led by the Spirit without knowing what he will do. He finds Laban drunk, is commanded to slay him, and wrestles with it before obeying. Dressed as Laban, he obtains the plates from Zoram, who then joins the family by oath.",
+   "expect": [
+    "Nephi's reluctance, and the reasons the Spirit gives (verses 10 to 17).",
+    "Zoram freed and welcomed by oath (verses 33 to 37)."
+   ],
+   "key": [
+    1,
+    6,
+    13
+   ]
+  },
+  "5": {
+   "who": "Nephi writes in first person; Sariah and Lehi speak.",
+   "to": "Lehi's family in the wilderness.",
+   "where": "Sariah, who had feared her sons were dead, complains against Lehi, then rejoices when they return and gains her own witness. Lehi searches the brass plates: the books of Moses, a record of the Jews, prophecies, and his own genealogy back to Joseph of Egypt.",
+   "expect": [
+    "Sariah's own testimony (verse 8).",
+    "Lehi filled with the Spirit as he reads (verse 17)."
+   ],
+   "key": [
+    8,
+    17,
+    21
+   ]
+  },
+  "6": {
+   "who": "Nephi writes in first person.",
+   "to": "Future readers.",
+   "where": "A short chapter on purpose: Nephi will not give his genealogy here, because his record is for things pleasing to God. He writes to persuade people to come to the God of Abraham, Isaac and Jacob and be saved.",
+   "expect": [
+    "A statement of purpose that frames the whole book (verse 4)."
+   ],
+   "key": [
+    4,
+    6
+   ]
+  },
+  "7": {
+   "who": "Nephi writes in first person.",
+   "to": "Ishmael's family and Nephi's brothers.",
+   "where": "The sons return to Jerusalem for Ishmael's family. On the way back, Laman and Lemuel rebel and bind Nephi, who prays and the cords are loosed. Some of Ishmael's family plead for him, the brothers repent, and Nephi frankly forgives them.",
+   "expect": [
+    "Nephi asking for strength to burst the bands, not merely for rescue (verse 17).",
+    "Forgiveness given at once (verse 21)."
+   ],
+   "key": [
+    12,
+    17,
+    21
+   ]
+  },
+  "8": {
+   "who": "Nephi records his father's dream.",
+   "to": "Lehi's family.",
+   "where": "Lehi tells his dream: a dark and dreary waste, a man in white, a tree with fruit that makes one happy, a rod of iron, mists of darkness, and a great and spacious building full of mocking people. Sariah, Sam and Nephi partake, but Laman and Lemuel will not come, and Lehi pleads with them.",
+   "expect": [
+    "Four groups of people and what each does with the rod.",
+    "Some who partake, then fall away from shame (verses 25 to 28)."
+   ],
+   "key": [
+    10,
+    12,
+    24,
+    30
+   ]
+  },
+  "9": {
+   "who": "Nephi writes in first person.",
+   "to": "Future readers.",
+   "where": "Nephi explains that he keeps two sets of plates: one for the history of kings and wars, and these for the ministry. He does not know why the Lord asked for both, but trusts that the Lord knows all things from the beginning.",
+   "expect": [
+    "Trust without full understanding (verses 5 to 6)."
+   ],
+   "key": [
+    5,
+    6
+   ]
+  },
+  "10": {
+   "who": "Nephi records Lehi's prophecies, then speaks for himself.",
+   "to": "Lehi's family.",
+   "where": "Lehi prophesies that Jerusalem will be destroyed, that a Messiah will come six hundred years after they left, that a prophet will prepare His way, and that Israel will be scattered like olive branches and later gathered. Nephi wants to see what his father saw, and testifies that those who diligently seek will find.",
+   "expect": [
+    "The six-hundred-year prophecy (verse 4).",
+    "Nephi's desire that sets up the next chapters (verse 17)."
+   ],
+   "key": [
+    4,
+    11,
+    17,
+    19
+   ]
+  },
+  "11": {
+   "who": "Nephi writes in first person; the Spirit of the Lord and an angel show him the vision.",
+   "to": "Nephi.",
+   "where": "Caught away to a high mountain, Nephi sees the tree and asks its meaning. He is shown Mary, the virgin of Nazareth, holding the Son of God, and learns the tree is the love of God. He sees the Savior's baptism, ministry, apostles, Crucifixion and the world's opposition.",
+   "expect": [
+    "Nephi admitting he does not know the meaning of all things (verse 17).",
+    "Each symbol explained by a scene from the Savior's life."
+   ],
+   "key": [
+    17,
+    21,
+    22,
+    25,
+    33
+   ]
+  },
+  "12": {
+   "who": "Nephi writes in first person; an angel explains.",
+   "to": "Nephi.",
+   "where": "Nephi sees his descendants in the promised land: wars, the Savior's visit after His death, three generations of peace, and finally his people destroyed by the seed of his brothers because of pride. The angel explains the mists of darkness, the spacious building and the gulf.",
+   "expect": [
+    "The Savior's appearance in the Americas foreseen (verse 6).",
+    "Pride as the cause of the final fall (verses 18 to 19)."
+   ],
+   "key": [
+    6,
+    17,
+    18
+   ]
+  },
+  "13": {
+   "who": "Nephi writes in first person; an angel explains.",
+   "to": "Nephi.",
+   "where": "Nephi sees Gentiles cross the waters to the promised land, guided by the Spirit, and a book carried among them with plain and precious parts taken away. He sees other records come forth to restore those truths and testify that the Lamb of God is the Savior.",
+   "expect": [
+    "The book of the Lamb and what was lost from it (verses 26 to 29).",
+    "Other books that restore plain truths (verses 39 to 40)."
+   ],
+   "key": [
+    26,
+    37,
+    40
+   ]
+  },
+  "14": {
+   "who": "Nephi writes in first person; an angel explains.",
+   "to": "Nephi.",
+   "where": "The angel describes a great and marvelous work in the last days and two churches only, the church of the Lamb and the church of the devil. Nephi sees the Lamb's covenant people few in number but armed with power, and is told the apostle John will write the rest of the vision.",
+   "expect": [
+    "Saints scattered across the earth, armed with righteousness (verse 14).",
+    "Nephi told to stop writing (verses 25 to 28)."
+   ],
+   "key": [
+    7,
+    14,
+    25
+   ]
+  },
+  "15": {
+   "who": "Nephi writes in first person.",
+   "to": "Laman and Lemuel.",
+   "where": "Nephi returns to find his brothers arguing about their father's words. He asks whether they have inquired of the Lord, then explains the olive tree, the gathering of Israel, and the meaning of the dream: the rod is the word of God and the river is filthiness.",
+   "expect": [
+    "Their answer: the Lord makes no such thing known to us (verse 9).",
+    "Holding fast to the word of God (verse 24)."
+   ],
+   "key": [
+    8,
+    11,
+    24
+   ]
+  },
+  "16": {
+   "who": "Nephi writes in first person; the voice of the Lord speaks to Lehi.",
+   "to": "Lehi's family.",
+   "where": "Nephi marries a daughter of Ishmael. Lehi finds a brass ball, the Liahona, at his tent door, and it points the way according to their faith. When Nephi's steel bow breaks and even Lehi murmurs, Nephi makes a wooden bow and asks his father where to hunt. Ishmael dies at Nahom.",
+   "expect": [
+    "Nephi going to his father for direction (verse 23).",
+    "Small means bringing great things (verse 29)."
+   ],
+   "key": [
+    10,
+    23,
+    28,
+    29
+   ]
+  },
+  "17": {
+   "who": "Nephi writes in first person; the Lord speaks to him.",
+   "to": "Laman and Lemuel.",
+   "where": "After eight years in the wilderness the family reaches Bountiful by the sea. The Lord tells Nephi to build a ship, and his brothers mock him. Nephi reminds them how the Lord led Israel out of Egypt, and when they try to throw him into the sea, the Lord shocks them.",
+   "expect": [
+    "Nephi asking where to find ore, trusting he will be shown (verses 9 to 10).",
+    "If God had commanded me to do all things I could do them (verse 50)."
+   ],
+   "key": [
+    3,
+    13,
+    50
+   ]
+  },
+  "18": {
+   "who": "Nephi writes in first person.",
+   "to": "Lehi's family at sea.",
+   "where": "The ship is built not after the manner of men. During the voyage, Laman, Lemuel and others revel and bind Nephi, the compass stops working, and a great storm nearly sinks them for four days. They loose him, he prays, the storm calms, and they reach the promised land.",
+   "expect": [
+    "Nephi praising God while bound (verse 16).",
+    "Lehi and Sariah brought near death by grief (verse 17)."
+   ],
+   "key": [
+    3,
+    16,
+    21
+   ]
+  },
+  "19": {
+   "who": "Nephi writes in first person.",
+   "to": "Future readers and his people.",
+   "where": "Nephi explains why he made these plates and quotes prophets on the Savior: Zenock, Neum and Zenos foretold His Crucifixion, burial and signs at His death. Nephi read the books of Moses and Isaiah to his brothers, likening the scriptures to them.",
+   "expect": [
+    "Prophets whose words are not in our Old Testament (verse 10).",
+    "Liken all scriptures unto us (verse 23)."
+   ],
+   "key": [
+    9,
+    10,
+    23
+   ]
+  },
+  "20": {
+   "who": "Nephi quotes Isaiah 48.",
+   "to": "The house of Jacob.",
+   "where": "Isaiah reproves Israel for swearing by the Lord without truth, and promises that the Lord has refined them in the furnace of affliction. He calls them to flee Babylon, and laments that had they listened, their peace would have been like a river.",
+   "expect": [
+    "Words added in the Book of Mormon text, such as the waters of baptism (verse 1).",
+    "The furnace of affliction (verse 10)."
+   ],
+   "key": [
+    10,
+    18
+   ]
+  },
+  "21": {
+   "who": "Nephi quotes Isaiah 49.",
+   "to": "The isles and scattered Israel.",
+   "where": "The servant of the Lord is called from the womb to restore Israel and be a light to the Gentiles. Zion fears she is forgotten, and the Lord answers that a mother may forget her nursing child, yet He will not forget, for He has graven her on the palms of His hands.",
+   "expect": [
+    "The Gentiles nursing Israel's children home (verses 22 to 23)."
+   ],
+   "key": [
+    6,
+    15,
+    16
+   ]
+  },
+  "22": {
+   "who": "Nephi writes in first person.",
+   "to": "His brothers.",
+   "where": "Nephi explains Isaiah: Israel will be scattered and then gathered by a marvelous work among the Gentiles. The wicked will fall, the righteous need not fear, and Satan will be bound because of the righteousness of the people. Nephi closes his first book urging obedience.",
+   "expect": [
+    "The righteous need not fear (verse 17).",
+    "A closing testimony that the record is true (verses 30 to 31)."
+   ],
+   "key": [
+    17,
+    26,
+    31
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-05"
+}

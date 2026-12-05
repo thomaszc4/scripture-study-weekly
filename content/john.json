@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "book": "John",
+ "overview": {
+  "tagline": "A witness of Jesus as the eternal Son of God, written so that readers might believe and have life through His name.",
+  "facts": [
+   [
+    "Written by",
+    "John the Apostle, the disciple whom Jesus loved (21:20, 24)"
+   ],
+   [
+    "Purpose",
+    "That we might believe Jesus is the Christ, the Son of God, and have life through Him (20:31)"
+   ],
+   [
+    "Covers",
+    "From before Creation to the risen Lord on the shore of Galilee"
+   ],
+   [
+    "Length",
+    "21 chapters"
+   ]
+  ],
+  "setting": "John's Gospel differs from the other three. Most of its stories and sermons are not found elsewhere, and much of it happens in Judea and at Jerusalem's feasts. John builds his account around signs that point to who Jesus is and long conversations in which Jesus teaches about Himself.",
+  "themes": [
+   "Jesus as the Word, the Creator, made flesh (1:1 to 14).",
+   "Signs that reveal His glory (2:11; 20:30 to 31).",
+   "I am sayings: the bread of life, the light of the world, the good shepherd (6:35; 8:12; 10:11).",
+   "Belief, eternal life and love (3:16; 13:34 to 35; 17:3)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The Word and the witnesses",
+    "The Word before Creation, John the Baptist's witness and the first disciples."
+   ],
+   [
+    2,
+    12,
+    "Signs and teachings",
+    "Miracles and sermons that reveal who He is, and the growing division they cause."
+   ],
+   [
+    13,
+    17,
+    "With His disciples",
+    "The Last Supper, the washing of feet and His great prayer."
+   ],
+   [
+    18,
+    21,
+    "Glory through the cross",
+    "His trial, death and Resurrection, and appearances to His disciples."
+   ]
+  ],
+  "expect": [
+   "Words with layers of meaning: light, life, word, glory.",
+   "Long conversations, like those with Nicodemus and the woman at the well."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "John narrates; John the Baptist testifies; Jesus and His first disciples speak.",
+   "to": "All who would believe, then priests and Levites sent from Jerusalem, and the first disciples.",
+   "where": "John begins before Creation: the Word was with God, was God, made all things and became flesh. John the Baptist tells the leaders he is not the Christ but a voice preparing His way, then points to Jesus as the Lamb of God. Andrew and another disciple follow Jesus; Andrew brings Simon, whom Jesus names Cephas, and Philip brings Nathanael.",
+   "expect": [
+    "The chain of invitations: come and see (verses 39 and 46).",
+    "Titles for Jesus: the Word, Lamb of God, Messiah, Son of God, King of Israel."
+   ],
+   "key": [
+    1,
+    4,
+    12,
+    14,
+    29,
+    41
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-05"
+}

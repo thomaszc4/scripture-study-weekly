@@ -1,0 +1,256 @@
+{
+ "schema": 1,
+ "book": "Luke",
+ "overview": {
+  "tagline": "A careful, orderly account of the Savior's life that shows His compassion for the poor, the outsider and the overlooked.",
+  "facts": [
+   [
+    "Written by",
+    "Luke, a physician and companion of Paul (Colossians 4:14), who also wrote Acts"
+   ],
+   [
+    "Written to",
+    "Theophilus, that he might know the certainty of what he was taught (1:3 to 4)"
+   ],
+   [
+    "Covers",
+    "From the promise of John the Baptist's birth to the Savior's Ascension"
+   ],
+   [
+    "Length",
+    "24 chapters"
+   ]
+  ],
+  "setting": "Luke was not an eyewitness. He gathered accounts from those who were and set them in order. His Gospel has stories found nowhere else: the births of John and Jesus told from Elisabeth's and Mary's side, the shepherds, Simeon and Anna, the good Samaritan and the prodigal son.",
+  "themes": [
+   "Good news for the poor and the outsider (4:18; 14:13).",
+   "Women as faithful witnesses (1 to 2; 8:1 to 3; 24:1 to 10).",
+   "Prayer: Jesus prays at every turning point (3:21; 6:12; 22:41 to 44).",
+   "The Holy Ghost and joy (1:15, 41, 67; 2:10; 24:52)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Births and childhood",
+    "John and Jesus promised and born; Simeon, Anna and the boy Jesus at the temple."
+   ],
+   [
+    3,
+    4,
+    "Preparation",
+    "John's preaching, the Savior's baptism, family line and temptation, and Nazareth."
+   ],
+   [
+    4,
+    9,
+    "Ministry in Galilee",
+    "Healing, calling disciples and teaching the people."
+   ],
+   [
+    9,
+    19,
+    "The journey to Jerusalem",
+    "Many parables found only in Luke, told on the way."
+   ],
+   [
+    19,
+    24,
+    "In Jerusalem",
+    "The last week, His death and Resurrection, and the road to Emmaus."
+   ]
+  ],
+  "expect": [
+   "Songs of praise: Mary's, Zacharias's and Simeon's.",
+   "Careful notes of time and place (2:1 to 2; 3:1 to 2)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Luke narrates; Gabriel speaks to Zacharias and Mary; Elisabeth, Mary and Zacharias speak by the Spirit.",
+   "to": "Theophilus, then Zacharias, Mary and Elisabeth.",
+   "where": "Luke explains why he writes, then tells of Zacharias, an aged priest, who learns in the temple that he and Elisabeth will have a son to prepare the Lord's way. Doubting, he is struck dumb. Six months later Gabriel tells Mary she will bear the Son of God, and she accepts. Mary visits Elisabeth, John is born, and Zacharias, speaking again, prophesies.",
+   "expect": [
+    "Two announcements side by side, one met with doubt and one with faith (verses 18 and 38).",
+    "Three people filled with the Holy Ghost (verses 15, 41 and 67)."
+   ],
+   "key": [
+    13,
+    17,
+    37,
+    38,
+    46,
+    68
+   ]
+  },
+  "2": {
+   "who": "Luke narrates; angels speak to shepherds; Simeon and Anna speak of the child; Jesus answers His parents.",
+   "to": "Shepherds, Mary and Joseph, and those waiting for redemption in Jerusalem.",
+   "where": "A census brings Joseph and Mary to Bethlehem, where Jesus is born and laid in a manger. Angels announce His birth to shepherds. At the temple, Simeon and Anna recognize Him as the promised Redeemer. At twelve, Jesus stays behind at the temple among the teachers, then returns to Nazareth and grows in wisdom and favor.",
+   "expect": [
+    "Mary keeping and pondering these things (verses 19 and 51).",
+    "The first recorded words of Jesus (verse 49)."
+   ],
+   "key": [
+    7,
+    11,
+    14,
+    30,
+    49,
+    52
+   ]
+  },
+  "3": {
+   "who": "Luke narrates; John the Baptist preaches; the Father speaks from heaven.",
+   "to": "Crowds, tax collectors and soldiers who come to John.",
+   "where": "Luke dates John's preaching by the rulers of the day. John calls for repentance and gives each group plain counsel: share with the needy, collect only what is due, do no violence. Jesus is baptized while praying, the Holy Ghost descends and the Father speaks. Luke then traces Jesus's line back through David and Abraham to Adam, the son of God.",
+   "expect": [
+    "The question what shall we do, asked three times (verses 10, 12 and 14).",
+    "A family line that reaches back to Adam, not only to Abraham (verse 38)."
+   ],
+   "key": [
+    4,
+    8,
+    11,
+    16,
+    22
+   ]
+  }
+ },
+ "insights": {
+  "Luke 1": [
+   {
+    "text": "Luke calls Zacharias and Elisabeth righteous while they were still childless (verses 6 to 7). Their long wait was not a sign of weak faith, and the promise to them in verse 13 is theirs, not a timetable for anyone else's prayers.",
+    "title": "Matthew 1; Luke 1: Be It unto Me According to Thy Word",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/come-follow-me-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Zacharias was chosen by lot to burn incense in the temple (verses 8 to 10), a once-in-a-lifetime duty for many priests. Temple worship then differed in many ways from temple worship today, which is worth keeping in mind when comparing them.",
+    "title": "Matthew 1; Luke 1: Be It unto Me According to Thy Word",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/come-follow-me-2027-matthew-1-luke-1"
+   }
+  ],
+  "Luke 2": [
+   {
+    "text": "Luke mentions a manger but no stable or innkeeper (verse 7). The Greek word often translated inn can also mean a guest room, so the exact setting of the birth cannot be pinned down from Luke alone.",
+    "title": "Matthew 2; Luke 2: We Have Come to Worship Him",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/scripture-study-resources/new-testament/week-2-we-have-come-to-worship-him"
+   },
+   {
+    "text": "Mary and Joseph offered two birds at the temple (verse 24), the offering the law of Moses allowed for families of modest means (Leviticus 12:8).",
+    "title": "Matthew 2; Luke 2: We Have Come to Worship Him",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/scripture-study-resources/new-testament/week-2-we-have-come-to-worship-him"
+   }
+  ]
+ },
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Matthew 1; Luke 1, Part 1",
+    "guest": "Dr. Gaye Strathearn",
+    "url": "https://followhim.co/show-note/new-testament-episode-02-matthew-1-luke-1-part-1/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Matthew 1; Luke 1, Part 2",
+    "guest": "Dr. Gaye Strathearn",
+    "url": "https://followhim.co/show-note/new-testament-episode-02-matthew-1-luke-1-part-2/"
+   }
+  ],
+  "items": {
+   "Luke 1": [
+    [
+     1,
+     4,
+     "Luke says he gathered earlier accounts and eyewitness testimony to write an orderly record.",
+     "Gaye Strathearn",
+     0,
+     "6:40"
+    ],
+    [
+     3,
+     3,
+     "Theophilus means friend of God, so the book can be read as written to any reader who loves God.",
+     "Gaye Strathearn",
+     0,
+     "8:24"
+    ],
+    [
+     5,
+     10,
+     "Zacharias's incense offering stood for the prayers of Israel rising to God.",
+     "Gaye Strathearn",
+     0,
+     "21:04"
+    ],
+    [
+     6,
+     7,
+     "Their childlessness was not a sign of sin; they are called righteous while still waiting.",
+     "Gaye Strathearn",
+     0,
+     "22:39"
+    ],
+    [
+     11,
+     38,
+     "The two announcements run in parallel: Zacharias and Mary are both troubled, both told not to fear, and both ask how.",
+     "Gaye Strathearn",
+     0,
+     "15:34"
+    ],
+    [
+     18,
+     38,
+     "Both questions are reasonable, yet Zacharias is struck dumb while Mary is reassured.",
+     "Gaye Strathearn",
+     0,
+     "16:17"
+    ],
+    [
+     39,
+     41,
+     "Elisabeth, filled with the Holy Ghost, and Mary meet as two early disciples of the Lord.",
+     "Gaye Strathearn",
+     0,
+     "53:09"
+    ],
+    [
+     46,
+     55,
+     "Mary's song praises God for regarding her low estate and ties her child to the covenant with Abraham.",
+     "Gaye Strathearn",
+     1,
+     "2:28"
+    ],
+    [
+     67,
+     79,
+     "Zacharias's prophecy centers on mercy and the covenant God remembered.",
+     "Gaye Strathearn",
+     1,
+     "4:27"
+    ],
+    [
+     77,
+     77,
+     "The salvation John announces is remission of sins, not rescue from Rome.",
+     "John Bytheway",
+     1,
+     "16:08"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-05"
+}

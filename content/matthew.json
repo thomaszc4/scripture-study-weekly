@@ -1,8 +1,123 @@
 {
  "schema": 1,
  "book": "Matthew",
- "overview": null,
+ "overview": {
+  "tagline": "The Gospel that shows Jesus as the promised King and Messiah, fulfilling the law and the prophets.",
+  "facts": [
+   [
+    "Written by",
+    "Matthew, also called Levi, a tax collector Jesus called to follow Him (9:9; 10:3)"
+   ],
+   [
+    "Written for",
+    "Readers who knew the Old Testament well, many of them Jewish believers"
+   ],
+   [
+    "Covers",
+    "From the Savior's family line and birth to His Resurrection and the charge to teach all nations"
+   ],
+   [
+    "Length",
+    "28 chapters"
+   ]
+  ],
+  "setting": "Matthew writes to show that Jesus of Nazareth is the Messiah the prophets foretold. Again and again he notes that something happened that it might be fulfilled, linking the Savior's life to Old Testament promises. He gathers Jesus's teachings into five long sermons, beginning with the Sermon on the Mount.",
+  "themes": [
+   "Prophecy fulfilled: Matthew quotes the prophets more than any other Gospel writer (1:22 to 23; 2:15).",
+   "Jesus as the Son of David and rightful King (1:1; 2:2; 21:9).",
+   "The kingdom of heaven and how to enter it (5 to 7; 13).",
+   "A higher righteousness from the heart (5:20, 48).",
+   "A gospel for all nations (2:1 to 11; 28:19 to 20)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Birth and childhood",
+    "His family line, Joseph's dreams, the wise men and the flight into Egypt."
+   ],
+   [
+    3,
+    4,
+    "Preparation",
+    "John's preaching, the Savior's baptism and temptation, and the first disciples."
+   ],
+   [
+    5,
+    7,
+    "The Sermon on the Mount",
+    "The Beatitudes, the higher law and the Lord's Prayer."
+   ],
+   [
+    8,
+    18,
+    "Ministry in Galilee",
+    "Miracles, the Twelve sent out, parables of the kingdom and teaching the disciples."
+   ],
+   [
+    19,
+    25,
+    "To Jerusalem",
+    "The journey south, the triumphal entry, conflicts at the temple and the Olivet teachings."
+   ],
+   [
+    26,
+    28,
+    "Death and Resurrection",
+    "The Last Supper, Gethsemane, the Crucifixion, the empty tomb and the Great Commission."
+   ]
+  ],
+  "expect": [
+   "Frequent notes that an event fulfilled a prophecy.",
+   "Long blocks of teaching gathered into sermons.",
+   "The phrase kingdom of heaven where other Gospels say kingdom of God."
+  ],
+  "sources": []
+ },
  "chapters": {
+  "1": {
+   "who": "Matthew narrates; an angel speaks to Joseph in a dream.",
+   "to": "Joseph, betrothed to Mary.",
+   "where": "Matthew opens with the Savior's family line, from Abraham through David and the Babylonian exile to Joseph. He then tells how Joseph learned Mary was with child, planned to end the betrothal quietly, and was told by an angel to take her as his wife and name the child Jesus.",
+   "expect": [
+    "Three sets of fourteen generations (verse 17).",
+    "Joseph's kindness before he understands, and his obedience after (verses 19 and 24)."
+   ],
+   "key": [
+    1,
+    21,
+    23
+   ]
+  },
+  "2": {
+   "who": "Matthew narrates; wise men, Herod, and angels in Joseph's dreams.",
+   "to": "Herod, the wise men and Joseph.",
+   "where": "Wise men from the east follow a star to Jerusalem and then to Bethlehem, where they worship the young child and give gifts. Herod tries to use them to find Him. Warned in dreams, Joseph flees with the family to Egypt, Herod kills the young boys of Bethlehem, and after Herod's death the family settles in Nazareth.",
+   "expect": [
+    "Four fulfilled prophecies in one chapter (verses 6, 15, 18 and 23).",
+    "The wise men find Him in a house, not a stable (verse 11)."
+   ],
+   "key": [
+    2,
+    11,
+    13
+   ]
+  },
+  "3": {
+   "who": "Matthew narrates; John the Baptist preaches; the Father speaks from heaven.",
+   "to": "Crowds from Jerusalem and Judea, Pharisees and Sadducees, and Jesus.",
+   "where": "John the Baptist preaches repentance in the wilderness of Judea, wearing camel's hair and eating locusts and wild honey. He warns religious leaders that being Abraham's children is not enough. Jesus comes to be baptized to fulfill all righteousness, the Spirit descends like a dove, and the Father declares Him His beloved Son.",
+   "expect": [
+    "John's reluctance to baptize Jesus (verse 14).",
+    "All three members of the Godhead present at once (verses 16 to 17)."
+   ],
+   "key": [
+    2,
+    11,
+    15,
+    17
+   ]
+  },
   "5": {
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
@@ -19,10 +134,79 @@
    "where": "The Sermon on the Mount ends. Compare 3 Nephi 14."
   }
  },
- "insights": {},
- "podcasts": {
-  "episodes": [],
-  "items": {}
+ "insights": {
+  "Matthew 1": [
+   {
+    "text": "Matthew presents the birth as fulfilling Isaiah's Immanuel prophecy (verses 22 to 23). Isaiah 7 first spoke to King Ahaz in a crisis, so reading it in its own setting adds depth to Matthew's use of it.",
+    "title": "Matthew 1; Luke 1: Be It unto Me According to Thy Word",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/come-follow-me-2027-matthew-1-luke-1"
+   }
+  ],
+  "Matthew 2": [
+   {
+    "text": "Matthew never says how many wise men came, what their names were or what the star was. What he records is how they responded: they sought the child, rejoiced and worshipped Him (verses 1 to 12).",
+    "title": "Matthew 2; Luke 2: We Have Come to Worship Him",
+    "author": "FAIR",
+    "source": "FAIR Come, Follow Me 2027",
+    "url": "https://www.fairlatterdaysaints.org/scripture-study-resources/new-testament/week-2-we-have-come-to-worship-him"
+   }
+  ]
  },
- "updated": "2026-12-02"
+ "podcasts": {
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Matthew 1; Luke 1, Part 2",
+    "guest": "Dr. Gaye Strathearn",
+    "url": "https://followhim.co/show-note/new-testament-episode-02-matthew-1-luke-1-part-2/"
+   }
+  ],
+  "items": {
+   "Matthew 1": [
+    [
+     1,
+     1,
+     "The opening words echo Genesis, tying the Savior's story to the Creation.",
+     "Gaye Strathearn",
+     0,
+     "32:34"
+    ],
+    [
+     1,
+     17,
+     "The family line is built in three sets of fourteen, a number linked to David's name.",
+     "Gaye Strathearn",
+     0,
+     "34:47"
+    ],
+    [
+     3,
+     6,
+     "Four women in the line, including Tamar, Rahab and Ruth, point to Gentiles in His ancestry.",
+     "Gaye Strathearn",
+     0,
+     "38:19"
+    ],
+    [
+     18,
+     19,
+     "Just means righteous: Joseph's goodness matches Mary's.",
+     "Gaye Strathearn",
+     0,
+     "41:22"
+    ],
+    [
+     22,
+     23,
+     "Isaiah's sign had a fulfillment in his own day and a fuller one in Jesus, God with us, a phrase that frames Matthew from 1:23 to 28:20.",
+     "Gaye Strathearn",
+     0,
+     "44:28"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-05"
 }

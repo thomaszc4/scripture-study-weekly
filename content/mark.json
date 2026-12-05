@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "book": "Mark",
+ "overview": {
+  "tagline": "The shortest, fastest moving Gospel: Jesus as the Son of God who serves, heals and gives His life.",
+  "facts": [
+   [
+    "Written by",
+    "John Mark, a companion of Peter and Paul (Acts 12:12; 1 Peter 5:13)"
+   ],
+   [
+    "Written for",
+    "Likely Gentile believers, since Mark explains Jewish customs and Aramaic words"
+   ],
+   [
+    "Covers",
+    "From John the Baptist to the empty tomb"
+   ],
+   [
+    "Length",
+    "16 chapters"
+   ]
+  ],
+  "setting": "Mark skips the Savior's birth and starts with His ministry already under way. Scenes move quickly, often joined by the word straightway, and the book is full of action and miracles. Early Christian tradition links Mark's account to Peter's preaching.",
+  "themes": [
+   "Jesus as the Son of God, from the first verse (1:1) to the centurion's words at the cross (15:39).",
+   "His power over sickness, evil spirits, nature and death (1; 4 to 5).",
+   "Following Him means service and sacrifice (8:34; 10:45).",
+   "Disciples who are slow to understand, yet keep following (8:17 to 21)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The beginning",
+    "John the Baptist, the Savior's baptism and the start of His ministry."
+   ],
+   [
+    1,
+    8,
+    "Ministry in Galilee",
+    "Healings, parables and miracles, leading to Peter's witness."
+   ],
+   [
+    8,
+    10,
+    "On the way",
+    "Jesus teaches what discipleship costs as He heads toward Jerusalem."
+   ],
+   [
+    11,
+    16,
+    "The last week",
+    "The triumphal entry, His death and the empty tomb."
+   ]
+  ],
+  "expect": [
+   "Short scenes linked by straightway and immediately.",
+   "Vivid details, like the cushion in the boat (4:38)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mark narrates; John the Baptist and Jesus speak; the Father's voice from heaven.",
+   "to": "The people of Judea and Galilee, and the first disciples.",
+   "where": "Mark begins with John the Baptist preparing the way and baptizing Jesus, after which the Spirit drives Jesus into the wilderness for forty days. Jesus then preaches in Galilee, calls four fishermen, teaches with authority in Capernaum, casts out an unclean spirit, heals Peter's mother-in-law and many others, prays alone before dawn and cleanses a leper.",
+   "expect": [
+    "How much happens in a single day in Capernaum (verses 21 to 34).",
+    "Jesus touching a leper whom others would not touch (verse 41)."
+   ],
+   "key": [
+    1,
+    11,
+    15,
+    17,
+    35,
+    41
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "book": "2 Nephi",
+ "overview": {
+  "tagline": "Lehi's last blessings, Nephi's psalm and break from his brothers, and Nephi's plain teachings of Christ through Isaiah and his own prophecy.",
+  "facts": [
+   [
+    "Written by",
+    "Nephi, with Lehi's and Jacob's sermons recorded in it"
+   ],
+   [
+    "Covers",
+    "About 588 to 545 BC"
+   ],
+   [
+    "Where",
+    "The promised land, then the land of Nephi after the family divides"
+   ],
+   [
+    "Length",
+    "33 chapters"
+   ]
+  ],
+  "setting": "The family has reached the promised land. Lehi, near death, blesses each of his children. After his death, conflict with Laman and Lemuel forces Nephi and those who follow him to separate and found a new people. Nephi records his brother Jacob's teaching, long passages of Isaiah, and his own closing testimony of the doctrine of Christ.",
+  "themes": [
+   "Agency and the plan: opposition in all things, the Fall and redemption (2:11 to 27).",
+   "The covenant with the house of Joseph and a latter-day seer (3).",
+   "Isaiah as a witness of Christ (11 to 24).",
+   "The doctrine of Christ: faith, repentance, baptism, the Holy Ghost and enduring (31 to 32)."
+  ],
+  "structure": [
+   [
+    1,
+    4,
+    "Lehi's blessings",
+    "Lehi blesses the land, his sons and his grandchildren before he dies."
+   ],
+   [
+    4,
+    5,
+    "Nephi's psalm and the separation",
+    "Nephi pours out his heart, then leads his followers away."
+   ],
+   [
+    6,
+    10,
+    "Jacob's sermon",
+    "Jacob teaches from Isaiah on the Atonement and the covenant."
+   ],
+   [
+    11,
+    24,
+    "Isaiah",
+    "Nephi quotes Isaiah chapters 2 to 14."
+   ],
+   [
+    25,
+    33,
+    "Nephi's prophecy",
+    "Nephi's plain prophecies and the doctrine of Christ."
+   ]
+  ],
+  "expect": [
+   "Chapters 1 to 4 read like a father's final talks to each child.",
+   "Long Isaiah passages, which Nephi says are plain to those with the spirit of prophecy (25:4)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Nephi records Lehi's words.",
+   "to": "Laman, Lemuel, Sam, the sons of Ishmael and Zoram.",
+   "where": "Lehi, near death, tells his sons the land is a covenant land, choice above all others, kept in liberty as long as its people serve God. He pleads with Laman and Lemuel to awake and put on the armor of righteousness, and to follow Nephi.",
+   "expect": [
+    "A father's testimony that he has been encircled in the arms of the Lord's love (verse 15).",
+    "Awake and arise from the dust (verses 13 to 14, 21, 23)."
+   ],
+   "key": [
+    7,
+    15,
+    23
+   ]
+  },
+  "2": {
+   "who": "Nephi records Lehi's words.",
+   "to": "Jacob, his son born in the wilderness.",
+   "where": "Lehi tells Jacob that his afflictions will be consecrated for his gain, and teaches the plan of redemption: salvation only through the merits of the Holy Messiah, opposition in all things, the Fall that made joy possible, and the freedom to choose liberty and eternal life or captivity and death.",
+   "expect": [
+    "Opposition in all things (verse 11).",
+    "Adam fell that men might be (verse 25)."
+   ],
+   "key": [
+    8,
+    11,
+    25,
+    27
+   ]
+  },
+  "3": {
+   "who": "Nephi records Lehi's words.",
+   "to": "Joseph, his youngest son.",
+   "where": "Lehi blesses Joseph and quotes a prophecy of Joseph of Egypt: a choice seer will be raised up from his descendants in the last days, named after him and his father, to bring forth the Lord's word and convince people of the word already given.",
+   "expect": [
+    "A seer named Joseph, like Joseph's father (verse 15).",
+    "The writings of Judah and Joseph growing together (verse 12)."
+   ],
+   "key": [
+    7,
+    12,
+    15
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-05"
+}
