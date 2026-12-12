@@ -63,10 +63,92 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Words of Mormon 1": [
+   {
+    "text": "Mormon's explanation of how he found the small plates, what they hold and why he included them (verses 3 to 11) reads like an introduction placed at the end. That matches subscriptio, an ancient practice of putting title and author information after a text, also seen in the title page from the last leaf of the plates.",
+    "title": "Why is Words of Mormon at the End of the Small Plates?",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-is-words-of-mormon-at-the-end-of-the-small-plates"
+   }
+  ]
+ },
  "podcasts": {
-  "episodes": [],
-  "items": {}
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 16 - Enos-Words of Mormon - Part 1",
+    "guest": "Dr. Gerrit Dirkmaat, BYU professor of Church History and Doctrine",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-16-enos-words-of-mormon-part-1/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 16 - Enos-Words of Mormon - Part 2",
+    "guest": "Dr. Gerrit Dirkmaat, BYU professor of Church History and Doctrine",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-16-enos-words-of-mormon-part-2/"
+   }
+  ],
+  "items": {
+   "Words of Mormon 1": [
+    [
+     1,
+     1,
+     "Here Mormon introduces himself, and from this point the record shifts to his third person narration and commentary.",
+     "Gerrit Dirkmaat",
+     1,
+     "0:52"
+    ],
+    [
+     1,
+     2,
+     "Mormon has already seen nearly all of his people destroyed and hopes Moroni will survive to write about them.",
+     "Gerrit Dirkmaat",
+     1,
+     "2:23"
+    ],
+    [
+     3,
+     5,
+     "Mormon found the small plates, covering the prophets from Jacob to Benjamin, only after finishing his abridgment of the large plates.",
+     "Gerrit Dirkmaat",
+     1,
+     "6:37"
+    ],
+    [
+     6,
+     7,
+     "Mormon included the small plates whole, for a wise purpose he did not fully understand.",
+     "Gerrit Dirkmaat",
+     1,
+     "7:27"
+    ],
+    [
+     7,
+     7,
+     "Mormon's words that the Lord knows all things echo Nephi's own explanation for making the small plates in 1 Nephi 9:6.",
+     "Gerrit Dirkmaat",
+     1,
+     "11:28"
+    ],
+    [
+     7,
+     7,
+     "The wise purpose became clear when the 116 pages were lost: D&C 10 directed Joseph to translate the small plates instead.",
+     "Gerrit Dirkmaat",
+     1,
+     "33:06"
+    ],
+    [
+     7,
+     7,
+     "D&C 10:45 shows the Lord can turn our mistakes into something greater, as the small plates proved to be.",
+     "John Bytheway",
+     1,
+     "44:08"
+    ]
+   ]
+  }
  },
  "updated": "2026-12-12"
 }

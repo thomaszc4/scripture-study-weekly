@@ -65,10 +65,85 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Omni 1": [
+   {
+    "text": "Amaleki wrote most of Omni and best fits Jacob's guidelines for the small plates. His closing invitation draws on his own life, following Mosiah into the wilderness and seeing him interpret the engraved stone, and having no heir he gave the plates to King Benjamin, which let Mormon find them.",
+    "title": "Who Was Amaleki?",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/who-was-amaleki"
+   },
+   {
+    "text": "The people of Zarahemla left Jerusalem when Zedekiah was taken (verse 15). Mulek's survival confirmed Lehi's prophecy of Jerusalem's fall, and without records their language decayed and they denied their Creator (verse 17), showing the value of scripture and the challenge of uniting two peoples.",
+    "title": "Why Should Readers Pay Close Attention to the Mulekites?",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-should-readers-pay-close-attention-to-the-mulekites"
+   }
+  ]
+ },
  "podcasts": {
-  "episodes": [],
-  "items": {}
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 16 - Enos-Words of Mormon - Part 1",
+    "guest": "Dr. Gerrit Dirkmaat, BYU professor of Church History and Doctrine",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-16-enos-words-of-mormon-part-1/"
+   }
+  ],
+  "items": {
+   "Omni 1": [
+    [
+     11,
+     11,
+     "Abinadom wrote little because the kings kept the official record on the larger plates.",
+     "Gerrit Dirkmaat",
+     0,
+     "55:09"
+    ],
+    [
+     12,
+     13,
+     "Mosiah was warned to leave and only those who would listen followed, much like an 1838 revelation, not in the Doctrine and Covenants, that sent the Kirtland Saints to Missouri.",
+     "Gerrit Dirkmaat",
+     0,
+     "57:09"
+    ],
+    [
+     14,
+     17,
+     "The people of Zarahemla left Jerusalem when Zedekiah was taken captive; without records their language changed, so the Nephites had to teach them.",
+     "Gerrit Dirkmaat",
+     0,
+     "1:01:33"
+    ],
+    [
+     20,
+     22,
+     "Coriantumr and the engraved stone introduce the Jaredites, foreshadowing the book of Ether.",
+     "Gerrit Dirkmaat",
+     0,
+     "1:03:35"
+    ],
+    [
+     23,
+     25,
+     "King Benjamin is introduced here and in Words of Mormon, not in Mosiah itself.",
+     "Gerrit Dirkmaat",
+     0,
+     "1:04:28"
+    ],
+    [
+     26,
+     26,
+     "Amaleki closes the plates by inviting all to come unto Christ, offer their whole souls and endure to the end.",
+     "Gerrit Dirkmaat",
+     0,
+     "1:04:28"
+    ]
+   ]
+  }
  },
  "updated": "2026-12-12"
 }

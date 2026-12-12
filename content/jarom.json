@@ -62,10 +62,53 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Jarom 1": [
+   {
+    "text": "Drawing on John W. Welch, this KnoWhy argues the short books of Jacob's descendants show obedience, not laziness. Nephi's charge required a personal, preserved, lineage kept record light on history, and Jarom and Omni follow it, writing in the first person and adding only what was needed.",
+    "title": "Why Do the Authors on the Small Plates Follow a Pattern?",
+    "author": "Scripture Central",
+    "source": "Scripture Central",
+    "url": "https://scripturecentral.org/knowhy/why-do-the-authors-on-the-small-plates-follow-a-pattern"
+   },
+   {
+    "text": "Gardner reads Jarom's 'genealogy' as the family duty of writing on the plates. He notes Jarom credits Nephite prosperity to skilled work in metals, tools and weapons (verse 8), so value came from what was made rather than raw ore.",
+    "title": "Jarom 1",
+    "author": "Brant A. Gardner",
+    "source": "Book of Mormon Central",
+    "url": "https://scripturecentral.org/archive/books/book-chapter/jarom-1"
+   }
+  ]
+ },
  "podcasts": {
-  "episodes": [],
-  "items": {}
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "Book of Mormon: EPISODE 16 - Enos-Words of Mormon - Part 1",
+    "guest": "Dr. Gerrit Dirkmaat, BYU professor of Church History and Doctrine",
+    "url": "https://followhim.co/show-note/book-of-mormon-episode-16-enos-words-of-mormon-part-1/"
+   }
+  ],
+  "items": {
+   "Jarom 1": [
+    [
+     2,
+     2,
+     "With little room on the plates, Jarom skips his own prophecies because the plan of salvation had already been revealed and that was enough. The gospel is a plan, not a list of rules.",
+     "Gerrit Dirkmaat, John Bytheway",
+     0,
+     "52:26"
+    ],
+    [
+     4,
+     4,
+     "Many who were not stiffnecked had revelations and communion with the Holy Spirit according to their faith.",
+     "Gerrit Dirkmaat",
+     0,
+     ""
+    ]
+   ]
+  }
  },
  "updated": "2026-12-12"
 }
