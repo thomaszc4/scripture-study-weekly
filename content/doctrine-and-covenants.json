@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "book": "Doctrine and Covenants",
+ "overview": {
+  "tagline": "A collection of modern revelations, most given through Joseph Smith, that guided the restored Church of Jesus Christ as it was organized, gathered its people and built temples.",
+  "facts": [
+   [
+    "Received by",
+    "Mostly Joseph Smith; also Oliver Cowdery (likely section 134), John Taylor (likely 135), Brigham Young (136) and Joseph F. Smith (138)"
+   ],
+   [
+    "Covers",
+    "1823 to 1918, with most sections from 1828 to 1844"
+   ],
+   [
+    "Where",
+    "New York, Pennsylvania, Ohio, Missouri and Illinois, plus Winter Quarters and Salt Lake City"
+   ],
+   [
+    "Length",
+    "138 sections and two Official Declarations (1890 and 1978)"
+   ],
+   [
+    "First published",
+    "Book of Commandments, 1833; first Doctrine and Covenants, 1835"
+   ]
+  ],
+  "setting": "Unlike the Book of Mormon, the Doctrine and Covenants is not an ancient record but a gathering of revelations given in the Church's own day. Joseph Smith received most of them between 1828 and 1844 as he translated the Book of Mormon, organized the Church in 1830, moved with the Saints to Kirtland, Ohio, sought to build Zion in Jackson County, Missouri, and finally settled in Nauvoo, Illinois. Many came in answer to a question from a specific person, which is why they so often speak to people by name. Some were first printed in 1833 as the Book of Commandments, whose press a mob destroyed in Independence, and an expanded edition called the Doctrine and Covenants followed in 1835. Later editions added the letters from Liberty Jail, teachings from Nauvoo and Brigham Young's counsel at Winter Quarters. The visions now numbered 137 and 138 were added to the scriptures in 1976 and later placed here, and the two Official Declarations close the book.",
+  "themes": [
+   "The heavens are open again, and the Lord speaks to His servants and through them to all people (1:2 to 4; 1:38).",
+   "The great worth of every soul and the call to share the gospel (4:4; 18:10 to 16).",
+   "The Atonement of Jesus Christ, described by the Savior in His own words (19:16 to 19).",
+   "Restored priesthood, its keys, and the gentle way it must be used (13:1; 110:11 to 16; 121:36 to 42).",
+   "Building Zion through consecration and a people who are pure in heart (42:30 to 35; 97:21).",
+   "Temples and the redemption of the dead, binding the generations together (2:1 to 3; 128:15 to 18; 138:57 to 58)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The Lord's preface",
+    "Given in Hiram, Ohio, in November 1831 to open the first published book of revelations."
+   ],
+   [
+    2,
+    19,
+    "New York and Pennsylvania, 1823 to 1829",
+    "Moroni's promise, the lost manuscript, the translation of the Book of Mormon, the Aaronic Priesthood and the Three Witnesses."
+   ],
+   [
+    20,
+    40,
+    "The Church organized, 1830",
+    "The Church is organized and given its order, the first missionaries go out, and the call comes to gather to Ohio."
+   ],
+   [
+    41,
+    56,
+    "Gathering to Ohio, 1831",
+    "Kirtland revelations on the law of the Church, consecration, spiritual gifts and early missionary callings."
+   ],
+   [
+    57,
+    62,
+    "Zion in Missouri, summer 1831",
+    "Independence is named the center place of Zion, and the elders receive counsel on the journey home."
+   ],
+   [
+    63,
+    100,
+    "Kirtland and Hiram, 1831 to 1833",
+    "The vision of the degrees of glory, priesthood, the School of the Prophets, the Word of Wisdom and the temple."
+   ],
+   [
+    101,
+    108,
+    "Zion's trials and Church order, 1833 to 1835",
+    "The Saints are driven from Jackson County, Zion's Camp marches, and councils and quorums are organized."
+   ],
+   [
+    109,
+    112,
+    "The Kirtland Temple, 1836 to 1837",
+    "The temple is dedicated, the Savior, Moses, Elias and Elijah appear, and the Twelve are counseled."
+   ],
+   [
+    113,
+    123,
+    "Far West and Liberty Jail, 1838 to 1839",
+    "Missouri revelations on the Church's name and tithing, then letters from Liberty Jail on adversity and priesthood."
+   ],
+   [
+    124,
+    132,
+    "Nauvoo, 1841 to 1843",
+    "The Nauvoo Temple, baptism for the dead, the nature of God, and eternal marriage."
+   ],
+   [
+    133,
+    138,
+    "Appendix and later additions",
+    "The 1831 appendix, a declaration on government, the martyrdom, Winter Quarters, and the visions of 1836 and 1918."
+   ]
+  ],
+  "expect": [
+   "Short sections that speak to one named person and then widen the counsel to everyone (25:16).",
+   "An order that is mostly but not strictly by date: sections 2, 74, 99, 133 and 137 sit out of time order.",
+   "Early sections that repeat the same opening lines about a marvelous work and a field white for harvest (4:1 to 4; 6:1 to 4; 11:1 to 4; 12:1 to 6; 14:1 to 4).",
+   "Revelations that answer a question, a mistake or a trial, so knowing the history behind each one helps unlock it."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Lord Jesus Christ, through Joseph Smith.",
+   "to": "The members of His Church and all the inhabitants of the earth.",
+   "where": "Hiram, Ohio, November 1831, during a conference of elders who voted to publish the revelations as the Book of Commandments. The Lord gave this section as His own preface to that book. It sounds a voice of warning to the whole earth, explains why He called Joseph Smith in a world that had strayed from His ordinances, and affirms that the commandments are true even though they came through weak servants in their own manner of speaking. It frames everything that follows as the Lord's word, whether He speaks it Himself or through His servants.",
+   "expect": [
+    "A voice of warning to all people, carried by the disciples He has chosen (verses 2 to 4).",
+    "The reason for the Restoration: people walking in their own way after a god in the image of the world (verses 15 to 17).",
+    "Revelations given to weak servants in their own language so they could learn and be corrected (verses 24 to 28).",
+    "The Lord's word fulfilled whether by His own voice or by the voice of His servants (verse 38)."
+   ],
+   "key": [
+    2,
+    17,
+    23,
+    30,
+    37,
+    38
+   ]
+  },
+  "2": {
+   "who": "The angel Moroni, as recorded by Joseph Smith in his history.",
+   "to": "Joseph Smith, then seventeen years old.",
+   "where": "The Smith family's log home near Palmyra and Manchester, New York, September 1823. On the night Moroni first came to teach Joseph about the plates, he quoted Malachi's prophecy of Elijah in wording that differs from the Bible. This short section is drawn from Joseph Smith's history. It promises that Elijah would reveal the priesthood and plant the promises made to the fathers in the hearts of the children. The prophecy was fulfilled in the Kirtland Temple in 1836 (section 110) and is the root of family history and temple work.",
+   "expect": [
+    "Elijah coming to reveal the priesthood, not only to turn hearts (verse 1).",
+    "The promises made to the fathers planted in the hearts of the children (verse 2).",
+    "Why the earth would be wasted without this binding of the generations (verse 3)."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ]
+  },
+  "3": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith.",
+   "where": "Harmony, Pennsylvania, July 1828. Joseph had let Martin Harris take the first 116 pages of the Book of Mormon translation to show his family, and the pages were lost. For a time the plates and the interpreters were taken from Joseph. This is the earliest recorded revelation in the book. It firmly rebukes Joseph for fearing man more than God, yet assures him he is still chosen if he repents, and that the Lord's work cannot be frustrated. It also restates the purpose of the plates: to bring the Lamanites to know their fathers and their Redeemer.",
+   "expect": [
+    "God's purposes cannot be frustrated, only the work of men (verses 1 to 3).",
+    "The heart of Joseph's mistake: fearing man more than God (verses 6 to 8).",
+    "Mercy and a renewed call for a repentant prophet (verse 10).",
+    "The plates preserved so the Lamanites may know the Lord's promises (verses 19 to 20)."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    8,
+    10,
+    20
+   ]
+  },
+  "4": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith Sr., the Prophet's father, and through him all who desire to serve God.",
+   "where": "Harmony, Pennsylvania, February 1829. Joseph Smith Sr. traveled from New York to visit his son and asked to know the Lord's will for him. The answer is short and has become one of the best loved sections of the book. It announces the marvelous work about to come forth, teaches that desire to serve is itself a call, and lists the qualities that fit a person for the work. Missionaries often memorize it, but its counsel fits any disciple serving in any calling.",
+   "expect": [
+    "Serving with all heart, might, mind and strength (verse 2).",
+    "Desire as the call to the work (verse 3).",
+    "A list of Christlike qualities that qualify a servant (verses 5 to 6)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "5": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith, with a message for Martin Harris.",
+   "where": "Harmony, Pennsylvania, March 1829. Martin Harris, who had lost the 116 pages and whose wife opposed the work, came asking for proof that Joseph really had the plates. The Lord explains that people who reject His word would not believe even if they saw everything, and promises that three chosen witnesses will see the plates by His power. Martin may be one of them if he humbles himself. This section prepares the way for the Three Witnesses, whose testimony now opens every copy of the Book of Mormon.",
+   "expect": [
+    "Translation as Joseph's first gift, and his only gift until the work is done (verse 4).",
+    "Seeing the plates would not convert those who reject the word (verse 7).",
+    "The first promise of three witnesses (verses 11 to 15).",
+    "Martin's chance depends on humbling himself in mighty prayer (verse 24)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    11,
+    16,
+    24
+   ]
+  },
+  "6": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Oliver Cowdery, newly arrived as Joseph's scribe.",
+   "where": "Harmony, Pennsylvania, April 1829. Oliver Cowdery, a schoolteacher who had boarded with the Smith family in Manchester, came to Harmony and began writing as Joseph translated. The Lord tells Oliver that He knows his private thoughts and reminds him of a night he prayed and received peace, proof that the witness came from God. The section teaches how personal revelation feels, asks Oliver to stand by Joseph, and closes with the Savior inviting him to look to Him in every thought.",
+   "expect": [
+    "Seek wisdom rather than riches, for eternal life is true wealth (verse 7).",
+    "Only God knows the thoughts and intents of the heart (verse 16).",
+    "Peace to the mind as a witness from God (verses 22 to 23).",
+    "Look to Christ in every thought; doubt not, fear not (verse 36)."
+   ],
+   "key": [
+    7,
+    13,
+    15,
+    23,
+    34,
+    36
+   ]
+  },
+  "7": {
+   "who": "The Lord and John the Beloved, in a record John wrote, made known through Joseph Smith.",
+   "to": "Joseph Smith and Oliver Cowdery, about the Apostle John.",
+   "where": "Harmony, Pennsylvania, April 1829. Joseph and Oliver held different views on whether the Apostle John had died or was still living, and they asked through the Urim and Thummim. The answer came as the translated version of a record John had written on parchment and hidden. The Lord had granted John's wish for power over death so he could bring souls to Christ until the Second Coming, while Peter had wished to come speedily into Christ's kingdom. Both desires were good. The section adds light to John 21 and parallels the three Nephites (3 Nephi 28).",
+   "expect": [
+    "John asking for power over death so he can bring souls to Christ (verse 2).",
+    "Peter's desire and John's desire both called good (verses 4 to 5 and 8).",
+    "John made a ministering angel for the heirs of salvation (verse 6).",
+    "Peter, James and John to hold the keys of this ministry together (verse 7)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  "8": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Oliver Cowdery.",
+   "where": "Harmony, Pennsylvania, April 1829. Oliver wanted to translate as Joseph did, and the Lord promised he could gain knowledge from ancient records if he asked in faith. The section gives one of scripture's clearest descriptions of revelation: the Holy Ghost speaking to both mind and heart, the same spirit by which Moses led Israel through the Red Sea. It also names a second gift, the gift of Aaron, which Oliver already had. The counsel to ask in faith and not trifle with sacred things applies to anyone who seeks revelation.",
+   "expect": [
+    "Revelation coming to the mind and the heart by the Holy Ghost (verses 2 to 3).",
+    "The gift of Aaron, a power that only God can give (verses 6 to 8).",
+    "Without faith you can do nothing (verse 10)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    10,
+    11
+   ]
+  },
+  "9": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Oliver Cowdery.",
+   "where": "Harmony, Pennsylvania, April 1829. Oliver tried to translate and could not continue, and this section explains why. He had assumed the gift would work if he only asked, without effort or courage. The Lord tells him to keep writing for Joseph and teaches a pattern for decisions that members still rely on: study a matter out in your own mind, then ask God whether it is right. A right choice is confirmed by a burning in the bosom; a wrong one brings a stupor of thought. The Lord adds that He condemns neither Oliver nor Joseph.",
+   "expect": [
+    "Why Oliver lost the chance to translate (verses 5 and 7).",
+    "Study it out in your mind, then ask (verse 8).",
+    "A stupor of thought as a sign that something is not right (verse 9).",
+    "Fear as the reason the moment passed (verse 11)."
+   ],
+   "key": [
+    3,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  "10": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith.",
+   "where": "Harmony, Pennsylvania, likely around April 1829, though parts may date to summer 1828. After the 116 pages were lost and the gift was restored, the Lord revealed a plot: those who took the pages had altered them and waited for Joseph to retranslate so they could claim he contradicted himself. Instead Joseph was to translate the small plates of Nephi, which covered the same period more fully. Centuries earlier Mormon had included those plates for a wise purpose (Words of Mormon 1:7). The section closes with a short definition of the Lord's church.",
+   "expect": [
+    "Do not run faster or labor more than you have strength (verse 4).",
+    "Satan's plan to alter the lost pages and discredit Joseph (verses 10 to 19).",
+    "The plates of Nephi give a fuller account of the same period (verses 38 to 45).",
+    "The Lord's definition of His church: whoever repents and comes unto Him (verse 67)."
+   ],
+   "key": [
+    4,
+    5,
+    43,
+    45,
+    63,
+    67,
+    69
+   ]
+  },
+  "11": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Hyrum Smith, the Prophet's older brother.",
+   "where": "Harmony, Pennsylvania, May 1829. Hyrum visited and wanted to know his part in the work. The opening verses repeat those given to Oliver Cowdery (section 6), but the counsel then turns to Hyrum himself. He is eager to preach, yet the Lord asks him to wait, study and first obtain the word. The section also teaches how to recognize the Spirit by its fruits: it leads to do good, enlightens the mind and fills the soul with joy. Hyrum later served as Patriarch and Assistant President of the Church and died beside Joseph at Carthage.",
+   "expect": [
+    "Trust the Spirit that leads to do justly, walk humbly and judge righteously (verse 12).",
+    "The Spirit enlightens the mind and fills the soul with joy (verse 13).",
+    "Seek first to obtain the word, and then the tongue will be loosed (verse 21)."
+   ],
+   "key": [
+    12,
+    13,
+    14,
+    21,
+    22,
+    30
+   ]
+  },
+  "12": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Knight Sr. of Colesville, New York.",
+   "where": "Harmony, Pennsylvania, May 1829. Joseph Knight had employed Joseph Smith a few years earlier, and he now traveled to Harmony bringing food and supplies so the translation could go on. He asked what the Lord wanted of him. Most of the section repeats the general call given to others, then adds the qualities anyone helping in the work must have. Though Knight was not yet baptized, the Lord honored his generosity, and the Knight family became some of the most faithful early members of the Church.",
+   "expect": [
+    "The same call heard by Oliver and Hyrum, now offered to a friend of the work (verses 1 to 6).",
+    "Humility, love, faith, hope, charity and temperance asked of anyone who helps (verse 8).",
+    "Giving heed with all your might as the call itself (verse 9)."
+   ],
+   "key": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "13": {
+   "who": "John the Baptist, as recorded by Joseph Smith in his history.",
+   "to": "Joseph Smith and Oliver Cowdery.",
+   "where": "On the bank of the Susquehanna River near Harmony, Pennsylvania, May 1829. Prompted by teachings on baptism they found while translating, Joseph and Oliver went into the woods to pray, and John the Baptist appeared as a resurrected messenger. He laid his hands on them and conferred the Aaronic Priesthood with these words, then told them to baptize each other. This single verse, drawn from Joseph Smith's history, marks the return of priesthood authority to the earth and names the keys the lesser priesthood holds.",
+   "expect": [
+    "The keys of the ministering of angels, the gospel of repentance and baptism (verse 1).",
+    "The promise that this priesthood will never again be taken from the earth (verse 1)."
+   ],
+   "key": [
+    1
+   ]
+  },
+  "14": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "David Whitmer.",
+   "where": "Fayette, New York, June 1829. Persecution in Harmony led Joseph and Oliver to move the translation to the farm of Peter Whitmer Sr., and his son David came with a wagon to bring them. The Whitmer family housed them and helped with the work, and three sons asked what the Lord wanted of them (sections 14 to 16). David's revelation repeats the familiar call to the harvest, then promises that the Holy Ghost will help him stand as a witness of what he will see and hear. Within weeks he became one of the Three Witnesses of the Book of Mormon.",
+   "expect": [
+    "Eternal life called the greatest of all the gifts of God (verse 7).",
+    "A promise that David will stand as a witness of what he hears and sees (verse 8).",
+    "The fulness of the gospel brought from the Gentiles to the house of Israel (verse 10)."
+   ],
+   "key": [
+    6,
+    7,
+    8,
+    9,
+    11
+   ]
+  },
+  "15": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "John Whitmer.",
+   "where": "Fayette, New York, June 1829, at the Whitmer home where the Book of Mormon translation was being finished. John Whitmer, who helped as a scribe, had often prayed privately to know what would be of most worth to him. The Lord reveals that He knows that private desire and answers it: the most valuable thing John can do is declare repentance and bring souls to Christ, so he can rest with them in the Father's kingdom. John later became one of the Eight Witnesses and the Church's first appointed historian.",
+   "expect": [
+    "The Lord knowing what John had asked in private (verses 3 to 4).",
+    "The answer to what is of most worth: bringing souls to Christ (verse 6)."
+   ],
+   "key": [
+    3,
+    4,
+    6
+   ]
+  },
+  "16": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Peter Whitmer Jr.",
+   "where": "Fayette, New York, June 1829. Peter Whitmer Jr., the youngest of the Whitmer brothers, received a revelation almost word for word the same as his brother John's (section 15). He too had asked in private what would be of most worth to him, and the Lord gives the same answer. The repetition shows that the Lord answers each person individually even when the answer is the same. Peter became one of the Eight Witnesses and in 1830 joined the first mission to the Native Americans in the West.",
+   "expect": [
+    "The same private question and the same answer given to his brother (verses 3 to 6).",
+    "Rest with those you bring to Christ in the Father's kingdom (verse 6)."
+   ],
+   "key": [
+    1,
+    4,
+    6
+   ]
+  },
+  "17": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Oliver Cowdery, David Whitmer and Martin Harris.",
+   "where": "Fayette, New York, June 1829, shortly before the Three Witnesses saw the plates. While translating, Joseph had learned that three witnesses would be shown the record (2 Nephi 27:12; Ether 5:2 to 4), and these three men asked to be the ones. The Lord promises that by faith they will see the plates, the breastplate, the sword of Laban, the Urim and Thummim and the Liahona, and then testify by God's power. Days later an angel showed them the plates, and their testimony has been printed in the Book of Mormon ever since.",
+   "expect": [
+    "The objects the witnesses will see, each tied to a Book of Mormon story (verse 1).",
+    "Faith as the way to obtain a view, as with the prophets of old (verse 2).",
+    "The Lord's own testimony that the book is true (verse 6)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ]
+  },
+  "18": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Joseph Smith, Oliver Cowdery and David Whitmer, and the Twelve yet to be called.",
+   "where": "Fayette, New York, June 1829. Oliver wanted to know how to build up the Church, and the Lord pointed him back to the Book of Mormon he had been writing, which holds the foundation of the gospel. The section then gives some of the most loved verses in the book on the worth of a soul and the joy of bringing even one person to Christ. It also foretells the calling of twelve Apostles and asks Oliver and David to seek them out, which they did with Martin Harris in February 1835. It shows the Church taking shape before it was formally organized.",
+   "expect": [
+    "The worth of souls is great in the sight of God (verse 10).",
+    "The joy of bringing even one soul to Christ (verses 15 to 16).",
+    "Taking on the name of Christ and the only name by which we are saved (verses 21 to 25).",
+    "The future Twelve described by their desires (verses 27 to 28 and 37 to 38)."
+   ],
+   "key": [
+    3,
+    4,
+    10,
+    11,
+    13,
+    15,
+    16,
+    23
+   ]
+  },
+  "19": {
+   "who": "Jesus Christ, through Joseph Smith.",
+   "to": "Martin Harris.",
+   "where": "Manchester, New York, likely summer 1829. Martin Harris had agreed to mortgage his farm to pay the printer E. B. Grandin for the first edition of the Book of Mormon, a costly step his family opposed. The Lord commands him to repent, explains that endless and eternal punishment means God's punishment, and in the most personal words in scripture describes His own suffering in the Atonement. Then He asks Martin to give freely to print the book and pay the debt. Martin did, and the Book of Mormon was published in March 1830.",
+   "expect": [
+    "Endless and eternal as names of God, explaining what endless punishment means (verses 6 to 12).",
+    "The Savior's own account of His suffering in Gethsemane (verses 16 to 19).",
+    "Learn of me and walk in the meekness of my Spirit (verse 23).",
+    "A direct command to pay the printer and give freely (verses 26 and 35)."
+   ],
+   "key": [
+    4,
+    10,
+    16,
+    18,
+    19,
+    23,
+    38,
+    41
+   ]
+  },
+  "20": {
+   "who": "The Lord, through Joseph Smith, recorded with Oliver Cowdery as the Church's founding articles.",
+   "to": "The newly organized Church of Christ, its officers and its members.",
+   "where": "At or near Fayette, New York, likely recorded soon after April 6, 1830, though parts may date to summer 1829. Known then as the Articles and Covenants, it served as the Church's first handbook and was read at its first conferences. It recounts how the Book of Mormon came forth, sums up core doctrine on the Godhead, the Fall, Christ's Atonement, justification and sanctification, then lays out the duties of each priesthood office, the requirements for baptism, the exact baptismal words and the sacrament prayers that are still used today.",
+   "expect": [
+    "A short history of Joseph's early experiences and the Book of Mormon (verses 5 to 12).",
+    "Doctrine on justification and sanctification through grace, and the warning that one can fall (verses 29 to 34).",
+    "What a person must show before baptism (verse 37).",
+    "The sacrament prayers, unchanged in substance today (verses 77 and 79)."
+   ],
+   "key": [
+    11,
+    17,
+    29,
+    31,
+    37,
+    73,
+    77,
+    79
+   ]
+  },
+  "21": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith, Oliver Cowdery and the members gathered at the Church's organization.",
+   "where": "The home of Peter Whitmer Sr. in Fayette, New York, April 1830, on April 6, the day the Church was organized. About sixty people met, six men were named as the legal organizers, and the members sustained Joseph and Oliver as their teachers. This revelation, given during that meeting, names Joseph a seer, translator, prophet and apostle and tells the Church to receive his words as if from the Lord's own mouth, in patience and faith. It then directs Oliver to ordain Joseph an elder. It is the founding charter for following a living prophet.",
+   "expect": [
+    "A record to be kept, and the titles given to Joseph (verse 1).",
+    "Receive the prophet's word as from the Lord's own mouth, in patience and faith (verses 4 to 5).",
+    "The promised blessing: the gates of hell shall not prevail (verse 6)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    9
+   ]
+  },
+  "22": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith and people who wished to join the Church without being baptized again.",
+   "where": "Manchester, New York, April 1830, within weeks of the Church's organization. Some who had been baptized in other churches asked to join without a new baptism. The Lord answers that the restored covenant is new and everlasting, the same one that was from the beginning, and that baptism without proper authority, however often repeated, does not open the gate. The short reply set the Church's lasting practice: everyone enters through baptism performed by those holding restored authority.",
+   "expect": [
+    "A new and everlasting covenant that was also from the beginning (verse 1).",
+    "Baptism a hundred times avails nothing without proper authority (verse 2).",
+    "Seek not to counsel your God (verse 4)."
+   ],
+   "key": [
+    1,
+    2,
+    4
+   ]
+  },
+  "23": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Oliver Cowdery, Hyrum Smith, Samuel H. Smith, Joseph Smith Sr. and Joseph Knight Sr.",
+   "where": "Manchester, New York, April 1830. Five early believers each asked to know his duty, and Joseph received a few words for each. Oliver is told he is under no condemnation but must beware of pride. Hyrum, Samuel and Joseph Sr. are called to strengthen the Church. Joseph Knight, not yet baptized, is told to pray vocally and unite with the Church, and he was baptized that June. Samuel soon became one of the Church's first missionaries, and a copy of the Book of Mormon he left behind later helped bring Brigham Young into the Church.",
+   "expect": [
+    "Oliver warned against pride despite being blessed (verse 1).",
+    "Callings to strengthen the Church, not only to preach to the world (verses 3 to 5).",
+    "Praying vocally in the family and in all places as a cross to take up (verse 6)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    7
+   ]
+  },
+  "24": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Joseph Smith and Oliver Cowdery.",
+   "where": "Harmony, Pennsylvania, July 1830. Just weeks after the Church was organized, Joseph had been arrested twice on false charges at South Bainbridge and Colesville, New York, and acquitted both times while mobs threatened the new converts. Back home and weary, he and Oliver received this counsel. The Lord reminds Joseph of his deliverance, tells him to magnify his office and devote all his service to Zion, and promises to be with him in many afflictions. Oliver is to keep preaching with the voice of a trump. Sections 24, 25 and 26 were received together.",
+   "expect": [
+    "Joseph delivered from his enemies, yet still told to sin no more (verses 1 to 2).",
+    "Patience in many afflictions, with the Lord present to the end (verse 8).",
+    "Joseph's strength lies in his calling, not in temporal labors (verse 9).",
+    "Oliver should never suppose he can say enough in the Lord's cause (verse 10)."
+   ],
+   "key": [
+    1,
+    7,
+    8,
+    9,
+    10,
+    12
+   ]
+  },
+  "25": {
+   "who": "The Lord, through Joseph Smith.",
+   "to": "Emma Hale Smith, the Prophet's wife.",
+   "where": "Harmony, Pennsylvania, July 1830. Emma had been baptized in June, but mobs in Colesville delayed her confirmation, and she had given up much for the work, including a son who died at birth in 1828 and her family's approval. The Lord calls her an elect lady, forgives her sins, and gives her a role: to comfort her husband, serve as scribe, expound scripture, and gather a hymnbook, published in 1835. When the Relief Society was organized in 1842 with Emma as president, Joseph read from this section. It is the only revelation in the book addressed to a woman.",
+   "expect": [
+    "All who receive the gospel are sons and daughters in His kingdom (verse 1).",
+    "Emma called an elect lady (verse 3).",
+    "Lay aside the things of this world for something better (verse 10).",
+    "The song of the righteous is a prayer to God (verse 12)."
+   ],
+   "key": [
+    1,
+    3,
+    10,
+    12,
+    13,
+    15,
+    16
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

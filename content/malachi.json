@@ -149,6 +149,12 @@
   "episodes": [
    {
     "podcast": "Follow Him",
+    "title": "Old Testament: EPISODE 51 - Malachi - I Have Loved You, Saith the Lord (2026)",
+    "guest": "Dr. Gaye Strathearn, BYU professor of ancient scripture",
+    "url": "https://followhim.co/wp-content/uploads/2026/12/OT251-Malachi-%E2%80%A2-Dr.-Gaye-Strathearn-%E2%80%A2-Dec-14%E2%80%9320-%E2%80%A2-Come-Follow-Me-2026-%E2%80%A2-followHIM-Podcast-0792ed1c7aec-%E2%80%A2-followHIM-Podcast.pdf"
+   },
+   {
+    "podcast": "Follow Him",
     "title": "Old Testament: EPISODE 51 - Malachi - Part 1 (2022)",
     "guest": "Dr. Barbara Morgan Gardner, Associate Professor of Church History and Doctrine at Brigham Young University and former institute director in Boston",
     "url": "https://followhim.co/show-note/2-236/"
@@ -165,49 +171,89 @@
     [
      1,
      1,
-     "The 'burden' of the word conveys the weight a prophet carries in delivering God's message.",
-     "Barbara Morgan Gardner",
+     "Scholars place Malachi in the fifth century BC, in the Persian period after the return from Babylon. Its complaints about corrupt priests, marrying outside the covenant, injustice and unpaid tithes are the same problems Ezra and Nehemiah faced.",
+     "Gaye Strathearn",
      0,
-     "25:58"
+     "7:06"
+    ],
+    [
+     1,
+     1,
+     "The name Malachi means \"my messenger,\" so some scholars wonder whether it is a title rather than a personal name. The same word appears again in 3:1.",
+     "Gaye Strathearn",
+     0,
+     "8:14"
+    ],
+    [
+     1,
+     1,
+     "\"Burden\" renders the Hebrew massa, something lifted and carried, usually a divine pronouncement of judgment. She connects it to the real weight a prophet carries when he must deliver hard messages.",
+     "Gaye Strathearn",
+     0,
+     "14:01"
     ],
     [
      2,
      2,
-     "The people's reply, asking how God has loved them, shows they feel unloved because they have drifted from him.",
-     "Barbara Morgan Gardner",
+     "The book is built as six disputes, each opening with a statement from God and an objection from the people (\"Wherein?\"). The first begins with \"I have loved you,\" and the people demand proof because exile and hardship seemed to say otherwise.",
+     "Gaye Strathearn",
      0,
-     "7:08"
+     "12:54"
     ],
     [
      2,
-     2,
-     "Hank pairs the verse with President Oaks's account of a woman who asked what Christ had done for her.",
-     "Hank Smith",
+     4,
+     "\"I hated Esau\" should be read in a covenant setting. God had promised Abraham to fight Israel's enemies, and Obadiah foretold judgment on Edom for its hostility, so the verse offers evidence that God's love for Jacob continued.",
+     "Gaye Strathearn",
      0,
-     "8:57"
+     "17:29"
+    ],
+    [
+     6,
+     6,
+     "The second dispute targets the priests, who simply deny the charge. She notes that people often assume a prophet's rebuke is meant for someone else, and invites listeners to see themselves in it.",
+     "Gaye Strathearn",
+     0,
+     "18:49"
     ],
     [
      7,
-     7,
-     "The altar was sacred, and blemished offerings showed contempt for it.",
+     8,
+     "The priests brought blind, lame and sick animals, the cheapest ones to keep, instead of unblemished ones. The test of offering them to the governor shows they gave God what no earthly ruler would accept.",
+     "Gaye Strathearn",
+     0,
+     "19:57"
+    ],
+    [
+     8,
+     8,
+     "Like the little drummer boy who brought his very best, God wants our best; these people were bringing Him their leftovers.",
      "John Bytheway",
      0,
-     "15:38"
+     "21:54"
     ],
     [
-     8,
-     8,
-     "They would never offer their governor what they were offering God, a plain double standard.",
-     "Hank Smith",
+     10,
+     10,
+     "She paraphrases verse 10 as God asking whether the temple doors should just be shut, since such offerings expose how corrupt the worship has become.",
+     "Gaye Strathearn",
      0,
-     "18:39"
+     "19:57"
+    ],
+    [
+     11,
+     11,
+     "God's name will be great among the Gentiles. Citing Phil Abbott's Religious Educator article, she notes early Christians read this pure offering as the Eucharist, and she applies it to coming to the sacrament with real intent rather than out of habit.",
+     "Gaye Strathearn",
+     0,
+     "1:36:39"
     ],
     [
      14,
      14,
      "Claiming to give everything while holding back the best is called deception.",
      "Barbara Morgan Gardner",
-     0,
+     1,
      "20:07"
     ]
    ],
@@ -217,7 +263,7 @@
      2,
      "The people's hearts are not in their offerings, a theme running through the chapter.",
      "Barbara Morgan Gardner",
-     0,
+     1,
      "16:50"
     ],
     [
@@ -225,7 +271,7 @@
      9,
      "Being partial in the law cost the priests their covenant blessings.",
      "Barbara Morgan Gardner",
-     0,
+     1,
      "33:46"
     ],
     [
@@ -233,49 +279,193 @@
      9,
      "Hank ties partiality to the impossibility of serving two masters.",
      "Hank Smith",
-     0,
+     1,
      "37:17"
+    ],
+    [
+     11,
+     11,
+     "The third dispute: Judah profaned the Lord's holiness by marrying daughters of a foreign god. As in Ezra and Nehemiah, marrying outside the covenant was a breach of covenant loyalty.",
+     "Gaye Strathearn",
+     0,
+     "22:54"
+    ],
+    [
+     12,
+     13,
+     "The people still bring offerings and cover the altar with weeping, yet God no longer accepts them. She asks how they can expect covenant blessings while being disloyal and wondering whether another god might bless them instead.",
+     "Gaye Strathearn",
+     0,
+     "23:23"
+    ],
+    [
+     17,
+     17,
+     "The fourth dispute: the people weary the Lord because they measure righteousness by worldly prosperity rather than by covenant commitment.",
+     "Gaye Strathearn",
+     0,
+     "24:26"
+    ],
+    [
+     17,
+     17,
+     "A modern translation renders the complaint as saying evil is good and pleases the Lord. The hosts note the people's real grievance: the wicked seem to prosper and go unpunished.",
+     "John Bytheway",
+     0,
+     "25:40"
     ]
    ],
    "Malachi 3": [
     [
      1,
+     1,
+     "The messenger may be John the Baptist, but she suggests the book of Malachi is itself one of the messengers God sends. The \"messenger of the covenant\" most likely refers to the Savior coming to His temple.",
+     "Gaye Strathearn",
+     0,
+     "39:56"
+    ],
+    [
      2,
-     "The Lord's coming will refine and purify his people, though it will be hard on the wicked.",
-     "Barbara Morgan Gardner",
-     0,
-     "50:52"
-    ],
-    [
-     6,
-     6,
-     "Because the Lord does not change, he keeps his promises and will not give up on his people.",
-     "Barbara Morgan Gardner",
-     0,
-     "52:35"
-    ],
-    [
-     8,
-     8,
-     "Robbing God is about withholding ourselves, not only our tithing.",
-     "Barbara Morgan Gardner",
-     0,
-     "49:39"
-    ],
-    [
-     14,
-     15,
-     "Some doubt it is worth serving God when the proud seem to prosper.",
+     2,
+     "To \"abide\" means to remain, to hold on, to be where you are supposed to be.",
      "John Bytheway",
      0,
-     "22:56"
+     "42:42"
+    ],
+    [
+     2,
+     2,
+     "The two questions are synonymous parallelism, so abiding the day of His coming means the same thing as standing when He appears.",
+     "Gaye Strathearn",
+     0,
+     "45:04"
+    ],
+    [
+     2,
+     3,
+     "Fire and fuller's soap both cleanse, and fire also clears the way for new growth. She offers a personal idea, not settled doctrine: water baptism cleanses outwardly, while the baptism of fire by the Spirit cleanses the heart and its desires.",
+     "Gaye Strathearn",
+     0,
+     "47:34"
+    ],
+    [
+     3,
+     3,
+     "The refiner's image invites a personal question: how is the Lord trying to transform me, and am I willing to let Him?",
+     "Gaye Strathearn",
+     0,
+     "48:53"
+    ],
+    [
+     3,
+     3,
+     "In D&C 13 John the Baptist confers the Aaronic Priesthood until the sons of Levi again offer an offering in righteousness, and D&C 128:24 picks up Malachi's refiner and offering language.",
+     "Gaye Strathearn",
+     0,
+     "50:04"
+    ],
+    [
+     3,
+     4,
+     "She suggests the Aaronic Priesthood offers sacrifice while the Melchizedek Priesthood's offering is temple work for the dead, two complementary works that prepare the world for the Lord's coming.",
+     "Gaye Strathearn",
+     0,
+     "54:44"
+    ],
+    [
+     3,
+     4,
+     "The Lord wants temple work done, and He also wants the temple to work in us.",
+     "Hank Smith",
+     0,
+     "58:13"
+    ],
+    [
+     6,
+     6,
+     "\"I change not\" explains why the sons of Jacob are not consumed: God keeps protecting His covenant people even while they rebel.",
+     "Hank Smith",
+     0,
+     "37:14"
+    ],
+    [
+     6,
+     7,
+     "The covenant is like a protective dome; God has not moved, but the people have moved away from Him, and leaving the covenant path takes them out from under that protection.",
+     "Gaye Strathearn",
+     0,
+     "35:12"
+    ],
+    [
+     7,
+     7,
+     "The invitation \"Return unto me, and I will return unto you\" is tied specifically to tithing in Malachi.",
+     "Gaye Strathearn",
+     0,
+     "1:03:49"
+    ],
+    [
+     8,
+     9,
+     "The returned exiles withheld tithes because they felt unblessed, much like Jacob's conditional vow at Bethel. The real question was whether covenants are kept in poverty or only in prosperity.",
+     "Gaye Strathearn",
+     0,
+     "28:47"
+    ],
+    [
+     8,
+     10,
+     "Tithing is a set tenth, while fast offerings are left to personal judgment and show where we are on the covenant path. Tithes fund temples and humanitarian work.",
+     "Gaye Strathearn",
+     0,
+     "1:03:49"
+    ],
+    [
+     8,
+     10,
+     "Malachi names two works that tithes and offerings support: temples and caring for the poor.",
+     "Hank Smith",
+     0,
+     "1:07:02"
+    ],
+    [
+     10,
+     10,
+     "\"Prove me\" means test me, as at Dugway Proving Ground. He also recalls Lorenzo Snow's tithing promise at St. George.",
+     "John Bytheway",
+     0,
+     "29:43"
+    ],
+    [
+     10,
+     10,
+     "\"Windows of heaven\" fits the ancient picture of the sky as a dome. Israel depended on rain, and uncertain rain could mean famine, so the promise was very concrete to its first hearers.",
+     "Gaye Strathearn",
+     0,
+     "1:14:22"
+    ],
+    [
+     10,
+     10,
+     "In the Favorites segment he tells of John Orth, an Australian foundry worker partly blinded by molten lead, who pawned his wife's ring to pay tithing, then met a mission president who was an eye doctor and largely regained his sight.",
+     "Hank Smith",
+     0,
+     ""
+    ],
+    [
+     13,
+     15,
+     "\"Stout\" reflects the Hebrew hazak: the people's words have grown strong against God. They call serving Him vain because the wicked prosper, and they feel He is still far away even after bringing them home from Babylon.",
+     "Gaye Strathearn",
+     0,
+     "33:06"
     ],
     [
      16,
      16,
      "A book of remembrance is kept for those who fear the Lord and speak often to one another.",
      "John Bytheway",
-     0,
+     1,
      "22:56"
     ],
     [
@@ -283,7 +473,7 @@
      16,
      "Recording faith-building experiences, like that book of remembrance, helps later generations trust the Lord.",
      "Barbara Morgan Gardner",
-     1,
+     2,
      "18:03"
     ]
    ],
@@ -291,13 +481,85 @@
     [
      1,
      1,
-     "Being left with neither root nor branch pictures how sin can cut off families.",
-     "Hank Smith",
+     "After the disputes the book ends in hope. The day that burns like an oven leaves the wicked with neither root nor branch, much like the destruction in 3 Nephi before Christ appeared.",
+     "Gaye Strathearn",
+     0,
+     "1:22:11"
+    ],
+    [
      1,
-     "30:12"
+     1,
+     "Drawing on D&C 76, she reasons that those living a telestial law could not abide His glorious coming. 3 Nephi says the \"more righteous\" were spared, not the \"most righteous.\"",
+     "Gaye Strathearn",
+     0,
+     "1:23:20"
+    ],
+    [
+     2,
+     2,
+     "She points out the play on Sun and Son, and reads the Sun of righteousness rising with healing as the earth being prepared for a celestial state.",
+     "Gaye Strathearn",
+     0,
+     "1:25:43"
+    ],
+    [
+     2,
+     2,
+     "Ruth 2:12 speaks of coming under the Lord's wings, the same Hebrew word used for the cherubim's wings in the temple. She sees the healing in His wings as temple healing: physical, spiritual and emotional.",
+     "Gaye Strathearn",
+     0,
+     "1:42:39"
+    ],
+    [
+     2,
+     2,
+     "Asked how to speak of this healing to people in deep pain, she admits future promises are hard to feel in present suffering, so the covenant community must welcome and care for them, with tithes and fast offerings helping provide that care.",
+     "Gaye Strathearn",
+     0,
+     "1:39:28"
+    ],
+    [
+     4,
+     4,
+     "\"Remember ye the law of Moses\" points back to Horeb; the law was given to help people be transformed.",
+     "Gaye Strathearn",
+     0,
+     "1:25:43"
+    ],
+    [
+     5,
+     6,
+     "Elijah brought keys on the Mount of Transfiguration and again at the Kirtland Temple. Joseph Smith's rendering speaks of binding or sealing, and she sees the turning of hearts as part of that sealing purpose; 3 Nephi 25 and D&C 110 are complementary readings.",
+     "Gaye Strathearn",
+     0,
+     "1:28:08"
+    ],
+    [
+     6,
+     6,
+     "Family history work leads naturally to temple sealing.",
+     "Gaye Strathearn",
+     0,
+     "1:29:21"
+    ],
+    [
+     6,
+     6,
+     "Moroni quoted this verse differently to Joseph Smith (JS-H 1:39): Elijah would plant in the children's hearts the promises made to the fathers, and without it the earth would be utterly wasted.",
+     "John Bytheway",
+     0,
+     "1:32:00"
+    ],
+    [
+     6,
+     6,
+     "Turning the children's hearts to their fathers points to the gathering of Israel, with hearts turning to Abraham, Isaac and Jacob.",
+     "Hank Smith",
+     0,
+     "1:32:32"
     ]
    ]
   }
  },
- "updated": "2026-12-02"
+ "updated": "2026-12-12"
 }
