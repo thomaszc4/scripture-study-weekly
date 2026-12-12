@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "book": "4 Nephi",
+ "overview": {
+  "tagline": "A single chapter covering nearly three centuries after Christ's visit: about two hundred years of Zion-like peace, then a slow return to pride, division and secret combinations.",
+  "facts": [
+   [
+    "Written by",
+    "Nephi, then his son Amos, then Amos's son Amos and his brother Ammaron; abridged by Mormon"
+   ],
+   [
+    "Covers",
+    "About AD 35 to 321"
+   ],
+   [
+    "Where",
+    "All the lands of the Nephites and Lamanites"
+   ],
+   [
+    "Length",
+    "1 chapter"
+   ]
+  ],
+  "setting": "4 Nephi picks up right after the risen Savior's ministry in 3 Nephi. Within a few years everyone in the land is converted, Nephites and Lamanites alike, and they live with all things in common, without contention or class, as one people called the children of Christ. Mormon compresses close to three hundred years into forty-nine verses, naming the record keepers as the plates pass from Nephi to Amos, to a second Amos, and to Ammaron. About two centuries after Christ, pride in costly clothing returns, shared goods end, classes form, and false churches arise and persecute the true believers and the three disciples who remain. The old labels Nephite and Lamanite reappear, Gadianton's secret oaths return, and by about AD 320 Ammaron hides the sacred records, setting the stage for Mormon.",
+  "themes": [
+   "A Zion society: no contention, no rich and poor, all made free (1:2 to 3; 1:15 to 17).",
+   "The love of God dwelling in people's hearts as the source of peace (1:15).",
+   "How a righteous people unravels, beginning with pride and costly apparel (1:24 to 26).",
+   "False churches that claim Christ but deny His gospel, and persecution of the true church (1:27 to 34).",
+   "The return of old divisions and secret combinations (1:35 to 42)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "From Zion to division",
+    "Nearly two hundred years of unity and miracles, then pride, classes, false churches and the hiding of the records."
+   ]
+  ],
+  "expect": [
+   "Time moves very fast; whole generations pass in a single verse.",
+   "The happiest period in the book is described in only a few verses, while the decline gets most of the space.",
+   "The three disciples who were promised to remain on earth appear again, protected in furnaces and among wild beasts (verses 30 to 33)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon, abridging the records kept by Nephi, Amos, a second Amos, and Ammaron.",
+   "to": "The descendants of those who saw the risen Christ, from the first generation to the fourth century after His coming.",
+   "where": "All the Nephite and Lamanite lands, about AD 35 to 321. After Christ's visit everyone is converted, and for nearly two hundred years the people live as one, with all things in common, no poor, no contention and many miracles. Around AD 201 pride in fine clothing returns, shared property ends, classes form and false churches arise and persecute the true believers. The old tribal names return and Gadianton's oaths are revived. Ammaron hides the sacred records about AD 320, the record that will pass to Mormon.",
+   "expect": [
+    "All things common, so there were no rich and poor (verse 3).",
+    "No contention because the love of God dwelt in their hearts, and no \"-ites\" at all (verses 15 to 17).",
+    "The decline begins with costly apparel and pride, then classes and churches built for gain (verses 24 to 26).",
+    "The three disciples are preserved in prison, fire and dens of wild beasts (verses 30 to 33)."
+   ],
+   "key": [
+    2,
+    3,
+    15,
+    16,
+    17,
+    24,
+    26,
+    34
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

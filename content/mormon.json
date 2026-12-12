@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "book": "Mormon",
+ "overview": {
+  "tagline": "Mormon's own account of the last years of the Nephite nation, finished by his son Moroni after the final battle at Cumorah.",
+  "facts": [
+   [
+    "Written by",
+    "Mormon (chapters 1 to 7); finished by his son Moroni (chapters 8 to 9)"
+   ],
+   [
+    "Covers",
+    "About AD 321 to 421"
+   ],
+   [
+    "Where",
+    "Zarahemla, then the Nephite retreat northward to the land of Cumorah"
+   ],
+   [
+    "Length",
+    "9 chapters"
+   ]
+  ],
+  "setting": "Mormon is the prophet, historian and general whose name the whole Book of Mormon bears. After abridging the large plates of Nephi, close to a thousand years of history, he writes this short book of his own about what he saw and heard. Roughly two centuries after Christ's visit, the peace described in 4 Nephi has given way to pride, class divisions and the old Nephite and Lamanite divide. By Mormon's boyhood the gifts of the Spirit, miracles and the three Nephite disciples have been withdrawn because of wickedness. Mormon leads the Nephite armies for most of his adult life, loving and praying for a people he knows will not repent. The book follows them from Zarahemla to their destruction at Cumorah about AD 385. Moroni then finishes it alone over the following decades, adding prophecies addressed directly to readers in the latter days.",
+  "themes": [
+   "Sorrow that does not lead to repentance cannot save (2:12 to 15).",
+   "Love and prayer for a people who refuse God, shown in Mormon's leadership (3:12).",
+   "The judgments of God often come as the wicked punish the wicked (4:5).",
+   "The record's purpose: to convince all that Jesus is the Christ and to gather the house of Israel (5:14 to 15).",
+   "Christ waits with open arms, even for those who fall (6:17).",
+   "God does not change, so He remains a God of miracles in every age (9:9 to 11, 19)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Mormon's youth and the Nephite retreat",
+    "Ammaron entrusts Mormon with the records, and the young general watches his people grieve without repenting."
+   ],
+   [
+    3,
+    5,
+    "Refusal, return and decline",
+    "Mormon refuses to lead a vengeful people, writes to the latter days, then leads again without hope as cities fall."
+   ],
+   [
+    6,
+    7,
+    "Cumorah and Mormon's last words",
+    "The final battle, Mormon's lament for the fallen, and his testimony to the remnant of Israel."
+   ],
+   [
+    8,
+    9,
+    "Moroni finishes the record",
+    "Moroni, alone, prophesies of the day the record comes forth and testifies of a God of miracles."
+   ]
+  ],
+  "expect": [
+   "Mormon writes as an eyewitness, and his grief is personal; he often turns to speak straight to latter-day readers (3:17 to 22; 5:10 to 24).",
+   "Years are counted from the sign of Christ's coming (for example 2:2 and 8:6).",
+   "Chapters 8 and 9 switch to Moroni, who says Jesus Christ has shown our day to him (8:35)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon, a descendant of Nephi, tells his own early life.",
+   "to": "Readers of his record; the chapter centers on young Mormon, the charge he receives from Ammaron, and a people losing the gifts of God.",
+   "where": "Mormon opens his own short book about AD 321 to 326. When he is about ten, the record keeper Ammaron chooses him, tells him where the sacred plates are hidden, and instructs him what to do at about age twenty-four (verses 2 to 4). At eleven he moves with his father to Zarahemla as war breaks out. At fifteen he is visited by the Lord, yet he is forbidden to preach because the people have wilfully rebelled (verses 15 to 17). The chapter explains why miracles, the Holy Ghost and the Lord's beloved disciples were withdrawn, setting the stage for the Nephites' collapse.",
+   "expect": [
+    "Ammaron picks Mormon as a sober child who is \"quick to observe\" (verse 2).",
+    "At fifteen Mormon is visited by the Lord and comes to know \"the goodness of Jesus\" (verse 15), but is told not to preach (verse 16).",
+    "Gifts, healing and the Holy Ghost withdraw because of wickedness and unbelief (verses 13 to 14).",
+    "Under a cursed land, buried treasures become slippery (verse 18)."
+   ],
+   "key": [
+    2,
+    4,
+    13,
+    15,
+    16,
+    18
+   ]
+  },
+  "2": {
+   "who": "Mormon narrates as the young commander of the Nephite armies.",
+   "to": "The Nephite nation in retreat, whose sorrow does not turn into repentance.",
+   "where": "Around AD 327 to 350, Mormon, still a teenager but large in stature, is appointed to lead the Nephite armies (verses 1 to 2). The Nephites are driven north from city to city while robbers and sorcery leave no one secure in his own property. Mormon rejoices when the people begin to mourn, then realizes their grief is the sorrow of the damned rather than godly sorrow (verse 13). He takes the plates of Nephi near Jashon (verse 17), rallies the people at Shem, and in AD 350 a treaty divides the land, giving the Nephites the land northward (verses 28 to 29).",
+   "expect": [
+    "The difference between worldly sorrow and sorrow that leads to repentance (verses 12 to 15).",
+    "Mormon sees that the \"day of grace was passed\" for many (verse 15).",
+    "His personal confidence that he will be lifted up at the last day, despite a life surrounded by wickedness (verse 19).",
+    "Mormon stirs the people to fight for their families and homes, yet notes the Lord's strength was not with them (verses 23 to 26)."
+   ],
+   "key": [
+    1,
+    13,
+    14,
+    15,
+    19,
+    26
+   ]
+  },
+  "3": {
+   "who": "Mormon narrates; the voice of the Lord comes to him.",
+   "to": "The Nephites, who refuse the call to repent, and then latter-day Gentiles and the house of Israel.",
+   "where": "For ten years after the treaty the Nephites prepare for war, and about AD 360 to 362 they twice defeat the Lamanites at the city of Desolation near the narrow pass. The Lord tells Mormon to call the people to repent and be baptized, but they do not realize it was the Lord who spared them (verses 2 to 3). Instead they boast in their own strength and swear vengeance, so Mormon refuses to lead them any longer (verse 11). He becomes an \"idle witness\" (verse 16) and turns to address future readers, testifying that every soul will stand before the judgment seat of Christ (verses 17 to 22).",
+   "expect": [
+    "Mormon loved his people and prayed for them all day long, even though their hearts were hard (verse 12).",
+    "The Lord claims vengeance as His own (verse 15).",
+    "Mormon writes directly to us, the latter-day readers (verses 17 to 22).",
+    "The twelve apostles at Jerusalem and the Nephite twelve will help judge (verses 18 to 19)."
+   ],
+   "key": [
+    2,
+    9,
+    12,
+    15,
+    20,
+    22
+   ]
+  },
+  "4": {
+   "who": "Mormon narrates as an observer, no longer in command.",
+   "to": "The Nephites, whose offensive wars bring terrible results.",
+   "where": "From about AD 363 to 375 the Nephites leave their defensive position to attack the Lamanites and lose the city of Desolation (verses 1 to 2). Mormon explains that their own aggression gave the Lamanites power over them, and that God's judgments often come as the wicked punish the wicked (verses 4 to 5). Cities change hands, both sides delight in bloodshed, and the Lamanites sacrifice Nephite women and children to idols (verse 14). After AD 375 the Nephites are swept off \"as a dew before the sun\" (verse 18), and Mormon removes all the records from the hill Shim (verse 23).",
+   "expect": [
+    "The principle that the wicked punish the wicked (verse 5).",
+    "Mormon says wickedness had never been so great among the house of Israel (verse 12).",
+    "Mormon takes all the records out of the hill Shim to protect them (verse 23)."
+   ],
+   "key": [
+    4,
+    5,
+    11,
+    12,
+    18,
+    23
+   ]
+  },
+  "5": {
+   "who": "Mormon narrates and then speaks directly to future readers.",
+   "to": "The Nephites in their last struggle, and the future descendants of Lehi and the Gentiles.",
+   "where": "Around AD 375 to 384 Mormon repents of his oath and leads the armies again, though without hope, because the people fight for their lives without calling on their Creator (verses 1 to 2). City after city falls, and he gives only a small abridgment of the horrors. He states the purposes of the record: to persuade the Jews that Jesus is the Christ, and to help the descendants of this people believe the gospel that comes to them through the Gentiles (verses 14 to 15). He mourns a people once led by Christ, now tossed like a ship without sail or anchor (verses 17 to 18), and warns the Gentiles to repent.",
+   "expect": [
+    "Mormon takes command again but is without hope (verses 1 to 2).",
+    "The stated purposes of the Book of Mormon (verses 12 to 15).",
+    "The image of a vessel without sail, anchor or rudder (verse 18).",
+    "A warning and invitation to the Gentiles who will possess the land (verses 22 to 24)."
+   ],
+   "key": [
+    2,
+    11,
+    14,
+    15,
+    17,
+    18
+   ]
+  },
+  "6": {
+   "who": "Mormon narrates the last battle and laments over his people.",
+   "to": "The fallen Nephites, whom Mormon addresses directly in his grief.",
+   "where": "About AD 384 to 385 Mormon asks the Lamanite king to let the Nephites gather at the land and hill of Cumorah, a land of many waters (verses 2 to 4). Knowing this is the last struggle, he hides the sacred records in the hill and gives a few plates to his son Moroni (verse 6). The Nephite armies of ten thousand each are cut down, and only twenty-four survive with Mormon and Moroni, besides a few who fled south or deserted (verses 11 to 15). Mormon's lament over his \"fair ones\" who rejected Jesus and His open arms is one of the most moving passages in scripture (verses 16 to 22).",
+   "expect": [
+    "Mormon hides the records in Cumorah but keeps back a few plates for Moroni (verse 6).",
+    "The roll call of fallen commanders and their ten thousands (verses 11 to 15).",
+    "Mormon's lament that Jesus \"stood with open arms\" to receive them (verse 17).",
+    "Hope of resurrection and a just and merciful Father even amid grief (verses 21 to 22)."
+   ],
+   "key": [
+    6,
+    11,
+    15,
+    17,
+    21,
+    22
+   ]
+  },
+  "7": {
+   "who": "Mormon, writing what are likely his last words in his own book.",
+   "to": "The remnant of the house of Israel, the future descendants of the Lamanites.",
+   "where": "After the last battle, about AD 385, Mormon writes to the descendants of the very people who destroyed his nation. In a series of \"know ye\" statements he tells them they are of the house of Israel, must repent, must lay down their weapons of war, and must believe in Jesus Christ, His death, His Resurrection and His victory over the grave (verses 2 to 7). He explains how the Book of Mormon and the Bible support each other (verses 8 to 9), and ends with the call to be baptized with water, then with fire and the Holy Ghost (verse 10). It is a short, tender testimony with no bitterness.",
+   "expect": [
+    "The repeated \"know ye\" pattern (verses 2 to 5).",
+    "A clear summary of Christ's Atonement, Resurrection and judgment (verses 5 to 7).",
+    "The Book of Mormon and the Bible as companion witnesses (verses 8 to 9)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ]
+  },
+  "8": {
+   "who": "Moroni, son of Mormon, now alone.",
+   "to": "Future readers in the day the record comes forth, including the churches of the latter days.",
+   "where": "About AD 400 to 421 Moroni finishes his father's record. The Nephites who fled south have been hunted down, Mormon has been killed, and Moroni has no family, friends, ore or place to go (verses 3 to 5). He says the three Nephite disciples ministered to him and his father (verses 10 to 11), and prophesies that the record will come forth by the power of God (verse 16) in a day of secret combinations, wars, pollution, and churches that love money more than the poor (verses 26 to 37). He tells readers that Jesus Christ has shown our day to him (verse 35).",
+   "expect": [
+    "Moroni's loneliness and resolve to finish the work (verses 3 to 5).",
+    "Moroni and Mormon were ministered to by the three disciples (verse 11).",
+    "A prophecy of the coming forth of the record and the one who would bring it to light (verses 14 to 16).",
+    "Moroni says \"I know your doing\" and describes pride in our day (verses 35 to 39)."
+   ],
+   "key": [
+    5,
+    12,
+    16,
+    26,
+    35,
+    37
+   ]
+  },
+  "9": {
+   "who": "Moroni writes.",
+   "to": "Unbelievers, those who say revelation and miracles have ceased, and all future readers.",
+   "where": "Still alone, likely between AD 401 and 421, Moroni asks those who do not believe in Christ whether they could be happy dwelling with a holy God while conscious of their guilt (verses 3 to 5). He answers those who say revelation, gifts and miracles have ended: God does not change, so He remains a God of miracles, and miracles cease only because of unbelief (verses 9 to 20). He traces the Creation, Fall and redemption (verses 12 to 13), invites all to ask in faith, and asks readers not to condemn the record for the imperfections of its writers (verse 31). He notes it was written in reformed Egyptian (verse 32).",
+   "expect": [
+    "The argument that an unchanging God must still be a God of miracles (verses 9 to 11, 19).",
+    "Creation, Fall and Atonement in a short chain (verses 12 to 13).",
+    "Practical counsel: ask in faith and do not take the sacrament unworthily (verses 27 to 29).",
+    "Moroni's humility about the record's imperfections and its language (verses 31 to 34)."
+   ],
+   "key": [
+    3,
+    9,
+    19,
+    21,
+    27,
+    31
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

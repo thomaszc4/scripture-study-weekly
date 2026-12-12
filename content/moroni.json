@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "book": "Moroni",
+ "overview": {
+  "tagline": "The last book of the Book of Mormon: Moroni's final additions, including church ordinances, his father's sermon and letters, and his farewell promise.",
+  "facts": [
+   [
+    "Written by",
+    "Moroni, son of Mormon, including a sermon and two letters by Mormon (chapters 7 to 9)"
+   ],
+   [
+    "Covers",
+    "About AD 401 to 421, with earlier words of Mormon"
+   ],
+   [
+    "Where",
+    "Not stated; Moroni wanders in hiding among warring Lamanites"
+   ],
+   [
+    "Length",
+    "10 chapters"
+   ]
+  ],
+  "setting": "After finishing his father's book and abridging the Jaredite record (the book of Ether), Moroni expected to write no more. But he was still alive, hiding from Lamanites who killed any Nephite who would not deny Christ. Over these years he added this final book. It gathers practical matters of church life: how the Holy Ghost was conferred, how priests and teachers were ordained, the sacrament prayers, and the conditions for baptism and church fellowship. He then preserves a sermon and two letters of his father Mormon, which make up chapters 7 to 9. Moroni closes about AD 421 with his exhortation and farewell before sealing up the plates. As a resurrected messenger he would later deliver those plates to Joseph Smith in 1827.",
+  "themes": [
+   "Authority and ordinances follow a set pattern given by Christ (2:2; 3:3).",
+   "The sacrament renews covenants to take Christ's name and always remember Him (4:3; 5:2).",
+   "Church members remember and nourish one another by the good word of God (6:4 to 5).",
+   "Faith, hope and charity, the pure love of Christ (7:41 to 48; 10:20 to 21).",
+   "Little children are alive in Christ and need no baptism (8:8 to 12).",
+   "Come unto Christ and be perfected in Him by His grace (10:32 to 33)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Moroni writes more",
+    "Still alive and in hiding, Moroni decides to add a few more things."
+   ],
+   [
+    2,
+    6,
+    "Ordinances and church life",
+    "The gift of the Holy Ghost, ordination, the sacrament prayers, baptism and church meetings."
+   ],
+   [
+    7,
+    7,
+    "Mormon on faith, hope and charity",
+    "Mormon's sermon on judging by the Light of Christ, miracles, and charity."
+   ],
+   [
+    8,
+    9,
+    "Mormon's letters to Moroni",
+    "One letter on the baptism of little children, and one on the Nephites' final depravity."
+   ],
+   [
+    10,
+    10,
+    "Moroni's farewell",
+    "The promise to ask God, the gifts of the Spirit, and the invitation to come unto Christ."
+   ]
+  ],
+  "expect": [
+   "Chapters 2 to 5 are very short, each only a few verses long.",
+   "The sacrament prayers in chapters 4 and 5 are the ones heard in sacrament meeting today.",
+   "Moroni's promise in 10:3 to 5 is the invitation missionaries often share."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Moroni writes, after finishing his abridgment of the Jaredite record.",
+   "to": "Future readers, especially his brethren the Lamanites.",
+   "where": "About AD 401 to 421. Moroni had supposed he would write nothing more after the book of Ether, but he has not yet perished. The Lamanites are fighting fiercely among themselves and put to death any Nephite who will not deny Christ, so Moroni wanders wherever he can to stay alive (verses 2 to 3). He decides to add a few more things that he hopes will be of worth to the Lamanites in some future day (verse 4). This short chapter explains why the Book of Mormon has one more book, and frames all that follows as a gift from a lonely, faithful witness.",
+   "expect": [
+    "Moroni refuses to deny Christ, even at the cost of living as a hunted wanderer (verse 3).",
+    "He writes for the future good of the descendants of his enemies (verse 4)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "2": {
+   "who": "Moroni records words Jesus Christ spoke to the twelve Nephite disciples.",
+   "to": "The twelve disciples Christ chose in the Americas.",
+   "where": "This chapter preserves a teaching from the Savior's visit to the Nephites (about AD 34), recorded by Moroni about AD 401 to 421. As He laid His hands on the twelve, Christ gave them power to bestow the Holy Ghost by the laying on of hands, after mighty prayer to the Father in His name (verse 2). The multitude did not hear these words, but the disciples did, and the Holy Ghost fell on those they laid hands upon (verse 3; compare 3 Nephi 18:36 to 37). It begins Moroni's short collection on ordinances (chapters 2 to 6), useful to compare with practice in the restored Church today.",
+   "expect": [
+    "The gift of the Holy Ghost is given by the laying on of hands, in Christ's name (verse 2).",
+    "Christ ties this practice to what His apostles do (verse 2)."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ]
+  },
+  "3": {
+   "who": "Moroni records how ordinations were performed.",
+   "to": "The elders of the church, and the priests and teachers they ordained.",
+   "where": "About AD 401 to 421 Moroni preserves the way the Nephite disciples, called elders of the church, ordained priests and teachers. They prayed to the Father in the name of Christ, laid their hands on the person, and ordained him to preach repentance and remission of sins through Jesus Christ, by enduring faith to the end (verses 2 to 3). Ordination was by the power of the Holy Ghost and according to God's gifts and callings (verse 4). The pattern of prayer, laying on of hands and a clearly stated purpose echoes priesthood ordinations in the Church today.",
+   "expect": [
+    "The purpose of these offices: to preach repentance and remission of sins (verse 3).",
+    "Ordinations performed by the power of the Holy Ghost (verse 4)."
+   ],
+   "key": [
+    2,
+    3,
+    4
+   ]
+  },
+  "4": {
+   "who": "Moroni records the prayer elders and priests used over the bread.",
+   "to": "The members of the church partaking of the sacrament bread.",
+   "where": "Moroni records how elders and priests administered the sacrament bread according to Christ's commandments, kneeling with the congregation as they prayed (verses 1 to 2). The prayer (verse 3) asks the Father to bless and sanctify the bread for all who eat in remembrance of the body of His Son. It names the covenant, to take His name, always remember Him and keep His commandments, and the promise of always having His Spirit. The same words are used in sacrament meetings of the Church today (Doctrine and Covenants 20:77), linking Moroni's lonely record to weekly worship.",
+   "expect": [
+    "The three commitments: take His name, always remember Him, keep His commandments (verse 3).",
+    "The blessing promised in return: always to have His Spirit (verse 3)."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ]
+  },
+  "5": {
+   "who": "Moroni records the prayer over the wine.",
+   "to": "The members of the church partaking of the sacrament cup.",
+   "where": "One of the two shortest chapters in the Book of Mormon (two verses), it gives the prayer over the cup, taken in remembrance of the blood of Christ that was shed for them (verse 2). Compared with the bread prayer in chapter 4, it asks members to witness that they always remember Him, with the same promise of His Spirit. Latter-day revelation teaches that what we drink matters less than doing it with an eye single to God's glory (Doctrine and Covenants 27:2), and the Church uses water, with that word in the prayer. Reading chapters 4 and 5 side by side shows how carefully the covenant words are shaped.",
+   "expect": [
+    "The cup is in remembrance of His blood, which was shed for them (verse 2).",
+    "Compare with the bread prayer: notice what is repeated and what is not (verse 2; compare 4:3)."
+   ],
+   "key": [
+    1,
+    2
+   ]
+  },
+  "6": {
+   "who": "Moroni writes about the practices of the church.",
+   "to": "Those received into the church by baptism, and the community of believers.",
+   "where": "Moroni describes the conditions for baptism: fruits showing worthiness, a broken heart and contrite spirit, true repentance, and taking on Christ's name with a determination to serve Him to the end (verses 1 to 3). After baptism, members' names were recorded so they could be remembered and nourished by the good word of God, relying alone on the merits of Christ (verse 4). The church met often to fast, pray, speak about each other's welfare and partake of the sacrament (verses 5 to 6). Serious sin was dealt with, yet as often as people repented with real intent they were forgiven (verse 8), and meetings were led by the Spirit (verse 9).",
+   "expect": [
+    "The requirements for baptism (verses 1 to 3).",
+    "Why names were recorded: to remember and nourish new members (verse 4).",
+    "Forgiveness offered as often as people repent with real intent (verse 8).",
+    "Meetings guided by the power of the Holy Ghost (verse 9)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+   ]
+  },
+  "7": {
+   "who": "Mormon, whose sermon his son Moroni preserves.",
+   "to": "The peaceable followers of Christ gathered in a synagogue.",
+   "where": "Moroni preserves a sermon his father gave in a synagogue, likely before the final wars, though no date is given. Mormon teaches that gifts and prayers count only with real intent (verses 6 to 9), and shows how to judge between good and evil by the Light of Christ given to every person (verses 12 to 19). By faith people lay hold on every good thing (verses 20 to 26), and miracles and the ministering of angels have not ceased (verses 27 to 37). He links faith, hope through the Atonement and Resurrection (verse 41), and charity, the \"pure love of Christ\" (verse 47), and pleads with us to pray with all the energy of heart for it (verse 48).",
+   "expect": [
+    "Gifts and prayers matter to God only when given with real intent (verses 6 to 9).",
+    "A clear test for judging: whatever invites to do good and to believe in Christ is of God (verses 13, 16 to 17).",
+    "Mormon's description of charity, closely parallel to Paul in 1 Corinthians 13 (verses 45 to 47).",
+    "The invitation to pray for charity so that we may become like Him (verse 48)."
+   ],
+   "key": [
+    13,
+    16,
+    41,
+    45,
+    47,
+    48
+   ]
+  },
+  "8": {
+   "who": "Mormon writes a letter to his son Moroni.",
+   "to": "Moroni, soon after his call to the ministry.",
+   "where": "In this letter, likely written some years before the final battle, Mormon has heard of disputes over baptizing little children, and he asks the Lord about it. The answer is that little children are whole, cannot commit sin, and are alive in Christ, so baptizing them is solemn mockery before God (verses 8 to 9, 12). Mormon reasons that a God who saved one child by baptism and lost another would be partial and changeable (verses 12, 15, 18). He then traces a chain from repentance and baptism to remission of sins, meekness, the Holy Ghost and perfect love (verses 25 to 26), and closes with grief over Nephite pride.",
+   "expect": [
+    "Mormon takes the question straight to the Lord (verse 7).",
+    "Little children are alive in Christ from the foundation of the world (verse 12).",
+    "\"Perfect love casteth out all fear\" (verse 16).",
+    "The chain from baptism to the companionship of the Holy Ghost and perfect love (verses 25 to 26)."
+   ],
+   "key": [
+    8,
+    10,
+    12,
+    16,
+    25,
+    26
+   ]
+  },
+  "9": {
+   "who": "Mormon writes a second letter to Moroni.",
+   "to": "His son Moroni, in the last days of the Nephite nation.",
+   "where": "In this letter, likely written in the final years before Cumorah (about AD 385), Mormon describes a lost battle and atrocities by both Lamanites and Nephites so terrible that he cannot recommend his people to God (verses 7 to 10, 21). The Nephites have become past feeling, without order or mercy (verses 18 to 20). Yet in the middle of this he urges Moroni to keep laboring while in this life (verse 6), and closes by praying that Christ will lift Moroni up and that His sufferings, mercy and the hope of His glory rest in his mind forever (verse 25). The letter shows how faith keeps hope alive when everything collapses.",
+   "expect": [
+    "Mormon's counsel to keep working even when people will not listen (verse 6).",
+    "The phrase \"past feeling\" for a people who have lost their conscience (verse 20).",
+    "Mormon's prayer that Christ will lift Moroni up (verses 25 to 26)."
+   ],
+   "key": [
+    4,
+    6,
+    20,
+    22,
+    25,
+    26
+   ]
+  },
+  "10": {
+   "who": "Moroni, in his final words.",
+   "to": "His brethren the Lamanites, and all the ends of the earth.",
+   "where": "About AD 421, more than 420 years after the sign of Christ's coming, Moroni prepares to seal up the records (verses 1 to 2). He invites readers to remember the Lord's mercy, ponder it, and ask God in the name of Christ whether these things are true, promising an answer by the power of the Holy Ghost (verses 3 to 5). He lists the gifts of the Spirit and says they continue except through unbelief (verses 8 to 19), joins faith, hope and charity (verses 20 to 22), and invites all to come unto Christ and be perfected in Him by His grace (verse 32). He bids farewell until he meets the reader at the \"pleasing bar\" of God (verse 34).",
+   "expect": [
+    "Moroni's promise: remember, ponder, and ask with real intent (verses 3 to 5).",
+    "The gifts of the Spirit, much like Paul's list in 1 Corinthians 12 (verses 8 to 18).",
+    "Moroni expects to meet each reader at the judgment bar (verses 27, 34).",
+    "Words from Isaiah calling Zion to awake and arise (verse 31)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    32,
+    33,
+    34
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

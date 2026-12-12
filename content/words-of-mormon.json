@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "book": "Words of Mormon",
+ "overview": {
+  "tagline": "A short editorial bridge in which Mormon, writing centuries later, explains why he included the small plates and introduces King Benjamin.",
+  "facts": [
+   [
+    "Written by",
+    "Mormon, prophet, general and abridger"
+   ],
+   [
+    "Covers",
+    "Written about AD 385; describes about 130 BC"
+   ],
+   [
+    "Where",
+    "Written near the end of Nephite history; describes the land of Zarahemla"
+   ],
+   [
+    "Length",
+    "1 chapter"
+   ]
+  ],
+  "setting": "Mormon wrote these words late in his life, after witnessing almost all the destruction of his people and while preparing to give his records to his son Moroni. Having already abridged the large plates of Nephi down to King Benjamin, he found the small plates, with Nephi's and Jacob's prophecies of Christ, and chose to include them with his record for a wise purpose he did not fully understand. Latter-day Saints connect this to the loss of the first 116 manuscript pages in 1828 (Doctrine and Covenants 10). Mormon then summarizes King Benjamin's victory with the sword of Laban and his work with holy prophets to restore peace, leading into the book of Mosiah.",
+  "themes": [
+   "The Lord knows all things to come and guides His servants for a wise purpose (1:7).",
+   "Prophecies of Christ are precious and are fulfilled (1:4 to 6).",
+   "Mormon prays that the Lamanites will again come to know Christ (1:8).",
+   "Righteous leaders and prophets working together establish peace (1:16 to 18)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Mormon's bridge",
+    "Mormon explains the small plates, then summarizes King Benjamin's wars and reforms."
+   ]
+  ],
+  "expect": [
+   "The narrator jumps ahead about five centuries to Mormon's own day, then back to King Benjamin.",
+   "This is where the small plates end and Mormon's abridgment of the large plates begins."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon, the prophet and historian who abridged the Nephite records.",
+   "to": "Future readers, including the Lamanites' descendants; it introduces King Benjamin.",
+   "where": "Written about AD 385, near the end of Nephite civilization, about events around 130 BC. Mormon explains that he found the small plates while abridging and added them because their prophecies of Christ pleased him, following a prompting he did not fully understand. Latter-day Saints see the Lord's foresight here, since the first 116 translated pages were lost in 1828 (Doctrine and Covenants 10). Mormon then tells how King Benjamin, with the sword of Laban and the help of holy prophets, drove out the Lamanites, dealt with false prophets, and established peace.",
+   "expect": [
+    "Mormon includes the small plates for a wise purpose (verse 7).",
+    "His prayer for his brethren the Lamanites (verse 8).",
+    "King Benjamin fighting with the sword of Laban (verse 13).",
+    "Benjamin and the holy prophets restoring peace (verses 16 to 18)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    8,
+    13,
+    18
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

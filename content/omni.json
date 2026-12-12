@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "book": "Omni",
+ "overview": {
+  "tagline": "Five record keepers in turn fill the last space on the small plates, ending with Amaleki's account of King Mosiah's flight to Zarahemla.",
+  "facts": [
+   [
+    "Written by",
+    "Omni, Amaron, Chemish, Abinadom and Amaleki"
+   ],
+   [
+    "Covers",
+    "About 361 to 130 BC"
+   ],
+   [
+    "Where",
+    "The land of Nephi, then the land of Zarahemla"
+   ],
+   [
+    "Length",
+    "1 chapter"
+   ]
+  ],
+  "setting": "Omni spans more than two centuries in only 30 verses. The first four writers add little beyond the handing on of the plates, war with the Lamanites, and the destruction of the more wicked Nephites about 320 years after Lehi left Jerusalem. Then Amaleki tells a turning point in the whole book: the Lord warns a man named Mosiah to flee the land of Nephi with all who will listen. They find the people of Zarahemla, descendants of a group that left Jerusalem when King Zedekiah was taken captive, and the two peoples unite under Mosiah. A stone engraved by Jaredite survivors tells of Coriantumr. Amaleki lives into the reign of King Benjamin and, having no children, gives him the plates.",
+  "themes": [
+   "Faithful record keeping across generations, even when little is written (1:1, 9).",
+   "Keep the commandments or fail to prosper, verified in history (1:6 to 7).",
+   "The Lord leads those who hearken to His voice (1:12 to 13).",
+   "The value of scripture: a people without records lose language and faith (1:14, 17).",
+   "Come unto Christ and offer your whole soul to Him (1:26)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "From Omni to Amaleki",
+    "Five writers keep the plates; Amaleki tells of Mosiah, the people of Zarahemla, Coriantumr, and King Benjamin."
+   ]
+  ],
+  "expect": [
+   "The voice changes five times in one chapter; watch for each new name.",
+   "Omni candidly calls himself a wicked man (verse 2).",
+   "Amaleki's account of the Mulekites and the Jaredite stone introduces peoples that matter in Mosiah and Ether."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Omni, then his son Amaron, Amaron's brother Chemish, Chemish's son Abinadom, and Abinadom's son Amaleki.",
+   "to": "Future readers; it concerns the Nephites, the people of Zarahemla, and the start of King Benjamin's reign.",
+   "where": "From the land of Nephi to the land of Zarahemla, about 361 to 130 BC. Four brief writers mention war, the destruction of the wicked Nephites, and the passing of the plates. Amaleki then tells how Mosiah led the faithful out of the land of Nephi to Zarahemla, where they joined a people who had left Jerusalem in Zedekiah's day and had no records. Mosiah becomes their king and translates a stone about the Jaredite Coriantumr. Amaleki gives the plates to King Benjamin, linking the small plates to the book of Mosiah.",
+   "expect": [
+    "Omni's honest admission about himself (verse 2).",
+    "Mosiah's flight and the discovery of the people of Zarahemla (verses 12 to 19).",
+    "The engraved stone and Coriantumr, the last Jaredite (verses 20 to 22).",
+    "Amaleki's invitation to offer your whole souls to Christ (verse 26)."
+   ],
+   "key": [
+    2,
+    12,
+    14,
+    17,
+    20,
+    26
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

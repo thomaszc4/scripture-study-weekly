@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "book": "Ether",
+ "overview": {
+  "tagline": "Moroni's abridgment of the record of the Jaredites, a people led from the great tower to the promised land, who rose under faithful kings and fell through secret combinations, with Moroni's own teachings on faith, hope, charity and weakness woven in.",
+  "facts": [
+   [
+    "Written by",
+    "Ether, the last Jaredite prophet, on 24 gold plates; abridged by Moroni about AD 400 to 421"
+   ],
+   [
+    "Covers",
+    "From the great tower (likely Babel) to the last Jaredite battle; the book gives no dates, so its span is only inferred, likely many centuries"
+   ],
+   [
+    "Where",
+    "The great tower, the valley of Nimrod, the seashore at Moriancumer, then the land northward of the promised land"
+   ],
+   [
+    "Length",
+    "15 chapters"
+   ]
+  ],
+  "setting": "Ether is the oldest story in the Book of Mormon, though it is placed near the end. The people of Limhi found 24 gold plates among ruins and bones in the north (Mosiah 8:8 to 11), and King Mosiah translated them with the interpreters (Mosiah 28:11 to 19). After the Nephites were destroyed, Moroni, working alone, abridged that record. It begins at the great tower, where the Lord confounded the languages, and follows Jared, his brother and their friends across the sea in eight lighted barges. Their descendants fill the land northward under a long line of kings. Righteous rulers bring prosperity, while rebels, captivity and Cain's old secret oaths bring ruin, until a war of extermination ends at the hill Ramah, the same hill the Nephites called Cumorah. Only Coriantumr survives, later found by the people of Zarahemla (Omni 1:21), and Ether, who finishes the record. Moroni pauses the story to warn latter-day Gentiles and to teach about faith and grace.",
+  "themes": [
+   "The promised land is choice above all lands, but those who live on it must serve its God, who is Jesus Christ, or be swept off when ripe in iniquity (2:8 to 12).",
+   "Faith so strong it parts the veil: the brother of Jared sees the finger of the Lord and then the premortal Christ (3:6 to 20; 12:19 to 21).",
+   "Secret combinations, handed down from Cain, overthrow freedom and destroy whole nations; latter-day readers are told to awake to their danger (8:18 to 26).",
+   "A repeating cycle: prophets warn, people reject or repent, and the Lord either withholds judgment or lets it fall (7:23 to 26; 9:28 to 35; 11:1 to 8).",
+   "Weakness is given so that people will be humble, and the Lord's grace makes weak things become strong (12:27).",
+   "Faith, hope and charity: hope as an anchor to the soul, and charity as the love Christ showed in laying down His life (12:4; 12:28; 12:33 to 34)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "From the tower to the vision",
+    "Jared and his brother leave the tower, build barges, and the brother of Jared sees the Lord."
+   ],
+   [
+    4,
+    5,
+    "Moroni seals the vision",
+    "Moroni writes and seals what the brother of Jared saw and foretells three witnesses."
+   ],
+   [
+    6,
+    6,
+    "The crossing and the first king",
+    "The barges cross in 344 days, the people settle, and they ask for a king despite a warning."
+   ],
+   [
+    7,
+    11,
+    "Generations of kings",
+    "Kings rise and fall through rebellion, captivity and secret oaths while prophets call for repentance."
+   ],
+   [
+    12,
+    12,
+    "Moroni on faith and weakness",
+    "Moroni teaches that miracles follow faith and records the Lord's promise about weakness and grace."
+   ],
+   [
+    13,
+    15,
+    "Ether and the final war",
+    "Ether prophesies of a New Jerusalem, is cast out, and watches the Jaredites destroy themselves."
+   ]
+  ],
+  "expect": [
+   "Moroni often steps out of the story to speak directly to latter-day readers, especially in chapters 2, 4, 5, 8 and 12.",
+   "Time moves fast: a whole reign or several generations can pass in a single verse, and the genealogy in chapter 1 runs backward from Ether to Jared.",
+   "Places tie into Nephite geography, such as the land Desolation (7:6), the place where the Nephites were later destroyed (9:3), and the hill Ramah, which is Cumorah (15:11).",
+   "The brother of Jared is never named in the text itself; Latter-day Saint tradition, attributed to Joseph Smith, gives his name as Mahonri Moriancumer."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Moroni introduces his abridgment and traces Ether's line back to Jared, then begins the story of Jared and his brother.",
+   "to": "Latter-day readers; the story is about Jared, the brother of Jared, and their families at the great tower.",
+   "where": "Moroni, writing alone about AD 400 to 421, explains that his source is the 24 plates found by Limhi's people, and that he skips the creation-to-tower history found among the Jews. A list of about thirty ancestors, some links skipping generations, runs backward from Ether to Jared. Then the story begins at the great tower, likely Babel, where the Lord confounds the languages. Through repeated prayers of the brother of Jared, their own language and that of their friends is spared, and the Lord promises to lead them to a choice land and make of them a great nation.",
+   "expect": [
+    "Moroni names his source, the plates found by the people of Limhi (verse 2).",
+    "The genealogy in verses 6 to 32 lists the kings in reverse; later chapters tell their stories in forward order.",
+    "Jared asks his brother to pray three times, and each prayer is answered with compassion (verses 34 to 40).",
+    "Jared hopes for a land choice above all the earth and resolves to be faithful to receive it (verse 38)."
+   ],
+   "key": [
+    2,
+    6,
+    33,
+    35,
+    38,
+    43
+   ]
+  },
+  "2": {
+   "who": "Moroni narrates the journey and pauses to give a warning about the promised land; the Lord speaks with the brother of Jared from a cloud.",
+   "to": "The Jaredite company, and in verses 8 to 12 the latter-day Gentiles.",
+   "where": "The company gathers flocks, seeds, fish and honey bees in the valley of Nimrod, and the Lord leads them from a cloud through an untraveled wilderness and over many waters. They camp four years by the great sea at a place they call Moriancumer. There the Lord chastens the brother of Jared for three hours for not calling on Him, then forgives him and has the people build eight tight barges. The chapter ends with two practical problems, air and light, and the Lord's question back to the brother of Jared, setting up the miracle of the stones.",
+   "expect": [
+    "Deseret, a word explained as honey bee (verse 3).",
+    "Moroni's statement of the decrees about the land, whose God is Jesus Christ (verses 8 to 12).",
+    "Even a great prophet is chastened for forgetting to pray, then forgiven (verses 14 to 15).",
+    "The Lord solves the air problem but asks the brother of Jared what he wants done about light (verses 20 to 25)."
+   ],
+   "key": [
+    3,
+    9,
+    12,
+    14,
+    15,
+    23,
+    25
+   ]
+  },
+  "3": {
+   "who": "The brother of Jared prays and the premortal Lord answers and shows Himself; Moroni adds commentary in verses 17 to 20.",
+   "to": "The brother of Jared, and through Moroni's notes, later readers.",
+   "where": "On mount Shelem by the sea at Moriancumer, the brother of Jared brings sixteen clear stones he has melted from rock and humbly asks the Lord to touch them. The Lord touches each one, and the brother of Jared sees His finger, like flesh and blood. Because of his faith the veil is removed, and the premortal Jesus Christ shows Himself in the body of His spirit. He is then shown all the inhabitants of the earth and told to write and seal what he saw, with two interpreting stones. This is one of the greatest visions recorded in scripture.",
+   "expect": [
+    "A humble prayer that admits weakness yet trusts fully in God's power (verses 2 to 5).",
+    "The Lord says no one had come before Him with such faith (verse 9).",
+    "Christ names Himself and explains that people are created after the body of His spirit (verses 14 to 16).",
+    "Moroni explains how faith became knowledge, so the brother of Jared could not be kept from within the veil (verses 19 to 20)."
+   ],
+   "key": [
+    4,
+    6,
+    9,
+    13,
+    14,
+    16,
+    19,
+    25
+   ]
+  },
+  "4": {
+   "who": "Moroni writes, then records words of Jesus Christ given to him about the sealed record.",
+   "to": "The latter-day Gentiles and the house of Israel.",
+   "where": "Moroni, about AD 400 to 421, pauses the story to explain what became of the brother of Jared's vision. It was kept from the world until after Christ appeared to the Nephites, and King Mosiah preserved it. Moroni has written it on his plates and sealed it with the interpreters, because people have dwindled in unbelief. The Lord then promises that when people exercise faith like the brother of Jared and rend the veil of unbelief, the sealed things will be revealed. The chapter explains the sealed portion of the plates and teaches how to recognize truth by its fruits.",
+   "expect": [
+    "The condition for receiving the sealed vision: faith like the brother of Jared's (verse 7).",
+    "A test of truth: whatever persuades people to do good comes from Christ (verses 11 to 12).",
+    "The invitation to rend the veil of unbelief (verse 15).",
+    "Receiving this record is a sign that the Father's work has begun (verse 17)."
+   ],
+   "key": [
+    5,
+    7,
+    11,
+    12,
+    15,
+    17,
+    18
+   ]
+  },
+  "5": {
+   "who": "Moroni writes directly to the future translator of the plates.",
+   "to": "The one who will bring forth the record, and those who help him.",
+   "where": "In this short chapter, written about AD 400 to 421, Moroni tells the future translator not to touch the sealed portion. He foretells that the plates may be shown to those who help bring forth the work, and that three will see them by the power of God. Their testimony, with the book itself, will stand as a witness at the last day. Latter-day Saints see this fulfilled in 1829 in the Testimony of Three Witnesses printed at the front of the Book of Mormon. Moroni ends by saying readers will know his authority when they meet him before God.",
+   "expect": [
+    "The instruction to leave the sealed things untranslated (verse 1).",
+    "The prophecy of three witnesses who will see the plates by God's power (verses 3 to 4).",
+    "Moroni's confident appeal to the last day (verse 6)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "6": {
+   "who": "Moroni narrates the crossing and the first generation in the promised land.",
+   "to": "The story is about Jared, his brother, their families and their friends.",
+   "where": "With the shining stones placed at each end of the eight barges, the company sets out, and a furious wind drives them toward the promised land for 344 days. They are often buried by waves yet stay safe and keep singing praises. On landing they weep for joy, then spread out and farm. When Jared and his brother grow old, the people ask for a king. The brother of Jared warns that kingship leads to captivity, but Jared allows it. All the sons but one refuse, and Orihah becomes king. The warning about captivity echoes through the rest of the book.",
+   "expect": [
+    "The same wind that tosses them also never stops driving them toward the promised land (verses 5 to 8).",
+    "Praise all day and through the night during the voyage (verse 9).",
+    "Tears of joy for the Lord's tender mercies at landing (verse 12).",
+    "The brother of Jared's warning that a king leads to captivity (verse 23)."
+   ],
+   "key": [
+    3,
+    7,
+    9,
+    12,
+    17,
+    23,
+    27,
+    30
+   ]
+  },
+  "7": {
+   "who": "Moroni narrates the reigns of Orihah, Kib and Shule.",
+   "to": "The story is about the early Jaredite kings and the rebels who challenge them.",
+   "where": "Orihah reigns righteously for a long life. His son Kib is overthrown by his own son Corihor and lives in captivity in the land of Moron, near what the Nephites later called Desolation, fulfilling the brother of Jared's warning. Shule makes steel swords, restores the kingdom, and later survives a revolt by Noah. The land splits into two kingdoms for a time. When prophets warn of destruction for wickedness and idolatry and are mocked, Shule protects them by law, the people repent, and peace returns. The chapter sets the pattern of rebellion, captivity and repentance.",
+   "expect": [
+    "The first captivity fulfills the brother of Jared's warning (verse 5).",
+    "Shule forges steel swords at the hill Ephraim (verse 9).",
+    "A king passes a law that protects prophets, and repentance follows (verses 24 to 26)."
+   ],
+   "key": [
+    5,
+    9,
+    13,
+    23,
+    25,
+    27
+   ]
+  },
+  "8": {
+   "who": "Moroni narrates the rise of secret combinations and then warns latter-day readers directly.",
+   "to": "Omer's kingdom, Jared and his daughter, Akish, and in verses 22 to 26 the latter-day Gentiles.",
+   "where": "Jared, a son of King Omer, rebels and takes half the kingdom, but his brothers defeat him. His clever daughter recalls that the ancient record told of men who gained kingdoms by secret plans. She dances before Akish so that he will kill the king in exchange for her hand. Akish binds his kin with the old oaths handed down from Cain, and a secret combination is formed. Moroni declines to record the oaths and gives one of the Book of Mormon's sharpest warnings, telling future nations to awake when such combinations appear among them.",
+   "expect": [
+    "Jared's daughter uses the old records to revive ancient secret plans (verses 9 to 10).",
+    "The oaths trace back to Cain (verse 15).",
+    "The Lord does not work in secret combinations (verse 19).",
+    "Moroni warns latter-day Gentiles to awake to their awful situation (verses 23 to 25)."
+   ],
+   "key": [
+    9,
+    15,
+    18,
+    19,
+    22,
+    23,
+    24,
+    26
+   ]
+  },
+  "9": {
+   "who": "Moroni narrates the reigns from Omer to Heth.",
+   "to": "The story is about Omer, Jared, Akish, Emer, Coriantum, Com and Heth.",
+   "where": "Warned in a dream, Omer flees east to Ablom by the sea, passing the place where the Nephites would later be destroyed. Akish murders Jared on his throne, starves his own son, and wars with his sons until only thirty souls remain. Omer returns, and under Emer the people grow rich and Emer even sees the Son of Righteousness. Generations later Heth revives the secret plans and kills his father. Prophets are cast into pits, and a drought and poisonous serpents bring famine until the people humble themselves and the Lord sends rain.",
+   "expect": [
+    "A secret combination devours its own members and nearly wipes out the kingdom (verses 5 to 12).",
+    "The land's wealth, including animals called cureloms and cumoms (verses 17 to 19).",
+    "Emer sees the Son of Righteousness (verse 22).",
+    "Famine and serpents lead to humility, and rain returns (verses 30 to 35)."
+   ],
+   "key": [
+    3,
+    6,
+    12,
+    20,
+    22,
+    26,
+    29,
+    35
+   ]
+  },
+  "10": {
+   "who": "Moroni narrates many reigns from Shez to Com in quick succession.",
+   "to": "The story is about Jaredite kings, both righteous and oppressive.",
+   "where": "After the famine, Shez rebuilds a broken people by remembering how the Lord brought their fathers across the deep. Riplakish taxes heavily, fills prisons with forced labor and is killed after 42 years. Morianton, a descendant, wins the land and eases burdens. Later kings are good or wicked; under Lib the serpents are destroyed, a great city is built by the narrow neck of land, and the people prosper in metals, cloth and tools. Then several generations live in captivity until Com regains the kingdom, and robbers using the old oaths return.",
+   "expect": [
+    "Remembering the Lord's past deliverance leads to righteous rule (verse 2).",
+    "Riplakish shows oppression through taxes, prisons and forced labor (verses 5 to 7).",
+    "A city by the narrow neck of land, and great prosperity under Lib (verses 19 to 28).",
+    "Robbers bring back the ancient oaths (verse 33)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    11,
+    20,
+    28,
+    33
+   ]
+  },
+  "11": {
+   "who": "Moroni narrates the reigns from Com to Coriantor, the father of Ether.",
+   "to": "The story is about the later Jaredite kings and the many prophets sent to them.",
+   "where": "Prophets come again and again, warning of a destruction so great that bones would lie in heaps. Com shelters them and is blessed, but Shiblom's brother has them killed, and war, famine and plague follow until a partial repentance brings mercy. Under Ethem the people refuse to listen, and the prophets mourn and withdraw. Secret combinations fuel rebellion, kings fall into captivity, and in Coriantor's day prophets foretell that another people will possess the land. The chapter ends with the birth of Ether, the record's author.",
+   "expect": [
+    "A king who protects the prophets is blessed (verses 2 to 3).",
+    "Partial repentance still brings the Lord's mercy (verse 8).",
+    "The prophets mourn and withdraw when people will not listen (verse 13).",
+    "A prophecy that another people will be brought to the land (verse 21)."
+   ],
+   "key": [
+    3,
+    6,
+    8,
+    13,
+    15,
+    21,
+    22,
+    23
+   ]
+  },
+  "12": {
+   "who": "Moroni writes about Ether, then teaches about faith and records his conversation with the Lord about weakness.",
+   "to": "The Gentiles of the latter days, and Moroni's own brethren.",
+   "where": "Ether preaches from morning to evening in the days of King Coriantumr, teaching that hope for a better world comes from faith and anchors the soul. Moroni then steps in, about AD 400 to 421, with a sermon on faith, reaching back to Alma and Amulek, Nephi and Lehi, Ammon, the three disciples and the brother of Jared to show that miracles follow faith. He worries the Gentiles will mock his weak writing. The Lord replies that He gives weakness so people will be humble, and that His grace makes weak things strong. Moroni closes by testifying that he has seen Jesus.",
+   "expect": [
+    "Hope as an anchor to the soul (verse 4).",
+    "No witness comes until after the trial of faith (verse 6).",
+    "The Lord's promise that weak things can become strong (verse 27).",
+    "Charity as the love Christ showed by laying down His life (verses 33 to 34)."
+   ],
+   "key": [
+    4,
+    6,
+    12,
+    19,
+    27,
+    28,
+    34,
+    41
+   ]
+  },
+  "13": {
+   "who": "Moroni summarizes Ether's prophecies and then narrates the start of the final wars.",
+   "to": "The story is about Ether, King Coriantumr, and those who fight for the kingdom.",
+   "where": "Ether teaches that this land is the place of a New Jerusalem to be built by the remnant of Joseph, while Jerusalem of old will be rebuilt for the house of Israel. Moroni is forbidden to write more. The people cast Ether out, and he hides in a cave by day and watches the destruction by night while finishing his record. In the second year the Lord sends him to offer Coriantumr his kingdom and the people's lives if he repents; otherwise all will die but Coriantumr, who will live to see another people take the land. Coriantumr refuses, and war with Shared follows.",
+   "expect": [
+    "Ether's prophecy of a New Jerusalem on this land (verses 3 to 8).",
+    "Joseph's preservation of his father as a type of the Lord's mercy to Joseph's seed (verse 7).",
+    "Ether writes from the cavity of a rock while watching the wars (verses 13 to 14).",
+    "The conditional offer of mercy to Coriantumr (verses 20 to 21)."
+   ],
+   "key": [
+    3,
+    6,
+    8,
+    13,
+    17,
+    20,
+    21,
+    22
+   ]
+  },
+  "14": {
+   "who": "Moroni narrates the wars between Coriantumr and a series of rivals.",
+   "to": "The story is about Coriantumr, Gilead, Lib and Shiz, and a land in chaos.",
+   "where": "A curse falls on the land so that tools and swords left on a shelf vanish, and every man keeps his sword in hand. Rival after rival rises against Coriantumr: Shared's brother Gilead seizes the throne and is murdered by his high priest, Lib is killed in battle, and Lib's brother Shiz sweeps the land, burning cities and killing women and children. The dead lie unburied, and the stench troubles the people. Moroni observes that their wickedness had prepared the way for their own destruction. The chapter ends with Coriantumr badly wounded at the hill Comnor.",
+   "expect": [
+    "A curse so deep that no one will lend or borrow (verses 1 to 2).",
+    "Secret combinations turn on their own leaders (verses 8 to 10).",
+    "The fear Shiz spreads across the land (verse 18).",
+    "Moroni's comment on how wickedness prepares its own destruction (verse 25)."
+   ],
+   "key": [
+    1,
+    2,
+    9,
+    18,
+    21,
+    24,
+    25
+   ]
+  },
+  "15": {
+   "who": "Moroni narrates the last battle and quotes Ether's final words.",
+   "to": "The story is about Coriantumr, Shiz, their armies, and the prophet Ether, who watches it all.",
+   "where": "Coriantumr recovers, remembers Ether's words, and mourns nearly two million slain. He offers the kingdom to Shiz to spare the people, but the people will not repent. Both sides spend four years gathering everyone, women and children included, at the hill Ramah, the same hill where Mormon later hid the Nephite records. Day after day they fight and howl by night until only Coriantumr and Shiz remain, and Coriantumr kills Shiz. Ether goes forth, sees every prophecy fulfilled, and hides the record, where Limhi's people later find it. The Jaredite nation ends here.",
+   "expect": [
+    "Coriantumr's late sorrow and the epistles that come too late (verses 2 to 5 and 18).",
+    "The hill Ramah is identified as the hill where Mormon hid the records (verse 11).",
+    "The Spirit ceases to strive with the people (verse 19).",
+    "Ether's last words of trust in the Lord's will (verse 34)."
+   ],
+   "key": [
+    2,
+    3,
+    11,
+    19,
+    22,
+    30,
+    33,
+    34
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

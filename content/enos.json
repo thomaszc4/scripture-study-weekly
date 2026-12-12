@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "book": "Enos",
+ "overview": {
+  "tagline": "Jacob's son Enos tells of his all-day wrestle in prayer, his forgiveness through faith in Christ, and his pleading for the Nephites, the Lamanites, and the record itself.",
+  "facts": [
+   [
+    "Written by",
+    "Enos, son of Jacob"
+   ],
+   [
+    "Covers",
+    "About 544 to 421 BC"
+   ],
+   [
+    "Where",
+    "The land of Nephi"
+   ],
+   [
+    "Length",
+    "1 chapter"
+   ]
+  ],
+  "setting": "Enos grew up hearing his father Jacob speak of eternal life and the joy of the saints. While hunting in the forest those words sink into his heart, and he prays all day and into the night. His short record moves outward in widening circles: first his own soul, then his people the Nephites, then the Lamanites, who were vowing to destroy the Nephite records. The Lord covenants with him that the records will one day be brought to the Lamanites, a promise later prophets also sought. Enos then spends his life preaching among a stubborn people during years of war, and he closes about 179 years after Lehi left Jerusalem, about 421 BC, with a confident testimony of seeing his Redeemer.",
+  "themes": [
+   "Mighty, persistent prayer brings forgiveness (1:4 to 6).",
+   "Forgiveness comes through faith in Christ (1:7 to 8).",
+   "Conversion turns a person's heart toward others, even enemies (1:9, 11).",
+   "God covenants to preserve the record and bring it to the Lamanites (1:13 to 16).",
+   "Joy and rest in the Redeemer at the end of life (1:26 to 27)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The wrestle and its fruits",
+    "Enos prays for himself, his people and the Lamanites, then preaches all his days and testifies of his Redeemer."
+   ]
+  ],
+  "expect": [
+   "Enos's prayer is one of the most studied accounts of personal conversion in the scriptures.",
+   "His prayers widen in three steps: for himself, the Nephites, then the Lamanites.",
+   "The book is a single chapter of 27 verses."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Enos, son of Jacob and grandson of Lehi.",
+   "to": "Future readers, especially his Lamanite brethren who will receive the record.",
+   "where": "In the land of Nephi, between about 544 and 421 BC. While hunting, Enos remembers his father's teachings and prays all day and night until a voice tells him his sins are forgiven through faith in Christ. He then prays for the Nephites and, after long struggle, for the Lamanites, and the Lord covenants to preserve the Nephite records for them. Enos spends his life preaching to a hard people in a time of war and closes, about 179 years after Lehi left Jerusalem, looking forward to seeing his Redeemer's face.",
+   "expect": [
+    "A hungering soul and all-day prayer (verses 3 to 4).",
+    "Enos asks how forgiveness is done, and the Lord answers: faith in Christ (verses 7 to 8).",
+    "The covenant to bring the record to the Lamanites (verses 13 to 18).",
+    "Enos's joyful closing testimony (verse 27)."
+   ],
+   "key": [
+    4,
+    5,
+    8,
+    11,
+    16,
+    27
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

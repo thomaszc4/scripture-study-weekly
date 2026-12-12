@@ -1,0 +1,211 @@
+{
+ "schema": 1,
+ "book": "Jacob",
+ "overview": {
+  "tagline": "Jacob, Nephi's younger brother and the people's priest, records his temple sermons, the prophet Zenos's allegory of the olive tree, and his encounter with Sherem the anti-Christ.",
+  "facts": [
+   [
+    "Written by",
+    "Jacob, son of Lehi, younger brother of Nephi"
+   ],
+   [
+    "Covers",
+    "About 544 to 421 BC"
+   ],
+   [
+    "Where",
+    "The land of Nephi, mainly the temple Nephi built"
+   ],
+   [
+    "Length",
+    "7 chapters"
+   ]
+  ],
+  "setting": "Jacob was born in the wilderness during Lehi's journey and received a special blessing from his father (2 Nephi 2). Nephi consecrated him and his brother Joseph as priests and teachers, and about 55 years after Lehi left Jerusalem Nephi handed him the small plates with instructions to record only the most sacred preaching and revelation. Nephi dies early in the book, and a new king rules. Under that second king the Nephites grow wealthy and begin to excuse plural marriage by pointing to David and Solomon. Jacob answers with some of the boldest sermons in scripture, then turns to the long view of Israel's scattering and gathering through Zenos's allegory, faces a learned critic named Sherem, and finally passes the plates to his son Enos.",
+  "themes": [
+   "Priesthood leaders carry real responsibility for teaching the people faithfully (1:19; 2:2).",
+   "Pride and riches: seek the kingdom of God first and use wealth to bless others (2:17 to 19).",
+   "The Lord delights in chastity and feels the sorrow of wounded wives and children (2:27 to 35).",
+   "The law of Moses and all the prophets point to Christ (4:4 to 5; 7:11).",
+   "The Lord of the vineyard labors tirelessly to save scattered Israel (5:41, 47; 6:4).",
+   "Firm testimony grounded in revelation withstands clever argument (7:5, 12)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Jacob receives the plates",
+    "Nephi entrusts the small plates to Jacob, dies, and the people begin to drift toward pride and plural marriage."
+   ],
+   [
+    2,
+    3,
+    "The temple sermon",
+    "Jacob rebukes pride in riches and unauthorized plural marriage, and speaks tenderly to the pure in heart."
+   ],
+   [
+    4,
+    4,
+    "Why the prophets wrote",
+    "Jacob explains that the Nephites knew of Christ and warns against looking beyond the mark."
+   ],
+   [
+    5,
+    6,
+    "The allegory of the olive tree",
+    "Jacob quotes Zenos's long allegory of the Lord's vineyard and then pleads with his people to repent."
+   ],
+   [
+    7,
+    7,
+    "Sherem and Jacob's farewell",
+    "Jacob confounds the anti-Christ Sherem and hands the plates to Enos."
+   ]
+  ],
+  "expect": [
+   "Jacob's tone is unusually tender and personal; he often says how heavy his duty feels.",
+   "Chapter 5 is the longest chapter in the Book of Mormon, a 77-verse allegory from a prophet whose writings are no longer in the Bible.",
+   "Sherem in chapter 7 is the first of several anti-Christs in the Book of Mormon, followed later by Nehor and Korihor."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Jacob, younger brother of Nephi, now keeper of the small plates.",
+   "to": "Future readers, and an account of the Nephite people after Nephi's death.",
+   "where": "In the land of Nephi, about 544 BC, 55 years after Lehi left Jerusalem. Nephi gives Jacob the small plates and asks him to engrave only the most precious preaching and revelation, then anoints a new king and dies. Under the second king the people begin to seek gold and to excuse having many wives. Jacob and his brother Joseph, consecrated as priests by Nephi, feel bound to warn them, which sets up the sermon in the next two chapters.",
+   "expect": [
+    "Nephi's instructions for what belongs on the small plates (verses 2 to 4).",
+    "Why later kings were called second Nephi, third Nephi, and so on (verses 10 to 11).",
+    "The weight of a priesthood calling: answering for the people's sins if they are not taught (verse 19)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    15,
+    17,
+    19
+   ]
+  },
+  "2": {
+   "who": "Jacob, preaching in the temple.",
+   "to": "The Nephite men gathered at the temple, with their wives and children present.",
+   "where": "At the temple in the land of Nephi, shortly after Nephi's death, about 544 to 421 BC. Jacob reluctantly but firmly rebukes two sins: pride that comes from wealth, and men taking many wives and concubines, excused by the example of David and Solomon. He teaches how to seek riches rightly and states the Lord's standard of one wife unless He commands otherwise. The sermon shows how prosperity tested the young Nephite nation and how much the Lord cares for women and children.",
+   "expect": [
+    "Jacob's pain at having to speak so bluntly in front of tender wives and children (verses 6 to 10).",
+    "A pattern for righteous wealth: seek the kingdom first, then riches for the intent to do good (verses 17 to 19).",
+    "The Lord's law of marriage for this people, with the exception in verse 30 (verses 27 to 30).",
+    "The Lord hearing the sobbing of wives and children (verses 31 to 35)."
+   ],
+   "key": [
+    17,
+    18,
+    19,
+    27,
+    30,
+    35
+   ]
+  },
+  "3": {
+   "who": "Jacob, finishing his temple sermon.",
+   "to": "First the pure in heart, then the unrepentant Nephites.",
+   "where": "The same temple setting as chapter 2. Jacob first comforts the pure in heart, promising that God will console them and plead their cause. He then warns the others that the Lamanites, whom they look down on, are more righteous in their family life, keeping the commandment of one wife and loving their spouses and children. He forbids reviling the Lamanites and urges the Nephites to remember their own sins and their children. He closes by noting how little of the people's history fits on these plates.",
+   "expect": [
+    "Comfort for those who suffer because of others' choices (verses 1 to 2).",
+    "Praise of Lamanite family life and a warning against prejudice (verses 5 to 9).",
+    "A call to wake up and shake off spiritual slumber (verse 11)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    9,
+    11
+   ]
+  },
+  "4": {
+   "who": "Jacob, writing to future readers.",
+   "to": "His own descendants and the Lamanites, his beloved brethren, who will read the record.",
+   "where": "In the land of Nephi, sometime between about 544 and 421 BC. Jacob explains why he engraves on metal plates: so later generations will know that the Nephites knew of Christ and hoped in Him centuries before His birth. He teaches that the law of Moses points to Christ, that God's grace gives power, and that we should take counsel from the Lord rather than counsel Him. He then warns that the Jews would stumble by looking beyond the mark, which introduces the allegory in chapter 5.",
+   "expect": [
+    "The purpose of the record: that readers will know the Nephites believed in Christ (verses 4 to 5).",
+    "Abraham offering Isaac as a likeness of the Father and the Son (verse 5).",
+    "Seek not to counsel the Lord (verse 10).",
+    "Looking beyond the mark and rejecting the sure foundation (verses 14 to 17)."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    10,
+    13,
+    14
+   ]
+  },
+  "5": {
+   "who": "Jacob, quoting the ancient prophet Zenos.",
+   "to": "The Nephites, about the whole house of Israel through history.",
+   "where": "Jacob reads to his people, about 544 to 421 BC, the allegory of the tame and wild olive trees from Zenos, a prophet of Israel whose writings were on the brass plates. The Lord of the vineyard nourishes a decaying tame olive tree, grafts in wild branches, hides natural branches in distant parts of the vineyard, and returns again and again as fruit turns good and then bad. In a final great effort, with a few servants, He restores the natural fruit before the end. The allegory traces Israel's scattering, the coming of the gospel to the Gentiles, and the latter-day gathering.",
+   "expect": [
+    "The master grieving over losing His tree, repeated many times (verses 7, 11, 13, 32, 46, 66).",
+    "The poorest spot of ground bearing good fruit (verses 20 to 25).",
+    "The Lord's grieving question, what could I have done more (verses 41, 47, 49).",
+    "The last great pruning, in which servants labor beside the Lord Himself (verses 61 to 75)."
+   ],
+   "key": [
+    3,
+    7,
+    21,
+    41,
+    47,
+    61,
+    71,
+    75
+   ]
+  },
+  "6": {
+   "who": "Jacob, prophesying after the allegory.",
+   "to": "The Nephites.",
+   "where": "Jacob, about 544 to 421 BC, declares that Zenos's allegory will surely be fulfilled. The day the Lord sets His hand again the second time to recover Israel will be the last time His servants prune the vineyard. He marvels at God's mercy in remembering both roots and branches, and pleads with his people to come with full purpose of heart and cleave unto God. He ends with a short, urgent farewell, inviting them to enter the strait gate.",
+   "expect": [
+    "The Lord stretching out His hands all the day long (verse 4).",
+    "Cleave unto God as He cleaves unto you (verse 5).",
+    "The famous closing plea, O be wise; what can I say more? (verse 12)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    11,
+    12
+   ]
+  },
+  "7": {
+   "who": "Jacob, near the end of his life.",
+   "to": "The story of Sherem, then a farewell to the reader.",
+   "where": "In the land of Nephi, some years after the temple sermons, before about 421 BC. Sherem, a learned and persuasive man, preaches that there will be no Christ and seeks out Jacob to shake his faith. Jacob, who has seen angels and heard the Lord's voice, cannot be shaken. When Sherem demands a sign, he is struck down, confesses before the people, and dies. Peace returns, and an aging Jacob passes the plates to Enos with a moving reflection on his people's lonely life.",
+   "expect": [
+    "Why Jacob could not be shaken: he had seen angels and heard the Lord (verse 5).",
+    "Jacob's answer that all the prophets testify of Christ (verse 11).",
+    "Sign seeking, and Jacob leaving the outcome to God's will (verses 13 to 14).",
+    "Jacob's description of his people's lives passing away like a dream (verse 26)."
+   ],
+   "key": [
+    5,
+    11,
+    12,
+    14,
+    23,
+    26
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

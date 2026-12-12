@@ -1,0 +1,400 @@
+{
+ "schema": 1,
+ "book": "Helaman",
+ "overview": {
+  "tagline": "Fifty years of Nephite history before Christ's birth: secret combinations seize power, Lamanites convert in great numbers, and prophets like Nephi and Samuel the Lamanite call a proud people to repent.",
+  "facts": [
+   [
+    "Written by",
+    "Helaman, son of Helaman, and his son Nephi; abridged by Mormon, who adds his own commentary"
+   ],
+   [
+    "Covers",
+    "About 52 to 1 BC"
+   ],
+   [
+    "Where",
+    "Zarahemla and the Nephite lands, the land of Nephi, and the land northward"
+   ],
+   [
+    "Length",
+    "16 chapters"
+   ]
+  ],
+  "setting": "Helaman opens about 52 BC, soon after the long war led by Captain Moroni has ended. The judgeship set up by King Mosiah about 91 BC is still in place, but it is now fragile: chief judges are murdered, and a secret society founded by Kishkumen and Gadianton grows until its members fill the judgment seats. The book follows Helaman, the grandson of Alma the Younger, and then his sons Nephi and Lehi, who leave government to preach. Their mission converts most of the Lamanites, and for a time the Lamanites become more righteous than the Nephites. Mormon, who abridged these records about four centuries later, steps in often with \"thus we see\" lessons on pride, riches and forgetting God. The book ends about 1 BC with Samuel the Lamanite's prophecies of the signs of Christ's birth and death, which lead directly into 3 Nephi.",
+  "themes": [
+   "Secret combinations: how Gadianton's band begins, spreads and takes over government, and how Satan hands down its oaths (2:4 to 13; 6:21 to 30).",
+   "The cycle of pride: prosperity leads to forgetting God, and only affliction brings remembrance (4:11 to 13; 12:1 to 6).",
+   "Building on the rock of Christ, the Redeemer, as the only sure foundation (5:12).",
+   "Conversion and the reversal of roles, as the Lamanites become more faithful than the Nephites (5:50 to 51; 6:34 to 37; 15:5 to 8).",
+   "Prophetic power and sealing authority given to those who seek God's will (10:4 to 7; 11:4 to 17).",
+   "Signs of Christ's coming and the freedom to choose life or death (14:2 to 6; 14:30 to 31)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Murder at the judgment seat",
+    "Chief judges are assassinated, Zarahemla falls and is retaken, and Gadianton's secret band appears."
+   ],
+   [
+    3,
+    4,
+    "Prosperity, pride and loss",
+    "Migration north and great church growth give way to pride, and the Nephites lose half their lands."
+   ],
+   [
+    5,
+    6,
+    "Nephi and Lehi among the Lamanites",
+    "The brothers preach, a prison is filled with fire and a still voice, the Lamanites convert, and robbers take over the Nephite government."
+   ],
+   [
+    7,
+    11,
+    "Nephi in Zarahemla",
+    "Nephi prays on his tower, reveals the chief judge's murder, receives the sealing power, and calls down famine and then rain."
+   ],
+   [
+    12,
+    12,
+    "Mormon's reflection",
+    "Mormon comments on the unsteady hearts of people who forget God when He blesses them."
+   ],
+   [
+    13,
+    16,
+    "Samuel the Lamanite",
+    "From the city wall, Samuel prophesies the Nephites' destruction and the signs of Christ's birth and death, and the first signs begin."
+   ]
+  ],
+  "expect": [
+   "Mormon interrupts the story often with \"thus we see\" lessons, so watch for his commentary as well as the events.",
+   "The prophets here are bold and blunt, and their warnings come true quickly and visibly, as with the murder of the chief judge in chapters 8 and 9.",
+   "Samuel's sermon (chapters 13 to 15) sets up the signs that open 3 Nephi, so it rewards reading alongside 3 Nephi 1 and 8."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon, abridging the Nephite records, narrates a year of political crisis and war.",
+   "to": "The sons of Pahoran who fight over the judgment seat, the assassin Kishkumen, and the Lamanite general Coriantumr.",
+   "where": "Zarahemla, about 52 to 50 BC. When Pahoran dies, three of his sons compete for the judgment seat; Pahoran the younger wins, Paanchi plots rebellion and is executed, and his supporters send Kishkumen to murder the new chief judge. While the Nephites are divided, the Lamanite army under the dissenter Coriantumr seizes the capital itself before Moronihah and Lehi surround and defeat it. The chapter introduces the secret oath that will haunt the rest of the book.",
+   "expect": [
+    "The first secret oath in Helaman: Kishkumen's supporters swear to tell no one who killed the chief judge (verses 11 to 12).",
+    "Contention over the government leaves Zarahemla poorly guarded (verse 18).",
+    "Moronihah turns Coriantumr's bold march into a trap, then lets the captured Lamanites go home in peace (verses 30 to 33)."
+   ],
+   "key": [
+    2,
+    9,
+    11,
+    18,
+    30,
+    33
+   ]
+  },
+  "2": {
+   "who": "Mormon narrates, adding a direct comment about where the story is heading.",
+   "to": "Helaman the son of Helaman, the new chief judge, and the band of Kishkumen led by Gadianton.",
+   "where": "Zarahemla, about 50 BC. Helaman, son of Helaman, becomes chief judge, and Kishkumen sets out to kill him too, now led by Gadianton, a skilled flatterer who promises his followers power if he gains the judgment seat. A servant of Helaman, in disguise, learns the plot, kills Kishkumen on the way, and the band flees into the wilderness. Mormon pauses to warn that Gadianton's movement will nearly destroy the Nephite nation.",
+   "expect": [
+    "Gadianton's appeal is power and position for his followers, not ideas (verses 4 to 5).",
+    "A faithful servant uncovers the plot by using the band's own secret sign (verses 6 to 9).",
+    "Mormon's warning that Gadianton would prove the near ruin of the Nephites (verses 13 to 14)."
+   ],
+   "key": [
+    4,
+    5,
+    8,
+    9,
+    13
+   ]
+  },
+  "3": {
+   "who": "Mormon narrates, stepping in with comments on the records and on the lessons of the years.",
+   "to": "The Nephites under the chief judge Helaman, the migrants to the land northward, and the humble members of the church.",
+   "where": "Zarahemla and the land northward, about 49 to 39 BC. Many Nephites migrate north, building with cement where timber is scarce, and Mormon notes how much he must leave out of his record. Helaman rules righteously and names his sons Nephi and Lehi. The church grows by tens of thousands, then pride enters those who only profess membership, yet the humble grow stronger through fasting and prayer. The chapter shows how quickly prosperity and peace can turn to pride.",
+   "expect": [
+    "Mormon says not a hundredth part of the records can fit in his book (verses 13 to 15).",
+    "A great summary of the word of God as a power that guides the man of Christ past the snares of the devil (verses 27 to 30).",
+    "Persecuted saints grow firmer as they yield their hearts to God (verse 35)."
+   ],
+   "key": [
+    14,
+    20,
+    21,
+    27,
+    29,
+    35
+   ]
+  },
+  "4": {
+   "who": "Mormon narrates and explains the spiritual causes behind a military disaster.",
+   "to": "The Nephites under the chief judge Nephi and the general Moronihah, and the dissenters who stir up the Lamanites.",
+   "where": "The land southward, about 38 to 30 BC. Nephite dissenters join the Lamanites, and together they take Zarahemla and every Nephite land down to Bountiful. Moronihah, Nephi and Lehi preach repentance, and the people regain half their lands but no more. Mormon lists the sins behind the loss, from pride and neglect of the poor to mocking sacred things, and explains that the Spirit had withdrawn. The chapter is Mormon's clearest statement of why the Nephites lost their strength.",
+   "expect": [
+    "A detailed list of sins, including withholding food and clothing from the poor (verse 12).",
+    "Boasting in their own strength, they were left to their own strength (verse 13).",
+    "The Spirit does not dwell in unholy temples, so the Lord stops preserving them (verses 24 to 25)."
+   ],
+   "key": [
+    11,
+    12,
+    13,
+    15,
+    24,
+    26
+   ]
+  },
+  "5": {
+   "who": "Mormon narrates; Helaman's counsel to his sons Nephi and Lehi is quoted at length.",
+   "to": "Nephi and Lehi, and then the Lamanites and Nephite dissenters who imprison them in the land of Nephi.",
+   "where": "From Bountiful to Zarahemla and the land of Nephi, about 30 BC. Nephi gives up the judgment seat to preach, remembering his father's counsel to build on the rock of Christ. The brothers convert 8,000 Lamanites, then are imprisoned in the same prison that once held Ammon. A pillar of fire, a quaking earth, a cloud of darkness and a still voice turn about 300 captors to Christ, and the Lamanite nation largely converts. It is one of the great conversion stories in scripture.",
+   "expect": [
+    "Helaman's teaching on remembering names and building on the rock of our Redeemer (verses 6 to 12).",
+    "The voice is a still voice of perfect mildness that pierces the soul (verse 30).",
+    "Aminadab, a former member, tells the crowd to repent and cry until they have faith in Christ (verse 41).",
+    "About 300 souls are encircled by fire and filled with the Holy Spirit (verses 43 to 49)."
+   ],
+   "key": [
+    6,
+    9,
+    12,
+    30,
+    41,
+    47,
+    50
+   ]
+  },
+  "6": {
+   "who": "Mormon narrates, with several pointed \"thus we see\" lessons.",
+   "to": "The now righteous Lamanites and the increasingly wicked Nephites, and the Gadianton robbers who rise among them.",
+   "where": "Throughout the land, about 29 to 24 BC. The converted Lamanites become more righteous than the Nephites, open borders bring trade and great wealth, and both peoples prosper. Then the chief judge Cezoram and his son are murdered, and Nephites set their hearts on riches and join the Gadianton robbers. Mormon traces their secret oaths back to Satan, who plotted with Cain. The Lamanites destroy the robbers by preaching to them, while the Nephites support them until the band controls the government.",
+   "expect": [
+    "Riches lead to wanting to be lifted up above others, and then to secret murder for gain (verse 17).",
+    "Mormon traces secret oaths to Satan, the author of all sin, from Cain onward (verses 26 to 30).",
+    "Opposite paths: the Spirit withdraws from the Nephites and is poured out on the Lamanites (verses 34 to 36).",
+    "The Lamanites destroy the robbers by preaching the word of God to them (verse 37)."
+   ],
+   "key": [
+    1,
+    17,
+    21,
+    26,
+    30,
+    36,
+    37
+   ]
+  },
+  "7": {
+   "who": "Nephi, son of Helaman, speaks; Mormon sets the scene.",
+   "to": "The people of Zarahemla who gather when they see Nephi mourning on his garden tower.",
+   "where": "Zarahemla, about 23 BC. Nephi returns from an unsuccessful mission to the land northward and finds Gadianton robbers filling the judgment seats. Praying in anguish on a tower in his garden near the main highway, he draws a crowd, and he calls them to repent, warning that their cities will be taken and that the Lamanites will fare better than they. This chapter begins Nephi's long confrontation with the corrupt leaders that runs through chapters 8 to 11.",
+   "expect": [
+    "Nephi wishes he had lived in the days of the first Nephi (verses 7 to 9).",
+    "The repeated plea to repent and turn to the Lord (verse 17).",
+    "The Lamanites are more righteous because they have not sinned against great knowledge (verse 24).",
+    "Nephi testifies that his warnings come from God, not from himself (verse 29)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    17,
+    21,
+    24,
+    29
+   ]
+  },
+  "8": {
+   "who": "Nephi, son of Helaman, continues speaking from his garden tower; Mormon narrates the reaction.",
+   "to": "The crowd in Zarahemla and the corrupt judges who belong to the Gadianton band.",
+   "where": "Zarahemla, about 23 BC. Judges secretly belonging to Gadianton's band try to turn the crowd against Nephi, but others defend him as a prophet. Nephi answers with a sweeping witness of Christ from Moses, Abraham, Zenos, Zenock, Ezias, Isaiah, Jeremiah and Lehi, and points to the Mulekites living among them as proof that Jerusalem fell as foretold. He ends by revealing that the chief judge has just been murdered by his own brother, a claim the next chapter tests.",
+   "expect": [
+    "The corrupt judges trust in their own power and great cities (verses 5 to 6).",
+    "Moses's brass serpent as a type of looking to Christ with faith and a contrite spirit (verses 14 to 15).",
+    "A long line of prophets who testified of Christ, including Zenos, Zenock and Ezias, prophets not in the Bible (verses 16 to 22).",
+    "Nephi announces the murder of the chief judge at that very moment (verse 27)."
+   ],
+   "key": [
+    6,
+    7,
+    14,
+    15,
+    19,
+    22,
+    27
+   ]
+  },
+  "9": {
+   "who": "Mormon narrates; Nephi speaks to the judges and gives a second sign.",
+   "to": "Five men who go to check Nephi's words, the corrupt judges, and Seantum, the murderer of the chief judge Seezoram.",
+   "where": "Zarahemla, about 23 to 21 BC. Five men run to the judgment seat, find the chief judge Seezoram dead as Nephi said, and faint in astonishment, then are jailed as suspects. The judges accuse Nephi of plotting the murder. Nephi answers with a second, detailed prophecy: the victim's brother Seantum will deny it, be found with blood on his cloak, and confess. Everything happens as foretold, and some believe while others call Nephi a god.",
+   "expect": [
+    "The five agree to believe if the judge is truly dead, and they are converted in prison (verses 2 and 39).",
+    "The judges assume Nephi wants to make himself a great man (verse 16).",
+    "Nephi's precise prophecy about Seantum, including blood on his cloak, and its fulfillment (verses 26 to 37).",
+    "Some say Nephi is a prophet, while others say he must be a god (verses 40 to 41)."
+   ],
+   "key": [
+    2,
+    16,
+    21,
+    25,
+    31,
+    36,
+    37,
+    41
+   ]
+  },
+  "10": {
+   "who": "Mormon narrates; the Lord speaks to Nephi.",
+   "to": "Nephi, son of Helaman, and then the divided people he warns.",
+   "where": "Zarahemla and the surrounding land, about 21 BC. Left alone by the dispersing crowd, Nephi walks home pondering, much cast down, when the Lord's voice comes to him. Because he has declared the word with unwearyingness and sought God's will rather than his own life, the Lord promises he will ask nothing contrary to God's will and gives him the sealing power over the people. Nephi turns around immediately to preach, is carried by the Spirit from crowd to crowd, and the nation slides into civil war.",
+   "expect": [
+    "Revelation comes while Nephi is pondering on his way home (verses 2 to 3).",
+    "The Lord praises his unwearyingness and trust: he will not ask contrary to God's will (verses 4 to 5).",
+    "The sealing power: what Nephi seals on earth is sealed in heaven (verse 7).",
+    "Nephi does not go home but returns at once to preach (verse 12)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    7,
+    12,
+    16
+   ]
+  },
+  "11": {
+   "who": "Mormon narrates; Nephi's prayers for a famine and then for rain are quoted.",
+   "to": "The Nephites and Lamanites through fourteen years of war, famine, repentance, peace and renewed robber attacks.",
+   "where": "Throughout the land, about 20 to 7 BC. Civil war spreads, so Nephi asks the Lord to send famine rather than let the people die by the sword. Humbled, they sweep away the Gadianton band, and Nephi prays for rain. A short peace follows, the church spreads, and strife over doctrine is calmed by revelation. Then dissenters rebuild the robber band in the mountains, defeat the armies sent against them, and the people again forget God. The chapter shows the cycle of pride in fast motion.",
+   "expect": [
+    "Nephi uses his sealing power with mercy, choosing famine to stir remembrance (verses 4 to 5).",
+    "His prayer for rain reminds the Lord of His promise to spare a repentant people (verses 10 to 16).",
+    "Disputes over doctrine are ended through revelation and preaching (verses 22 to 23).",
+    "The quick return to pride, year by year (verses 34 to 37)."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    10,
+    16,
+    17,
+    23,
+    37
+   ]
+  },
+  "12": {
+   "who": "Mormon, pausing the history to give his own reflection.",
+   "to": "Readers of the record, about the unsteady hearts of people who forget God when they prosper.",
+   "where": "A commentary chapter placed after the events of about 20 to 7 BC. Mormon reflects that the Lord blesses those who trust Him, yet people forget Him at the very time He prospers them, and remember Him only through chastening. He contrasts human weakness with the power of God's voice over earth, mountains and seas, and closes with hope that all might repent and be saved. It is one of Mormon's most important \"thus we see\" passages.",
+   "expect": [
+    "Prosperity as the very moment people harden their hearts (verses 1 to 3).",
+    "The famous contrast: quick to do iniquity, slow to do good (verse 4).",
+    "People as less than the dust, which at least obeys God's voice (verses 7 to 8).",
+    "Repentance is declared so that people might be saved (verses 22 to 24)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    23,
+    24
+   ]
+  },
+  "13": {
+   "who": "Samuel the Lamanite, a prophet sent by the Lord; Mormon introduces him.",
+   "to": "The Nephites of Zarahemla, who have cast him out of their city.",
+   "where": "The wall of Zarahemla, about 6 BC. The Nephites remain wicked while the Lamanites strictly keep the commandments. Samuel, cast out after preaching many days, is told by the Lord to return, and when barred from the city he climbs its wall and prophesies. He warns that within 400 years the Nephites will be destroyed unless they repent, that the city is spared only for the righteous, and that riches set above God will become slippery. A Lamanite calling Nephites to repentance reverses the book's usual roles.",
+   "expect": [
+    "The four hundred year warning, later fulfilled as Mormon records (verses 5, 9 and 10).",
+    "The city is spared for the sake of the righteous who live in it (verses 13 to 14).",
+    "People reject true prophets but welcome those who say all is well (verses 26 to 28).",
+    "Riches become slippery, and happiness cannot be found in doing iniquity (verses 31 and 38)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    14,
+    22,
+    27,
+    38
+   ]
+  },
+  "14": {
+   "who": "Samuel the Lamanite, continuing his prophecy from the wall.",
+   "to": "The Nephites of Zarahemla, about the signs of Christ's birth and death.",
+   "where": "The wall of Zarahemla, about 6 BC. Samuel gives a precise sign: in five years the Son of God will come, marked by a night without darkness and a new star. He then gives signs of Christ's death: three days of darkness, storms, earthquakes, broken rocks and opened graves. Between the signs he teaches why Christ must die, how the Resurrection redeems all from the first death, and how repentance saves from the second. He ends with a strong statement of agency. These signs are fulfilled in 3 Nephi 1 and 8.",
+   "expect": [
+    "Signs of the birth: a day, a night and a day with no darkness, and a new star (verses 2 to 5).",
+    "Christ as Creator and the Father of heaven and of earth (verse 12).",
+    "Christ's death and resurrection overcome the first death; repentance protects from a second death (verses 15 to 19).",
+    "Agency: whoever perishes perishes unto himself, for God has made you free (verses 30 to 31)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    12,
+    16,
+    20,
+    30,
+    31
+   ]
+  },
+  "15": {
+   "who": "Samuel the Lamanite, concluding his prophecy.",
+   "to": "The Nephites, contrasted with Samuel's own people, the converted Lamanites.",
+   "where": "The wall of Zarahemla, about 6 BC. Samuel warns that Nephite homes will be left desolate, then turns to his own people. The converted Lamanites are firm and steadfast, bury their weapons, and work to bring their brethren to the truth. Because of that firmness the Lord will prolong their days and restore them in the latter days, while the Nephites face destruction unless they repent. The chapter carries the Book of Mormon's long promise to Lehi's descendants into the last days.",
+   "expect": [
+    "The Lord chastens the Nephites because He loves them (verse 3).",
+    "Converted Lamanites are firm and steadfast once enlightened (verses 7 to 10).",
+    "The latter-day promise to restore the Lamanites to knowledge of their Redeemer (verses 12 to 13 and 16).",
+    "Greater light means greater accountability for the Nephites (verses 15 and 17)."
+   ],
+   "key": [
+    3,
+    7,
+    8,
+    12,
+    13,
+    16,
+    17
+   ]
+  },
+  "16": {
+   "who": "Mormon narrates, closing the record kept by Helaman and his sons.",
+   "to": "The people of Zarahemla, both those who believe Samuel and those who reject him.",
+   "where": "Zarahemla, about 6 to 1 BC. Believers seek out Nephi for baptism, while others shoot arrows and throw stones at Samuel, who cannot be hit and then escapes to his own land, never heard of again among the Nephites. Over the next years signs begin and angels appear, yet most harden their hearts, reasoning that a Christ is unlikely and that the prophets' tradition keeps them in ignorance. These arguments set up the crisis over the sign of Christ's birth in 3 Nephi 1.",
+   "expect": [
+    "Samuel cannot be hit by stones or arrows, and more believe because of it (verses 2 to 3).",
+    "Nephi baptizes and works miracles so people will recognize the signs when they come (verses 4 to 5).",
+    "Angels appear to wise men with glad tidings (verse 14).",
+    "The arguments of unbelief: it is not reasonable, why not here, and we cannot see it ourselves (verses 16 to 21)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    14,
+    16,
+    18,
+    20,
+    22
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

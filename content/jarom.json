@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "book": "Jarom",
+ "overview": {
+  "tagline": "A short record by Enos's son Jarom, covering about sixty years of Nephite growth, prosperity, war and prophetic warning.",
+  "facts": [
+   [
+    "Written by",
+    "Jarom, son of Enos"
+   ],
+   [
+    "Covers",
+    "About 420 to 361 BC"
+   ],
+   [
+    "Where",
+    "The land of Nephi"
+   ],
+   [
+    "Length",
+    "1 chapter"
+   ]
+  ],
+  "setting": "Jarom kept the small plates mainly to preserve the family genealogy, and he says little of his own revelations because his fathers had already revealed the plan of salvation. His brief record spans roughly 200 to 238 years after Lehi left Jerusalem. The Nephites have spread over the land, become rich and skilled in metalwork, building and weapons, and have defended themselves against the more numerous Lamanites under kings and leaders who were mighty in faith. Prophets, priests and teachers labor patiently to keep the people from destruction, teaching them to look forward to the Messiah as though He had already come.",
+  "themes": [
+   "Revelation is available to all who are not stiffnecked and have faith (1:4).",
+   "Keep the commandments and prosper in the land (1:9 to 10).",
+   "The law of Moses was given to point people to the Messiah (1:11).",
+   "Persistent teaching and warning preserve a people (1:12)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Prosperity under warning",
+    "Jarom summarizes about sixty years of growth, war, and prophetic labor, then passes the plates to Omni."
+   ]
+  ],
+  "expect": [
+   "The book is only 15 verses long, and Jarom explains why he writes so little.",
+   "A rare description of Nephite craftsmanship in metals, buildings and tools (verse 8)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Jarom, son of Enos.",
+   "to": "Future readers, especially the Lamanites, for whose benefit the small plates were kept.",
+   "where": "In the land of Nephi, about 420 to 361 BC. Jarom writes briefly to keep the genealogy. He reports that after 200 years the Nephites were strong, kept the law of Moses and the Sabbath, and had strict laws. Though the Lamanites attacked many times, faithful kings and leaders helped the Nephites withstand them. Prophets warned that disobedience would bring destruction and taught the people to believe in the coming Messiah as if He had already come. After 238 years Jarom gives the plates to his son Omni.",
+   "expect": [
+    "Why Jarom adds no new revelations (verse 2).",
+    "Many who are not stiffnecked have communion with the Holy Spirit (verse 4).",
+    "Believing in the Messiah as though He already was (verse 11)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    9,
+    11,
+    12
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

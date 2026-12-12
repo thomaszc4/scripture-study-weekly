@@ -1,0 +1,675 @@
+{
+ "schema": 1,
+ "book": "Mosiah",
+ "overview": {
+  "tagline": "The book of Mosiah traces two Nephite peoples, one in Zarahemla under righteous kings and one in the land of Nephi under a wicked king, until they reunite, the church is founded, and kings give way to judges.",
+  "facts": [
+   [
+    "Written by",
+    "Mormon, abridging the large plates of Nephi kept by king Benjamin and king Mosiah, including the record of Zeniff (chapters 9 to 22) and an account of Alma's people (chapters 23 to 24)"
+   ],
+   [
+    "Covers",
+    "About 130 to 91 BC, with a flashback reaching back to about 200 BC"
+   ],
+   [
+    "Where",
+    "The land of Zarahemla, the land of Nephi (Lehi-Nephi), and the wilderness between them, including the waters of Mormon and the land of Helam"
+   ],
+   [
+    "Length",
+    "29 chapters"
+   ],
+   [
+    "Named for",
+    "King Mosiah, son of king Benjamin, who reigned about 124 to 91 BC"
+   ]
+  ],
+  "setting": "Some years before the book opens, the first Mosiah led the Nephites out of the land of Nephi to Zarahemla, where they joined the people of Zarahemla (Omni 1:12 to 19). Mosiah opens about 130 BC with his grandson, the aged king Benjamin, and his great final address, then follows his son Mosiah. In chapters 7 and 8 a search party led by Ammon finds the descendants of Zeniff, who had gone back to the land of Nephi about 200 BC. That discovery opens a long flashback: Zeniff's own record, the wicked reign of his son Noah, the martyrdom of Abinadi, and the conversion of Alma, who founds a church in secret at the waters of Mormon. Two groups, Limhi's people and Alma's people, each fall into bondage and are each delivered, by different means, back to Zarahemla. The book then follows the church under Alma, the miraculous conversion of Alma the Younger and the sons of Mosiah, the translation of the Jaredite record, and the end of Nephite kingship as Mosiah establishes the reign of the judges about 91 BC.",
+  "themes": [
+   "Service to others is service to God, and the natural man is overcome only through the Atonement of Christ (2:17; 3:19).",
+   "A mighty change of heart and becoming the children of Christ through covenant (5:2 and 5:7; 27:24 to 26).",
+   "Christ as the center of the law of Moses: Abinadi's witness that God Himself will come down and redeem His people (13:28 to 35; 15:1 to 9; 16:14 to 15).",
+   "The baptismal covenant and a church built on unity and caring for the poor (18:8 to 10; 18:21; 18:27 to 29).",
+   "Deliverance from bondage, whether gradual or sudden, as the Lord eases burdens and answers humble prayer (21:14 to 16; 24:13 to 15).",
+   "The dangers of wicked kings and the blessing of government by the voice of the people (23:7 to 8; 29:16 to 27)."
+  ],
+  "structure": [
+   [
+    1,
+    6,
+    "King Benjamin's final address",
+    "Benjamin prepares his son, delivers his sermon at the temple, the people covenant to take on Christ's name, and Mosiah begins to reign."
+   ],
+   [
+    7,
+    8,
+    "Ammon finds the people of Limhi",
+    "A search party from Zarahemla finds Limhi's people in bondage in the land of Nephi and learns of the Jaredite plates and of seers."
+   ],
+   [
+    9,
+    10,
+    "The record of Zeniff",
+    "The flashback begins: Zeniff leads a group back to the land of Nephi, makes a treaty with the Lamanites, and defends his people."
+   ],
+   [
+    11,
+    17,
+    "King Noah and the prophet Abinadi",
+    "Noah's wicked reign, Abinadi's call to repentance and witness of Christ, and his death by fire."
+   ],
+   [
+    18,
+    18,
+    "The church at the waters of Mormon",
+    "Alma teaches Abinadi's words in secret, baptizes believers, and organizes the church before fleeing."
+   ],
+   [
+    19,
+    22,
+    "Limhi's people in bondage and escape",
+    "Noah is overthrown and killed, Limhi rules under Lamanite tribute, and Gideon's plan brings the people to Zarahemla."
+   ],
+   [
+    23,
+    24,
+    "Alma's people in bondage and escape",
+    "Alma's people settle Helam, fall under Amulon, have their burdens eased, and are delivered by the Lord."
+   ],
+   [
+    25,
+    26,
+    "Reunion and the church in Zarahemla",
+    "The records are read to all the people, Limhi's people are baptized, and the Lord teaches Alma how to handle sin in the church."
+   ],
+   [
+    27,
+    27,
+    "The conversion of Alma the Younger",
+    "An angel stops Alma the Younger and the sons of Mosiah, and they are born again and begin to repair the harm they did."
+   ],
+   [
+    28,
+    29,
+    "Missions, records and the reign of the judges",
+    "Mosiah's sons go to the Lamanites, Mosiah translates the Jaredite record, and judges replace kings."
+   ]
+  ],
+  "expect": [
+   "The story jumps back in time at chapter 9; chapters 9 to 24 tell earlier events that catch up to chapter 7 in chapters 21 and 22, so the timeline is easier to follow with that in mind.",
+   "Two parallel bondage stories (chapters 19 to 22 and 23 to 24) invite comparison: one people is delivered slowly after repeated failure, the other suddenly after patient faith.",
+   "Abinadi quotes and explains Isaiah 53 and parts of Isaiah 52 in chapters 12 to 16, so reading Isaiah alongside helps.",
+   "Several people share names: two kings named Mosiah, two Almas (father and son), and an Ammon in chapter 7 who is different from Ammon the son of Mosiah."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon, abridging the record, telling of King Benjamin.",
+   "to": "Benjamin's three sons, then especially his son Mosiah.",
+   "where": "In the land of Zarahemla, about 130 to 124 BC, during a time of peace. The aging King Benjamin teaches his sons why the brass plates and the plates of Nephi matter: without them the people would have lost God's commandments and dwindled in unbelief. He then tells Mosiah to gather the people to the temple, where Benjamin will name him king and give the people a name that will never be blotted out except through transgression. He hands Mosiah the records, the sword of Laban, and the Liahona, setting up the great sermon that follows.",
+   "expect": [
+    "Why the records saved the Nephites from ignorance and unbelief (verses 3 to 5).",
+    "A charge to search the records diligently (verse 7).",
+    "The promise of a name that will never be blotted out (verses 11 to 12).",
+    "The Liahona worked according to heed and diligence (verses 16 to 17)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    16
+   ]
+  },
+  "2": {
+   "who": "King Benjamin, speaking from a tower at the temple.",
+   "to": "All the people of Zarahemla, gathered by families in tents facing the temple.",
+   "where": "At the temple in Zarahemla, about 124 BC. So many people gather that Benjamin speaks from a tower and has his words written down and sent through the crowd. He opens by reviewing his life of service, teaching that serving others is serving God, and that we remain forever indebted to the God who lends us breath. He announces that Mosiah will be king and warns of the state of those who knowingly rebel, contrasting it with the blessed state of the faithful. This is the opening of one of the great sermons of the Book of Mormon.",
+   "expect": [
+    "Families pitching tents with their doors toward the temple (verses 5 to 6).",
+    "Service to fellow beings is service to God (verse 17).",
+    "Unprofitable servants, indebted forever (verses 21 to 25).",
+    "The blessed and happy state of those who keep the commandments (verse 41)."
+   ],
+   "key": [
+    9,
+    17,
+    18,
+    21,
+    22,
+    41
+   ]
+  },
+  "3": {
+   "who": "King Benjamin, repeating the words of an angel.",
+   "to": "The people of Zarahemla at the temple.",
+   "where": "At the temple in Zarahemla, about 124 BC. Benjamin delivers a message an angel gave him, glad tidings of great joy: the Lord Omnipotent will come to earth, heal and work miracles, suffer so that blood comes from every pore, be named Jesus Christ, be crucified, and rise the third day. The angel teaches that salvation comes only through Christ, that His blood atones for little children and those who sin in ignorance, and that the natural man must yield to the Holy Spirit and become as a child. This is one of the clearest prophecies of Christ's mortal ministry anywhere in scripture.",
+   "expect": [
+    "Details of Christ's life and suffering, including His mother's name, given more than a century before His birth (verses 5 to 10).",
+    "Who is covered by the Atonement without knowing the law, including little children (verses 11, 16, 18).",
+    "The law of Moses avails nothing without His atonement (verse 15).",
+    "Putting off the natural man and becoming a saint (verse 19)."
+   ],
+   "key": [
+    5,
+    7,
+    8,
+    17,
+    18,
+    19
+   ]
+  },
+  "4": {
+   "who": "King Benjamin, continuing his sermon.",
+   "to": "The people of Zarahemla, now humbled and newly forgiven.",
+   "where": "At the temple in Zarahemla, about 124 BC. The people fall to the earth, plead for the atoning blood of Christ to be applied, and receive a remission of their sins with peace of conscience. Benjamin then teaches how to keep that forgiveness day to day: remember God's greatness and your own nothingness, pray daily, live peaceably, teach children well, and give to the poor, since we are all beggars before God. He closes with practical counsel to act in wisdom and order and to watch our thoughts, words and deeds.",
+   "expect": [
+    "The people's plea for mercy and their joy (verses 2 to 3).",
+    "Retaining a remission of sins from day to day (verses 11 to 12, 26).",
+    "Are we not all beggars? (verses 16 to 21).",
+    "Not running faster than you have strength (verse 27)."
+   ],
+   "key": [
+    2,
+    3,
+    12,
+    19,
+    27,
+    30
+   ]
+  },
+  "5": {
+   "who": "King Benjamin and his people, responding together.",
+   "to": "The people who have just covenanted with God.",
+   "where": "At the temple in Zarahemla, about 124 BC. When Benjamin asks if they believe, the people answer with one voice that the Spirit has wrought a mighty change in their hearts and they have no more desire to do evil. They covenant to obey God all their days. Benjamin tells them they are now the children of Christ, spiritually begotten of Him, and that the promised new name is His name. He urges them to keep that name written in their hearts and to be steadfast and immovable, so Christ may seal them His.",
+   "expect": [
+    "The mighty change of heart (verse 2).",
+    "Becoming sons and daughters of Christ through covenant (verse 7).",
+    "Taking His name upon you and keeping it written in your heart (verses 8 to 12).",
+    "Being steadfast and immovable (verse 15) so that Christ may seal you His."
+   ],
+   "key": [
+    2,
+    5,
+    7,
+    8,
+    12,
+    15
+   ]
+  },
+  "6": {
+   "who": "Mormon, narrating.",
+   "to": "King Benjamin's people and the start of King Mosiah's reign.",
+   "where": "In Zarahemla, about 124 to 121 BC. Benjamin records the names of everyone who entered the covenant, and every soul old enough did so. He consecrates Mosiah as king, appoints priests to keep reminding the people of their oath, and sends families home. Mosiah begins to reign at age thirty, about 476 years after Lehi left Jerusalem, and Benjamin dies three years later. Like his father, Mosiah works the land himself so he will not burden his people.",
+   "expect": [
+    "Everyone but little children taking the name of Christ (verse 2).",
+    "Priests appointed to help people remember their covenant (verse 3).",
+    "Mosiah tilling the earth like his father (verse 7)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
+  },
+  "7": {
+   "who": "Mormon, narrating Ammon's expedition, with King Limhi's speech.",
+   "to": "Ammon and his companions, then Limhi's people gathered at their temple.",
+   "where": "About 121 BC. Mosiah lets sixteen strong men, led by Ammon, a descendant of Zarahemla, search for the colony that left Zarahemla generations earlier. After forty days of wandering they reach the land of Nephi, where King Limhi, grandson of Zeniff, imprisons them, then rejoices to learn who they are. Limhi tells his people that their bondage to the Lamanites, who take half of all they have, came from their own iniquity and from killing a prophet who testified of Christ. He promises deliverance if they turn to the Lord with full purpose of heart. The story now begins a long flashback.",
+   "expect": [
+    "Ammon's search party and their arrest (verses 2 to 8).",
+    "Limhi's three generations: Zeniff, Noah, Limhi (verse 9).",
+    "The prophet who was slain for teaching that God would take flesh, foreshadowing Abinadi (verses 26 to 28).",
+    "Sowing filthiness and reaping the whirlwind (verses 29 to 31)."
+   ],
+   "key": [
+    9,
+    15,
+    20,
+    26,
+    27,
+    33
+   ]
+  },
+  "8": {
+   "who": "Mormon, narrating Ammon's conversation with King Limhi.",
+   "to": "King Limhi and his people.",
+   "where": "In the city of Lehi-Nephi, about 121 BC. Ammon tells Limhi's people what has happened in Zarahemla and teaches them King Benjamin's last words. Limhi shows him their records, then tells of 43 men who searched for Zarahemla but found a land covered with bones and ruins, and brought back 24 gold plates no one could read. Ammon explains that King Mosiah has interpreters and is a seer, which leads to a teaching on what a seer is. The gold plates are the Jaredite record, later abridged by Moroni as the book of Ether.",
+   "expect": [
+    "The lost expedition's discovery of ruins, bones and 24 gold plates (verses 7 to 11).",
+    "The interpreters and what it means to be a seer (verses 13 to 17).",
+    "Limhi's praise of the Lord's works and lament over people who will not seek wisdom (verses 19 to 21)."
+   ],
+   "key": [
+    8,
+    9,
+    13,
+    16,
+    17,
+    20
+   ]
+  },
+  "9": {
+   "who": "Zeniff, writing his own record in the first person.",
+   "to": "The account of his colony that left Zarahemla to resettle the land of Nephi.",
+   "where": "This chapter starts the record of Zeniff, a flashback to about 200 to 187 BC. Zeniff, once a spy who saw good among the Lamanites, survives a bloody split in a first expedition and then leads a second group back to reclaim the land of their fathers. King Laman cunningly gives them the cities of Lehi-Nephi and Shilom, planning to enslave them once they prosper. After twelve years the Lamanites attack, and Zeniff's people, crying to the Lord, drive them out. These events explain how Limhi's people came to be in bondage.",
+   "expect": [
+    "Zeniff calls himself over-zealous, a word Limhi also uses (verse 3; compare 7:21).",
+    "King Laman's hidden motive in giving up the land (verses 10 to 12).",
+    "Going to battle in the strength of the Lord after remembering past deliverance (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    10,
+    17,
+    18
+   ]
+  },
+  "10": {
+   "who": "Zeniff, continuing his record.",
+   "to": "His people, and the account of their war with the Lamanites.",
+   "where": "In the land of Lehi-Nephi, about 187 to 160 BC. Zeniff's people enjoy 22 years of peace, with men farming and women making fine cloth, while guards watch the borders. When King Laman dies, his son stirs up war. Zeniff, now old, explains the Lamanite traditions that fuel their hatred: they believe Laman and Lemuel were wronged by Nephi in the wilderness, on the sea and in the promised land. Trusting the Lord, Zeniff's people win, and he confers the kingdom on his son Noah.",
+   "expect": [
+    "A careful summary of the Lamanite grievances against Nephi, told from the Nephite side (verses 12 to 17).",
+    "How false traditions passed from parents to children create lasting hatred (verse 17).",
+    "Old Zeniff going to battle in the strength of the Lord (verse 10)."
+   ],
+   "key": [
+    5,
+    10,
+    12,
+    17,
+    19,
+    22
+   ]
+  },
+  "11": {
+   "who": "Mormon, abridging the record of Zeniff's people.",
+   "to": "King Noah and his people, and the prophet Abinadi's first warning.",
+   "where": "In the land of Lehi-Nephi, about 160 to 150 BC. Zeniff's son Noah takes many wives and concubines, replaces his father's priests with proud ones, and taxes the people a fifth of everything to pay for elegant buildings, a fine palace and a high tower. The people grow idle, drink heavily and boast in their strength. Then Abinadi appears and warns that unless they repent they will be brought into bondage. Noah orders his death, but the Lord protects him for now. The contrast with King Benjamin in Zarahemla is striking.",
+   "expect": [
+    "How Noah's taxes funded his luxury (verses 3 to 6).",
+    "The gold-trimmed seats with a breastwork where priests spoke flattering words (verse 11).",
+    "Abinadi's warning of bondage (verses 20 to 25).",
+    "Noah's defiant question about who the Lord is (verse 27)."
+   ],
+   "key": [
+    2,
+    6,
+    19,
+    20,
+    27,
+    29
+   ]
+  },
+  "12": {
+   "who": "Abinadi the prophet, and King Noah's priests.",
+   "to": "King Noah, his people, and his council of priests.",
+   "where": "In the city of Nephi, about 148 BC. Two years later Abinadi returns in disguise and prophesies bondage, famine, and Noah's death. He is bound and brought to the king, and the priests try to trap him with questions. One asks him to explain Isaiah's words about the beautiful feet of those who bring good tidings. Abinadi turns the question on them: if they teach the law of Moses, why don't they keep it, and do they really think salvation comes by the law? He begins reciting the Ten Commandments.",
+   "expect": [
+    "Abinadi's vivid images of Noah's life as a garment in a hot furnace (verse 3).",
+    "A promise that a record of this people would be preserved for other nations (verse 8).",
+    "The priests' question from Isaiah 52 about beautiful feet on the mountains (verses 20 to 24).",
+    "Abinadi asking whether salvation comes by the law of Moses (verses 29 to 32)."
+   ],
+   "key": [
+    1,
+    3,
+    8,
+    21,
+    29,
+    31
+   ]
+  },
+  "13": {
+   "who": "Abinadi, speaking with power before King Noah's court.",
+   "to": "King Noah and his priests.",
+   "where": "In King Noah's court, about 148 BC. Noah orders Abinadi slain, but the priests cannot touch him because his face shines like Moses' on Sinai. Abinadi finishes reading the Ten Commandments and declares they have not taught them. He then explains that the law of Moses, with its daily performances, was given to a stiffnecked people to keep them mindful of God, and that every part of it was a type of things to come. Salvation does not come by the law alone but through the Atonement God Himself will make. He sets up his testimony that God will come down and suffer.",
+   "expect": [
+    "Abinadi's face shining with exceeding luster (verse 5).",
+    "What they do with him will be a type and shadow of things to come (verse 10).",
+    "Salvation does not come by the law alone (verse 28).",
+    "Why the law was given and what it pointed to (verses 29 to 31)."
+   ],
+   "key": [
+    5,
+    10,
+    28,
+    30,
+    31,
+    33
+   ]
+  },
+  "14": {
+   "who": "Abinadi, quoting the prophet Isaiah.",
+   "to": "King Noah and his priests.",
+   "where": "Still before King Noah's court, about 148 BC. To show that the prophets testified of a suffering Messiah, Abinadi recites Isaiah 53 in full: the prophecy of a servant who is rejected by men, carries our griefs, is wounded for our sins, and goes silently to His death like a lamb. The text closely matches the King James Bible. This chapter answers the priests' question about Isaiah, and in chapter 15 Abinadi explains it, teaching who the servant's seed are. He would soon die himself for this testimony.",
+   "expect": [
+    "This chapter is Isaiah 53, quoted by Abinadi as evidence that God Himself would suffer.",
+    "The servant as a man of sorrows (verse 3).",
+    "With his stripes we are healed (verse 5).",
+    "He shall see his seed, which Abinadi explains in Mosiah 15 (verse 10)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    7,
+    10,
+    12
+   ]
+  },
+  "15": {
+   "who": "The prophet Abinadi, still speaking as a prisoner before king Noah and his priests.",
+   "to": "King Noah and his priests in the city of Nephi, who claimed to teach the law of Moses but did not live it.",
+   "where": "In king Noah's court in the city of Nephi, about 148 BC. Having quoted Isaiah 53, Abinadi now explains it: God Himself will come in the flesh as the Son, submit His will to the Father, and stand between His people and justice. He then answers the priests' earlier question about Isaiah 52 by describing Christ's seed and those whose feet are beautiful on the mountains, and he teaches the first resurrection. This chapter is one of the Book of Mormon's clearest explanations of how Christ is both the Father and the Son.",
+   "expect": [
+    "Abinadi explains how Christ is called both the Father and the Son, and why they are one God (verses 1 to 5).",
+    "The will of the Son is swallowed up in the will of the Father, and Christ stands between His people and justice (verses 7 to 9).",
+    "Abinadi answers Isaiah's question about who Christ's seed are, and returns to the beautiful feet on the mountains, the very passage the priests had asked about (verses 10 to 18).",
+    "The first resurrection includes the faithful, those who died without the gospel, and little children, but not those who knowingly rebel (verses 21 to 27)."
+   ],
+   "key": [
+    1,
+    5,
+    7,
+    9,
+    11,
+    18,
+    24,
+    27
+   ]
+  },
+  "16": {
+   "who": "Abinadi, finishing his testimony before king Noah's court.",
+   "to": "King Noah and his priests, and by extension all who hear the law but trust in it without Christ.",
+   "where": "Still in king Noah's court in the city of Nephi, about 148 BC. Abinadi stretches out his hand and closes his sermon. He describes the fall of mankind, the natural state of those who persist in sin, and how Christ's coming and resurrection break the bands of death. He ends by telling the priests that if they teach the law of Moses, they must teach that it points to Christ. These are his last words before he is condemned.",
+   "expect": [
+    "A description of fallen humanity as carnal, sensual and devilish, and of the person who persists in that nature (verses 3 to 5).",
+    "Without Christ's coming there could be no redemption, and without His rising no resurrection (verses 6 to 8).",
+    "Christ as a light and life that can never be darkened (verse 9).",
+    "The arms of mercy were extended, and those who would not come chose their own end (verse 12)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    9,
+    12,
+    15
+   ]
+  },
+  "17": {
+   "who": "Mormon narrates from Zeniff's record; Abinadi speaks his final testimony.",
+   "to": "King Noah, his priests, and the young priest Alma, who believes.",
+   "where": "The city of Nephi, about 148 BC. When Abinadi finishes, a young priest named Alma pleads for his life, is cast out, and hides to write down all of Abinadi's words. Noah nearly releases Abinadi out of fear, but the priests stir him up again, and Abinadi is burned to death after prophesying that his killers will suffer the same death by fire. One prophet's martyrdom here produces the convert who will found the church among the Nephites.",
+   "expect": [
+    "Alma believes Abinadi, pleads for him, flees, and writes down his words (verses 2 to 4).",
+    "Abinadi refuses to take back his words and calls them a testimony against the king (verses 9 to 10).",
+    "King Noah wavers out of fear before the priests push him to kill Abinadi (verses 11 to 12).",
+    "Abinadi's prophecy of death by fire for Noah's seed, which is fulfilled later (verses 15 to 18; see 19:20 and Alma 25:9 to 12)."
+   ],
+   "key": [
+    2,
+    4,
+    9,
+    11,
+    15,
+    20
+   ]
+  },
+  "18": {
+   "who": "Mormon narrates from the records; Alma teaches and baptizes.",
+   "to": "The believers who gather in secret at the waters of Mormon, about 204 at first and later about 450.",
+   "where": "The place of Mormon, a wild border area of the land of Nephi, about 147 to 145 BC. Alma repents, secretly teaches Abinadi's words, and invites believers to enter a covenant by baptism. He baptizes Helam and about 204 others, organizes the church of Christ, ordains priests, and teaches them to live in unity, to work for their own support and to give to the needy. When king Noah discovers them, about 450 people flee into the wilderness. These verses hold one of scripture's fullest statements of the baptismal covenant.",
+   "expect": [
+    "Alma's statement of the baptismal covenant: bearing burdens, mourning with those who mourn, and standing as witnesses of God (verses 8 to 10).",
+    "The first baptism, of Helam, and the words Alma uses (verses 12 to 14).",
+    "How the new church is organized: priests, unity, the Sabbath, self-supporting teachers, and sharing with the poor (verses 18 to 29).",
+    "Mormon's tribute to the place where so many came to know their Redeemer (verse 30)."
+   ],
+   "key": [
+    8,
+    9,
+    10,
+    13,
+    17,
+    21,
+    27,
+    30
+   ]
+  },
+  "19": {
+   "who": "Mormon narrates the fall of king Noah's government.",
+   "to": "King Noah, his son Limhi, the captain Gideon, and Noah's divided people.",
+   "where": "The land of Nephi, about 145 to 121 BC. The king's army fails to find Alma's people, and the people divide. Gideon nearly kills Noah on the tower, but the Lamanites invade. Noah orders his men to abandon their families and flee; those who stay are spared when their daughters plead with the Lamanites. The men who fled later burn Noah to death, fulfilling Abinadi's words, and Noah's son Limhi becomes king over a people paying half of everything in tribute.",
+   "expect": [
+    "Gideon spares Noah on the tower when the Lamanite army appears (verses 4 to 8).",
+    "Noah commands the men to leave their wives and children, and many refuse (verses 11 to 12).",
+    "Noah suffers death by fire, as Abinadi had prophesied (verse 20; see 17:18).",
+    "Limhi, a just man, becomes king and swears to pay the Lamanites half of all they own (verses 17 and 26)."
+   ],
+   "key": [
+    7,
+    8,
+    12,
+    17,
+    20,
+    26
+   ]
+  },
+  "20": {
+   "who": "Mormon narrates; Limhi and his captain Gideon act and speak.",
+   "to": "Limhi's people and the Lamanite king who has been wronged.",
+   "where": "The land of Nephi and Shemlon, about 145 to 123 BC. Noah's former priests, afraid to return home, kidnap twenty-four Lamanite daughters. The Lamanites blame Limhi's people and attack. Limhi's outnumbered people win and capture the wounded Lamanite king, and Gideon realizes who took the daughters. Limhi explains, the king is pacified, and the unarmed Nephites meet the Lamanites in peace. The chapter shows how the sins of a few bring suffering on many, and how honesty can calm a war.",
+   "expect": [
+    "The wicked priests kidnap the Lamanite daughters (verses 3 to 5).",
+    "Limhi spares the wounded Lamanite king and asks why he broke his oath (verses 13 to 14).",
+    "Gideon names the real culprits and recognizes Abinadi's words being fulfilled (verses 17 to 21).",
+    "The unarmed people of Limhi go out with the Lamanite king, who pleads for them (verses 24 to 26)."
+   ],
+   "key": [
+    5,
+    14,
+    18,
+    21,
+    22,
+    26
+   ]
+  },
+  "21": {
+   "who": "Mormon narrates the bondage of Limhi's people.",
+   "to": "King Limhi and his people, and Ammon's small search party from Zarahemla.",
+   "where": "The land of Nephi, about 122 BC. Bound by oath not to kill them, the Lamanites burden and abuse Limhi's people. Three attempts to fight free fail and leave many widows. Humbled, the people cry to God, who is slow to answer because of their sins but begins to soften the Lamanites' hearts. This chapter catches up to the arrival of Ammon told in chapter 7 and explains the twenty-four gold plates found by Limhi's lost search party. Limhi's people now covenant with God but wait for someone with authority to baptize them.",
+   "expect": [
+    "Abinadi's words about burdens and bondage are fulfilled (verses 3 to 4; see 12:2 and 12:5).",
+    "Three failed battles, then deep humility and constant prayer (verses 7 to 14).",
+    "The Lord is slow to hear because of their sins, yet eases their burdens by degrees (verses 15 to 16).",
+    "Ammon's arrival and the record on plates of ore, which will become the book of Ether (verses 22 to 28)."
+   ],
+   "key": [
+    4,
+    13,
+    14,
+    15,
+    16,
+    27,
+    32
+   ]
+  },
+  "22": {
+   "who": "Mormon narrates; Gideon proposes the escape plan.",
+   "to": "King Limhi, Ammon, and the people of Limhi in bondage.",
+   "where": "The city of Nephi and the wilderness, about 121 BC. Limhi and Ammon gather the people to find a way out of bondage, since fighting has failed. Gideon proposes paying the last tribute of wine to the Lamanite guards and slipping out through the back pass while they sleep. The plan works, Ammon leads the people around Shilom to Zarahemla, and king Mosiah welcomes them along with their records and the gold plates of the Jaredites. This closes the story of Zeniff's colony, which began in chapter 9 and is now complete.",
+   "expect": [
+    "Limhi gathers the people to hear their voice before deciding, a hint of the change in government to come (verse 1).",
+    "Gideon's plan: extra wine for the guards and the secret pass through the back wall (verses 6 to 7).",
+    "Mosiah receives the people with joy, plus their records and the plates Limhi's men found (verses 13 to 14).",
+    "The Lamanite army that pursues them gets lost, which sets up the next chapter (verses 15 to 16)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    11,
+    13,
+    14
+   ]
+  },
+  "23": {
+   "who": "Mormon abridges Alma's own record, then adds his own comment on how the Lord tries His people.",
+   "to": "Alma and the roughly 450 believers who fled the waters of Mormon.",
+   "where": "The narrative steps back to about 145 BC and follows Alma's people, eight days into the wilderness, to a pleasant land they name Helam. Alma refuses to be their king, teaching that no one should think himself above another and that a king is only safe if always just. The people prosper, then a Lamanite army that had been lost chasing Limhi's people appears, along with Amulon and Noah's other wicked priests. Alma's people surrender peacefully, and Amulon is made ruler over them about 121 BC. Mormon pauses to say that the Lord tries His people's patience and faith.",
+   "expect": [
+    "Alma declines to be king and explains why, drawing on his own past with Noah (verses 6 to 14).",
+    "Mormon's comment that the Lord chastens and tries the faithful, yet lifts up all who trust Him (verses 21 to 22).",
+    "Alma calms his frightened people and they pray for the Lamanites' hearts to be softened (verses 27 to 28).",
+    "Amulon, leader of Noah's priests, becomes ruler over Alma's people (verses 31 to 39)."
+   ],
+   "key": [
+    7,
+    10,
+    13,
+    14,
+    21,
+    22,
+    27
+   ]
+  },
+  "24": {
+   "who": "Mormon abridges Alma's record; the voice of the Lord speaks to Alma's people.",
+   "to": "Alma's people in bondage under Amulon, and the Lamanites under king Laman.",
+   "where": "The land of Helam and the wilderness, about 145 to 120 BC. Amulon's priests become teachers among the Lamanites, teaching writing but not the Lord. Amulon persecutes Alma and forbids prayer on pain of death, so the people pray silently in their hearts. The Lord promises to ease their burdens so they cannot feel them, strengthens them, and finally puts the Lamanites into a deep sleep so the people can escape. After twelve days they reach Zarahemla. Read beside chapters 21 and 22, the chapter shows two ways the Lord delivers His people from bondage.",
+   "expect": [
+    "Amulon's brethren spread the Nephite language and record keeping among the Lamanites, but not the gospel (verses 4 to 7).",
+    "Forbidden to pray aloud, the people pour out their hearts silently, and God knows their thoughts (verses 11 to 12).",
+    "The Lord eases their burdens before He removes them, so they can stand as witnesses (verses 13 to 15).",
+    "A deep sleep on the Lamanites, and thanksgiving in the valley of Alma (verses 19 to 22)."
+   ],
+   "key": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    21
+   ]
+  },
+  "25": {
+   "who": "Mormon narrates; king Mosiah reads the records and Alma preaches.",
+   "to": "All the people in Zarahemla: Nephites, the people of Zarahemla, Limhi's people and Alma's people.",
+   "where": "The land of Zarahemla, about 120 BC. With both rescued groups now home, Mosiah gathers everyone and reads aloud the records of Zeniff's people and of Alma's people, and the listeners swing between joy, grief, gratitude and concern for the Lamanites. The children of Amulon take the name of Nephi. Alma preaches, baptizes Limhi and his people, and with Mosiah's permission organizes seven congregations that are still one church of God. This chapter brings the long flashback of chapters 9 to 24 back into the main story.",
+   "expect": [
+    "The people's mixed feelings as they hear the records read: joy, sorrow, thanks and anguish for the Lamanites (verses 7 to 11).",
+    "The children of Amulon reject their fathers' ways and take the name of Nephi (verse 12).",
+    "Limhi and his people are finally baptized, as promised in 21:35 (verses 17 to 18).",
+    "Many congregations, all one church, preaching only repentance and faith (verses 19 to 24)."
+   ],
+   "key": [
+    5,
+    10,
+    11,
+    17,
+    19,
+    22,
+    24
+   ]
+  },
+  "26": {
+   "who": "Mormon narrates; the voice of the Lord answers Alma's prayer about church discipline.",
+   "to": "Alma the high priest, and the members of the church who had fallen into sin.",
+   "where": "The land of Zarahemla, about 120 to 100 BC. Many of the rising generation, too young to have understood king Benjamin, do not believe and lead church members into sin. Unsure how to judge them, Alma takes the matter to king Mosiah, who hands it back, so Alma pours out his soul to the Lord. The Lord's answer sets the pattern for church discipline: forgive those who truly repent, as often as they repent, and do not count those who will not. The chapter also shows how quickly faith can fade in one generation.",
+   "expect": [
+    "The rising generation who did not believe because they could not understand, and could not understand because they did not believe (verses 1 to 4).",
+    "Alma fears doing wrong and pours out his whole soul to God (verses 13 to 14).",
+    "The Lord blesses Alma for believing Abinadi's words alone, and calls the church His own (verses 15 to 22).",
+    "Forgiveness as often as people repent, and the duty to forgive one another (verses 29 to 31)."
+   ],
+   "key": [
+    3,
+    13,
+    15,
+    22,
+    23,
+    29,
+    30,
+    31
+   ]
+  },
+  "27": {
+   "who": "Mormon narrates; an angel speaks, and Alma the Younger testifies of his own rebirth.",
+   "to": "Alma the Younger and the four sons of Mosiah, who were trying to destroy the church.",
+   "where": "The land of Zarahemla, about 100 to 92 BC. Mosiah forbids persecution of the church, but his own sons and Alma's son secretly work to tear it down. An angel appears in a voice like thunder, rebukes them, and says he has come because of the prayers of Alma's father. Alma the Younger is struck helpless for two days and nights while the priests fast and pray, then rises to testify that he has been born of God. The five young men spend their lives repairing the harm they did. This conversion shapes the rest of the Book of Mormon.",
+   "expect": [
+    "Mosiah's decree for equality and against persecution, with priests supporting themselves (verses 2 to 5).",
+    "The angel comes because of a father's faithful prayers (verse 14).",
+    "Alma's teaching that all must be born again and become new creatures (verses 24 to 26).",
+    "From the darkest abyss to marvelous light, and the young men's work to repair the injuries they caused (verses 29 and 35)."
+   ],
+   "key": [
+    8,
+    13,
+    14,
+    24,
+    25,
+    26,
+    29,
+    35
+   ]
+  },
+  "28": {
+   "who": "Mormon narrates; the Lord answers king Mosiah.",
+   "to": "King Mosiah and his four sons, who ask to preach to the Lamanites.",
+   "where": "The land of Zarahemla, about 92 BC. The sons of Mosiah, now converted, cannot bear the thought of any soul suffering forever, so they plead to go preach to the Lamanites. The Lord promises their safety and success, and they leave on the mission told later in the book of Alma. With no son willing to be king, Mosiah translates the Jaredite gold plates with the interpreters, explains what a seer is, and hands all the records and sacred objects to Alma the Younger. The chapter links Mosiah to the book of Alma and to the book of Ether.",
+   "expect": [
+    "The sons' desire that salvation reach every creature (verse 3).",
+    "The Lord's promise that many will believe and that Mosiah's sons will be delivered (verse 7).",
+    "The interpreters, two stones in the rims of a bow, and what makes someone a seer (verses 13 to 16).",
+    "The Jaredite record reaching back to the tower and to Adam, which Moroni later abridges as the book of Ether (verses 17 to 19)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    13,
+    16,
+    17,
+    20
+   ]
+  },
+  "29": {
+   "who": "King Mosiah, writing to his people; Mormon narrates the outcome.",
+   "to": "All the Nephites in the land of Zarahemla, who wanted a new king.",
+   "where": "The land of Zarahemla, about 92 to 91 BC. The people want Aaron, son of Mosiah, as king, but he and his brothers have chosen missionary work. Mosiah writes to the people explaining why a king is only safe if he is always just, using king Noah as the warning, and proposes judges chosen by the voice of the people, with ways to check judges who do wrong. The people gladly accept and elect Alma the Younger as the first chief judge. Alma the Elder and Mosiah both die, ending the reign of the Nephite kings and opening the reign of the judges, about 509 years after Lehi left Jerusalem.",
+   "expect": [
+    "Why it is better to be judged by God than by man, and why kings are only good when always just (verses 12 to 13).",
+    "King Noah as the example of how much harm one wicked king does (verses 17 to 23).",
+    "Doing business by the voice of the people, and the warning about when that voice chooses wrong (verses 26 to 27).",
+    "Every person answering for their own sins, and Alma becoming the first chief judge (verses 38 and 42)."
+   ],
+   "key": [
+    13,
+    16,
+    20,
+    26,
+    27,
+    32,
+    38,
+    44
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}

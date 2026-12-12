@@ -1,0 +1,1368 @@
+{
+ "schema": 1,
+ "book": "Alma",
+ "overview": {
+  "tagline": "The longest book in the Book of Mormon: Alma the Younger's ministry of preaching and doctrine, followed by the long wars of Captain Moroni and the faith of Helaman's young warriors.",
+  "facts": [
+   [
+    "Written by",
+    "Alma the Younger (chapters 1 to 44), then his sons Helaman and Shiblon (45 to 63); abridged by Mormon"
+   ],
+   [
+    "Covers",
+    "About 91 to 52 BC"
+   ],
+   [
+    "Where",
+    "Zarahemla and the Nephite lands, the land of Nephi among the Lamanites, Ammonihah, Antionum, and the borders by the east and west seas"
+   ],
+   [
+    "Length",
+    "63 chapters"
+   ],
+   [
+    "Source",
+    "The large plates of Nephi, abridged by Mormon"
+   ]
+  ],
+  "setting": "Alma opens in the first year of the reign of the judges, about 91 BC, after King Mosiah has replaced kingship with judges chosen by the voice of the people. Alma the Younger, once an enemy of the church and now its high priest, serves as the first chief judge until about 83 BC, when he gives up the judgment seat to preach full time. His missions take him to Zarahemla, Gideon, Ammonihah, Melek and the apostate Zoramites, while his friends the sons of Mosiah spend about fourteen years converting thousands of Lamanites in the land of Nephi. The second half follows the Nephite wars from about 74 BC, when the young Captain Moroni takes command, through the treachery of Amalickiah and Ammoron, the rebellion of the king-men, and the stripling warriors led by Alma's son Helaman. Mormon includes whole sermons and full copies of letters, and adds his own \"thus we see\" lessons, so the book reads as both scripture and history, closing about 52 BC as the records pass to Helaman's son.",
+  "themes": [
+   "Spiritual rebirth: being born of God and receiving His image in one's countenance (5:14; 36:17 to 20).",
+   "Christ's Atonement is infinite and eternal, and He takes upon Himself our pains, sicknesses and sins so He can succor His people (7:11 to 13; 34:9 to 10).",
+   "Faith grows like a seed planted in the heart and nourished by the word (32:21, 28 to 43).",
+   "Justice, mercy and the plan of redemption: wickedness never was happiness, and God Himself atones so mercy can claim the penitent (12:32; 41:10; 42:15).",
+   "The power of the word and humble missionary work, taught by fasting, prayer and scripture study (17:2 to 3; 26:12; 31:5).",
+   "Liberty and righteous defense, and the danger of pride, flattery and internal dissension (46:12; 48:11 to 17; 51:16)."
+  ],
+  "structure": [
+   [
+    1,
+    4,
+    "Alma as chief judge",
+    "Nehor's priestcraft, Amlici's rebellion and pride in the church lead Alma to give up the judgment seat to preach."
+   ],
+   [
+    5,
+    7,
+    "Sermons in Zarahemla and Gideon",
+    "Alma asks if his hearers have experienced a mighty change of heart and testifies of Christ's coming and Atonement."
+   ],
+   [
+    8,
+    16,
+    "The mission to Ammonihah",
+    "Alma and Amulek preach, Zeezrom repents, believers are martyred, the prison falls, and Ammonihah is destroyed."
+   ],
+   [
+    17,
+    28,
+    "The sons of Mosiah among the Lamanites",
+    "Ammon, Aaron and their brothers convert kings and thousands, who bury their weapons and move to Jershon."
+   ],
+   [
+    29,
+    30,
+    "Alma's wish and Korihor",
+    "Alma longs to be an angel with a voice of thunder, then confronts the antichrist Korihor."
+   ],
+   [
+    31,
+    35,
+    "The mission to the Zoramites",
+    "Alma and Amulek teach the outcast poor about faith as a seed and the infinite Atonement."
+   ],
+   [
+    36,
+    42,
+    "Alma's counsel to his sons",
+    "Alma tells Helaman of his conversion, entrusts him with the records, encourages Shiblon and corrects Corianton."
+   ],
+   [
+    43,
+    44,
+    "Moroni's first war",
+    "Young Captain Moroni defeats Zerahemnah at the river Sidon and spares those who covenant peace."
+   ],
+   [
+    45,
+    50,
+    "Alma's departure and the title of liberty",
+    "Alma disappears, Amalickiah rises by fraud, and Moroni rallies the people and fortifies the land."
+   ],
+   [
+    51,
+    55,
+    "The great war on the east front",
+    "King-men, Amalickiah's conquests, Teancum, Ammoron's letters and the freeing of the prisoners at Gid."
+   ],
+   [
+    56,
+    58,
+    "Helaman's letter and the stripling warriors",
+    "Two thousand young Ammonites, taught by their mothers, fight without losing a single life."
+   ],
+   [
+    59,
+    62,
+    "Crisis in the government and victory",
+    "Moroni and Pahoran exchange letters, defeat the rebels in Zarahemla and end the war."
+   ],
+   [
+    63,
+    63,
+    "Records and migrations",
+    "Shiblon and the younger Helaman keep the records as Hagoth's ships carry Nephites northward."
+   ]
+  ],
+  "expect": [
+   "The book has two very different halves: mostly sermons and missionary journeys in chapters 1 to 42, mostly war in chapters 43 to 63.",
+   "Mormon copies in complete sermons, a father's counsel to three sons, and several full letters, so many chapters are in one person's voice.",
+   "Mormon often pauses with \"thus we see\" to draw out a lesson from the history.",
+   "Short inserted headings mark new records within the book, such as the account of the sons of Mosiah before chapter 17 and the record of Helaman before chapter 45."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Mormon narrates the record of the people of Nephi as Alma the Younger begins serving as the first chief judge.",
+   "to": "The story centers on Nehor, the faithful teacher Gideon, and the church as it learns to live under the new reign of the judges.",
+   "where": "In Zarahemla in the first years of the reign of the judges, about 91 BC, just after King Mosiah's death. Nehor preaches a paid, popular ministry and a promise that everyone will be saved, then kills the aged Gideon and is executed under Mosiah's law. His teachings outlive him, and the church faces persecution and inner pride, yet it prospers by caring for the poor. The chapter introduces priestcraft and the order of Nehor, which shape much of the conflict that follows in Alma.",
+   "expect": [
+    "Nehor's message pairs a paid clergy with a promise that all will be saved no matter what, and it wins followers quickly (verses 3 to 6).",
+    "Alma names priestcraft for the first time among the Nephites and explains why it would destroy them (verse 12).",
+    "Priests and members work side by side, with the preacher no better than the hearer (verse 26).",
+    "Prosperity does not harden the faithful, who give freely to anyone in need, in or out of the church (verses 27 to 30)."
+   ],
+   "key": [
+    3,
+    4,
+    12,
+    16,
+    26,
+    30
+   ]
+  },
+  "2": {
+   "who": "Mormon narrates, with Alma acting as both chief judge and commander of the Nephite armies.",
+   "to": "The chapter is about Amlici and his followers, who try to make him king and then go to war against the Nephites.",
+   "where": "Near Zarahemla and the river Sidon in the fifth year of the judges, about 87 BC. Amlici, a follower of Nehor's order, loses a vote of the people to become king, has his supporters crown him anyway, and leads them to battle. The Amlicites join a Lamanite army, and Alma prays in single combat for strength to save his people. The chapter shows how quickly a challenge to the voice of the people can turn into civil war.",
+   "expect": [
+    "The law requires that a king be chosen by the voice of the people, and the people reject Amlici (verses 3 to 7).",
+    "Amlici's followers crown him anyway and he arms them against their own brethren (verses 9 to 10).",
+    "Facing Amlici face to face, Alma prays to be spared so he can be an instrument to preserve his people (verse 30).",
+    "The Nephites prevail because the Lord hears their prayers and strengthens them (verses 18 and 28)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    28,
+    30,
+    31
+   ]
+  },
+  "3": {
+   "who": "Mormon narrates and comments on the meaning of the events.",
+   "to": "The chapter is about the Amlicites, the Lamanites, and the Nephites after the great battle, and what it means to bring judgment on oneself.",
+   "where": "In the land of Zarahemla at the close of the fifth year of the judges, about 87 BC. The Nephites bury their dead and count heavy losses. Mormon explains how the Amlicites marked their own foreheads in red, recalls the Lord's ancient words to Nephi about separation and marks, and then teaches that people bring condemnation on themselves by the spirit they choose to follow. A second Lamanite army is driven out while Alma recovers from a wound.",
+   "expect": [
+    "The Amlicites mark themselves in red, choosing on their own to stand apart from the Nephites (verses 4 and 13).",
+    "Mormon stresses that those who come under a curse bring it on themselves (verses 18 to 19).",
+    "Every person receives wages from the one they choose to obey, whether a good spirit or an evil one (verses 26 to 27).",
+    "Verses 6 to 10 describe a mark and a curse in difficult terms, best studied alongside the Church's teaching that God loves all His children and its disavowal of past racial explanations."
+   ],
+   "key": [
+    4,
+    13,
+    18,
+    19,
+    26,
+    27
+   ]
+  },
+  "4": {
+   "who": "Mormon narrates Alma the Younger's choices as high priest and chief judge.",
+   "to": "The chapter is about the Nephite church, which grows after the war and then slides into pride, and about Nephihah, the new chief judge.",
+   "where": "In Zarahemla from the sixth to the ninth year of the judges, about 86 to 83 BC. Grief after the war humbles the people and thousands are baptized, but within two years wealth turns many church members proud and unkind, and their example leads others astray. Alma hands the judgment seat to Nephihah so he can give himself fully to preaching. This decision sets up his great sermons and missionary journeys in the chapters that follow.",
+   "expect": [
+    "Affliction humbles the people and thousands join the church (verses 3 to 5).",
+    "Members' pride becomes a stumbling block that keeps others from the church (verses 8 to 11).",
+    "The humble followers care for the needy and find joy looking forward to Christ (verses 13 to 14).",
+    "Alma gives up the judgment seat because only pure testimony can reclaim the people (verse 19)."
+   ],
+   "key": [
+    3,
+    6,
+    10,
+    13,
+    14,
+    19
+   ]
+  },
+  "5": {
+   "who": "Alma the Younger speaks, as high priest over the church, from his own record.",
+   "to": "Members of the church in the city of Zarahemla, many of whom have grown proud, with an invitation to those outside the church.",
+   "where": "In Zarahemla about 83 BC, soon after Alma gives up the judgment seat. He reminds the members how God delivered their fathers and changed their hearts, then asks a searching set of questions about whether they have truly been born of God and could stand before Him now. He testifies that he learned these truths for himself by fasting and prayer, and calls the people to follow the Good Shepherd. It is one of the most searching sermons on conversion in all of scripture.",
+   "expect": [
+    "Alma asks whether his hearers have been spiritually born of God and felt the mighty change of heart (verse 14).",
+    "He asks whether they could feel now the song of redeeming love they once felt (verse 26).",
+    "Alma explains that he knows these things for himself by the Spirit after many days of fasting and prayer (verses 45 to 46).",
+    "The Good Shepherd calls His sheep by His own name, and whoever hearkens is brought into His fold (verses 38 and 60)."
+   ],
+   "key": [
+    7,
+    14,
+    26,
+    28,
+    33,
+    46
+   ]
+  },
+  "6": {
+   "who": "Mormon narrates Alma's work after his sermon in Zarahemla.",
+   "to": "The church in Zarahemla and the people of the city and valley of Gideon.",
+   "where": "In Zarahemla and then the valley of Gideon, east of the river Sidon, about 83 BC. Alma ordains priests and elders to watch over the church, baptizes those who repent, and removes from the rolls proud members who will not repent. He makes sure that anyone, member or not, may come to hear the word of God, and asks the saints to fast and pray often for those who do not know God. Then he travels to Gideon to preach there.",
+   "expect": [
+    "Alma ordains priests and elders by the laying on of hands to preside and watch over the church (verse 1).",
+    "Meetings to hear the word are open to everyone, not just members (verse 5).",
+    "Members gather often to fast and pray for the welfare of souls who do not know God (verse 6)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  "7": {
+   "who": "Alma the Younger speaks, in words from his own record.",
+   "to": "The members of the church in the city of Gideon, who are found to be faithful.",
+   "where": "In the city of Gideon, east of the river Sidon, about 83 BC. Alma is relieved to find the saints there humble and faithful, unlike those in Zarahemla. He gives one of the clearest prophecies in the Book of Mormon about the birth of Christ to Mary and about His suffering, which will include not only sins but pains, sicknesses and infirmities, so that He will know how to help His people. He closes with a portrait of Christlike character and a blessing of peace.",
+   "expect": [
+    "Alma names Mary as the virgin mother of the Son of God (verse 10).",
+    "Christ will take upon Him the pains, sicknesses, death and infirmities of His people, so He can know how to succor them (verses 11 to 12).",
+    "The Lord's course is one eternal round, and He does not walk in crooked paths (verse 20).",
+    "A list of Christlike traits ends with faith, hope and charity, from which good works flow (verses 23 to 24)."
+   ],
+   "key": [
+    10,
+    11,
+    12,
+    14,
+    23,
+    24
+   ]
+  },
+  "8": {
+   "who": "Mormon narrates Alma's missionary journey and his meeting with Amulek.",
+   "to": "The people of Melek and Ammonihah, and Amulek, who welcomes Alma into his home.",
+   "where": "Alma preaches with success in Melek, west of the river Sidon, in the tenth year of the judges, about 82 BC, then travels north to Ammonihah, where the people revile him and cast him out. As he leaves in deep sorrow, the same angel who once stopped him in his youth commands him to return. Entering by another way, he asks a stranger for food, and that man, Amulek, has also been prepared by an angel. Their partnership begins the dramatic Ammonihah story of chapters 8 to 16.",
+   "expect": [
+    "Alma wrestles with God in mighty prayer for a people who will not listen (verse 10).",
+    "The angel who comes to Alma is the same one who gave him his first message (verse 15).",
+    "Alma, hungry after fasting many days, asks Amulek for food, and Amulek has already been told to receive him (verses 19 to 20).",
+    "Alma and Amulek are filled with the Holy Ghost and given power, though they hold it back until the right time (verses 30 to 31)."
+   ],
+   "key": [
+    10,
+    14,
+    15,
+    16,
+    20,
+    31
+   ]
+  },
+  "9": {
+   "who": "Alma the Younger speaks, in first person from his own record.",
+   "to": "The people of Ammonihah, who challenge his authority and his message.",
+   "where": "In the city of Ammonihah about 82 BC. The people mock the idea that one man could speak for God, so Alma reminds them how often the Lord has delivered their fathers since Lehi left Jerusalem. He warns that greater light brings greater accountability, so it will be more tolerable for the Lamanites than for a Nephite people who sin against knowledge. He bears witness of the coming Son of God, full of grace and patience, and the angry crowd tries but fails to seize him.",
+   "expect": [
+    "The people scoff that God would send only one man as a witness (verses 2 and 6).",
+    "Alma recalls the Lord's promise to Lehi about prospering in the land and being cut off (verse 13).",
+    "Because of their greater light, the Nephites will be judged more strictly than the Lamanites (verses 15 to 23).",
+    "Alma describes the Son of God as quick to hear the cries of His people and to answer their prayers (verse 26)."
+   ],
+   "key": [
+    6,
+    13,
+    19,
+    23,
+    26,
+    28
+   ]
+  },
+  "10": {
+   "who": "Amulek speaks, followed by Mormon's narration of the reaction.",
+   "to": "The people of Ammonihah and their lawyers, led by the skilled lawyer Zeezrom.",
+   "where": "In Ammonihah about 82 BC. Amulek, a respected and wealthy local man, tells how he knew of God yet refused to hear Him until an angel sent him home to feed a prophet. Now he stands as a second witness beside Alma. When lawyers try to trap him, he perceives their thoughts and warns that the prayers of the righteous are all that is sparing the city. He echoes King Mosiah's warning about a people whose collective voice chooses iniquity, and Zeezrom steps forward as the leading accuser.",
+   "expect": [
+    "Amulek admits he knew of God's power but would not know, and kept rebelling (verse 6).",
+    "A second witness astonishes the people and strengthens Alma's testimony (verse 12).",
+    "Amulek recalls Mosiah's warning about the voice of the people choosing iniquity (verse 19).",
+    "The city is spared only because of the prayers of the righteous living in it (verses 22 to 23)."
+   ],
+   "key": [
+    6,
+    12,
+    19,
+    22,
+    23,
+    27
+   ]
+  },
+  "11": {
+   "who": "Mormon explains Nephite money and law, then records Amulek's exchange with Zeezrom.",
+   "to": "Zeezrom the lawyer and the people of Ammonihah who are listening.",
+   "where": "In Ammonihah about 82 BC. Mormon first explains the Nephite system of gold and silver weights and how judges were paid by the day, which shows why lawyers stirred up trouble to get more business. Zeezrom then offers Amulek six onties of silver to deny God and tries to trap him with questions. Amulek refuses the bribe and answers with a clear witness of Christ, His redemption, and a resurrection that restores every person to a perfect frame to stand before God.",
+   "expect": [
+    "Mormon lays out the Nephite measures of gold and silver, ending with the large onti and limnah (verses 5 to 19).",
+    "Zeezrom offers six onties to deny the existence of God, and Amulek exposes the bribe as a lie (verses 22 to 25).",
+    "Christ will not save people in their sins, but from them, because no unclean thing can enter heaven (verses 34 to 37).",
+    "The resurrection restores body and spirit to their perfect frame, with a bright recollection of our lives (verses 42 to 45)."
+   ],
+   "key": [
+    22,
+    24,
+    37,
+    43,
+    44,
+    45
+   ]
+  },
+  "12": {
+   "who": "Alma the Younger speaks, building on Amulek's words.",
+   "to": "Zeezrom, who has begun to tremble, and Antionah, a chief ruler, along with the crowd in Ammonihah.",
+   "where": "In Ammonihah about 82 BC. Seeing Zeezrom shaken, Alma unfolds the scriptures further. He explains that those who soften their hearts receive a greater portion of the word, while the hardened lose even what they had. When Antionah asks about the cherubim and flaming sword in Eden, Alma explains the Fall, why this life became a probationary state, and how God taught the plan of redemption to Adam's children. It is one of the richest teachings on the plan of salvation in the Book of Mormon.",
+   "expect": [
+    "Zeezrom moves from trapping the missionaries to sincerely asking questions (verses 7 to 8).",
+    "The greater or lesser portion of the word depends on whether we harden our hearts (verses 9 to 11).",
+    "This life is a probationary state, a time to prepare to meet God (verse 24).",
+    "The phrase plan of redemption runs through Alma's answer, with God sending angels to teach it (verses 25, 30, 32 and 33)."
+   ],
+   "key": [
+    9,
+    10,
+    14,
+    24,
+    32,
+    34
+   ]
+  },
+  "13": {
+   "who": "Alma the Younger continues his sermon.",
+   "to": "The people of Ammonihah, invited to humble themselves and enter into the rest of the Lord.",
+   "where": "In Ammonihah about 82 BC, continuing Alma's teaching on the plan of redemption. He explains that God ordained high priests after the order of His Son, called from the foundation of the world because of their faith, to help people look forward to Christ. He points to Melchizedek, who led a wicked people to repentance and peace. Alma closes with a moving plea not to procrastinate repentance and to live by the Spirit, and he longs to hear the news of Christ's coming.",
+   "expect": [
+    "Priests are called and prepared from the foundation of the world because of their faith and good works, beginning on equal standing with others (verses 3 to 5).",
+    "The high priesthood is after the order of the Son and without beginning or end (verses 7 to 9).",
+    "Melchizedek, to whom Abraham paid tithes, led his people to repentance and was called the prince of peace (verses 14 to 18).",
+    "Alma pleads with his hearers not to procrastinate the day of their repentance (verse 27)."
+   ],
+   "key": [
+    3,
+    12,
+    16,
+    18,
+    27,
+    29
+   ]
+  },
+  "14": {
+   "who": "Mormon narrates the suffering and deliverance of Alma and Amulek.",
+   "to": "Alma, Amulek, the repentant Zeezrom, the believers of Ammonihah, and the chief judge and lawyers who persecute them.",
+   "where": "In Ammonihah in the tenth year of the judges, about 82 to 81 BC. Some people believe and search the scriptures, but most turn on the missionaries. Zeezrom confesses his guilt and is cast out. The city burns believing women and children with their scriptures while Alma and Amulek are made to watch, and Alma explains why the Lord does not let them intervene. After many days of abuse in prison, the two are freed by the power of God as the prison walls fall. It is one of the most painful and faith-testing chapters in scripture.",
+   "expect": [
+    "Zeezrom openly declares that he is guilty and the missionaries are spotless, and is driven out for it (verse 7).",
+    "Amulek asks to use God's power to save those in the fire, and Alma explains that the Lord receives them in glory (verses 10 to 11).",
+    "Alma trusts that their own work is not yet finished (verse 13).",
+    "Alma prays for strength according to their faith in Christ, and the cords break and the prison falls (verses 26 to 28)."
+   ],
+   "key": [
+    7,
+    10,
+    11,
+    13,
+    26,
+    28
+   ]
+  },
+  "15": {
+   "who": "Mormon narrates.",
+   "to": "Zeezrom, the believers cast out of Ammonihah, and Amulek, who has lost everything for his faith.",
+   "where": "In the land of Sidom, then Zarahemla, at the end of the tenth year of the judges, about 81 BC. Alma and Amulek find the refugees from Ammonihah, including Zeezrom, who lies sick with a fever caused by guilt. Alma asks about his faith in Christ, and Zeezrom is healed, baptized and begins to preach. A church grows in Sidom, while Ammonihah stays hardened. Alma takes Amulek, rejected by his family and friends, to his own home and strengthens him.",
+   "expect": [
+    "Zeezrom's burning fever comes from the torment of his mind over his sins (verse 3).",
+    "Alma asks Zeezrom if he believes in the power of Christ unto salvation before healing him (verses 6 to 10).",
+    "Amulek gives up his wealth and is rejected even by his father and kindred (verse 16).",
+    "Alma brings Amulek home and ministers to him in his tribulations (verse 18)."
+   ],
+   "key": [
+    3,
+    6,
+    8,
+    11,
+    16,
+    18
+   ]
+  },
+  "16": {
+   "who": "Mormon narrates.",
+   "to": "The Nephite people, the chief captain Zoram and his sons, and the city of Ammonihah, which meets the destruction Alma foretold.",
+   "where": "From the eleventh to the fourteenth year of the judges, about 81 to 77 BC. A Lamanite army destroys Ammonihah in one day, fulfilling the prophecy given there. Captain Zoram asks Alma where to find captives, and the Lord's answer lets every captive be rescued alive. Then comes a season of peace in which Alma, Amulek and many others preach across the land, the church becomes general, and the people learn with joy that Christ will appear to them after His resurrection.",
+   "expect": [
+    "The proud city that people thought God could not destroy is left desolate in one day (verses 9 to 11).",
+    "Zoram seeks the prophet's guidance before going to battle, and not one captive is lost (verses 5 to 8).",
+    "The Lord pours out His Spirit to prepare hearts to receive the word with joy (verses 16 to 17).",
+    "The people learn that the Son of God will appear to them after His resurrection (verse 20)."
+   ],
+   "key": [
+    5,
+    6,
+    9,
+    16,
+    17,
+    20
+   ]
+  },
+  "17": {
+   "who": "Mormon narrates, drawing on the record of the sons of Mosiah, with a focus on Ammon.",
+   "to": "Alma and the sons of Mosiah, the Lamanites they go to teach, and King Lamoni and his servants.",
+   "where": "The chapter opens about 77 BC, when Alma meets the sons of Mosiah returning after fourteen years among the Lamanites, then steps back to about 91 BC to tell their story. The brothers refuse the kingdom, fast and pray in the wilderness, and receive the Lord's promise that they will be instruments in His hands. Ammon goes to the land of Ishmael, offers to be King Lamoni's servant, and defends the king's flocks at the waters of Sebus. This begins the great Lamanite mission of Alma 17 to 26.",
+   "expect": [
+    "The sons of Mosiah grew strong by searching the scriptures, prayer and fasting, so they taught with power and authority (verses 2 to 3).",
+    "The Lord promises to make them instruments if they are patient in afflictions and show good examples (verse 11).",
+    "Ammon declines to marry the king's daughter and asks instead to be his servant (verses 24 to 25).",
+    "Ammon is glad for the crisis at the waters of Sebus because it is a chance to win the servants' hearts (verse 29)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    11,
+    25,
+    29
+   ]
+  },
+  "18": {
+   "who": "Mormon narrates the conversation between Ammon and King Lamoni.",
+   "to": "King Lamoni, his servants and his household.",
+   "where": "In the land of Ishmael, among the Lamanites, about 90 BC. Lamoni hears what Ammon did at the waters of Sebus and decides he must be the Great Spirit, yet finds him quietly preparing the horses as he was told. Ammon discerns the king's thoughts and gently builds on what Lamoni already believes, teaching that the Great Spirit is God. Beginning with the Creation, he teaches the scriptures, the Fall and the plan of redemption, and Lamoni pleads for mercy and falls to the earth as if dead.",
+   "expect": [
+    "Lamoni is moved as much by Ammon's faithfulness as by his strength (verse 10).",
+    "Ammon builds on Lamoni's belief in a Great Spirit and teaches that this is God (verses 24 to 28).",
+    "Ammon says he is a man created in God's image and called by the Holy Spirit to teach (verses 34 to 35).",
+    "Ammon teaches from the Creation through the scriptures to the plan of redemption and Christ, and Lamoni cries for mercy (verses 36 to 41)."
+   ],
+   "key": [
+    10,
+    28,
+    32,
+    35,
+    39,
+    41
+   ]
+  },
+  "19": {
+   "who": "Mormon narrates the conversion of Lamoni's household.",
+   "to": "King Lamoni, the queen, their servants, Abish, and the Lamanite people of the land of Ishmael.",
+   "where": "In the land of Ishmael about 90 BC. After two days the queen sends for Ammon, who assures her the king is not dead, and she believes with a faith he calls greater than any among the Nephites. Lamoni rises and testifies that he has seen his Redeemer, and the king, queen, servants and Ammon are all overcome by the Spirit. Abish, a quietly converted servant, gathers the people. When contention breaks out she raises the queen, who praises Jesus. Many believe, are baptized and form a church among the Lamanites.",
+   "expect": [
+    "Ammon sees that the dark veil of unbelief is being lifted from Lamoni's mind by the light of God (verse 6).",
+    "The queen believes on Ammon's word alone, and he praises her faith (verses 9 to 10).",
+    "Lamoni rises declaring that he has seen his Redeemer, who will be born of a woman (verse 13).",
+    "Abish, converted years earlier through her father's vision, seizes the moment to gather the people (verses 16 to 17)."
+   ],
+   "key": [
+    6,
+    10,
+    13,
+    16,
+    29,
+    36
+   ]
+  },
+  "20": {
+   "who": "Mormon narrates.",
+   "to": "Ammon, King Lamoni, and Lamoni's father, the king over all the Lamanite lands.",
+   "where": "On the road from the land of Ishmael toward Middoni, about 90 BC. Warned by the Lord's voice not to go to the land of Nephi, Ammon sets out to free his brother Aaron and companions from prison in Middoni, and Lamoni goes with him. They meet Lamoni's father, who is furious and orders his son to kill Ammon. Lamoni refuses, his father attacks him, and Ammon defends him. Ammon's request asks nothing for himself, which astonishes the old king and opens the way for Aaron's later teaching in chapter 22.",
+   "expect": [
+    "The Lord tells Ammon where his imprisoned brethren are (verses 2 and 5).",
+    "Lamoni refuses his father's command to kill Ammon, calling Ammon's brethren holy prophets of the true God (verse 15).",
+    "Ammon asks only for his brethren's release and Lamoni's freedom, and the old king is astonished at his love for Lamoni (verses 24 to 26).",
+    "Aaron and his companions are found worn by suffering yet patient in all their afflictions (verse 29)."
+   ],
+   "key": [
+    2,
+    15,
+    17,
+    24,
+    26,
+    29
+   ]
+  },
+  "21": {
+   "who": "Mormon narrates the missionary labors of Aaron and his brethren, then returns to Ammon and Lamoni.",
+   "to": "The Amalekites and Amulonites of the Lamanite city called Jerusalem, the people of Middoni, and Lamoni's people.",
+   "where": "In Lamanite lands about 90 BC. Stepping back in time, Mormon tells how Aaron preached in the city the Lamanites called Jerusalem, where an Amalekite of the order of Nehor challenged him with the same claim Nehor taught, that God will save all. Rejected there and at Ani-Anti, Aaron and others were imprisoned in Middoni until Ammon and Lamoni freed them. Lamoni then builds synagogues, declares his people free and grants them liberty to worship, as Ammon teaches them daily.",
+   "expect": [
+    "An Amalekite challenges Aaron with questions about angels and the belief that God will save all men (verses 5 to 6).",
+    "Aaron teaches that redemption comes only through the death, sufferings and atonement of Christ (verse 9).",
+    "Freed from prison, the missionaries go wherever the Spirit leads and many are convinced (verses 16 to 17).",
+    "Lamoni grants his people freedom and the liberty to worship according to their desires (verses 21 to 22)."
+   ],
+   "key": [
+    6,
+    9,
+    17,
+    21,
+    22,
+    23
+   ]
+  },
+  "22": {
+   "who": "Mormon, abridging the record of Aaron, a son of King Mosiah, during his mission among the Lamanites.",
+   "to": "The great king over all the Lamanite lands (father of Lamoni), his queen and household, and his people.",
+   "where": "In the king's palace in the land of Nephi, about 90 BC, early in the fourteen years the sons of Mosiah spent among the Lamanites. Freed from prison in Middoni, Aaron is led by the Spirit to Lamoni's father, who is still troubled by Ammon's words. Aaron teaches him from the creation through the Fall to redemption in Christ, and the king offers to give away all his sins to know God. His conversion opens the whole Lamanite kingdom to the gospel, and Mormon closes with a careful description of the land between the Nephites and Lamanites.",
+   "expect": [
+    "Aaron teaches in a clear order: the Creation, the Fall, and the plan of redemption through Christ (verses 12 to 14).",
+    "The king first offers his whole kingdom (verse 15), then learns the real price in his prayer, to give away all his sins to know God (verse 18).",
+    "Aaron raises the fallen king, and the whole household is converted (verses 22 to 23).",
+    "A geographic aside on the narrow strip of wilderness, Bountiful, Desolation and the small neck of land (verses 27 to 34)."
+   ],
+   "key": [
+    13,
+    14,
+    15,
+    16,
+    18,
+    23
+   ]
+  },
+  "23": {
+   "who": "Mormon, narrating the results of the missions of Ammon, Aaron, Omner, Himni and their companions.",
+   "to": "The converted Lamanites of seven lands and cities, who take the new name Anti-Nephi-Lehies.",
+   "where": "Across the Lamanite lands, about 90 to 77 BC. The converted king issues a decree of religious freedom so the missionaries can preach anywhere without harm. Churches are organized and thousands are converted, and Mormon solemnly testifies that those truly converted never fell away. The converts choose a new name to set themselves apart, while the Amalekites and Amulonites harden their hearts, a division that drives the next chapters.",
+   "expect": [
+    "The king's proclamation gives the missionaries free access to homes, temples and sanctuaries (verses 1 to 3).",
+    "Mormon's oath that those truly converted never did fall away (verse 6), shown by their laying down their weapons (verse 7).",
+    "A list of the converted lands and cities, and the note that the Amalekites and Amulonites were not converted, except one (verses 8 to 14).",
+    "The converts take the name Anti-Nephi-Lehies and become industrious and friendly with the Nephites (verses 16 to 18)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    7,
+    17,
+    18
+   ]
+  },
+  "24": {
+   "who": "Mormon, narrating, with the words of the new king Anti-Nephi-Lehi to his people.",
+   "to": "The people of Anti-Nephi-Lehi and the Lamanites who come to war against them.",
+   "where": "In the land of Nephi, about 90 to 77 BC. Stirred up by the Amalekites and Amulonites, unconverted Lamanites rebel and prepare to attack the converts. The new king, Lamoni's brother, gives a moving speech on repentance, and the people bury their weapons as a covenant never again to shed blood. When the attackers come, 1,005 converts die praying rather than fight, and more than that number of attackers lay down their arms and join the people of God.",
+   "expect": [
+    "The king's speech on repentance as all they could do, and swords made bright through the blood of the Son of God (verses 10 to 13).",
+    "Burying their weapons as a covenant with God, with promises to give and to work rather than take (verses 17 to 18).",
+    "The converts lie down and praise God as they are slain, and the attackers' hearts are moved (verses 21 to 25).",
+    "Mormon's lessons: the Lord works in many ways (verse 27), and those who fall away after great light become more hardened (verse 30)."
+   ],
+   "key": [
+    10,
+    11,
+    12,
+    16,
+    18,
+    19,
+    27,
+    30
+   ]
+  },
+  "25": {
+   "who": "Mormon, narrating the aftermath of the massacre and the fate of the descendants of King Noah's priests.",
+   "to": "The angry Lamanites, the seed of Amulon, and the many Lamanites who later join the people of Anti-Nephi-Lehi.",
+   "where": "Between the land of Nephi, the east wilderness and the borders of Zarahemla, about 90 to 77 BC. The Lamanites turn their anger on the Nephites and destroy the city of Ammonihah, fulfilling Alma's warning there. Amulon's descendants burn believers to death and are then hunted down, which Mormon presents as the fulfillment of Abinadi's prophecy. More Lamanites join the converts, keeping the law of Moses while looking forward to Christ.",
+   "expect": [
+    "The destruction of Ammonihah, the city that rejected Alma and Amulek (verse 2).",
+    "Abinadi's prophecy fulfilled: his death by fire as a type of things to come (verses 9 to 12).",
+    "Why the converts kept the law of Moses: it strengthened their faith in Christ, though salvation did not come by it (verses 15 to 16).",
+    "The missionaries rejoice that the Lord verified His word in every particular (verse 17)."
+   ],
+   "key": [
+    2,
+    9,
+    10,
+    15,
+    16,
+    17
+   ]
+  },
+  "26": {
+   "who": "Ammon, son of Mosiah, with a brief exchange with his brother Aaron.",
+   "to": "His brothers and fellow missionaries, as they look back on fourteen years among the Lamanites.",
+   "where": "In the land of Nephi, about 90 to 77 BC, near the end of the mission. Ammon pours out a psalm of praise for the thousands of Lamanites brought into the fold of God. When Aaron warns that his joy is turning to boasting, Ammon replies that he boasts only in his God, knowing he is nothing alone. He recalls how they were mocked when they set out, the Lord's promise of success, and their sufferings, and he closes by declaring that God is mindful of every people in every land.",
+   "expect": [
+    "The harvest image: the field was ripe and they thrust in the sickle (verses 5 to 7).",
+    "Ammon's answer to Aaron, that he will boast of his God, in whose strength he can do all things (verses 11 to 12).",
+    "Who can know the mysteries of God: the penitent who repent, have faith, do good works and pray continually (verses 21 to 22).",
+    "The Lord's promise when they were discouraged, and the closing witness that God is mindful of every people (verses 27, 37)."
+   ],
+   "key": [
+    3,
+    12,
+    16,
+    22,
+    27,
+    37
+   ]
+  },
+  "27": {
+   "who": "Mormon, narrating, with the words of Ammon, the converted king and the Lord.",
+   "to": "The people of Anti-Nephi-Lehi, who become known as the people of Ammon, and the Nephites who welcome them.",
+   "where": "From the land of Nephi to the land of Jershon, about 90 to 77 BC. When the Amalekites again stir up the Lamanites to kill the converts, Ammon asks the Lord, who commands him to lead them out of the land. On the way Ammon meets Alma and is overcome with joy. By the voice of the people the Nephites give the converts the land of Jershon and promise to protect them with their armies, and the converts become known as the people of Ammon.",
+   "expect": [
+    "The king offers that his people will be slaves to the Nephites, and Ammon answers that Mosiah's law forbids slavery (verses 8 to 9).",
+    "The Lord's command to bring the people out, with a promise to preserve them (verse 12).",
+    "Ammon's joyful meeting with Alma, and the note that such joy comes only to the penitent and humble (verses 16 to 18).",
+    "The people of Ammon described: honest, upright, firm in Christ, and unafraid of death (verses 27 to 30)."
+   ],
+   "key": [
+    12,
+    17,
+    18,
+    22,
+    27,
+    28
+   ]
+  },
+  "28": {
+   "who": "Mormon, closing the record of Ammon and his brethren and reflecting on war and death.",
+   "to": "The Nephites, the people of Ammon in Jershon, and the Lamanite armies that pursue them.",
+   "where": "In the borders of the land of Zarahemla, about 77 to 76 BC, the fifteenth year of the judges. Lamanite armies follow the people of Ammon into the wilderness, and a battle larger than any since Lehi left Jerusalem leaves tens of thousands dead on both sides. The whole land mourns with fasting and prayer. Mormon ends the fourteen year story of the sons of Mosiah and draws a lesson: death brings endless sorrow to some and sure hope to others, depending on sin and on the light of Christ.",
+   "expect": [
+    "A battle unmatched since Lehi left Jerusalem, followed by mourning, fasting and prayer (verses 2 to 6).",
+    "Mormon's formal close to the account of Ammon and his brethren (verse 8).",
+    "Two kinds of mourners: those who fear for their dead and those who know their dead dwell with God (verses 11 to 12).",
+    "The lesson of sorrow and joy, and a call to labor in the Lord's vineyards (verses 13 to 14)."
+   ],
+   "key": [
+    2,
+    6,
+    8,
+    12,
+    13,
+    14
+   ]
+  },
+  "29": {
+   "who": "Alma the Younger, high priest over the church.",
+   "to": "Written as a personal psalm of longing and thanksgiving; no audience is named.",
+   "where": "Likely in Zarahemla, about 76 BC, soon after the return of the sons of Mosiah. Alma wishes he were an angel who could cry repentance to every people with a voice that shakes the earth. He then corrects himself, teaching that he should be content with his own calling and that God gives men according to their desires. He finds his joy in being an instrument to bring even one soul to repentance, in remembering how God delivered his fathers, and in the great success of his brethren.",
+   "expect": [
+    "The famous wish, O that I were an angel (verses 1 to 2), and Alma's correction of it (verse 3).",
+    "God grants to men according to their desires, whether to life or death (verses 4 to 5).",
+    "The Lord gives every nation teachers of their own nation and tongue (verse 8).",
+    "Alma's joy is fuller because of his brethren's success than his own (verses 9 to 10, 14 to 16)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    8,
+    9,
+    10,
+    14
+   ]
+  },
+  "30": {
+   "who": "Mormon, narrating, with the words of Korihor, Giddonah the high priest, Alma and the chief judge.",
+   "to": "Korihor the Anti-Christ, and the people of Zarahemla, Jershon and Gideon whom he tries to lead away.",
+   "where": "In Zarahemla, Jershon and Gideon, about 76 to 74 BC, after the great war. Because Nephite law protects belief, Korihor freely preaches that there will be no Christ, no atonement and no life after death. The people of Ammon and the leaders of Gideon reject him, and he is brought before Alma and the chief judge. He demands a sign, is struck dumb, and confesses that the devil deceived him. The chapter offers a pattern for meeting doubt, and many readers find Korihor's arguments familiar today.",
+   "expect": [
+    "Nephite law did not punish belief, only crimes, so all men stood on equal grounds (verses 7 to 11).",
+    "Korihor's teachings: no one can know what is unseen, every man prospers by his own strength, and death is the end (verses 13 to 18).",
+    "Alma's reply: he took no pay, he knows there is a God, and all things denote there is a God (verses 32 to 44).",
+    "Korihor's confession that the devil appeared as an angel and taught him what to say (verses 52 to 53), and Mormon's lesson (verse 60)."
+   ],
+   "key": [
+    7,
+    11,
+    15,
+    17,
+    40,
+    44,
+    53,
+    60
+   ]
+  },
+  "31": {
+   "who": "Mormon, narrating, with the Zoramite prayer and Alma's own prayer.",
+   "to": "The Zoramites of Antionum, and Alma's missionary companions: Ammon, Aaron, Omner, Amulek, Zeezrom, Shiblon and Corianton.",
+   "where": "In Antionum, east of Zarahemla near the Lamanite wilderness, about 74 BC. Alarmed that the Zoramite dissenters may ally with the Lamanites, Alma decides to try the virtue of the word of God rather than the sword. The missionaries find the Zoramites praying from a high stand called the Rameumptom, each repeating the same proud prayer of being chosen while others perish, then never speaking of God again until the next week. Alma's own humble prayer for strength and for the souls of his brethren stands in sharp contrast.",
+   "expect": [
+    "Preaching the word had a more powerful effect than the sword (verse 5).",
+    "The Rameumptom and the Zoramites' repeated prayer, which denies Christ and boasts of being chosen (verses 13 to 23).",
+    "Their hearts set on gold, silver and fine goods while they thank God for their holiness (verses 24 to 28).",
+    "Alma's prayer for comfort in Christ and success, and its answer as the missionaries are filled with the Spirit (verses 30 to 38)."
+   ],
+   "key": [
+    5,
+    10,
+    17,
+    23,
+    31,
+    35,
+    38
+   ]
+  },
+  "32": {
+   "who": "Alma the Younger.",
+   "to": "The poor among the Zoramites, cast out of the synagogues they had built, who gather to him on the hill Onidah.",
+   "where": "On the hill Onidah in Antionum, about 74 BC. The poor Zoramites, shut out of their synagogues because of their coarse clothing, ask Alma what they should do. He teaches that their humility can be a blessing, and that worship is not limited to one building or one day. He then defines faith as hope in things not seen which are true, and invites them to experiment on his words by planting the word like a seed. One of the great sermons on how faith begins, grows and bears fruit.",
+   "expect": [
+    "Blessed are those compelled to be humble, but more blessed are those who humble themselves because of the word (verses 13 to 16).",
+    "Alma's definition of faith: not a perfect knowledge, but hope for things which are not seen, which are true (verse 21).",
+    "The experiment on the word, beginning with no more than a desire to believe (verse 27).",
+    "The seed swells, sprouts and grows; nourished with diligence and patience, it becomes a tree springing up unto everlasting life (verses 28, 37 to 42)."
+   ],
+   "key": [
+    12,
+    16,
+    21,
+    27,
+    28,
+    37,
+    41,
+    42
+   ]
+  },
+  "33": {
+   "who": "Alma the Younger, quoting the ancient prophets Zenos and Zenock.",
+   "to": "The same poor Zoramites, who ask how they should plant the seed and begin to exercise faith.",
+   "where": "In Antionum, about 74 BC, continuing Alma's sermon. Asked how to plant the seed, Alma first answers their worry about worship by quoting Zenos, who prayed and was heard in the wilderness, his field, his house, his closet and his congregation. He then shows that Zenos, Zenock and Moses all testified of the Son of God, using the brass serpent lifted up in the wilderness as a type of Christ. The seed to plant, he makes clear, is belief in Christ, His Atonement and His Resurrection.",
+   "expect": [
+    "Zenos's prayer, heard in every place, including when cast out and despised (verses 4 to 11).",
+    "Two lost prophets, Zenos and Zenock, who testified of the Son of God; Zenock was stoned for it (verses 13 to 17).",
+    "The brass serpent: many would not look because they did not believe it would heal them (verses 19 to 21).",
+    "The seed named plainly: believe in the Son of God, His suffering, death and Resurrection, and nourish that word (verses 22 to 23)."
+   ],
+   "key": [
+    4,
+    11,
+    16,
+    19,
+    21,
+    22,
+    23
+   ]
+  },
+  "34": {
+   "who": "Amulek, Alma's missionary companion from Ammonihah.",
+   "to": "The same poor Zoramites, adding his witness to Alma's.",
+   "where": "In Antionum, about 74 BC, as Alma sits down and Amulek rises. Amulek adds his own testimony that Christ will come and atone for the sins of the world. He teaches why the Atonement must be infinite and eternal, a great and last sacrifice to which the whole law of Moses points, and how mercy can satisfy justice for those with faith unto repentance. He then counsels them to pray everywhere and always, to care for the needy, and not to put off repentance, for this life is the time to prepare to meet God.",
+   "expect": [
+    "Why an infinite and eternal sacrifice is needed, and how the law of Moses points to it (verses 9 to 14).",
+    "Mercy satisfying the demands of justice for those with faith unto repentance (verses 15 to 16).",
+    "Cry unto Him in fields, houses and closets, and let your hearts be drawn out in prayer continually (verses 17 to 27).",
+    "Prayer without charity is vain (verse 28), and the warning against procrastinating repentance (verses 32 to 35)."
+   ],
+   "key": [
+    9,
+    10,
+    14,
+    15,
+    16,
+    27,
+    28,
+    32
+   ]
+  },
+  "35": {
+   "who": "Mormon, narrating the aftermath of the mission to the Zoramites.",
+   "to": "The Zoramite converts who are cast out, the people of Ammon who receive them, and the Zoramite rulers who turn to war.",
+   "where": "In Antionum and Jershon, about 74 BC, the end of the seventeenth year of the judges. The Zoramite rulers, angry because the word threatens their craft, secretly learn who believed and cast the converts out. The people of Ammon in Jershon feed, clothe and give land to these poor refugees despite threats, so the Zoramites join the Lamanites to prepare for war. Grieved by growing hardness among the Nephites, Alma gathers his sons to give each of them a personal charge, which fills the next chapters.",
+   "expect": [
+    "The Zoramite leaders reject the word because it destroyed their craft (verse 3).",
+    "The people of Ammon receive, nourish, clothe and give land to the outcast converts (verse 9).",
+    "The people of Ammon move to Melek, making room in Jershon for the Nephite armies (verse 13).",
+    "Alma's sorrow and his decision to give each son his charge separately (verses 15 to 16)."
+   ],
+   "key": [
+    3,
+    6,
+    9,
+    10,
+    15,
+    16
+   ]
+  },
+  "36": {
+   "who": "Alma the Younger, telling his own conversion story.",
+   "to": "His eldest son, Helaman, who is still in his youth.",
+   "where": "Likely in Zarahemla, about 73 BC, as Alma begins his counsel to his sons. He teaches Helaman that those who trust in God are supported in their trials, then gives the fullest account of his own conversion: the angel's rebuke, three days and nights of torment for his sins, and the moment he remembered his father's teaching of Jesus Christ and cried for mercy. His pain gives way to joy as exquisite as the pain had been. Many readers note that the chapter is carefully arranged in a mirrored pattern, a chiasm, with his plea to Jesus at its center.",
+   "expect": [
+    "Those who trust in God will be supported in their trials and lifted up at the last day (verse 3).",
+    "The torment of memory: the thought of being in God's presence racked his soul (verses 12 to 16).",
+    "The turning point, as he cries to Jesus, thou Son of God, for mercy (verses 17 to 18).",
+    "Pain remembered no more, joy as exquisite as the pain, and a lifetime of labor to share that joy (verses 19 to 24)."
+   ],
+   "key": [
+    3,
+    13,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24
+   ]
+  },
+  "37": {
+   "who": "Alma the Younger.",
+   "to": "His son Helaman, as he hands him the sacred records.",
+   "where": "Likely in Zarahemla, about 73 BC. Alma entrusts Helaman with the plates of Nephi, the plates of brass, the twenty-four Jaredite plates and the interpreters. He explains that God brings about great things by small and simple means, as the records did in converting thousands of Lamanites. He warns Helaman to keep the secret oaths of the Jaredites from the people, teaching only their consequences. He ends with counsel for youth and the Liahona as a type: as the compass led Lehi's family, the words of Christ lead to a better land of promise.",
+   "expect": [
+    "By small and simple things are great things brought to pass (verses 6 to 7).",
+    "Why the records were preserved, and what they had already done for the Lamanites (verses 8 to 10, 19).",
+    "The Jaredite plates, the interpreters, and the charge to keep secret oaths hidden from the people (verses 21 to 32).",
+    "Counsel with the Lord in all thy doings (verse 37), and the Liahona as a type of the words of Christ (verses 38 to 46)."
+   ],
+   "key": [
+    6,
+    7,
+    33,
+    35,
+    36,
+    37,
+    44,
+    46
+   ]
+  },
+  "38": {
+   "who": "Alma the Younger.",
+   "to": "His son Shiblon, who served faithfully with him among the Zoramites.",
+   "where": "Likely in Zarahemla, about 73 BC. In this short charge Alma praises Shiblon for the patience he showed when he was bound and stoned among the Zoramites. He briefly retells his own conversion to teach that salvation comes only in and through Christ. Then he gives compact counsel for a young teacher: be diligent and temperate, avoid pride, use boldness but not overbearance, bridle your passions so you may be filled with love, and pray humbly, unlike the Zoramites on their stand.",
+   "expect": [
+    "Alma's joy in Shiblon's steadiness, and his sufferings for the word's sake (verses 2 to 4).",
+    "As much as you trust in God, so much you will be delivered (verse 5).",
+    "No other way or means to be saved, only in and through Christ (verse 9).",
+    "Counsel to bridle your passions that you may be filled with love, and a humble prayer to replace the Zoramites' boast (verses 12 to 14)."
+   ],
+   "key": [
+    2,
+    5,
+    8,
+    9,
+    12,
+    14
+   ]
+  },
+  "39": {
+   "who": "Alma the Younger.",
+   "to": "His younger son Corianton, who left his mission among the Zoramites to pursue the harlot Isabel.",
+   "where": "Likely in Zarahemla, about 73 BC. With love and firmness, Alma tells Corianton that his boasting and his sexual sin in the land of Siron were grievous, and that his conduct kept many Zoramites from believing. He teaches how serious sexual sin is, second only to shedding innocent blood and denying the Holy Ghost, and calls him to repent, to forsake the lusts of his eyes, to counsel with his brothers, and to set things right. He then begins to answer Corianton's questions about why Christ's coming was revealed so long beforehand.",
+   "expect": [
+    "Corianton's sins: boasting, leaving the ministry, and going after the harlot Isabel (verses 2 to 4).",
+    "The seriousness of sexual sin, and the unpardonable sin of denying the Holy Ghost (verses 5 to 6).",
+    "How his example hurt others, and the call to return and acknowledge his faults (verses 11 to 13).",
+    "A soul now is as precious to God as a soul at the time of Christ's coming (verse 17)."
+   ],
+   "key": [
+    5,
+    8,
+    9,
+    11,
+    13,
+    17
+   ]
+  },
+  "40": {
+   "who": "Alma the Younger.",
+   "to": "His son Corianton, whose mind is troubled about the resurrection of the dead.",
+   "where": "Likely in Zarahemla, about 73 BC, continuing Alma's counsel. Alma explains that no one will be resurrected until after Christ, who brings the resurrection to pass. He teaches what an angel made known to him about the spirit world: at death all spirits return to God, the righteous to a state of rest called paradise and the wicked to outer darkness, until the resurrection. He carefully marks what he knows from what is only his opinion, and testifies that soul and body will be restored to their perfect frame.",
+   "expect": [
+    "Christ brings to pass the resurrection, and there is a time appointed when all shall rise (verses 2 to 5).",
+    "The state of spirits after death: paradise for the righteous, outer darkness for the wicked (verses 11 to 14).",
+    "Alma's honest line between knowledge and opinion about the first resurrection (verses 19 to 21).",
+    "Every limb and joint restored, and not even a hair of the head lost (verse 23)."
+   ],
+   "key": [
+    3,
+    11,
+    12,
+    14,
+    21,
+    23
+   ]
+  },
+  "41": {
+   "who": "Alma the Younger.",
+   "to": "His son Corianton, who has misunderstood the doctrine of restoration.",
+   "where": "Likely in Zarahemla, about 73 BC, continuing Alma's counsel. Some had twisted the idea of restoration to mean that sinners would simply be restored to happiness. Alma explains that restoration is a matter of justice: good returns for good and evil for evil, according to a person's works and the desires of the heart. He teaches that people are, in a real sense, their own judges, and gives the plain principle that wickedness never was happiness. He closes by urging Corianton to be merciful, just and good, since what we send out returns to us.",
+   "expect": [
+    "Restoration means each thing returned to its proper order, according to works and desires (verses 2 to 6).",
+    "We are our own judges, and the way is prepared for whoever will walk in it (verses 7 to 8).",
+    "The famous line, wickedness never was happiness (verse 10), and why the carnal state is contrary to happiness (verse 11).",
+    "What you send out shall return to you again (verses 14 to 15)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    10,
+    11,
+    14,
+    15
+   ]
+  },
+  "42": {
+   "who": "Alma the Younger.",
+   "to": "His son Corianton, who thinks it unjust that sinners should be punished.",
+   "where": "Likely in Zarahemla, about 73 BC, the last of Alma's counsel to his sons. Alma explains the plan of salvation from the Fall: cherubim guarded the tree of life so that mortal life could be a probationary time to repent. Because the Fall brought spiritual death and justice cannot be destroyed, God Himself atones for the sins of the world so that He can be both just and merciful. Mercy cannot rob justice, but it claims the truly penitent. Alma ends by inviting Corianton to let only his sins trouble him and sends him back to preach.",
+   "expect": [
+    "Mortal life as a probationary time, a time to repent and serve God (verses 4 to 5, 10).",
+    "Why law and punishment are needed for repentance to have meaning (verses 16 to 22).",
+    "God Himself atones so that He can be a perfect, just God, and a merciful God also (verse 15); mercy cannot rob justice (verse 25).",
+    "Let only your sins trouble you, with a trouble that leads to repentance, and go declare the word (verses 29 to 31)."
+   ],
+   "key": [
+    4,
+    8,
+    13,
+    15,
+    22,
+    25,
+    29,
+    31
+   ]
+  },
+  "43": {
+   "who": "Mormon narrates, drawing on the record kept on the plates of Nephi, as he turns from Alma's preaching to the wars.",
+   "to": "The reader, about Moroni, the new young chief captain, and the Lamanite army led by Zerahemnah.",
+   "where": "About 74 BC, in the eighteenth year of the judges. The Zoramites have joined the Lamanites, and Zerahemnah, with Amalekite and Zoramite captains, gathers a huge army in Antionum. Moroni, only 25, equips his men with armor, asks the prophet Alma where the enemy will strike, and sets an ambush at the river Sidon near the hill Riplah. This chapter opens the long war section of Alma and introduces Moroni, whose faith, preparation and restraint shape the rest of the book.",
+   "expect": [
+    "Mormon announces he is returning to the record of the wars, a clear shift in the book (verse 3).",
+    "The two sides fight for very different reasons: power and bondage on one side, homes, liberty and worship on the other (verses 8 to 9 and 45).",
+    "Moroni seeks revelation through the prophet before moving his armies (verses 23 to 24).",
+    "When his men begin to falter, they cry to the Lord for their liberty and the battle turns in that very hour (verses 48 to 50)."
+   ],
+   "key": [
+    9,
+    17,
+    23,
+    30,
+    45,
+    47,
+    50
+   ]
+  },
+  "44": {
+   "who": "Mormon narrates the words of Moroni and Zerahemnah at the end of the battle.",
+   "to": "Zerahemnah and his surrounded Lamanite army.",
+   "where": "About 74 to 73 BC, on the banks of the river Sidon. With the Lamanites trapped, Moroni stops the slaughter and offers their lives if they surrender their weapons and swear never to return to war. Zerahemnah refuses the oath, attacks Moroni, loses his scalp to a soldier, and only surrenders after more of his men fall. The chapter closes Alma's own record and shows that Nephite victory is credited to faith, not to armor or skill.",
+   "expect": [
+    "Moroni insists the Nephites are not men who want blood or power (verses 1 to 2).",
+    "He testifies that their deliverance comes from their faith in Christ, which their enemies cannot destroy (verses 3 to 4).",
+    "Zerahemnah credits Nephite armor and cunning instead of God (verse 9).",
+    "Verse 24 marks the end of the record of Alma written on the plates of Nephi."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    9,
+    20,
+    24
+   ]
+  },
+  "45": {
+   "who": "Mormon narrates; Alma speaks to his son Helaman and gives a final prophecy and blessing.",
+   "to": "Helaman, then his other sons, the land and the church.",
+   "where": "About 73 BC, in Zarahemla, as the record of Helaman begins. Alma tests Helaman's faith with three questions, then gives a sealed prophecy that the Nephites will dwindle in unbelief and be destroyed about four hundred years after Christ appears to them. Alma then leaves toward Melek and is never heard of again; the church supposes the Lord took him up as with Moses. Helaman and his brethren then set the church in order, but riches bring pride and dissension, setting up the Amalickiah crisis.",
+   "expect": [
+    "Three simple questions and answers between father and son form a kind of covenant interview (verses 2 to 8).",
+    "Alma's prophecy of the Nephites' end looks ahead to what Mormon himself will witness (verses 10 to 14).",
+    "Alma's departure is left a mystery, compared to Moses (verses 18 to 19).",
+    "Riches lead to pride and to the rejection of Helaman's words (verses 23 to 24)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    16,
+    19,
+    24
+   ]
+  },
+  "46": {
+   "who": "Mormon narrates, with Moroni's prayer and words to the people.",
+   "to": "The Nephites, especially those tempted to follow Amalickiah.",
+   "where": "About 73 to 72 BC, in the land of Zarahemla. Amalickiah, a large and cunning man who wants to be king, wins over many of the lower judges with flattery. Moroni tears his coat, writes a call to remember God, religion, freedom, peace, wives and children, and raises it as the title of liberty. The people covenant by casting their torn garments at his feet, and Amalickiah flees to the Lamanites. The chapter shows how quickly a people can forget God, and how one wicked man can endanger a nation.",
+   "expect": [
+    "Mormon's \"thus we see\" lessons about how quickly people forget the Lord and the harm one wicked man can do (verses 8 to 10).",
+    "The words on the title of liberty and Moroni's prayer for a land of liberty (verses 12 to 13 and 17).",
+    "The covenant symbolized by rending garments, tied to the story of Joseph's coat (verses 21 to 24).",
+    "Believers are called Christians, and gladly take the name of Christ (verses 14 to 15)."
+   ],
+   "key": [
+    8,
+    9,
+    12,
+    13,
+    15,
+    21,
+    24,
+    39
+   ]
+  },
+  "47": {
+   "who": "Mormon narrates the rise of Amalickiah among the Lamanites.",
+   "to": "The reader, about Amalickiah, Lehonti, the Lamanite king and his queen.",
+   "where": "About 72 BC, in the land of Nephi. Sent to force reluctant Lamanites to war, Amalickiah instead lures their leader Lehonti off mount Antipas, becomes his second in command, and has him poisoned by degrees. He then has the king stabbed, blames the king's servants, marries the queen and takes the throne. The chapter is a study in how evil gains power step by step through flattery, deceit and patience.",
+   "expect": [
+    "Lehonti refuses three times, then is drawn down the mountain on the fourth invitation (verses 10 to 12).",
+    "Poison given by degrees is a vivid picture of gradual corruption (verse 18).",
+    "Amalickiah stages the king's murder and blames the innocent servants (verses 24 to 27).",
+    "Mormon notes that Nephite dissenters became more hardened than the Lamanites themselves (verse 36)."
+   ],
+   "key": [
+    4,
+    12,
+    18,
+    24,
+    30,
+    35,
+    36
+   ]
+  },
+  "48": {
+   "who": "Mormon narrates, adding his own tribute to Moroni.",
+   "to": "The reader, comparing Amalickiah and Moroni.",
+   "where": "About 72 BC. Now king, Amalickiah uses men on towers to stir up hatred and appoints Zoramite captains who know Nephite weak points. Meanwhile Moroni prepares the people's minds to be faithful and builds forts, earthworks and stone walls. Mormon pauses to describe Moroni's character and the Nephite rule of fighting only in defense. The chapter sets two leaders side by side, one gaining power by fraud and one preparing his people spiritually and physically.",
+   "expect": [
+    "A direct contrast: Amalickiah working by fraud while Moroni prepared the people to be faithful (verse 7).",
+    "Mormon's tribute that if all were like Moroni the powers of hell would be shaken forever (verses 11 to 17).",
+    "The Nephite rule never to give offense and to fight only to preserve life (verses 14 to 16).",
+    "The Nephites grieve to send their brethren into eternity unprepared to meet God (verse 23)."
+   ],
+   "key": [
+    7,
+    11,
+    13,
+    14,
+    16,
+    17,
+    23
+   ]
+  },
+  "49": {
+   "who": "Mormon narrates the first Lamanite attack under Amalickiah's captains.",
+   "to": "The reader, about the defenders of Ammonihah and Noah, led in part by Lehi.",
+   "where": "About 72 BC, late in the nineteenth year. A Lamanite army, now wearing armor of its own, comes against the partly rebuilt city of Ammonihah expecting easy prey, but finds high earthen banks and deep ditches. Turning to the city of Noah, once the weakest place, they find it stronger still and commanded by Lehi. More than a thousand Lamanites die, including all their chief captains, while no Nephite is killed. Moroni's patient preparation is vindicated, and Amalickiah curses God and swears to drink Moroni's blood.",
+   "expect": [
+    "Ammonihah, destroyed years earlier for its wickedness (Alma 16), now stands rebuilt and defended (verse 3).",
+    "The Lamanites are astonished at a kind of preparation never before known among Lehi's children (verse 8).",
+    "Moroni turns the weakest city into the strongest, anticipating where the enemy will strike (verses 14 to 15).",
+    "Amalickiah curses God and Moroni, while the Nephites thank the Lord (verses 27 to 28)."
+   ],
+   "key": [
+    4,
+    8,
+    14,
+    23,
+    27,
+    28,
+    30
+   ]
+  },
+  "50": {
+   "who": "Mormon narrates and draws a \"thus we see\" lesson from the Lord's promise to Lehi.",
+   "to": "The reader, about Moroni's fortifications, Morianton's rebellion and the new chief judge Pahoran.",
+   "where": "About 72 to 67 BC. Moroni keeps preparing, adding timber walls, pickets and towers to the earthworks around every city, driving Lamanites from the east wilderness and founding new cities such as Moroni, Nephihah and Lehi. The people prosper, and Mormon says there was never a happier time since Nephi. A land dispute leads Morianton to try to flee northward, until his beaten maidservant warns Moroni and Teancum stops him. The chief judge Nephihah dies and his son Pahoran takes the judgment seat.",
+   "expect": [
+    "Moroni does not stop preparing even in peace; the fortifications grow layer by layer (verses 1 to 6).",
+    "Mormon quotes the Lord's promise to Lehi and shows how it has been fulfilled (verses 19 to 22).",
+    "The happiest time since the days of Nephi comes in the days of Moroni (verse 23).",
+    "A servant's courage exposes Morianton's plan, and Teancum enters the story (verses 30 to 35)."
+   ],
+   "key": [
+    1,
+    6,
+    12,
+    19,
+    20,
+    22,
+    23,
+    39
+   ]
+  },
+  "51": {
+   "who": "Mormon narrates.",
+   "to": "The reader, about the king-men, the freemen, Moroni, Amalickiah and Teancum.",
+   "where": "About 67 to 66 BC. Some high-born Nephites want to change the law and set up a king, and the people vote to keep Pahoran and a free government. When Amalickiah's army comes, the king-men refuse to fight, so Moroni, with the people's approval, compels them to defend the country. Meanwhile Amalickiah seizes city after city along the east sea until Teancum stops him near Bountiful, steals into his tent at night and kills him. Internal division proves as dangerous as the outside enemy.",
+   "expect": [
+    "King-men versus freemen: the voice of the people decides the dispute (verses 5 to 7).",
+    "The king-men are glad when the enemy comes, and will not defend their country (verse 13).",
+    "Moroni's first care is to end contention, which Mormon calls the cause of all their destruction (verse 16).",
+    "Teancum's night raid ends Amalickiah's life and fulfills the warning that his oath was rash (verses 10 and 33 to 34)."
+   ],
+   "key": [
+    6,
+    7,
+    13,
+    16,
+    21,
+    27,
+    34
+   ]
+  },
+  "52": {
+   "who": "Mormon narrates, including Moroni's orders to Teancum.",
+   "to": "The reader, about Teancum, Moroni, Lehi, the new king Ammoron and the Zoramite captain Jacob.",
+   "where": "About 66 to 64 BC, along the east sea near Bountiful. The Lamanites wake on New Year's morning to find Amalickiah dead, and his brother Ammoron becomes king. Ammoron opens a second front by the west sea, so Moroni must divide his attention. When Moroni finally reaches Bountiful, a council of war plans a decoy: Teancum lures the army out of Mulek, Moroni takes the city, and Lehi and Moroni trap the returning Lamanites. Jacob dies, Moroni is wounded, and many prisoners are taken.",
+   "expect": [
+    "Moroni orders that prisoners be kept as ransom for captured Nephites, a detail that matters later (verse 8).",
+    "Moroni's priority on securing the narrow pass into the land northward (verse 9).",
+    "A council of war and a carefully planned decoy rather than a direct assault on fortified Mulek (verses 19 to 26).",
+    "Moroni again offers to stop the bloodshed once the enemy lays down its weapons (verse 37)."
+   ],
+   "key": [
+    1,
+    3,
+    8,
+    9,
+    19,
+    21,
+    37
+   ]
+  },
+  "53": {
+   "who": "Mormon narrates, then turns to the people of Ammon and their sons.",
+   "to": "The reader, about Lehi and Moroni, the Lamanite prisoners, and the two thousand young warriors who choose Helaman as their leader.",
+   "where": "About 64 to 63 BC. Lamanite prisoners bury the dead and then build the wall that will hold them around Bountiful. Mormon notes that dissension and intrigue among the Nephites cost them cities in the west. He then tells how the people of Ammon, bound by their oath never to shed blood, wanted to break it to help, and how Helaman persuaded them not to. Their sons, who had made no such oath, covenant to defend Nephite liberty, and two thousand of them march under Helaman.",
+   "expect": [
+    "The warm friendship between Moroni and Lehi (verse 2).",
+    "Mormon again ties military losses to dissension and intrigue among the Nephites themselves (verse 9).",
+    "Helaman protects the Ammonites' covenant rather than accepting their help (verses 13 to 15).",
+    "The young men are described as valiant, true at all times and sober, taught to keep the commandments (verses 20 to 21)."
+   ],
+   "key": [
+    2,
+    9,
+    11,
+    15,
+    17,
+    20,
+    21
+   ]
+  },
+  "54": {
+   "who": "Moroni and Ammoron each write a letter; Mormon gives both in full.",
+   "to": "Each leader writes to the other about exchanging prisoners.",
+   "where": "About 63 BC. Ammoron asks for a prisoner exchange. Because the Lamanites hold Nephite women and children and Moroni holds only men, Moroni writes a fierce letter warning of God's justice and demanding a whole family for each Lamanite prisoner. Ammoron answers in anger, claims the Nephites stole the right to rule from Laman and Lemuel, doubts that God exists, and names himself a descendant of Zoram. The two letters lay bare the competing stories that drive the long Nephite and Lamanite conflict.",
+   "expect": [
+    "Moroni writes in anger and says so, yet keeps the defense of his people as his aim (verses 10 to 13).",
+    "Ammoron repeats the old Lamanite grievance that the Nephites robbed them of the right to govern (verse 17).",
+    "Ammoron openly doubts God and treats hell as unimportant (verses 21 to 22).",
+    "Ammoron calls himself a descendant of Zoram, Laban's servant who came with Nephi (verse 23)."
+   ],
+   "key": [
+    6,
+    7,
+    11,
+    13,
+    17,
+    21,
+    23
+   ]
+  },
+  "55": {
+   "who": "Mormon narrates Moroni's plan to free the Nephite prisoners.",
+   "to": "The reader, about Moroni, a Nephite soldier named Laman, the Lamanite guards at Gid and the freed prisoners.",
+   "where": "About 63 to 62 BC, at the city of Gid on the east front. Refusing Ammoron's terms, Moroni finds a descendant of Laman among his men, once a servant of the murdered Lamanite king, and sends him with strong wine to the guards. While they sleep drunk, Moroni arms the prisoners, women and children included, and surrounds the city, then lets the Lamanites surrender instead of killing them asleep. Gid is retaken without a battle, and the Nephites wisely refuse to be caught by the same trick.",
+   "expect": [
+    "Moroni judges that Ammoron knows his own war is unjust (verse 1).",
+    "Laman, the servant who fled when Amalickiah murdered the king in Alma 47, returns to the story (verse 5).",
+    "Moroni refuses to slaughter drunken, sleeping men because he did not delight in bloodshed (verse 19).",
+    "The Nephites remember the Lord and test any wine on prisoners before drinking it (verses 31 to 32)."
+   ],
+   "key": [
+    1,
+    5,
+    16,
+    19,
+    24,
+    28,
+    31
+   ]
+  },
+  "56": {
+   "who": "Helaman writes a letter to Moroni, which Mormon copies in.",
+   "to": "Moroni, his beloved brother in the Lord and in the war.",
+   "where": "Written about 62 BC, recounting events from about 66 BC in the southwest near the cities of Judea and Antiparah. Helaman explains why he kept the Ammonite fathers from breaking their oath and how he led their two thousand sons to help Antipus. Acting as a decoy, the young men lead the strongest Lamanite army into the wilderness, then turn back to rescue Antipus's exhausted men. Antipus falls, the Lamanites surrender, and not one of the young men is killed. Their mothers' teaching becomes the heart of their faith.",
+   "expect": [
+    "Helaman explains why he would not let the fathers break their covenant (verses 6 to 8).",
+    "He calls the young men his sons, and they call him father (verses 10 and 46).",
+    "The young men had been taught by their mothers that if they did not doubt, God would deliver them (verses 47 to 48).",
+    "After the battle Helaman counts his young men and finds that not one has fallen (verses 55 to 56)."
+   ],
+   "key": [
+    8,
+    11,
+    44,
+    46,
+    47,
+    48,
+    56
+   ]
+  },
+  "57": {
+   "who": "Helaman continues his letter to Moroni, including a report given to him by his captain Gid.",
+   "to": "Moroni.",
+   "where": "Events of about 64 to 63 BC on the southwest front. Antiparah is abandoned to the Nephites, and Helaman's forces starve out Cumeni by capturing its supplies. Too many prisoners to guard nearly overwhelm them, and a fresh Lamanite army attacks just as Gid's guards return in time to help. The 2,060 young Ammonites stand firm and obey every command exactly. Two hundred faint from loss of blood and all are wounded, yet not one dies, which Helaman ascribes to God's power and their faith.",
+   "expect": [
+    "Sixty more young Ammonites join the original two thousand (verse 6).",
+    "The young men perform every command with exactness, and it is done to them according to their faith (verse 21).",
+    "All 2,060 are wounded and two hundred faint, yet none dies (verse 25).",
+    "Helaman credits the miracle to their faith in a just God who preserves those who do not doubt (verses 26 to 27)."
+   ],
+   "key": [
+    6,
+    20,
+    21,
+    25,
+    26,
+    27,
+    36
+   ]
+  },
+  "58": {
+   "who": "Helaman finishes his letter to Moroni.",
+   "to": "Moroni, with a closing blessing.",
+   "where": "Events of about 63 to 62 BC around the city of Manti. Helaman's small army waits many months, close to starving, receiving only two thousand men and some food from the government. They pour out their souls in prayer, and the Lord speaks peace and assurance to them. With a decoy and a night march, Gid and Teomner take Manti without bloodshed, and the Lamanites leave the whole region. Helaman wonders whether a faction in the government is withholding help, which sets up Moroni's letter to Pahoran.",
+   "expect": [
+    "Prayer in a desperate time, and the Lord's answer of peace, faith and hope (verses 10 to 11).",
+    "Manti is taken by stratagem without the shedding of blood (verse 28).",
+    "Helaman refuses to murmur, even while suspecting trouble in the government (verses 34 to 37).",
+    "The young men stand fast in the liberty with which God has made them free (verse 40)."
+   ],
+   "key": [
+    10,
+    11,
+    12,
+    28,
+    33,
+    37,
+    40,
+    41
+   ]
+  },
+  "59": {
+   "who": "Mormon narrates.",
+   "to": "The reader, about Moroni's response to Helaman's letter and the loss of the city of Nephihah.",
+   "where": "About 62 BC. Moroni rejoices at Helaman's success and asks Pahoran to send reinforcements. While Moroni plans his next move, a large Lamanite army, swelled by those who fled Manti, attacks Nephihah and drives its people out. Moroni had assumed the government would defend the city, since keeping a city is easier than retaking it. He and his captains begin to doubt whether the wicked Nephites can be preserved, and Moroni grows angry with the government's indifference to freedom.",
+   "expect": [
+    "Moroni shares Helaman's good news with all his people so they can rejoice too (verse 2).",
+    "The principle that it is easier to keep a city than to win it back (verse 9).",
+    "Moroni and his captains begin to doubt because of the people's wickedness (verses 11 to 12).",
+    "Moroni's anger at the government's indifference leads directly into his letter in chapter 60 (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  "60": {
+   "who": "Moroni writes a letter, which Mormon copies in.",
+   "to": "Pahoran, the chief judge and governor, and all those chosen to manage the war from Zarahemla.",
+   "where": "About 62 BC, sent from the east front to the capital. Believing the government has simply neglected the armies, Moroni writes a stern letter of condemnation: thousands have died for lack of men and food while leaders sit in safety. He teaches that the righteous who are slain enter the Lord's rest, that God expects people to use the means He provides, and that the inward vessel must be cleansed first. He threatens to march on Zarahemla unless help comes. The letter is bold, but Moroni has misjudged the cause.",
+   "expect": [
+    "Moroni insists that the righteous who die are not lost but enter the rest of the Lord (verse 13).",
+    "Faith does not excuse idleness: God expects people to use the means He has provided (verses 11 and 21).",
+    "The image of cleansing the inward vessel first, applied to the head of the government (verses 23 to 24).",
+    "Moroni's closing statement of motive: he seeks not power but to pull it down (verse 36)."
+   ],
+   "key": [
+    7,
+    11,
+    13,
+    21,
+    23,
+    28,
+    36
+   ]
+  },
+  "61": {
+   "who": "Pahoran writes a reply, which Mormon copies in.",
+   "to": "Moroni, whom Pahoran calls his beloved brother.",
+   "where": "About 62 BC, sent from the land of Gideon. Pahoran explains that king-men have rebelled, driven him out of Zarahemla, crowned a king named Pachus (named in chapter 62), allied with the Lamanites and cut off supplies to the armies. Instead of taking offense at Moroni's harsh letter, he rejoices in the greatness of Moroni's heart and asks him to come help retake the capital. The chapter is a model of meekness under false accusation and of resisting evil while trusting God.",
+   "expect": [
+    "Pahoran answers the accusation without anger and praises Moroni's heart (verse 9).",
+    "His reasoning on when it is right to resist evil, first with words and then with the sword (verses 10 to 14).",
+    "He had been unsure whether it was just to fight his own people, and Moroni's letter settles the question (verses 19 to 20).",
+    "Pahoran speaks of standing fast in the liberty God has given, echoing Helaman's phrase \"made them free\" from chapter 58 (verses 9 and 21)."
+   ],
+   "key": [
+    2,
+    4,
+    8,
+    9,
+    13,
+    14,
+    19,
+    21
+   ]
+  },
+  "62": {
+   "who": "Mormon narrates.",
+   "to": "The reader, about Moroni, Pahoran, Pachus and the king-men, Teancum, Ammoron, Helaman and the Nephite people.",
+   "where": "About 62 to 57 BC. Overjoyed that Pahoran is loyal, Moroni raises the standard of liberty on his march, joins Pahoran, defeats Pachus and restores the government. Reinforcements finally reach Helaman, Lehi and Teancum. Moroni retakes Nephihah by night with ropes and ladders, Lamanite prisoners choose to join the people of Ammon, and Teancum kills Ammoron but is slain. The war ends, Moroni retires, Helaman again sets the church in order, and Helaman dies in about 57 BC.",
+   "expect": [
+    "Thousands rally to the standard of liberty as Moroni marches toward Gideon (verses 4 to 5).",
+    "Lamanite prisoners covenant peace and many choose to join the people of Ammon (verses 16 to 17 and 27 to 29).",
+    "Teancum's final night raid and the grief of Moroni and Lehi at his death (verses 35 to 37).",
+    "The same long war hardens some people and softens others to deep humility (verse 41)."
+   ],
+   "key": [
+    1,
+    5,
+    29,
+    37,
+    40,
+    41,
+    49,
+    51
+   ]
+  },
+  "63": {
+   "who": "Mormon narrates the close of the record of Alma, Helaman and Shiblon.",
+   "to": "The reader, about Shiblon, Moroni's death, Hagoth and the migrations north, and the younger Helaman.",
+   "where": "About 56 to 52 BC. Shiblon, a just man, receives the sacred records, then Moroni dies. Thousands of Nephites move to the land northward, and Hagoth, described as exceedingly curious, builds large ships that sail north along the west sea; some are never heard from again. Before he dies, Shiblon gives the records to Helaman, son of Helaman, since Corianton has sailed north. A last Lamanite attack is beaten back by Moronihah, and the book of Alma ends, setting up the book of Helaman.",
+   "expect": [
+    "The sacred records pass from Helaman to Shiblon and then to the younger Helaman (verses 1, 11 and 13).",
+    "Hagoth's ships and the migrations to the land northward (verses 4 to 8).",
+    "Corianton, once counseled by Alma in chapters 39 to 42, now carries provisions to the north (verse 10).",
+    "The record says what was published and what Alma commanded to be kept back (verse 12)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    10,
+    12,
+    17
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ },
+ "updated": "2026-12-12"
+}
