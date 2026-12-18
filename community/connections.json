@@ -1,8 +1,16 @@
 {
  "schema": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-18",
  "license": "Text CC BY 4.0, credited to each contributor. Linked papers and videos belong to their owners.",
  "terms": "community/TERMS.md",
- "form": null,
+ "form": {
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWqUe7UkwKgVDBbHwvLGpbyDXyd-m_KJu-r2XmuhvxNuikQA/viewform",
+  "fields": {
+   "type": "entry.1595436948",
+   "ref1": "entry.953216423",
+   "ref2": "entry.319117796",
+   "note": "entry.1317380735"
+  }
+ },
  "items": []
 }

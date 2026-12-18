@@ -2,7 +2,7 @@
 
 Reviewed connections, papers and videos shared by readers of Scripture Study Links. The extension shows them only if a reader turns on "Show community connections".
 
-- **Submit**: use the "Share" button in the extension, which opens the submission form. Submissions follow the [Contributor Terms](TERMS.md).
+- **Submit**: use the "Share" button in the extension, or open the [submission form](https://docs.google.com/forms/d/e/1FAIpQLSdWqUe7UkwKgVDBbHwvLGpbyDXyd-m_KJu-r2XmuhvxNuikQA/viewform). Submissions follow the [Contributor Terms](TERMS.md).
 - **Review**: the maintainer approves each one before it is added to `connections.json`.
 - **License**: the text in `connections.json` is available under CC BY 4.0, credited to each contributor. Linked papers and videos belong to their owners and are only linked, never copied.
 
