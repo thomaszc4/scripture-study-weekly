@@ -265,6 +265,22 @@
    "who": "Jesus Christ, teaching on a mountain.",
    "to": "His disciples, with the multitudes also listening.",
    "where": "Early in His Galilean ministry, likely about AD 27 to 30, crowds from Galilee, Jerusalem and beyond the Jordan follow Jesus after His healings (Matthew 4). He goes up a mountain, sits down as teachers did, and begins the Sermon on the Mount, which runs through chapter 7. He opens with the Beatitudes, blessings on the poor in spirit, the meek and the pure in heart, then calls His followers salt and light. He teaches that He came to fulfill the law, not destroy it, and moves its demands from outward acts to the heart: anger, lust, oaths and love for enemies. The risen Christ gives a close parallel to the Nephites in 3 Nephi 12, which adds helpful wording.",
+   "expect": [
+    "The Beatitudes, blessings on attitudes of the heart such as meekness, mercy and purity (verses 3 to 12), which 3 Nephi 12 expands.",
+    "Disciples as salt and light, a city on a hill whose good works lead others to glorify the Father (verses 13 to 16).",
+    "The repeated contrast between what was said of old and what Jesus now teaches, moving the law from outward acts to the heart (verses 21 to 44).",
+    "The call to love enemies and be perfect as the Father is perfect (verses 44 to 48)."
+   ],
+   "key": [
+    3,
+    8,
+    14,
+    16,
+    17,
+    20,
+    44,
+    48
+   ],
    "links": [
     [
      3,
@@ -302,6 +318,22 @@
    "who": "Jesus Christ, continuing the Sermon on the Mount.",
    "to": "His disciples, with the multitudes listening (see Matthew 5:1 and 7:28).",
    "where": "The Sermon on the Mount continues, given early in Jesus's ministry in Galilee, about AD 27 to 30, on a hillside traditionally placed near the Sea of Galilee. Having taught in chapter 5 that His followers' righteousness must go deeper than that of the scribes and Pharisees, Jesus now turns to motives. Alms, prayer and fasting are to be done for the Father who sees in secret, not for praise. He gives the Lord's Prayer as a pattern, then teaches His hearers to lay up treasure in heaven, serve one master, and trust the Father who feeds the birds and clothes the lilies. The risen Lord gave nearly the same sermon at Bountiful in 3 Nephi 13.",
+   "expect": [
+    "Alms, prayer and fasting done in secret for the Father who sees in secret (verses 1 to 6 and 16 to 18).",
+    "The Lord's Prayer given as a pattern, right after a warning against vain repetitions (verses 7 to 13).",
+    "Forgiving others tied to receiving the Father's forgiveness (verses 14 to 15).",
+    "Treasure in heaven, an eye single to God, and seeking first the kingdom of God (verses 19 to 22 and 33)."
+   ],
+   "key": [
+    1,
+    6,
+    9,
+    14,
+    20,
+    21,
+    24,
+    33
+   ],
    "links": [
     [
      9,
@@ -338,7 +370,23 @@
   "7": {
    "who": "Jesus Christ, closing the Sermon on the Mount.",
    "to": "His disciples, with the multitudes listening, who are astonished at the end (verses 28 to 29).",
-   "where": "The last part of the Sermon on the Mount, given in Galilee early in Jesus's ministry, about AD 27 to 30. After teaching about inner motives and trust in the Father in chapter 6, Jesus warns against hypocritical judging, invites His hearers to ask, seek and knock, and sums up the law and the prophets in the Golden Rule. He then sets choices side by side: the narrow and broad ways, true and false prophets known by their fruits, and the wise and foolish builders. The crowds marvel that He teaches with His own authority, not as the scribes. The Joseph Smith Translation clarifies several verses, and 3 Nephi 14 gives the Savior's version at Bountiful.",
+   "where": "The last part of the Sermon on the Mount, given in Galilee early in Jesus's ministry, about AD 27 to 30. After teaching about inner motives and trust in the Father in chapter 6, Jesus warns against hypocritical judging, invites His hearers to ask, seek and knock, and sums up the law and the prophets in the Golden Rule. He then sets choices side by side: the narrow and broad ways, true and false prophets known by their fruits, and the wise and foolish builders. The crowds marvel that He teaches with His own authority, not as the scribes. 3 Nephi 14 gives the Savior's nearly identical sermon to the Nephites at Bountiful.",
+   "expect": [
+    "The mote and the beam, a warning to deal with our own faults before judging others (verses 1 to 5).",
+    "Ask, seek and knock, with the promise of a Father who gives good things to His children (verses 7 to 11).",
+    "The Golden Rule as a summary of the law and the prophets (verse 12).",
+    "Doing, not only saying, as the test of discipleship, from those who cry Lord, Lord to the wise and foolish builders (verses 21 to 27)."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    12,
+    14,
+    20,
+    21,
+    24
+   ],
    "links": [
     [
      1,
@@ -1153,7 +1201,7 @@
      39,
      39,
      "Joseph Smith—Matthew 1:1",
-     "The Joseph Smith Translation places this verse at the start of the Olivet prophecy and adds that He will come in the clouds of heaven."
+     "Joseph Smith—Matthew opens with this verse and adds that He will come in the clouds of heaven with all the holy angels."
     ],
     [
      35,
