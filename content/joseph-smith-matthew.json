@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "book": "Joseph Smith—Matthew",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Joseph Smith's inspired revision of the Savior's teachings on the Mount of Olives about the destruction of Jerusalem and the signs of His Second Coming.",
+  "facts": [
+   [
+    "Spoken by",
+    "Jesus Christ, revised by inspiration through Joseph Smith"
+   ],
+   [
+    "Revised",
+    "1831, in Kirtland, Ohio"
+   ],
+   [
+    "Covers",
+    "About AD 33, with prophecies of AD 70 and the last days"
+   ],
+   [
+    "Length",
+    "1 chapter of 55 verses"
+   ],
+   [
+    "Related to",
+    "Matthew 23:39 and Matthew 24"
+   ]
+  ],
+  "setting": "As part of his inspired work on the Bible, Joseph Smith revised the Savior's discourse on the Mount of Olives in 1831, when many Saints were eager to understand the signs of the Second Coming. The result clarifies the order of the prophecy: the disciples ask when the temple will be destroyed and what will signal His coming, and Jesus answers the first question about the Jews and Jerusalem, then the second about the last days. It adds verses and phrases, such as the promise that those who treasure up His word will not be deceived. It was first printed in Kirtland, likely in the 1830s, and included in the first Pearl of Great Price in 1851. Doctrine and Covenants 45, given the same year, teaches much the same.",
+  "themes": [
+   "Do not be deceived by false Christs and false prophets (1:5 to 9; 1:22).",
+   "Those who remain steadfast will be saved (1:11).",
+   "The gospel will be preached in all the world before the end (1:31).",
+   "Treasuring up the Lord's word protects against deception (1:37).",
+   "Watch and be ready, since no one knows the day or hour (1:40; 1:46 to 48)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The Mount of Olives discourse",
+    "Jesus prophesies of Jerusalem's destruction, the signs of His coming, and the need to watch."
+   ]
+  ],
+  "expect": [
+   "Two clear sets of prophecies: Jerusalem's fall and the last days (1:4; 1:21).",
+   "Some signs repeated twice, once for each period (1:10; 1:30; 1:12; 1:32).",
+   "Familiar parables of the fig tree and the faithful servant (1:38 to 39; 1:49 to 54)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Jesus Christ, teaching His disciples, as revised by Joseph Smith.",
+   "to": "The Twelve, privately on the Mount of Olives, and through them all who watch for His coming.",
+   "where": "The Mount of Olives near Jerusalem, about AD 33, in the last days before the Crucifixion. Joseph Smith made this inspired revision of Matthew 23:39 and chapter 24 in 1831 as part of his work on the Bible. The disciples ask two questions, about the temple's destruction and about the signs of His coming, and this version separates the answers more clearly: verses 5 to 21 speak of Jerusalem's fall, which came in AD 70, and the rest of the chapter of the last days. It adds counsel that whoever treasures up His word will not be deceived.",
+   "expect": [
+    "The disciples ask two separate questions (verse 4).",
+    "Warnings about Jerusalem's destruction and the abomination of desolation (verses 12 to 20).",
+    "Whoso treasureth up my word shall not be deceived (verse 37).",
+    "Watch and be ready, for no one knows the hour (verses 40 and 46 to 48)."
+   ],
+   "key": [
+    4,
+    11,
+    22,
+    31,
+    37,
+    39,
+    40,
+    48
+   ],
+   "links": [
+    [
+     4,
+     55,
+     "Matthew 24:3",
+     "This chapter is the Joseph Smith Translation of Matthew 24, which begins with the disciples' question on the Mount of Olives."
+    ],
+    [
+     1,
+     1,
+     "Matthew 23:39",
+     "The opening verse is the last verse of Matthew 23, moved here to begin the discourse."
+    ],
+    [
+     12,
+     12,
+     "Daniel 11:31",
+     "Daniel prophesied the abomination that makes desolate, which Jesus applies to Jerusalem."
+    ],
+    [
+     38,
+     39,
+     "Doctrine and Covenants 45:37-38",
+     "The Lord repeated the parable of the fig tree to the Saints in 1831."
+    ],
+    [
+     41,
+     43,
+     "Moses 8:28-30",
+     "The days of Noah, filled with corruption and violence, are the pattern for the days before His coming."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

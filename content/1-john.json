@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "book": "1 John",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A tender letter from the aged Apostle John declaring that God is light and love, and that those who know Him keep His commandments and love one another.",
+  "facts": [
+   [
+    "Written by",
+    "Traditionally John the Apostle, who writes as an eyewitness of the Lord (1:1 to 3)"
+   ],
+   [
+    "Written to",
+    "Believers he calls little children, likely congregations in the province of Asia"
+   ],
+   [
+    "When",
+    "Likely about AD 90 to 100, traditionally from Ephesus"
+   ],
+   [
+    "Length",
+    "5 chapters"
+   ]
+  ],
+  "setting": "By the end of the first century, John was likely the last living Apostle among the original Twelve, and tradition places him at Ephesus. False teachers had arisen who claimed special knowledge, denied that Jesus Christ had truly come in the flesh, and treated sin lightly. Some had already left the Church. John writes not with a formal greeting but as a loving father, using simple words, light and darkness, truth and lies, love and hate, to draw a clear line. His tests are practical: do we keep His commandments, do we love our brothers and sisters, and do we confess that Jesus is the Christ come in the flesh. The letter shares much language with John's Gospel.",
+  "themes": [
+   "God is light, and believers walk in the light (1:5 to 7).",
+   "Christ the advocate and propitiation for our sins (2:1 to 2).",
+   "Keeping the commandments as proof of knowing God (2:3 to 5; 5:3).",
+   "God is love, and His love is perfected in us when we love one another (4:7 to 12).",
+   "Confessing that Jesus Christ has come in the flesh (4:2 to 3).",
+   "Assurance of eternal life in the Son (5:11 to 13)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Walking in the light",
+    "Eyewitness testimony, confession of sin, keeping commandments and warnings about antichrists."
+   ],
+   [
+    3,
+    4,
+    "Children of God who love",
+    "Hope of becoming like Him, love in deed, testing spirits and God as love."
+   ],
+   [
+    5,
+    5,
+    "Faith and assurance",
+    "Faith that overcomes the world, the witnesses of Christ and confidence in prayer."
+   ]
+  ],
+  "expect": [
+   "Simple words used over and over, such as love, know, abide, light and truth.",
+   "Contrasts drawn in black and white terms.",
+   "Many echoes of the Gospel of John, especially its first chapter and the Last Supper discourse."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "John, traditionally the Apostle John, writing as an eyewitness though he does not give his name.",
+   "to": "Believers he calls his little children, likely branches in and around Ephesus.",
+   "where": "John likely writes late in the first century, about AD 90, when some teachers were claiming that Christ only seemed to have a body. He opens with an eyewitness testimony: he heard, saw and touched the Word of life, so that readers may share fellowship with the Father and the Son and have full joy. He then declares that God is light with no darkness at all. Walking in the light means honesty about our sins; those who confess them find that Christ's blood cleanses them from all unrighteousness.",
+   "expect": [
+    "An opening that echoes the first verses of John's Gospel: from the beginning, the Word, life and light (verses 1 to 2).",
+    "John's stress on seeing and touching the Lord, answering those who denied His real body (verse 1).",
+    "The message that God is light (verse 5).",
+    "The promise that confessing sins brings forgiveness and cleansing (verse 9)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "John 1:1-4",
+     "John's Gospel opens with the same ideas: the Word from the beginning, in whom was life and light."
+    ],
+    [
+     1,
+     1,
+     "3 Nephi 11:14-15",
+     "The risen Lord invites the Nephites to feel the prints of the nails, so they too see and handle Him."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord forgives those who repent and remembers their sins no more; they confess and forsake them."
+    ],
+    [
+     5,
+     7,
+     "Doctrine and Covenants 50:24",
+     "That which is of God is light, and it grows brighter until the perfect day."
+    ]
+   ]
+  },
+  "2": {
+   "who": "John, writing as an aged elder to those he calls little children.",
+   "to": "Believers of every stage, children, young men and fathers, facing teachers who had left the Church.",
+   "where": "John writes so that his readers will not sin, but if they do, they have an advocate with the Father, Jesus Christ. Knowing Christ shows in keeping His commandments and loving one's brother; hating a brother is walking in darkness. John warns against loving the world, which is passing away. He then speaks of antichrists, people who had left the community and denied that Jesus is the Christ. Against them, believers have an anointing from the Holy One that teaches them truth, and they should abide in Christ so they are not ashamed at His coming.",
+   "expect": [
+    "Christ as our advocate with the Father (verse 1).",
+    "Keeping commandments as the sign that we know Him (verses 3 to 6).",
+    "The three lures of the world: lust of the flesh, lust of the eyes and the pride of life (verse 16).",
+    "The word antichrist, used in the Bible only in John's letters (verses 18 and 22)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    10,
+    15,
+    17,
+    27
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Doctrine and Covenants 45:3-5",
+     "Christ as advocate pleads with the Father, pointing to His sufferings and asking Him to spare those who believe."
+    ],
+    [
+     7,
+     8,
+     "John 13:34-35",
+     "The new commandment Jesus gave at the Last Supper: love one another as I have loved you."
+    ],
+    [
+     18,
+     22,
+     "Alma 30:12",
+     "Korihor, called an Anti-Christ, preached that there would be no Christ."
+    ],
+    [
+     20,
+     27,
+     "Moroni 10:5",
+     "By the power of the Holy Ghost we may know the truth of all things, like the anointing John describes."
+    ]
+   ]
+  },
+  "3": {
+   "who": "John.",
+   "to": "Believers he calls the sons of God, urged to purify themselves and love in deed.",
+   "where": "John marvels at the Father's love that makes us His children. We do not yet know all we will become, but when Christ appears we will be like Him, for we will see Him as He is, and this hope leads us to purify ourselves. John contrasts God's children, who do righteousness, with the devil's, who keep sinning. Cain shows where hatred leads. Christ laid down His life for us, so we ought to lay down our lives for one another and share our goods with those in need, loving not in word only but in deed and truth.",
+   "expect": [
+    "The promise that we shall be like Him and see Him as He is (verse 2).",
+    "Hope that leads to purity (verse 3).",
+    "Cain as an example of hatred (verse 12).",
+    "Love shown by sharing with a brother in need (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    8,
+    14,
+    16,
+    18,
+    24
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Moroni 7:48",
+     "Mormon echoes this passage: pray to be filled with love, that we may be like Him, see Him as He is and be purified."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 130:1",
+     "Joseph Smith taught that when the Savior appears we shall see that He is a man like ourselves."
+    ],
+    [
+     12,
+     12,
+     "Moses 5:32-33",
+     "The Pearl of Great Price account of Cain slaying Abel and glorying in it."
+    ],
+    [
+     16,
+     16,
+     "John 15:13",
+     "Jesus teaches that the greatest love is to lay down one's life for one's friends."
+    ]
+   ]
+  },
+  "4": {
+   "who": "John.",
+   "to": "Beloved believers learning to test spirits and to love as God loves.",
+   "where": "John first teaches how to tell true teachers from false: every spirit that confesses that Jesus Christ has come in the flesh is of God. Then he rises to his great theme, God is love. God showed His love by sending His only begotten Son as the propitiation for our sins, and since God so loved us, we ought to love one another. When we do, God dwells in us. Perfect love casts out fear, and no one can truly love God while hating a brother whom he has seen.",
+   "expect": [
+    "A test for spirits: confessing that Jesus Christ has come in the flesh (verses 1 to 3).",
+    "The short statement God is love, given twice (verses 8 and 16).",
+    "Verse 12 in the Joseph Smith Translation adds that no man has seen God except those who believe.",
+    "Perfect love that casts out fear (verse 18)."
+   ],
+   "key": [
+    1,
+    7,
+    8,
+    9,
+    10,
+    11,
+    18,
+    19
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "John 3:16",
+     "God so loved the world that He gave His only begotten Son, the same love John praises here."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 67:11",
+     "No one has seen God in the flesh except when quickened by the Spirit of God."
+    ],
+    [
+     18,
+     18,
+     "Moroni 8:16",
+     "Mormon uses the same words: perfect love casteth out all fear."
+    ],
+    [
+     1,
+     3,
+     "Moroni 7:16",
+     "Mormon gives a way to judge: whatever invites us to do good and believe in Christ is of God."
+    ]
+   ]
+  },
+  "5": {
+   "who": "John.",
+   "to": "Those who believe on the name of the Son of God, so they may know they have eternal life.",
+   "where": "John ties together faith, love and obedience: whoever believes that Jesus is the Christ is born of God, and loving God means keeping His commandments, which are not burdensome. Faith is the victory that overcomes the world. Jesus came by water and blood, His baptism and His death, and the Spirit bears witness of Him. God's record is that eternal life is in His Son. John closes with confidence in prayer, counsel to pray for a brother who sins, and a final plea to keep away from idols.",
+   "expect": [
+    "Faith as the victory that overcomes the world (verse 4).",
+    "Water, blood and Spirit as witnesses of Christ (verses 6 to 8).",
+    "Verse 7's wording about three that bear record in heaven is missing from the earliest Greek manuscripts, though the oneness of the Godhead in purpose is taught elsewhere in scripture.",
+    "John's stated purpose, that believers may know they have eternal life (verse 13)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "Moses 6:59-60",
+     "God teaches Adam that we are born again by water, Spirit and blood: by water we keep the commandment, by the Spirit we are justified, by the blood sanctified."
+    ],
+    [
+     7,
+     7,
+     "3 Nephi 11:36",
+     "The risen Lord teaches that the Father, the Son and the Holy Ghost are one and bear record of one another."
+    ],
+    [
+     14,
+     15,
+     "3 Nephi 18:20",
+     "Whatever we ask the Father in Christ's name, which is right, believing, will be given."
+    ],
+    [
+     20,
+     20,
+     "John 17:3",
+     "Life eternal is to know the only true God and Jesus Christ whom He sent."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

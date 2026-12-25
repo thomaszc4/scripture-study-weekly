@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "book": "Titus",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A short letter from Paul to Titus on organizing the Church in Crete and teaching the grace that leads to good works.",
+  "facts": [
+   [
+    "Written by",
+    "Paul (1:1)"
+   ],
+   [
+    "Written",
+    "Traditionally about AD 63 to 65, between Paul's imprisonments"
+   ],
+   [
+    "Written to",
+    "Titus, then serving on the island of Crete (1:5)"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "Titus was a Greek convert and one of Paul's most trusted helpers. He went with Paul to Jerusalem as an uncircumcised Gentile believer and later carried delicate messages to the church at Corinth (Galatians 2:1 to 3; 2 Corinthians 7:6 to 7). According to this letter, Paul had worked on Crete, a large island in the Mediterranean, and left Titus there to organize the young branches and ordain elders (1:5). The Cretans had a reputation for dishonesty, and false teachers were stirring up trouble. Like 1 and 2 Timothy, Titus is one of the Pastoral Epistles, and its authorship is debated by modern scholars, though tradition holds it is Paul's. Its central message joins doctrine and conduct: God's grace, freely given, teaches the Saints to live godly lives.",
+  "themes": [
+   "Eternal life promised before the world began (1:2).",
+   "Worthy leaders who teach sound doctrine (1:5 to 9).",
+   "Grace that teaches godly living (2:11 to 12).",
+   "A people purified and zealous of good works (2:14).",
+   "Salvation by God's mercy through rebirth and the Holy Ghost (3:5 to 7)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Order in the Church",
+    "Ordaining worthy elders and rebuking false teachers."
+   ],
+   [
+    2,
+    2,
+    "Sound doctrine for every age",
+    "Counsel for each group and the grace that teaches us."
+   ],
+   [
+    3,
+    3,
+    "Good works and gentle living",
+    "Saved by mercy, careful to do good, and closing plans."
+   ]
+  ],
+  "expect": [
+   "Frequent stress on good works (1:16; 2:7, 14; 3:1, 8, 14).",
+   "Close parallels with 1 Timothy.",
+   "A blunt view of Cretan character quoted from one of their own poets."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul.",
+   "to": "Titus, a Gentile convert Paul left in Crete to set the Church in order.",
+   "where": "Paul writes to Titus, his trusted Greek companion, traditionally in the mid 60s AD. He opens by speaking of the hope of eternal life that God, who cannot lie, promised before the world began. Paul had left Titus on the island of Crete to set things in order and ordain elders in every city, and he lists the qualities a bishop needs as God's steward: blameless, faithful in family life, hospitable, self-controlled and able to teach sound doctrine. This mattered because many deceivers, especially some who insisted on the law, were upsetting whole households for gain. Paul quotes a Cretan poet's harsh saying about his own people and tells Titus to rebuke sharply.",
+   "expect": [
+    "Eternal life promised before the world began by a God who cannot lie (verse 2).",
+    "Ordain elders in every city (verse 5).",
+    "A bishop as the steward of God (verses 7 to 9).",
+    "Unto the pure all things are pure (verse 15)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    7,
+    9,
+    13,
+    15,
+    16
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Ether 3:12",
+     "The brother of Jared also declares that God is a God of truth who cannot lie."
+    ],
+    [
+     5,
+     9,
+     "1 Timothy 3:2-7",
+     "Paul gives Timothy a nearly identical list of qualities for bishops at Ephesus."
+    ],
+    [
+     16,
+     16,
+     "Matthew 7:21",
+     "Jesus also warned that calling Him Lord is not enough without doing the Father's will."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul.",
+   "to": "Titus, and through him older and younger men and women and servants in Crete.",
+   "where": "Paul tells Titus to teach what fits sound doctrine to each group in the congregation. Older men should be sober and sound in faith; older women should be reverent and teach the younger women to love their husbands and children; young men should be self-controlled, and Titus himself should be a pattern of good works. Servants should be honest so that they adorn the doctrine of God. The reason is that the grace of God bringing salvation has appeared to all people, teaching us to deny ungodliness and live righteously while we look for the glorious appearing of our Savior, who gave Himself to make us a peculiar people, eager to do good.",
+   "expect": [
+    "Counsel fitted to each age group (verses 2 to 6).",
+    "Be a pattern of good works (verse 7).",
+    "Grace that teaches us how to live (verses 11 to 12).",
+    "A peculiar people, zealous of good works (verse 14)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    11,
+    12,
+    13,
+    14
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "2 Nephi 26:27",
+     "Nephi teaches that the Lord has given His salvation free for all men, as Paul says grace has appeared to all."
+    ],
+    [
+     14,
+     14,
+     "Exodus 19:5",
+     "At Sinai the Lord promised Israel they would be a peculiar treasure if they kept His covenant."
+    ],
+    [
+     14,
+     14,
+     "1 Peter 2:9",
+     "Peter also calls the Saints a peculiar people, chosen to show forth God's praises."
+    ],
+    [
+     7,
+     7,
+     "1 Timothy 4:12",
+     "Paul gives Timothy the same counsel to be an example to the believers."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul.",
+   "to": "Titus and the Saints in Crete.",
+   "where": "Paul asks Titus to remind the Saints to obey rulers, be ready for good works, speak evil of no one and show gentleness to all. After all, believers were once foolish and enslaved by passions too, until the kindness and love of God our Savior appeared. He saved us not because of our own righteous works but by His mercy, through the washing of regeneration and the renewing of the Holy Ghost, so that, justified by grace, we might become heirs of eternal life. Those who believe should therefore be careful to maintain good works and avoid foolish arguments. Paul closes with travel plans, asking Titus to join him at Nicopolis for the winter.",
+   "expect": [
+    "Subject to rulers and ready for every good work (verse 1).",
+    "The washing of regeneration and renewing of the Holy Ghost (verse 5).",
+    "Heirs according to the hope of eternal life (verse 7).",
+    "Maintain good works, mentioned twice (verses 8 and 14)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    14
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Moses 6:59-60",
+     "The Lord teaches Adam that all must be born again of water and of the Spirit, the rebirth Paul describes."
+    ],
+    [
+     5,
+     5,
+     "John 3:5",
+     "Jesus taught Nicodemus that one must be born of water and of the Spirit to enter God's kingdom."
+    ],
+    [
+     7,
+     7,
+     "Romans 8:17",
+     "Paul tells the Romans that God's children are heirs of God and joint heirs with Christ."
+    ],
+    [
+     1,
+     1,
+     "Articles of Faith 1:12",
+     "Latter-day Saints affirm being subject to rulers and obeying the law, as Paul asks of the Cretan Saints."
+    ],
+    [
+     9,
+     9,
+     "1 Timothy 1:4",
+     "Paul gives Timothy the same warning against genealogies and fruitless questions."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

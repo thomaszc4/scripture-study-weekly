@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Luke",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A careful, orderly account of the Savior's life that shows His compassion for the poor, the outsider and the overlooked.",
   "facts": [
@@ -115,6 +116,1065 @@
     11,
     16,
     22
+   ]
+  },
+  "4": {
+   "who": "Luke narrates; Jesus answers the devil, teaches in synagogues and heals; an unclean spirit cries out.",
+   "to": "The devil in the wilderness, the people of Nazareth, and the crowds and sick of Capernaum.",
+   "where": "After His baptism, about AD 30, Jesus fasts forty days in the wilderness and turns back each temptation with words from Deuteronomy. Returning to Galilee, He reads Isaiah in the Nazareth synagogue and declares that the prophecy is fulfilled that very day. His hometown turns on Him and tries to throw Him from a cliff. In Capernaum He casts out a spirit, heals Peter's mother-in-law and many others, then moves on to preach in other towns. Luke treats this sermon as the opening statement of the whole ministry.",
+   "expect": [
+    "Each temptation answered with It is written, drawing on scripture (verses 4, 8 and 12).",
+    "Jesus reading Isaiah's words about the poor, the captive and the blind, then saying they are fulfilled today (verses 18 to 21).",
+    "Elijah's widow and Naaman the Syrian as reminders that God's blessings reached outsiders (verses 25 to 27).",
+    "Unclean spirits knowing who He is while His neighbors do not (verses 34 and 41)."
+   ],
+   "key": [
+    4,
+    8,
+    18,
+    21,
+    24,
+    32,
+    43
+   ],
+   "links": [
+    [
+     18,
+     19,
+     "Isaiah 61:1-2",
+     "The passage Jesus reads aloud in Nazareth, Isaiah's song of the Anointed One sent to the poor and the captive."
+    ],
+    [
+     5,
+     8,
+     "Moses 1:12-13",
+     "Satan also demanded worship from Moses, who answered that he was a son of God; Jesus refuses in the same spirit."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 8:3",
+     "Jesus answers the first temptation with Moses's lesson from the manna: life depends on God's word, not bread alone."
+    ],
+    [
+     25,
+     27,
+     "2 Kings 5:14",
+     "Naaman the Syrian, healed in the Jordan, is one of Jesus's two examples of grace given to a foreigner."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Luke narrates; Jesus calls disciples, heals and answers critics; Peter speaks for the fishermen.",
+   "to": "Simon Peter, James and John, a leper, a paralyzed man, Levi the tax collector, and watching Pharisees.",
+   "where": "By the Sea of Galilee, early in the ministry, Jesus teaches from Peter's boat and then fills the nets after a fruitless night, and Peter, James and John leave everything to follow Him. He touches and cleanses a leper, forgives and heals a paralyzed man let down through a roof, and calls Levi from his tax booth. Pharisees object to His eating with sinners and to His disciples not fasting. He answers with images of a physician, a bridegroom, and new wine needing new wineskins.",
+   "expect": [
+    "Peter's sense of his own unworthiness turning into a lifelong call (verses 8 to 11).",
+    "Forgiveness of sins shown by a visible healing (verses 20 to 24).",
+    "Jesus withdrawing to pray even as crowds grow (verse 16).",
+    "New wine and new wineskins as a picture of the fresh life He brings (verses 37 and 38)."
+   ],
+   "key": [
+    5,
+    8,
+    10,
+    16,
+    20,
+    24,
+    32
+   ],
+   "links": [
+    [
+     4,
+     7,
+     "John 21:6",
+     "After the Resurrection a second miraculous catch echoes this first call of the fishermen."
+    ],
+    [
+     20,
+     20,
+     "Enos 1:5",
+     "Enos hears the same words of forgiveness after his long prayer, showing the Lord's power to forgive in every age."
+    ],
+    [
+     12,
+     14,
+     "Leviticus 14:2-4",
+     "The law of the leper's cleansing that Jesus tells the healed man to fulfill by showing himself to the priest."
+    ],
+    [
+     31,
+     32,
+     "Mark 2:17",
+     "Mark records the same saying: the physician comes for the sick, and Christ calls sinners to repentance."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Luke narrates; Jesus teaches, heals and chooses the Twelve.",
+   "to": "Pharisees who question His Sabbath acts, His newly chosen apostles, and a great crowd of disciples.",
+   "where": "In Galilee, Jesus defends His disciples for plucking grain on the Sabbath and heals a withered hand in a synagogue, angering His critics. After praying all night on a mountain He chooses twelve apostles. Coming down to a level place, He gives a sermon much like the Sermon on the Mount: blessings and woes, love for enemies, mercy without judging, and a house built on rock. Luke's version is shorter and speaks directly to the poor and the hungry.",
+   "expect": [
+    "A whole night of prayer before the Twelve are chosen (verses 12 and 13).",
+    "Four blessings matched by four woes (verses 20 to 26).",
+    "Mercy as the measure of a child of God (verses 35 and 36).",
+    "Hearing and doing as the only sure foundation (verses 46 to 49)."
+   ],
+   "key": [
+    5,
+    9,
+    12,
+    13,
+    27,
+    31,
+    36,
+    46
+   ],
+   "links": [
+    [
+     20,
+     23,
+     "3 Nephi 12:3-6",
+     "The risen Lord gives the Nephites the Beatitudes too, with added words such as who come unto me."
+    ],
+    [
+     47,
+     49,
+     "Helaman 5:12",
+     "Helaman names the rock: the Redeemer Himself, the only foundation that the devil's storms cannot overthrow."
+    ],
+    [
+     3,
+     4,
+     "1 Samuel 21:6",
+     "The account of David eating the holy bread that Jesus cites in defense of His disciples."
+    ],
+    [
+     27,
+     28,
+     "3 Nephi 12:44",
+     "The same command to love enemies and pray for those who mistreat you, given at the temple in Bountiful."
+    ],
+    [
+     43,
+     45,
+     "Moroni 7:11",
+     "Mormon teaches the same principle: a bitter fountain cannot give good water, so what we bring forth shows whom we follow."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Luke narrates; Jesus heals, raises the dead and teaches; a centurion, John's disciples and a Pharisee named Simon interact with Him.",
+   "to": "A Gentile centurion, a widow of Nain, messengers from John the Baptist, the crowds, and a forgiven woman.",
+   "where": "In and around Capernaum Jesus heals a centurion's servant from a distance and marvels at the man's faith. At Nain He meets a funeral and gives a widow's only son back to her alive. From prison John sends to ask if He is the one to come, and Jesus answers with His works and praises John. At a Pharisee's dinner a woman known as a sinner washes His feet with tears, and Jesus teaches through a story of two debtors that much forgiveness brings much love.",
+   "expect": [
+    "A Gentile whose humble faith surpasses what Jesus found in Israel (verses 6 to 9).",
+    "Compassion before any request is made, at the widow's loss (verse 13).",
+    "Jesus answering John's question by pointing to what the messengers have seen (verse 22).",
+    "Simon's cool welcome set against the woman's devotion (verses 44 to 47)."
+   ],
+   "key": [
+    9,
+    13,
+    14,
+    22,
+    28,
+    47,
+    50
+   ],
+   "links": [
+    [
+     11,
+     15,
+     "1 Kings 17:22-23",
+     "Elijah also raised a widow's only son and handed him to his mother; the crowd at Nain sees a great prophet in Jesus."
+    ],
+    [
+     27,
+     27,
+     "Malachi 3:1",
+     "The prophecy of a messenger to prepare the way, which Jesus applies to John the Baptist."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 84:27-28",
+     "Modern revelation explains John's special mission and authority to prepare the way of the Lord."
+    ],
+    [
+     47,
+     48,
+     "Doctrine and Covenants 58:42",
+     "The Lord promises that the repentant are forgiven and their sins remembered no more."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Luke narrates; Jesus teaches in parables, calms a storm, casts out Legion and heals two daughters.",
+   "to": "The Twelve, faithful women who support Him, the crowds, a man possessed at Gadara, Jairus, and a woman who touches His robe.",
+   "where": "Jesus travels through the towns of Galilee with the Twelve and several women who give of their own means. He teaches the parable of the sower and explains it, then names those who hear and do the word as His true family. On the lake He stills a storm; on the far shore He frees a man from a legion of spirits, who is then sent home as a witness. Back in Galilee a woman ill for twelve years is healed by touching His garment, and Jairus's twelve year old daughter is raised from death.",
+   "expect": [
+    "Women such as Mary Magdalene, Joanna and Susanna supporting the ministry (verses 2 and 3).",
+    "Four kinds of soil and the honest and good heart that bears fruit with patience (verses 11 to 15).",
+    "A healed man sent home to tell what God has done instead of following Jesus (verses 38 and 39).",
+    "Two stories woven together, each with the number twelve and each calling for faith (verses 42 to 50)."
+   ],
+   "key": [
+    11,
+    15,
+    18,
+    21,
+    25,
+    39,
+    48,
+    50
+   ],
+   "links": [
+    [
+     11,
+     15,
+     "Alma 32:28",
+     "Alma also likens the word to a seed that must be given room in the heart to grow."
+    ],
+    [
+     16,
+     16,
+     "3 Nephi 18:24",
+     "The risen Lord tells the Nephites to hold up their light, and that He is the light they hold up."
+    ],
+    [
+     22,
+     25,
+     "Psalms 107:29",
+     "The psalm praises the God who turns a storm to calm, the very power Jesus shows on the lake."
+    ],
+    [
+     43,
+     48,
+     "Mark 5:34",
+     "Mark's account of the same healing, where Jesus also calls her Daughter and sends her away in peace."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Luke narrates; Jesus sends out the Twelve, feeds thousands, is transfigured and turns toward Jerusalem.",
+   "to": "The Twelve, Peter, James and John on the mount, the crowds, and would-be followers.",
+   "where": "Jesus gives the Twelve power and sends them to preach, while Herod wonders who He is. Near Bethsaida He feeds five thousand men. After Peter confesses Him as the Christ, Jesus foretells His death and calls disciples to take up their cross daily. On a mountain He is transfigured, and Moses and Elias speak with Him about His coming death at Jerusalem. From verse 51 Jesus sets His face toward Jerusalem, beginning Luke's long account of the final journey.",
+   "expect": [
+    "The question Who is this asked by Herod and answered by Peter (verses 9 and 20).",
+    "Taking up the cross daily, a word found only in Luke (verse 23).",
+    "Moses and Elias speaking of His decease, literally His exodus, at Jerusalem (verses 30 and 31).",
+    "The firm turn toward Jerusalem and the cost of following (verses 51 and 57 to 62)."
+   ],
+   "key": [
+    2,
+    16,
+    20,
+    23,
+    24,
+    31,
+    35,
+    51
+   ],
+   "links": [
+    [
+     28,
+     36,
+     "2 Peter 1:16-18",
+     "Peter later bears witness that he heard the Father's voice on the holy mount."
+    ],
+    [
+     30,
+     31,
+     "Doctrine and Covenants 110:11-13",
+     "Moses and Elijah, who met the Savior on the mount, came again in 1836 to restore priesthood keys."
+    ],
+    [
+     29,
+     29,
+     "Doctrine and Covenants 63:21",
+     "Modern revelation says the earth will one day be transfigured after the pattern shown to the apostles on the mount."
+    ],
+    [
+     3,
+     5,
+     "Doctrine and Covenants 84:86",
+     "Latter-day missionaries are likewise told to go without purse or scrip."
+    ],
+    [
+     54,
+     56,
+     "2 Kings 1:10",
+     "James and John want to call down fire as Elijah did, but Jesus came to save lives, not destroy them."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Luke narrates; Jesus sends and instructs the Seventy, prays to the Father, and teaches a lawyer and Martha.",
+   "to": "The Seventy, a lawyer testing Him, and the sisters Martha and Mary.",
+   "where": "On the journey toward Jerusalem Jesus sends out seventy more disciples in pairs to prepare the towns He will visit. They return rejoicing that even devils obey them, and He tells them to rejoice more that their names are written in heaven. A lawyer asks how to inherit eternal life, and Jesus answers with the parable of the good Samaritan, where mercy, not office, makes a neighbor. In a village, likely Bethany, Martha serves while Mary sits at His feet, and Jesus gently teaches that one thing is needful.",
+   "expect": [
+    "Missionaries sent two by two, as lambs among wolves (verses 1 to 3).",
+    "Joy rightly placed, in names written in heaven rather than in power (verse 20).",
+    "A Samaritan, an outsider to the listeners, as the model of neighborly love (verses 33 to 37).",
+    "Mary choosing the good part at the Lord's feet (verses 39 and 42)."
+   ],
+   "key": [
+    2,
+    16,
+    20,
+    27,
+    33,
+    37,
+    42
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 107:25",
+     "Modern revelation restores the calling of the Seventy as traveling witnesses to the world."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 76:25-27",
+     "Joseph Smith and Sidney Rigdon saw in vision the fall of Lucifer, a son of the morning, from God's presence."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 84:36-37",
+     "The same chain of receiving: whoever receives the Lord's servants receives Him and His Father."
+    ],
+    [
+     27,
+     27,
+     "Deuteronomy 6:5",
+     "The lawyer quotes the great commandment of the Shema to love God with all the heart, soul and might."
+    ],
+    [
+     33,
+     37,
+     "Mosiah 18:8-9",
+     "At the waters of Mormon, covenant people promise to bear burdens and comfort the needy, as the Samaritan did."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Luke narrates; Jesus teaches prayer, answers accusers and rebukes Pharisees and lawyers.",
+   "to": "His disciples, crowds seeking a sign, and a Pharisee and lawyers at a meal.",
+   "where": "After seeing Jesus pray, a disciple asks Him to teach them, and He gives a short form of the Lord's Prayer and a parable of a friend knocking at midnight. Accused of casting out devils by Beelzebub, He answers that He works by the finger of God. He offers the sign of Jonah, praises those who hear and keep the word, and teaches about the eye as the lamp of the body. At a Pharisee's table He pronounces woes on outward cleanness and on lawyers who take away the key of knowledge.",
+   "expect": [
+    "A request to be taught to pray, prompted by watching Jesus pray (verse 1).",
+    "Persistence in asking, and the Father's promise to give the Holy Spirit (verses 8 to 13).",
+    "Blessing for those who hear and keep God's word (verse 28).",
+    "The key of knowledge taken away by those meant to teach (verse 52)."
+   ],
+   "key": [
+    1,
+    2,
+    9,
+    13,
+    20,
+    28,
+    34,
+    52
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "3 Nephi 13:9-13",
+     "The Savior teaches the Nephites the same pattern of prayer at the temple in Bountiful."
+    ],
+    [
+     9,
+     13,
+     "3 Nephi 19:9",
+     "The Nephite disciples pray for what they most desire, the Holy Ghost, fulfilling the promise of verse 13."
+    ],
+    [
+     34,
+     36,
+     "Doctrine and Covenants 88:67",
+     "An eye single to God's glory fills the whole body with light, echoing the lamp of the body."
+    ],
+    [
+     52,
+     52,
+     "Doctrine and Covenants 84:19-20",
+     "Modern revelation says the higher priesthood holds the key of the knowledge of God."
+    ],
+    [
+     29,
+     32,
+     "Jonah 3:5",
+     "The people of Nineveh believed and repented at Jonah's preaching, the sign Jesus holds up to His generation."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Luke narrates; Jesus teaches His disciples and a great crowd, with a question from Peter.",
+   "to": "His disciples first, then a man disputing an inheritance and the thronging multitude.",
+   "where": "As crowds press in by the thousands on the road toward Jerusalem, Jesus warns against hypocrisy and fear of men and promises the Holy Ghost's help before rulers. A man's dispute over an inheritance prompts the parable of the rich fool, who builds bigger barns but is not rich toward God. Jesus then teaches trust in the Father who feeds ravens and clothes lilies, and calls His servants to stay watchful and faithful for their Lord's return. He ends with sober words about the division His message brings and the need to read the signs of the times.",
+   "expect": [
+    "God's notice of sparrows and of every hair, as a reason not to fear (verses 6 and 7).",
+    "A life measured not by possessions but by riches toward God (verses 15 and 21).",
+    "Servants watching with lamps burning, and a Lord who will serve them at His table (verses 35 to 37).",
+    "Much required where much is given (verse 48)."
+   ],
+   "key": [
+    7,
+    12,
+    15,
+    21,
+    31,
+    34,
+    40,
+    48
+   ],
+   "links": [
+    [
+     48,
+     48,
+     "Doctrine and Covenants 82:3",
+     "The Lord repeats this principle in modern revelation and adds that greater light brings greater accountability."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 100:5-6",
+     "Missionaries today are promised that what to say will be given in the very hour, as Jesus promised here."
+    ],
+    [
+     33,
+     34,
+     "3 Nephi 13:19-21",
+     "The Nephites hear the same teaching on treasure in heaven and where the heart follows."
+    ],
+    [
+     35,
+     40,
+     "Doctrine and Covenants 106:4-5",
+     "The Lord again tells His people to gird their loins so His coming will not surprise them like a thief."
+    ],
+    [
+     16,
+     21,
+     "2 Nephi 9:30",
+     "Jacob warns those whose hearts are set on worldly riches, until their treasure becomes their god."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Luke narrates; Jesus teaches, heals on the Sabbath and laments over Jerusalem.",
+   "to": "People reporting a tragedy, a synagogue crowd and its ruler, a questioner about salvation, and warning Pharisees.",
+   "where": "Still journeying toward Jerusalem, Jesus answers news of Galileans killed by Pilate and of a fallen tower in Siloam: suffering does not prove greater sin, but all must repent. The parable of the barren fig tree shows a patient owner granting one more year. On a Sabbath He frees a woman bent over for eighteen years, calling her a daughter of Abraham. He compares the kingdom to a mustard seed and to leaven, urges striving to enter the narrow door, and mourns over Jerusalem as a hen longing to gather her chicks.",
+   "expect": [
+    "Repentance as the real lesson of sudden tragedy (verses 3 and 5).",
+    "A gardener asking for one more year to tend the fig tree (verses 8 and 9).",
+    "A bent woman made straight and called a daughter of Abraham (verses 11 to 16).",
+    "The tender image of a hen gathering her brood (verse 34)."
+   ],
+   "key": [
+    3,
+    8,
+    12,
+    16,
+    19,
+    24,
+    30,
+    34
+   ],
+   "links": [
+    [
+     34,
+     34,
+     "3 Nephi 10:4-6",
+     "After the destruction, the Lord's voice uses the same image of a hen gathering her chickens three times."
+    ],
+    [
+     6,
+     9,
+     "Jacob 5:50-51",
+     "In Zenos's allegory the servant also pleads for more time, and the Lord of the vineyard spares the trees."
+    ],
+    [
+     24,
+     24,
+     "2 Nephi 31:17-18",
+     "Nephi names the gate: repentance and baptism, then the strait and narrow path to eternal life."
+    ],
+    [
+     34,
+     34,
+     "Doctrine and Covenants 43:24",
+     "The Lord laments over the nations in latter days with the same words He spoke over Jerusalem."
+    ],
+    [
+     35,
+     35,
+     "Psalms 118:26",
+     "The psalm of blessing for the one who comes in the Lord's name, which Jesus says Jerusalem will one day say."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Luke narrates; Jesus heals and teaches at a Pharisee's Sabbath meal and then speaks to the crowds.",
+   "to": "Lawyers, Pharisees and guests at a leading Pharisee's table, then the great multitudes following Him.",
+   "where": "On a Sabbath, as a guest of a chief Pharisee who is watching Him closely, Jesus heals a man with dropsy and asks who would not rescue an animal from a pit. Noticing guests scramble for the best seats, He teaches humility and tells the host to invite the poor and disabled who cannot repay. The parable of the great supper shows invited guests making excuses while the poor and outcasts are brought in. Turning to the crowds, He teaches the cost of discipleship with images of a tower builder, a king at war, and salt that loses its savor.",
+   "expect": [
+    "The humble raised and the proud brought low (verse 11).",
+    "A feast for those who cannot repay, rewarded at the resurrection of the just (verses 13 and 14).",
+    "Ordinary excuses, a field, oxen, a marriage, keeping guests from the supper (verses 18 to 20).",
+    "Counting the cost before committing to discipleship (verses 28 to 33)."
+   ],
+   "key": [
+    11,
+    13,
+    14,
+    21,
+    23,
+    27,
+    28,
+    33
+   ],
+   "links": [
+    [
+     16,
+     24,
+     "Doctrine and Covenants 58:8-11",
+     "The Lord describes a supper of His house in the last days, where the poor, lame and blind are brought in."
+    ],
+    [
+     34,
+     35,
+     "Doctrine and Covenants 101:39-40",
+     "Covenant members are the salt of the earth, and salt without savor is good for nothing."
+    ],
+    [
+     11,
+     11,
+     "Matthew 23:12",
+     "Jesus repeats the teaching that the self-exalted will be humbled and the humble exalted."
+    ],
+    [
+     12,
+     14,
+     "Mosiah 4:26",
+     "King Benjamin teaches that giving to the poor helps us retain a remission of our sins."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Luke narrates; Jesus tells three parables of lost things found.",
+   "to": "Tax collectors and sinners drawing near, and Pharisees and scribes who murmur that He eats with them.",
+   "where": "Answering complaints that He welcomes sinners, Jesus tells three linked parables on the journey toward Jerusalem. A shepherd leaves ninety-nine sheep to find one, a woman sweeps her house for one lost coin, and a father runs to embrace a wasteful son who comes home. Each ends with celebration, showing heaven's joy over one person who repents. The story closes with the elder son outside, refusing to join the feast, a mirror held up to the grumbling listeners.",
+   "expect": [
+    "Each parable building to a call to rejoice together (verses 6, 9 and 23).",
+    "The younger son coming to himself in the pig fields (verse 17).",
+    "A father who sees, has compassion and runs while the son is still far off (verse 20).",
+    "The elder son left with an open invitation and no recorded answer (verses 28 to 32)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    17,
+    20,
+    24,
+    31,
+    32
+   ],
+   "links": [
+    [
+     7,
+     10,
+     "Doctrine and Covenants 18:10-13",
+     "The worth of souls is great to God, and great is His joy in the soul that repents."
+    ],
+    [
+     4,
+     7,
+     "Matthew 18:12-14",
+     "Matthew's version of the lost sheep stresses that the Father wills that not one little one perish."
+    ],
+    [
+     20,
+     24,
+     "3 Nephi 9:14",
+     "The Lord's arm of mercy is stretched out to receive all who come, like the father's open arms."
+    ],
+    [
+     4,
+     6,
+     "Alma 5:37-38",
+     "Alma speaks of the good shepherd who calls straying sheep in His own name."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Luke narrates; Jesus tells two parables about wealth and answers scoffing Pharisees.",
+   "to": "His disciples, and Pharisees who love money and deride His teaching.",
+   "where": "Continuing His teaching on the road to Jerusalem, Jesus tells of a dishonest steward who, about to lose his post, shrewdly wins friends with his master's accounts. The lesson is to use worldly means with foresight for eternal ends, and that no one can serve both God and money. When covetous Pharisees mock Him, He warns that God sees the heart. He then tells of a rich man and the beggar Lazarus, whose places are reversed after death, ending with the sobering point that those who ignore Moses and the prophets will not be moved even by one risen from the dead.",
+   "expect": [
+    "Faithfulness in small things as the test for being trusted with true riches (verses 10 to 12).",
+    "God and mammon as rival masters (verse 13).",
+    "A beggar given a name while the rich man is left nameless (verses 19 and 20).",
+    "A great gulf between the two after death (verse 26)."
+   ],
+   "key": [
+    8,
+    10,
+    13,
+    15,
+    22,
+    26,
+    31
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "3 Nephi 13:24",
+     "The Savior gives the Nephites the same warning that no one can serve God and Mammon."
+    ],
+    [
+     22,
+     26,
+     "Alma 40:11-14",
+     "Alma describes the spirit world after death, a paradise of rest for the righteous and darkness for the wicked."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 138:29-30",
+     "President Joseph F. Smith saw that Christ organized messengers to carry the gospel across that divide to the spirits in prison."
+    ],
+    [
+     26,
+     26,
+     "1 Nephi 15:28-30",
+     "Nephi explains the awful gulf in Lehi's dream that separates the wicked from the saints of God."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Luke narrates; Jesus teaches His apostles, heals ten lepers and speaks of the coming of the Son of Man.",
+   "to": "His disciples and apostles, ten lepers on the border of Samaria and Galilee, and questioning Pharisees.",
+   "where": "On the way to Jerusalem along the border of Samaria and Galilee, Jesus warns against causing others to stumble and calls for forgiving again and again. When the apostles ask for more faith, He speaks of mustard seed faith and of servants who simply do their duty. Ten lepers are cleansed, but only one, a Samaritan, returns to give thanks. Asked when the kingdom will come, Jesus says it is already among them, then describes His future coming as sudden as lightning and as unexpected as the flood in Noah's day.",
+   "expect": [
+    "Forgiveness offered seven times in one day (verse 4).",
+    "One grateful Samaritan out of ten healed (verses 15 to 18).",
+    "The kingdom of God within you, or among you (verse 21).",
+    "The short warning Remember Lot's wife (verse 32)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    10,
+    15,
+    17,
+    21,
+    32
+   ],
+   "links": [
+    [
+     26,
+     27,
+     "Joseph Smith—Matthew 1:41-43",
+     "Joseph Smith's inspired version of the Olivet discourse also compares the Lord's coming to the days of Noah."
+    ],
+    [
+     34,
+     36,
+     "Joseph Smith—Matthew 1:44-45",
+     "The same warning that one will be taken and another left, placed among the signs of the last days."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 2:21",
+     "King Benjamin teaches that even serving God with all our souls would leave us unprofitable servants."
+    ],
+    [
+     32,
+     32,
+     "Genesis 19:26",
+     "The account of Lot's wife looking back as Sodom fell, which Jesus asks His hearers to remember."
+    ],
+    [
+     15,
+     18,
+     "2 Kings 5:15",
+     "Naaman, another healed foreigner, returned to the man of God to give thanks and confess the God of Israel."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Luke narrates; Jesus teaches in parables and answers a rich ruler, with Peter and a blind beggar speaking.",
+   "to": "His disciples, the self-righteous, parents with little children, a rich ruler, the Twelve, and a blind man near Jericho.",
+   "where": "Nearing the end of the journey, Jesus tells of a persistent widow and an unjust judge to teach that people should always pray and not lose heart. A Pharisee and a tax collector pray in the temple, and the humble one goes home justified. He welcomes little children, and a rich ruler goes away sad when asked to sell all and follow. Jesus foretells His death and rising a third time, though the Twelve do not understand. Near Jericho a blind beggar calls Him Son of David and receives his sight.",
+   "expect": [
+    "Prayer that keeps asking, and the question whether faith will be found at His coming (verses 1 and 8).",
+    "Two prayers in the temple, one comparing and one pleading for mercy (verses 11 to 13).",
+    "Receiving the kingdom as a little child (verse 17).",
+    "A beggar who cries out all the more when told to be quiet (verse 39)."
+   ],
+   "key": [
+    1,
+    7,
+    13,
+    14,
+    16,
+    22,
+    27,
+    42
+   ],
+   "links": [
+    [
+     1,
+     8,
+     "Doctrine and Covenants 101:81-85",
+     "The Lord retells this parable in 1833 and applies it to the persecuted Saints of Zion."
+    ],
+    [
+     10,
+     14,
+     "Alma 38:13-14",
+     "Alma tells his son not to thank God for being better than others, but to acknowledge his unworthiness."
+    ],
+    [
+     11,
+     12,
+     "Alma 31:16-17",
+     "The Zoramites' prayer on the Rameumptom shows the same proud self-congratulation as the Pharisee's."
+    ],
+    [
+     16,
+     17,
+     "Mosiah 3:19",
+     "King Benjamin teaches that a saint becomes as a child, submissive, meek, humble, patient and full of love."
+    ],
+    [
+     22,
+     22,
+     "Mark 10:21",
+     "Mark adds that Jesus looked on the young man and loved him before giving the hard counsel."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Luke narrates; Jesus meets Zacchaeus, tells the parable of the pounds, enters Jerusalem and cleanses the temple.",
+   "to": "Zacchaeus and the crowd at Jericho, disciples who expect the kingdom at once, the rejoicing multitude, and the temple merchants.",
+   "where": "In Jericho, Jesus invites Himself to the home of Zacchaeus, a wealthy chief tax collector, who responds by giving half his goods to the poor. Because some expect the kingdom to appear immediately, Jesus tells of a nobleman who leaves to receive a kingdom and entrusts pounds to his servants. He then rides a colt down the Mount of Olives as His disciples praise Him as King. Seeing Jerusalem, He weeps and foretells its destruction. He drives the merchants from the temple and teaches there daily during this last week, about AD 30 to 33.",
+   "expect": [
+    "Jesus looking up into the tree and calling Zacchaeus by name (verse 5).",
+    "The mission statement of the Son of Man: to seek and save the lost (verse 10).",
+    "Faithful servants given cities to rule for their small gains (verses 17 to 19).",
+    "Jesus weeping over a city that did not know the time of its visitation (verses 41 to 44)."
+   ],
+   "key": [
+    5,
+    8,
+    10,
+    13,
+    17,
+    38,
+    41,
+    46
+   ],
+   "links": [
+    [
+     35,
+     38,
+     "Zechariah 9:9",
+     "Zechariah foretold Jerusalem's King coming lowly, riding on a colt, as Jesus does here."
+    ],
+    [
+     46,
+     46,
+     "Isaiah 56:7",
+     "Isaiah's prophecy that God's house would be called a house of prayer, which Jesus quotes."
+    ],
+    [
+     20,
+     26,
+     "Doctrine and Covenants 60:2-3",
+     "The Lord rebukes elders who hide their talent out of fear and warns that it will be taken away."
+    ],
+    [
+     43,
+     44,
+     "Joseph Smith—Matthew 1:3",
+     "Jesus foretells that not one stone of the temple will be left on another, in Joseph Smith's inspired version."
+    ],
+    [
+     10,
+     10,
+     "Ezekiel 34:16",
+     "The Lord as Shepherd promised through Ezekiel to seek the lost and bring back the scattered."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Luke narrates; Jesus answers challenges from priests, scribes, spies and Sadducees in the temple.",
+   "to": "Chief priests, scribes and elders, spies sent to trap Him, Sadducees, and the listening people and disciples.",
+   "where": "During His last week in Jerusalem, Jesus teaches daily in the temple, and the leaders challenge His authority. He answers with a question about John's baptism, then tells the parable of tenants who kill the owner's beloved son. Spies ask about paying tribute to Caesar, and He tells them to give Caesar and God each their due. Sadducees, who deny the resurrection, pose a riddle about a woman married seven times; Jesus affirms that the dead are raised. He closes by asking how the Christ can be both David's son and David's Lord.",
+   "expect": [
+    "A question about authority answered with a question about John (verses 2 to 8).",
+    "The owner's beloved son sent last and killed by the tenants (verses 13 to 15).",
+    "The rejected stone becoming the head of the corner (verse 17).",
+    "God as the God of the living, for all live unto Him (verse 38)."
+   ],
+   "key": [
+    2,
+    13,
+    17,
+    25,
+    36,
+    38,
+    42
+   ],
+   "links": [
+    [
+     9,
+     16,
+     "Isaiah 5:1-2",
+     "Isaiah's song of the vineyard that yields wild grapes lies behind Jesus's parable of the vineyard tenants."
+    ],
+    [
+     17,
+     18,
+     "Jacob 4:15-17",
+     "Jacob foresees the Jews rejecting the stone that will become their only sure foundation and head of the corner."
+    ],
+    [
+     34,
+     36,
+     "Doctrine and Covenants 132:15-16",
+     "Modern revelation explains that marriages not made by God's word end at death, adding light to this answer."
+    ],
+    [
+     37,
+     37,
+     "Exodus 3:6",
+     "At the burning bush God calls Himself the God of Abraham, Isaac and Jacob, the text Jesus uses to prove the resurrection."
+    ],
+    [
+     42,
+     43,
+     "Psalms 110:1",
+     "The psalm in which David calls the Messiah his Lord, which Jesus quotes."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Luke narrates; Jesus praises a widow's gift and foretells the temple's fall and the signs of His coming.",
+   "to": "His disciples in the temple, and the people who come early each morning to hear Him.",
+   "where": "In the temple courts, during the final days before His death, Jesus sees a poor widow give two small coins and says she has given more than all the rich. When some admire the temple's stones, He foretells its destruction and answers questions about signs. Luke's account clearly speaks of Jerusalem surrounded by armies, fulfilled in AD 70, and of the city trodden down until the times of the Gentiles are fulfilled. Then come signs in the heavens, the Son of Man coming in glory, and the call to watch and pray always.",
+   "expect": [
+    "A widow's two mites counted as more than all the rich gifts (verses 3 and 4).",
+    "Patience as the way to keep one's soul amid persecution (verse 19).",
+    "The times of the Gentiles, a phrase taken up again in modern revelation (verse 24).",
+    "Lift up your heads, for redemption draws near (verse 28)."
+   ],
+   "key": [
+    3,
+    4,
+    15,
+    19,
+    24,
+    27,
+    28,
+    36
+   ],
+   "links": [
+    [
+     24,
+     24,
+     "Doctrine and Covenants 45:25-30",
+     "The Lord expands on the times of the Gentiles and the gospel light that breaks forth when they come in."
+    ],
+    [
+     29,
+     31,
+     "Doctrine and Covenants 45:37-38",
+     "The parable of the fig tree is repeated in 1831 as a sign that the Lord's coming is near."
+    ],
+    [
+     25,
+     26,
+     "Doctrine and Covenants 88:91",
+     "Modern revelation also foretells commotion and men's hearts failing them for fear before His coming."
+    ],
+    [
+     20,
+     21,
+     "Joseph Smith—Matthew 1:12-13",
+     "Joseph Smith's inspired version gives the warning to flee Judea when Jerusalem's desolation comes."
+    ],
+    [
+     1,
+     4,
+     "Mark 12:43-44",
+     "Mark's account of the widow's offering of all her living."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Luke narrates; Jesus speaks at the Last Supper and in Gethsemane; Judas, Peter and the council act.",
+   "to": "The Twelve at the Passover meal, Peter especially, the arresting party, and the Jewish council.",
+   "where": "At Passover in Jerusalem, about AD 30 to 33, Judas agrees to betray Jesus. In an upper room Jesus eats the Passover with the Twelve and gives them bread and cup in remembrance of Him. He teaches that the greatest must serve and tells Peter he has prayed that his faith will not fail. On the Mount of Olives He prays for the cup to be removed yet yields to the Father, and an angel strengthens Him as He sweats as it were great drops of blood. Judas comes with a kiss, Peter denies Him three times, and at dawn the council condemns Him.",
+   "expect": [
+    "The sacrament given with the words this do in remembrance of me (verses 19 and 20).",
+    "Leadership as service, with Jesus among them as one who serves (verses 26 and 27).",
+    "Prayer for Peter and the charge to strengthen his brethren once converted (verses 31 and 32).",
+    "An angel strengthening the Savior in His agony, found only in Luke (verses 43 and 44)."
+   ],
+   "key": [
+    19,
+    20,
+    27,
+    32,
+    42,
+    44,
+    61,
+    62
+   ],
+   "links": [
+    [
+     44,
+     44,
+     "Mosiah 3:7",
+     "King Benjamin foretold that blood would come from every pore in the Messiah's anguish for sin."
+    ],
+    [
+     42,
+     44,
+     "Doctrine and Covenants 19:18-19",
+     "The Savior describes His own suffering, trembling and bleeding at every pore, and how He finished His work."
+    ],
+    [
+     19,
+     20,
+     "3 Nephi 18:7",
+     "The risen Lord gives the Nephites the sacrament and promises His Spirit to those who always remember Him."
+    ],
+    [
+     37,
+     37,
+     "Isaiah 53:12",
+     "Isaiah's prophecy that the servant would be numbered with the transgressors, which Jesus says must be fulfilled in Him."
+    ],
+    [
+     28,
+     30,
+     "1 Nephi 12:9",
+     "Nephi learns that the twelve apostles of the Lamb will judge the twelve tribes of Israel."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Luke narrates; Pilate, Herod, the crowd, the two criminals and a centurion react to Jesus; Jesus speaks from the cross.",
+   "to": "Pilate and Herod, the people of Jerusalem and its weeping women, those crucified with Him, and His followers.",
+   "where": "On the Friday of Passover week, the council brings Jesus to Pilate, who sends Him to Herod and then declares Him innocent three times, yet gives in to the crowd and releases Barabbas. Simon of Cyrene carries the cross, and Jesus warns the women of Jerusalem of coming sorrow. At Calvary He prays for those crucifying Him and promises a repentant criminal paradise that day. Darkness falls, the temple veil tears, and He commends His spirit to the Father. Joseph of Arimathea lays His body in a new tomb as the Sabbath begins.",
+   "expect": [
+    "Pilate finding no fault in Him three times (verses 4, 14 and 22).",
+    "A prayer of forgiveness for His executioners (verse 34).",
+    "A dying thief's plea and the promise of paradise (verses 42 and 43).",
+    "Faithful women from Galilee watching to the end and marking the tomb (verses 49 and 55)."
+   ],
+   "key": [
+    4,
+    26,
+    34,
+    42,
+    43,
+    46,
+    47,
+    53
+   ],
+   "links": [
+    [
+     44,
+     45,
+     "3 Nephi 8:20-23",
+     "At the Savior's death a thick darkness covered the Nephite lands for three days."
+    ],
+    [
+     43,
+     43,
+     "Doctrine and Covenants 138:18-19",
+     "While His body lay in the tomb, the Son of God visited the righteous dead in the spirit world and preached to them."
+    ],
+    [
+     46,
+     46,
+     "Psalms 31:5",
+     "Jesus's last words echo this psalm of trust: into Thy hand I commit my spirit."
+    ],
+    [
+     33,
+     33,
+     "1 Nephi 11:33",
+     "Nephi saw in vision six centuries earlier that the Son of God would be lifted up on the cross for the sins of the world."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Luke narrates; angels, the women, two disciples on the road to Emmaus, and the risen Jesus speak.",
+   "to": "The women at the tomb, Cleopas and his companion, the eleven and those gathered with them.",
+   "where": "Early on the first day of the week the women find the tomb empty, and two angels tell them Jesus is risen. The apostles doubt, though Peter runs to see the linen clothes. That afternoon the risen Lord walks unrecognized with two disciples toward Emmaus, opens the scriptures about Himself, and is known to them in the breaking of bread. That evening He appears to the gathered disciples, invites them to touch His flesh and bones, and eats before them. He commissions them as witnesses and ascends from near Bethany.",
+   "expect": [
+    "Faithful women as the first to hear and tell of the Resurrection (verses 9 and 10).",
+    "Hearts burning as the scriptures are opened (verse 32).",
+    "A resurrected body of flesh and bones that can be touched and can eat (verses 39 to 43).",
+    "Christ found throughout Moses, the prophets and the psalms (verses 27 and 44)."
+   ],
+   "key": [
+    5,
+    6,
+    27,
+    31,
+    32,
+    39,
+    47,
+    49
+   ],
+   "links": [
+    [
+     39,
+     40,
+     "3 Nephi 11:14-15",
+     "The risen Lord invites the Nephites one by one to feel the prints of the nails in His hands and feet."
+    ],
+    [
+     39,
+     39,
+     "Doctrine and Covenants 130:22",
+     "Modern revelation affirms that the Father and the Son have bodies of flesh and bones."
+    ],
+    [
+     32,
+     32,
+     "Doctrine and Covenants 9:8",
+     "The Lord describes a burning in the bosom as a sign that something is right, like the hearts that burned on the road."
+    ],
+    [
+     49,
+     49,
+     "Doctrine and Covenants 38:32",
+     "The Lord again promises His disciples they will be endowed with power from on high, this time in Ohio."
+    ],
+    [
+     27,
+     27,
+     "Jacob 7:11",
+     "Jacob testifies that all the prophets wrote and prophesied of Christ, as Jesus shows from Moses onward."
+    ]
    ]
   }
  },
@@ -337,6 +1397,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-19"
+ }
 }

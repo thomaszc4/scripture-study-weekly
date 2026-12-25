@@ -23,7 +23,8 @@ date changes, so **always update the book's date in `index.json` when you change
  },
  "chapters": {
   "6": {"who": "Who is speaking.", "to": "To whom.", "where": "Two to four sentences on what happens.",
-        "expect": ["One to three things to watch for."], "key": [3, 4, 8]}
+        "expect": ["One to three things to watch for."], "key": [3, 4, 8],
+        "links": [[6, 8, "Mosiah 18:9", "One sentence on how the passages connect."], [0, 0, "Isaiah 2:2-4", "0, 0 means the whole chapter."]]}
  },
  "insights": {"Micah": [{"text": "2 to 3 sentences in our own words.", "title": "...", "author": "...", "source": "...", "url": "https://..."}],
               "Micah 6": []},
@@ -32,7 +33,11 @@ date changes, so **always update the book's date in `index.json` when you change
 }
 ```
 
-- Book names must match the Church's English names exactly ("1 Nephi", "Doctrine and Covenants", "Joseph Smith History").
+- Book names must match the Church's English names exactly ("1 Nephi", "Doctrine and Covenants", "Joseph Smith—History").
+- Chapter "links" (version 0.21 and later) tie a chapter to other scriptures: `[first verse, last verse, "Book Chapter:Verse(-Verse)", reason]`,
+  with `0, 0` for the whole chapter. The reference uses the full book name exactly as in the standard works; every reference must exist.
+  Book names may include an apostrophe or the em dash used in "Joseph Smith—Matthew" and "Joseph Smith—History" (version 0.21 and later);
+  their files are `solomon-s-song.json`, `joseph-smith-matthew.json` and `joseph-smith-history.json`.
 - Podcast items are `[first verse, last verse, summary, speaker, episode number in this file's list, timestamp or ""]`.
 - Links are kept only on these sites: churchofjesuschrist.org, followhim.co, rsc.byu.edu, scripturecentral.org,
   scriptures.byu.edu, byustudies.byu.edu, mi.byu.edu, fairlatterdaysaints.org, ldsscriptureteachings.org,

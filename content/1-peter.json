@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "book": "1 Peter",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A letter of hope from the chief Apostle to suffering Saints, teaching them to stand firm, live holy lives and follow Christ's example.",
+  "facts": [
+   [
+    "Written by",
+    "Peter, an apostle of Jesus Christ, with help from Silvanus (1:1; 5:12)"
+   ],
+   [
+    "Written to",
+    "Scattered Saints in Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1)"
+   ],
+   [
+    "When",
+    "Likely about AD 62 to 64, from Rome, which Peter calls Babylon (5:13)"
+   ],
+   [
+    "Length",
+    "5 chapters"
+   ]
+  ],
+  "setting": "By the early 60s the Church had spread through Asia Minor, where many converts were Gentiles who had left pagan ways. Their neighbors often mocked or accused them, and harder persecution under Emperor Nero was near. Peter, the senior Apostle and a witness of Christ's sufferings, writes to strengthen them. He reminds them they are a chosen people, strangers and pilgrims whose true home is in heaven. He teaches how to live among unbelievers in honest, humble ways, and points repeatedly to Christ's patient suffering. For Latter-day Saints, his teachings on Christ preaching to the spirits in prison and the gospel preached to the dead are especially precious, for they opened the vision recorded in Doctrine and Covenants 138.",
+  "themes": [
+   "A living hope through Christ's Resurrection (1:3 to 5).",
+   "Trials as the refining of faith (1:7; 4:12 to 13).",
+   "The Saints as a royal priesthood and holy nation (2:9).",
+   "Following Christ's example in patient suffering (2:21 to 24).",
+   "The gospel preached to the dead (3:18 to 20; 4:6).",
+   "Humble, willing leadership (5:2 to 6)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "A chosen people with a living hope",
+    "Salvation through Christ's blood, and the Saints as living stones and a royal priesthood."
+   ],
+   [
+    3,
+    4,
+    "Living well amid suffering",
+    "Counsel for marriage, Christ among the spirits in prison, and enduring fiery trials."
+   ],
+   [
+    5,
+    5,
+    "Shepherds and the flock",
+    "Counsel to elders, humility, watchfulness and greetings."
+   ]
+  ],
+  "expect": [
+   "Many quotations from Isaiah and the Psalms.",
+   "Words like suffering, glory and hope that recur through the letter.",
+   "Two short passages that underlie the doctrine of work for the dead."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Peter, an apostle of Jesus Christ.",
+   "to": "Believers scattered as strangers through five Roman provinces in Asia Minor, in what is now Turkey.",
+   "where": "Peter likely writes from Rome, which he calls Babylon, in the early AD 60s, as persecution of Christians grew. He opens with praise to God for a living hope through Christ's Resurrection and an inheritance that cannot fade. Trials, he says, test faith as fire tests gold. The ancient prophets searched to understand this very salvation, testifying of Christ's sufferings and glory. Peter then calls the Saints to be holy, remembering they were redeemed not with silver or gold but with the precious blood of Christ, the Lamb foreordained before the world began.",
+   "expect": [
+    "A living hope and an inheritance reserved in heaven (verses 3 to 5).",
+    "Faith tried like gold in a fire (verse 7).",
+    "Prophets who searched diligently to understand Christ's sufferings and glory (verses 10 to 12).",
+    "Christ as a lamb without blemish, chosen before the foundation of the world (verses 19 to 20)."
+   ],
+   "key": [
+    3,
+    7,
+    8,
+    11,
+    15,
+    18,
+    19,
+    23
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Zechariah 13:9",
+     "The Lord promises to refine His people as silver and try them as gold."
+    ],
+    [
+     10,
+     11,
+     "Jacob 7:11",
+     "Jacob testifies that every prophet has spoken concerning Christ."
+    ],
+    [
+     19,
+     20,
+     "Ether 3:14",
+     "The premortal Christ tells the brother of Jared He was prepared from the foundation of the world to redeem His people."
+    ],
+    [
+     24,
+     25,
+     "Isaiah 40:6-8",
+     "The passage Peter quotes: the grass withers and the flower fades, but God's word stands forever."
+    ],
+    [
+     15,
+     16,
+     "Leviticus 11:44",
+     "The law of Moses commands, Ye shall be holy; for I am holy, quoted here."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Peter.",
+   "to": "Believers who are living stones in God's house, and those among them who were servants.",
+   "where": "Peter invites new believers to crave the pure milk of the word and come to Christ, the living stone rejected by men but chosen by God. Weaving together Isaiah and the Psalms, he describes Christ as the cornerstone and the Saints as a royal priesthood and holy nation, words first spoken to Israel at Sinai. He urges them to live honorably among unbelievers, respect civil authority and, if servants, endure unjust suffering patiently. Their model is Christ, who did no sin, did not threaten when He suffered, and bore our sins on the cross.",
+   "expect": [
+    "Christ as the chief cornerstone and the Saints as lively stones in a spiritual house (verses 4 to 8).",
+    "The Saints called a chosen generation, a royal priesthood and a peculiar people (verse 9); peculiar here means specially owned by God.",
+    "Counsel to honor all people and the government (verses 13 to 17).",
+    "Isaiah 53 applied to Christ, by whose stripes we are healed (verses 21 to 25)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    9,
+    11,
+    17,
+    21,
+    24
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Exodus 19:5-6",
+     "At Sinai the Lord promised Israel they would be a peculiar treasure, a kingdom of priests and an holy nation."
+    ],
+    [
+     7,
+     7,
+     "Psalms 118:22",
+     "The stone the builders refused became the head of the corner."
+    ],
+    [
+     6,
+     6,
+     "Isaiah 28:16",
+     "God lays in Zion a precious cornerstone, a sure foundation."
+    ],
+    [
+     24,
+     25,
+     "Isaiah 53:5-6",
+     "The suffering servant who was wounded for us, by whose stripes we are healed, while we like sheep had gone astray."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Peter.",
+   "to": "Wives and husbands, then all believers facing slander for doing good.",
+   "where": "Peter gives counsel for homes: wives can win unbelieving husbands by their example and inner beauty, and husbands must honor their wives as joint heirs of the grace of life. To all he urges unity, compassion and blessing in return for insult. He tells them to be ready always to explain the reason for their hope. Then he points to Christ, who suffered once for sins and afterward preached to the spirits in prison who had been disobedient in Noah's day. This passage became the key to President Joseph F. Smith's 1918 vision of the redemption of the dead.",
+   "expect": [
+    "The ornament of a meek and quiet spirit valued above outward adornment (verses 3 to 4).",
+    "Husbands and wives as heirs together of the grace of life (verse 7).",
+    "Being ready to give a reason for the hope within (verse 15).",
+    "Christ preaching to the spirits in prison, and baptism as a figure of Noah's ark (verses 18 to 21)."
+   ],
+   "key": [
+    4,
+    7,
+    8,
+    9,
+    15,
+    18,
+    19,
+    21
+   ],
+   "links": [
+    [
+     18,
+     20,
+     "Doctrine and Covenants 138:7-10",
+     "President Joseph F. Smith was reading these very verses when he received his vision of the spirit world."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 138:28-30",
+     "The vision explains that Christ organized righteous messengers to carry the gospel to the spirits in prison."
+    ],
+    [
+     10,
+     12,
+     "Psalms 34:12-16",
+     "The psalm Peter quotes about refraining the tongue, seeking peace, and the Lord's eyes on the righteous."
+    ],
+    [
+     20,
+     20,
+     "Genesis 7:13",
+     "The eight souls who entered the ark: Noah, his wife, his three sons and their wives."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Peter.",
+   "to": "Believers who had left old ways and now faced scorn and fiery trials.",
+   "where": "Peter urges believers to arm themselves with Christ's mind and leave behind the excesses of their former lives, even when old friends mock them. He explains that the gospel was preached also to the dead, so that they too may be judged fairly and live in the spirit. With the end at hand, the Saints should pray, love fervently, show hospitality and use their gifts as good stewards. Finally he speaks of a fiery trial: suffering as a Christian is no shame but a share in Christ's sufferings, and judgment begins at the house of God.",
+   "expect": [
+    "The gospel preached to the dead, a key verse for the doctrine of salvation for the dead (verse 6).",
+    "Charity that covers a multitude of sins (verse 8).",
+    "Each person a steward of the gifts God gives (verses 10 to 11).",
+    "The name Christian, one of only three uses in the New Testament (verse 16)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    10,
+    12,
+    13,
+    16,
+    19
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Doctrine and Covenants 138:32-34",
+     "The dead are taught faith, repentance and vicarious baptism so they may be judged according to men in the flesh."
+    ],
+    [
+     8,
+     8,
+     "Proverbs 10:12",
+     "The proverb that love covers all sins, which Peter echoes."
+    ],
+    [
+     8,
+     8,
+     "Moroni 7:45-47",
+     "Mormon describes charity, the pure love of Christ, which never fails."
+    ],
+    [
+     10,
+     11,
+     "Doctrine and Covenants 46:11-12",
+     "To every person is given a gift by the Spirit, that all may be profited."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 112:25-26",
+     "In modern revelation the Lord says His judgments will begin upon His own house."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Peter, writing as a fellow elder and witness of Christ's sufferings.",
+   "to": "The elders who lead the flock, the younger members, and all the Saints.",
+   "where": "Peter closes his letter with counsel to Church leaders. As one who saw the Savior suffer, he urges elders to feed the flock willingly and by example, not for money and not as lords, and promises a crown of glory when the chief Shepherd appears. He asks everyone to be clothed with humility and cast their cares on God, who cares for them. He warns that the devil prowls like a roaring lion. Peter names Silvanus as his scribe and sends greetings from the church in Babylon, likely Rome, and from Mark, whom he calls his son.",
+   "expect": [
+    "Peter's charge to feed the flock, echoing the Savior's charge to him by the Sea of Galilee (verse 2).",
+    "Leaders as examples rather than lords over the flock (verse 3).",
+    "The invitation to cast all care upon God (verse 7).",
+    "The adversary as a roaring lion, resisted by steadfast faith (verses 8 to 9)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "John 21:15-17",
+     "The risen Lord asks Peter three times if he loves Him and tells him to feed His sheep."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 121:39-40",
+     "The Lord warns that most who get a little authority begin to exercise unrighteous dominion."
+    ],
+    [
+     5,
+     5,
+     "Proverbs 3:34",
+     "The proverb Peter quotes: God scorns the scornful but gives grace to the lowly."
+    ],
+    [
+     13,
+     13,
+     "Acts 12:12",
+     "Peter goes to the house of Mary, mother of John Mark, the Marcus he calls his son."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

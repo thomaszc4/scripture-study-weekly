@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "book": "Abraham",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A record of the patriarch Abraham, translated by Joseph Smith from Egyptian papyri, telling of his deliverance from idolatry, God's covenant with him, his vision of the stars and premortal spirits, and the creation.",
+  "facts": [
+   [
+    "Written by",
+    "Abraham, as translated by Joseph Smith"
+   ],
+   [
+    "Covers",
+    "Traditionally about 2000 BC"
+   ],
+   [
+    "Where",
+    "Ur of the Chaldees, Haran, Canaan, and the road to Egypt"
+   ],
+   [
+    "Length",
+    "5 chapters, with three facsimiles"
+   ],
+   [
+    "Published",
+    "1842, in the Times and Seasons in Nauvoo, Illinois"
+   ]
+  ],
+  "setting": "In July 1835 a traveling exhibitor brought Egyptian mummies and papyrus scrolls to Kirtland, Ohio, and members of the Church bought them. Joseph Smith began working on the papyri and said they contained writings of Abraham. The translation of what became the book of Abraham was published in 1842 in Nauvoo, Illinois, with three facsimiles and Joseph's explanations of them. Only fragments of the papyri survive today, and how the translation relates to them is discussed by scholars; the Church teaches that the book came by inspiration and that its truth rests on spiritual witness. The record tells how Abraham escaped human sacrifice in Ur, left for Canaan under covenant with Jehovah, learned about the stars and the premortal council, and saw how the Gods organized the earth. It was accepted as scripture in 1880 as part of the Pearl of Great Price.",
+  "themes": [
+   "Abraham sought righteousness and the blessings of the priesthood (1:2).",
+   "The Lord delivers those who call on Him in danger (1:15 to 16).",
+   "The Abrahamic covenant blesses all nations through Abraham's priesthood and seed (2:9 to 11).",
+   "We lived as spirits before this life, and some were foreordained (3:22 to 23).",
+   "Mortality is a time to prove whether we will do all God commands (3:25 to 26).",
+   "The Gods organized the earth by counsel, and creation obeyed (4:18; 4:31)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Deliverance in Ur",
+    "Abraham seeks the priesthood, is nearly sacrificed by idolatrous priests, and is saved by Jehovah."
+   ],
+   [
+    2,
+    2,
+    "The covenant and the journey",
+    "Abraham leaves Ur and Haran, receives the covenant, and travels through Canaan toward Egypt."
+   ],
+   [
+    3,
+    3,
+    "The stars and the premortal council",
+    "Abraham learns of Kolob, of spirits and intelligences, and of the plan chosen before the world."
+   ],
+   [
+    4,
+    5,
+    "The Gods organize the earth",
+    "An account of the creation and the Garden of Eden as the Gods carried out their plan."
+   ]
+  ],
+  "expect": [
+   "Strange names of places and gods, many explained in the facsimiles (1:6; 1:14).",
+   "Astronomy used to teach about God and about spirits (3:2 to 19).",
+   "The plural Gods in the creation, where Genesis has God (4:1; 4:26 to 27).",
+   "A record that ends in the Garden of Eden, though Abraham promised more (1:28; 5:21)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Abraham, writing in his own words.",
+   "to": "Abraham's posterity and all who read his record.",
+   "where": "Ur of the Chaldees, traditionally about 2000 BC. The record came to Joseph Smith with Egyptian papyri the Church bought in Kirtland, Ohio, in 1835, and it was published in Nauvoo in 1842. Abraham seeks the blessings of the fathers and the priesthood, but his own father has turned to idols, and local priests try to sacrifice him on an altar to false gods. Jehovah delivers him, promises to lead him away and put His name upon him, and Abraham keeps the records of the fathers. It adds a dramatic opening that Genesis does not have.",
+   "expect": [
+    "Abraham seeks to be a greater follower of righteousness and to hold the priesthood (verse 2).",
+    "His fathers turn to idolatry and even child sacrifice (verses 5 to 7).",
+    "Jehovah hears his cry on the altar and delivers him (verses 15 to 16).",
+    "Abraham keeps the records of the fathers about the priesthood and creation (verse 31)."
+   ],
+   "key": [
+    2,
+    3,
+    15,
+    16,
+    18,
+    19,
+    26,
+    31
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Joshua 24:2",
+     "Joshua confirms that Terah, Abraham's father, served other gods beyond the river."
+    ],
+    [
+     16,
+     16,
+     "Genesis 11:31",
+     "Genesis briefly records the family leaving Ur of the Chaldees; this chapter tells why Abraham had to leave."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 84:14",
+     "The Lord revealed that Abraham received the priesthood from Melchizedek, through a line reaching back to Noah."
+    ],
+    [
+     16,
+     18,
+     "Acts 7:2-4",
+     "Stephen also says God appeared to Abraham in Mesopotamia and called him away from his kindred."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Abraham, telling his own story.",
+   "to": "Abraham's posterity and readers learning the covenant God made with him.",
+   "where": "From Ur to Haran, then into Canaan and toward Egypt, traditionally about 2000 BC. Famine strikes Ur and Abraham's brother dies. Abraham marries Sarai, leaves with Lot, and stays for a time in Haran, where his father returns to idolatry. There Jehovah appears and makes the covenant that defines Abraham's family: a great nation, the priesthood carried to all nations, and all who receive the gospel counted as his seed. Abraham journeys into Canaan, builds altars, and nears Egypt, where the Lord tells him how to protect his life.",
+   "expect": [
+    "Jehovah knows the end from the beginning (verse 8).",
+    "The Abrahamic covenant: priesthood and gospel blessings to all nations through his seed (verses 9 to 11).",
+    "All who receive the gospel are counted as Abraham's seed (verse 10).",
+    "Abraham's humble response: he sought the Lord earnestly and found Him (verse 12)."
+   ],
+   "key": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12,
+    19
+   ],
+   "links": [
+    [
+     3,
+     11,
+     "Genesis 12:1-3",
+     "Genesis gives the shorter form of this call and covenant."
+    ],
+    [
+     10,
+     10,
+     "Galatians 3:29",
+     "Paul teaches that those who belong to Christ are Abraham's seed and heirs of the promise."
+    ],
+    [
+     11,
+     11,
+     "3 Nephi 20:25",
+     "The risen Savior reminded the Nephites they were children of the covenant made with Abraham."
+    ],
+    [
+     22,
+     25,
+     "Genesis 12:11-13",
+     "Genesis records Abraham's plan in Egypt; here the Lord Himself gives the counsel."
+    ],
+    [
+     9,
+     11,
+     "Doctrine and Covenants 110:12",
+     "In the Kirtland Temple, Elias restored the dispensation of the gospel of Abraham."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Abraham, recording what the Lord showed him through the Urim and Thummim.",
+   "to": "Abraham, so that he could teach the Egyptians, and all who read his record.",
+   "where": "Shown to Abraham in Ur before he went into Egypt, traditionally about 2000 BC. Through the Urim and Thummim he sees the stars, learns of Kolob, the great one nearest God's throne, and how time is reckoned differently from one body to another. The Lord compares stars to spirits, some greater than others, and says He is more intelligent than them all. Abraham then sees the intelligences organized before the world, the noble and great ones chosen as rulers, the plan to prove people on an earth, and the choosing of the Son of Man over the one who rebelled.",
+   "expect": [
+    "Kolob, the great star nearest the throne of God (verses 2 to 3).",
+    "The Lord is more intelligent than all spirits (verse 19).",
+    "The noble and great ones, chosen before they were born (verses 22 to 23).",
+    "We will prove them to see if they will do all things the Lord commands (verse 25)."
+   ],
+   "key": [
+    3,
+    11,
+    19,
+    22,
+    23,
+    25,
+    26,
+    27
+   ],
+   "links": [
+    [
+     22,
+     23,
+     "Jeremiah 1:5",
+     "The Lord told Jeremiah he was known and ordained a prophet before he was born."
+    ],
+    [
+     27,
+     28,
+     "Moses 4:1-2",
+     "Moses also records the council where the Beloved Son offered to do the Father's will and Satan sought glory."
+    ],
+    [
+     26,
+     28,
+     "Jude 1:6",
+     "Jude speaks of angels who kept not their first estate, the same phrase used here."
+    ],
+    [
+     14,
+     14,
+     "Genesis 15:5",
+     "The Lord told Abraham to count the stars, so many would his seed be."
+    ],
+    [
+     4,
+     4,
+     "2 Peter 3:8",
+     "Peter says a day with the Lord is as a thousand years, matching the reckoning of Kolob."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Abraham, recording what was shown to him about the creation.",
+   "to": "Readers learning how the earth was organized.",
+   "where": "Part of Abraham's record, traditionally from about 2000 BC, revealed to Joseph Smith and published in 1842. It parallels Genesis 1 and Moses 2, but describes the Gods taking counsel together and organizing and forming the earth from existing materials. The language is careful: the Gods prepare, order and watch things until they obey. Each creative period is counted as a time rather than a day, and the account continues straight from the council in chapter 3, where one like God said, We will go down. It is the plan carried out step by step.",
+   "expect": [
+    "The Gods went down and organized and formed the heavens and earth (verse 1).",
+    "The Gods watched those things they had ordered until they obeyed (verse 18).",
+    "The Gods took counsel and formed man in their image, male and female (verses 26 to 27).",
+    "They shall be very obedient, a creation that responds to divine order (verse 31)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    18,
+    26,
+    27,
+    31
+   ],
+   "links": [
+    [
+     1,
+     31,
+     "Genesis 1:1-2",
+     "This chapter is Abraham's account of the same six creative periods in Genesis 1."
+    ],
+    [
+     1,
+     1,
+     "Moses 2:1",
+     "Moses' account stresses that God created all things by His Only Begotten."
+    ],
+    [
+     1,
+     1,
+     "Abraham 3:24",
+     "The council in the previous chapter planned to go down and make an earth, which this chapter carries out."
+    ],
+    [
+     26,
+     27,
+     "Genesis 1:26-27",
+     "The Bible's let us make man in our image is shown here as a council of the Gods."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Abraham, recording the rest of the creation account.",
+   "to": "Readers learning about the seventh time, the forming of Adam and Eve, and the garden.",
+   "where": "The close of Abraham's record, traditionally about 2000 BC, paralleling Genesis 2 and Moses 3. The Gods rest on the seventh time and sanctify it, form the man from dust and put his own spirit into his body, plant the garden in Eden, and give the command about the tree of knowledge. Abraham notes that the day of death was reckoned by the Lord's time, linking back to Kolob. Eve is formed as a help meet, Adam names the animals, and the published book ends here, though more was likely intended.",
+   "expect": [
+    "The Gods counsel together to rest on the seventh time (verses 2 to 3).",
+    "Man's own spirit is put into the body the Gods formed (verse 7).",
+    "The day of death was after the Lord's time, the time of Kolob (verse 13).",
+    "Man and wife become one flesh (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    8,
+    13,
+    18
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Genesis 2:7",
+     "Genesis tells of God breathing life into man; Abraham adds that the man's own spirit was placed in the body."
+    ],
+    [
+     4,
+     7,
+     "Moses 3:5-7",
+     "Moses learns that all things were created spiritually before they were placed on the earth."
+    ],
+    [
+     13,
+     13,
+     "Abraham 3:4",
+     "Kolob's reckoning, where one revolution is a thousand years, explains the time of death here."
+    ],
+    [
+     18,
+     18,
+     "Matthew 19:5-6",
+     "Jesus quoted this verse to teach that marriage joins two into one flesh."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

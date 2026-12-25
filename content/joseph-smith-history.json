@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "book": "Joseph Smith—History",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Joseph Smith's own account of his early life, the First Vision, Moroni's visits, the coming forth of the Book of Mormon and the restoration of the Aaronic Priesthood.",
+  "facts": [
+   [
+    "Written by",
+    "Joseph Smith, with scribes"
+   ],
+   [
+    "Written",
+    "1838 and 1839; first published in 1842"
+   ],
+   [
+    "Covers",
+    "1805 to 1829"
+   ],
+   [
+    "Where",
+    "Vermont, Palmyra and Manchester in New York, and Harmony, Pennsylvania"
+   ],
+   [
+    "Length",
+    "1 chapter of 75 verses"
+   ]
+  ],
+  "setting": "By 1838 many rumors about the Church's beginnings were circulating, and Joseph Smith set out to write the facts in his own words. Working with scribes in Far West, Missouri, and later in Nauvoo, Illinois, he began a long history of the Church, and this excerpt from its opening pages was published in the Times and Seasons in 1842. It covers his family's move to western New York, the religious revivals that confused him as a teenager, his prayer in a grove in the spring of 1820, the visits of the angel Moroni beginning in 1823, receiving the plates in 1827, the work of translation with Oliver Cowdery, and the visit of John the Baptist in May 1829. Joseph wrote other accounts of the First Vision too, and this is the one canonized in 1880.",
+  "themes": [
+   "Asking God in faith brings answers, as James promised (1:11 to 13).",
+   "God the Father and His Son Jesus Christ are real and separate beings (1:17).",
+   "Holding to truth when persecuted, as Paul did before Agrippa (1:24 to 25).",
+   "God calls weak and ordinary people to His work (1:23; 1:28 to 29).",
+   "Priesthood authority restored by heavenly messengers (1:68 to 72)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The early history of the Prophet",
+    "From Joseph's birth through the First Vision, Moroni's visits, translation and the Aaronic Priesthood."
+   ]
+  ],
+  "expect": [
+   "A plain, first-person voice that pauses to answer critics (1:1 to 2; 1:21 to 25).",
+   "Moroni quoting Malachi, Isaiah, Acts and Joel, sometimes in different words than the Bible (1:36 to 41).",
+   "Dates, places and named people that can be traced in history (1:3; 1:56 to 59; 1:66 to 67)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Joseph Smith, telling his own story.",
+   "to": "All who want to know the facts about the rise of the Church, written to answer false reports.",
+   "where": "Written in 1838 and 1839 in Far West, Missouri, and Nauvoo, Illinois, and first published in 1842. Joseph tells of his family in Vermont and New York, the religious excitement near Palmyra, and his prayer in the woods in the spring of 1820, when he saw the Father and the Son. He recounts Moroni's visits in 1823, receiving the plates in 1827, the meeting of Martin Harris with Professor Anthon, Oliver Cowdery's arrival, and the restoration of the Aaronic Priesthood by John the Baptist in May 1829. It is the Church's foundational account of the First Vision.",
+   "expect": [
+    "James 1:5 leads a fourteen-year-old to ask of God (verses 11 to 13).",
+    "Delivered from darkness, Joseph sees two Personages (verses 15 to 17).",
+    "Like Paul before Agrippa, Joseph cannot deny what he saw (verses 24 to 25).",
+    "John the Baptist confers the Aaronic Priesthood (verses 68 to 72)."
+   ],
+   "key": [
+    11,
+    12,
+    15,
+    17,
+    19,
+    25,
+    33,
+    69
+   ],
+   "links": [
+    [
+     11,
+     13,
+     "James 1:5",
+     "This is the verse Joseph read that led him to ask God which church to join."
+    ],
+    [
+     24,
+     25,
+     "Acts 26:13-16",
+     "Joseph compares himself to Paul, who told King Agrippa of the light and voice he could not deny."
+    ],
+    [
+     36,
+     39,
+     "Doctrine and Covenants 2:1-3",
+     "Moroni's wording of Malachi's prophecy about Elijah is preserved as section 2."
+    ],
+    [
+     63,
+     65,
+     "Isaiah 29:11-12",
+     "The learned man who could not read a sealed book recalls Isaiah's prophecy."
+    ],
+    [
+     68,
+     72,
+     "Doctrine and Covenants 13:1",
+     "John the Baptist's words conferring the Aaronic Priesthood are also recorded as section 13."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

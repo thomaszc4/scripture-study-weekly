@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "book": "Articles of Faith",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Thirteen short statements of the core beliefs of The Church of Jesus Christ of Latter-day Saints, written by Joseph Smith in 1842.",
+  "facts": [
+   [
+    "Written by",
+    "Joseph Smith"
+   ],
+   [
+    "Written",
+    "1842, in Nauvoo, Illinois"
+   ],
+   [
+    "First printed",
+    "March 1, 1842, in the Times and Seasons, as part of the Wentworth Letter"
+   ],
+   [
+    "Length",
+    "13 statements"
+   ],
+   [
+    "Canonized",
+    "1880, as part of the Pearl of Great Price"
+   ]
+  ],
+  "setting": "In 1842 John Wentworth, editor of the Chicago Democrat, asked Joseph Smith for an account of the Church to share with a historian friend. Joseph wrote a short history of his visions, the Book of Mormon and the Church's growth, and ended it with thirteen statements beginning We believe. The letter was printed in the Church's Nauvoo newspaper, the Times and Seasons. The statements were not meant as a full creed, but they became a clear and memorable summary of Latter-day Saint belief. They were included in the first Pearl of Great Price in 1851 and accepted as scripture with it in 1880, and members, especially children, often memorize them.",
+  "themes": [
+   "The Godhead: the Father, the Son and the Holy Ghost (1:1).",
+   "Personal accountability and salvation through the Atonement of Christ (1:2 to 3).",
+   "The first principles and ordinances of the gospel and priesthood authority (1:4 to 5).",
+   "Continuing revelation and scripture beyond the Bible (1:8 to 9).",
+   "Religious freedom, respect for law, and a life of virtue (1:11 to 13)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Thirteen statements of belief",
+    "Short articles on God, the Atonement, ordinances, priesthood, scripture, Zion, freedom and virtue."
+   ]
+  ],
+  "expect": [
+   "Each article begins with We believe, or in one case We claim (1:1; 1:11).",
+   "Short, simple statements that pack in a great deal of doctrine (1:4).",
+   "A closing article that borrows Paul's words and ends with an invitation to seek what is good (1:13)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Joseph Smith, stating the Church's beliefs.",
+   "to": "John Wentworth, a Chicago newspaper editor, and through him all who ask what Latter-day Saints believe.",
+   "where": "Nauvoo, Illinois, 1842. John Wentworth asked Joseph Smith for a sketch of the Church's history, and Joseph's reply, now called the Wentworth Letter, was printed in the Times and Seasons that March. It closed with thirteen statements of belief, later named the Articles of Faith and accepted as scripture in 1880. They cover the Godhead, the Atonement, first principles and ordinances, priesthood, scripture, continuing revelation, the gathering, religious freedom, law, and a life of virtue. Many children in the Church memorize them.",
+   "expect": [
+    "Belief in the Father, the Son and the Holy Ghost (verse 1).",
+    "First principles and ordinances: faith, repentance, baptism and the gift of the Holy Ghost (verse 4).",
+    "God will yet reveal many great and important things (verse 9).",
+    "Freedom of worship for all, and a life of virtue (verses 11 and 13)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    11,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Joseph Smith—History 1:17",
+     "Joseph's First Vision of two separate Personages underlies the belief in the Father and the Son."
+    ],
+    [
+     2,
+     2,
+     "Moses 6:54",
+     "The Lord taught Adam that the Son of God atoned for original guilt, so children do not answer for parents' sins."
+    ],
+    [
+     5,
+     5,
+     "Hebrews 5:4",
+     "Hebrews teaches that no one takes priesthood honor unless called of God, as Aaron was."
+    ],
+    [
+     8,
+     8,
+     "1 Nephi 13:28-29",
+     "Nephi saw that plain and precious things would be taken from the Bible, which is why it is believed as far as translated correctly."
+    ],
+    [
+     13,
+     13,
+     "Philippians 4:8",
+     "The closing words follow Paul's counsel to seek whatever is lovely, of good report or praiseworthy."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

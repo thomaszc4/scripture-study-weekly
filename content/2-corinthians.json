@@ -1,0 +1,735 @@
+{
+ "schema": 1,
+ "book": "2 Corinthians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's most personal letter, in which he opens his heart to the Corinthian Saints, explains the ministry of the new covenant and defends his apostleship.",
+  "facts": [
+   [
+    "Written by",
+    "Paul the Apostle, with Timothy (1:1)"
+   ],
+   [
+    "Written to",
+    "The Church at Corinth and the Saints throughout Achaia (1:1)"
+   ],
+   [
+    "Written",
+    "About AD 56, likely from Macedonia (7:5; 9:2)"
+   ],
+   [
+    "Length",
+    "13 chapters"
+   ]
+  ],
+  "setting": "After writing 1 Corinthians, Paul's relationship with the branch at Corinth went through a painful season. He seems to have made a brief, sorrowful visit and then sent a letter written with many tears (2:1 to 4). Meanwhile, traveling teachers who boasted of their own credentials began to undermine him. Paul waited anxiously for news, first at Troas and then in Macedonia, until Titus arrived with the welcome report that most members had repented and longed to see him (7:5 to 7). Paul then wrote this letter, likely about AD 56, to express his relief and love, to explain the glory of serving under the new covenant, to encourage the collection for the poor in Jerusalem, and to answer the false apostles. Many scholars think the letter may combine more than one of Paul's messages, especially chapters 10 to 13, though this is not certain.",
+  "themes": [
+   "God as the God of all comfort, who comforts us so we can comfort others (1:3 to 4).",
+   "The new covenant written by the Spirit on hearts, more glorious than the law on stone (3:3 to 18).",
+   "Treasure in earthen vessels: God's power shown through human weakness (4:7 to 18; 12:9 to 10).",
+   "Reconciliation to God through Christ, and becoming new creatures (5:17 to 21).",
+   "Godly sorrow that leads to repentance (7:9 to 11).",
+   "Generous, cheerful giving after the example of Christ (8:9; 9:6 to 7)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Comfort and changed plans",
+    "God's comfort in trouble, why Paul delayed his visit, and forgiving the offender."
+   ],
+   [
+    3,
+    5,
+    "The ministry of the new covenant",
+    "The Spirit that gives life, treasure in earthen vessels and the ministry of reconciliation."
+   ],
+   [
+    6,
+    7,
+    "Open hearts and godly sorrow",
+    "Paul's appeal for open hearts and his joy at Titus's report."
+   ],
+   [
+    8,
+    9,
+    "The collection for Jerusalem",
+    "Encouragement to give generously and cheerfully for the poor Saints."
+   ],
+   [
+    10,
+    13,
+    "Paul defends his apostleship",
+    "An answer to false apostles, Paul's sufferings and visions, and a final warning."
+   ]
+  ],
+  "expect": [
+   "Strong feelings throughout, from tender affection to sharp irony.",
+   "A sudden change of tone at chapter 10, where Paul turns to defend himself.",
+   "Paul's most detailed list of his own sufferings and a rare glimpse of his visions (11:23 to 28; 12:1 to 10).",
+   "Short sayings that have become well loved, such as we walk by faith, not by sight (5:7)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, writing with Timothy, likely from Macedonia.",
+   "to": "The Church at Corinth and the Saints throughout Achaia, the Roman province of southern Greece.",
+   "where": "Paul writes again to Corinth about AD 56, a year or so after 1 Corinthians, after a painful season in their relationship. He opens by praising the God of all comfort, who comforts us in trouble so that we can comfort others. He describes a crushing trial in the province of Asia, so severe that he despaired of life, which taught him to trust in God who raises the dead. Some at Corinth had accused him of being unreliable because he changed his travel plans, so he explains that he stayed away to spare them, and that God's promises in Christ are always yes.",
+   "expect": [
+    "The God of all comfort, who comforts us so we can comfort others (verses 3 to 4).",
+    "Paul's near despair in Asia and his trust in God who raises the dead (verses 8 to 10).",
+    "All of God's promises are yes in Christ (verses 19 to 20).",
+    "The Spirit as a seal and an earnest, or down payment, in our hearts (verse 22)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    20,
+    22,
+    24
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Mosiah 18:8-9",
+     "At the waters of Mormon, covenant members promise to comfort those who stand in need of comfort."
+    ],
+    [
+     5,
+     5,
+     "Alma 7:11-12",
+     "Alma explains that Christ took on our pains and afflictions so He would know how to succor His people."
+    ],
+    [
+     22,
+     22,
+     "Ephesians 1:13-14",
+     "Paul again calls the Holy Spirit of promise a seal and the earnest of our inheritance."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 76:53",
+     "Those who inherit celestial glory are sealed by the Holy Spirit of promise."
+    ],
+    [
+     8,
+     10,
+     "Acts 19:23-31",
+     "The riot in Ephesus may be part of the deadly trouble in Asia that Paul describes, though he does not name it."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, explaining his earlier tearful letter and his travels.",
+   "to": "The Corinthian Saints, who had disciplined a member who wronged Paul.",
+   "where": "Paul explains, about AD 56, that he chose not to make another painful visit and instead wrote a letter with many tears, possibly a letter we no longer have. The branch had disciplined a man who caused grief, and now Paul urges them to forgive and comfort him so that he is not overwhelmed by sorrow and Satan gains no advantage. Paul then recalls how restless he was at Troas when Titus did not arrive with news. He gives thanks that God leads His servants in triumph and spreads the fragrance of Christ through them.",
+   "expect": [
+    "A letter written out of anguish and many tears to show love (verse 4).",
+    "The call to forgive and comfort the repentant offender (verses 7 to 8).",
+    "Not being ignorant of Satan's devices (verse 11).",
+    "The Saints as the sweet fragrance of Christ, life to some and death to others (verses 14 to 16)."
+   ],
+   "key": [
+    4,
+    7,
+    8,
+    10,
+    11,
+    14,
+    15,
+    17
+   ],
+   "links": [
+    [
+     7,
+     10,
+     "Mosiah 26:30-31",
+     "The Lord tells Alma that He forgives the repentant and that His people must forgive one another."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 64:9-10",
+     "Modern revelation teaches that we are required to forgive all men."
+    ],
+    [
+     11,
+     11,
+     "2 Nephi 28:21-22",
+     "Nephi describes some of Satan's devices: lulling, pacifying and flattering people away."
+    ],
+    [
+     14,
+     16,
+     "Leviticus 1:9",
+     "Paul's sweet savour draws on the offerings of the law, which rose as a pleasing aroma to the Lord."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, defending his ministry by comparing the old and new covenants.",
+   "to": "The Corinthian Saints, some of whom were influenced by teachers carrying letters of recommendation.",
+   "where": "Rival teachers had come to Corinth with letters of commendation, and Paul answers, about AD 56, that the Corinthians themselves are his letter, written by the Spirit on hearts rather than on stone. He then contrasts the law given at Sinai with the new covenant. When Moses came down the mountain his face shone so brightly that he wore a veil. Paul says a similar veil still lies over minds when the old covenant is read without Christ, but it is taken away when a person turns to the Lord. Through the Spirit, believers are changed into His image from glory to glory.",
+   "expect": [
+    "A living letter written on the heart by the Spirit of God (verses 2 to 3).",
+    "The letter that kills and the spirit that gives life (verse 6).",
+    "Moses' veil and the veil lifted when one turns to the Lord (verses 13 to 16).",
+    "Being changed into the Lord's image from glory to glory (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    14,
+    16,
+    17,
+    18
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Jeremiah 31:33",
+     "Jeremiah foretold a new covenant in which the Lord would write His law in His people's hearts."
+    ],
+    [
+     7,
+     7,
+     "Exodus 34:29-30",
+     "When Moses came down from Sinai his face shone so that the people were afraid to come near."
+    ],
+    [
+     13,
+     16,
+     "Exodus 34:33-35",
+     "Moses wore a veil before the people and removed it when he went in to speak with the Lord."
+    ],
+    [
+     14,
+     16,
+     "2 Nephi 25:25-27",
+     "Nephi taught that the law points to Christ, so his people would know what the law was given for."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 93:12-13",
+     "John's record says Christ grew from grace to grace until He received a fulness, a pattern for us."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, describing the trials and hope of his ministry.",
+   "to": "The Corinthian Saints, and through them all who serve in hard conditions.",
+   "where": "Continuing his defense, about AD 56, Paul says he does not lose heart, because the ministry was given by God's mercy. He preaches Christ, not himself, and the light that shines in his heart comes from the same God who said, let there be light. Yet that treasure is carried in fragile clay jars, so the power is clearly God's. Paul lists his hardships in a series of contrasts, pressed but not crushed, struck down but not destroyed. He looks past what is seen to what is eternal, calling present trials light and brief beside the weight of glory to come.",
+   "expect": [
+    "The god of this world blinding the minds of those who do not believe (verse 4).",
+    "Treasure in earthen vessels, so the power is of God (verse 7).",
+    "Troubled but not distressed, perplexed but not in despair (verses 8 to 9).",
+    "Light affliction that works an eternal weight of glory (verses 16 to 18)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    17,
+    18
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Genesis 1:3",
+     "Paul links the light of Christ in our hearts with God's first creative command: let there be light."
+    ],
+    [
+     4,
+     4,
+     "Moses 4:4",
+     "Moses learns that Satan became the father of lies, seeking to deceive and blind men."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 121:7-8",
+     "In Liberty Jail the Lord told Joseph his afflictions would be but a small moment if he endured well."
+    ],
+    [
+     13,
+     13,
+     "Psalms 116:10",
+     "Paul quotes the psalmist who believed, and therefore spoke."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul, writing about death, judgment and reconciliation.",
+   "to": "The Corinthian Saints, invited to be reconciled to God.",
+   "where": "Paul continues, about AD 56, by comparing the mortal body to a tent that will one day be taken down and the resurrected body to a lasting house from God. While in this body we walk by faith, not by sight, and all must stand before the judgment seat of Christ. The love of Christ drives Paul to persuade others. Because Christ died for all, those who live should live for Him. Anyone in Christ is a new creation, and God has given His servants the ministry of reconciliation. Christ, who knew no sin, bore sin for us so we could become righteous in Him.",
+   "expect": [
+    "The earthly tent and the house not made with hands (verse 1).",
+    "Walking by faith, not by sight (verse 7).",
+    "The judgment seat of Christ (verse 10).",
+    "A new creature in Christ, and the ministry of reconciliation (verses 17 to 21)."
+   ],
+   "key": [
+    1,
+    7,
+    10,
+    14,
+    15,
+    17,
+    20,
+    21
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Mosiah 27:25-26",
+     "Alma the Younger is told that all must be born again and become new creatures to inherit the kingdom."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 45:3-5",
+     "Christ pleads as our Advocate, pointing to the sufferings of Him who did no sin."
+    ],
+    [
+     10,
+     10,
+     "Alma 41:3",
+     "Alma teaches that justice requires each person to be judged according to works and desires."
+    ],
+    [
+     7,
+     7,
+     "Alma 32:21",
+     "Alma explains that faith is not a perfect knowledge but a hope in things not seen that are true."
+    ],
+    [
+     1,
+     1,
+     "John 14:2",
+     "Paul's eternal house echoes Jesus' promise of many mansions in His Father's house."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Paul, pleading as a fellow worker with God.",
+   "to": "The Corinthian Saints, urged to open their hearts and keep themselves clean.",
+   "where": "Paul continues his appeal, about AD 56, urging the Corinthians not to receive God's grace in vain, because now is the day of salvation. He describes how he and his companions have proved themselves as servants of God through beatings, prison, hunger and sleepless nights, yet with purity, kindness and love. In a run of striking contrasts he says they seem poor yet make many rich, and have nothing yet possess everything. He opens his heart to the Corinthians and asks them to do the same, then calls them to separate themselves from idolatry and uncleanness, as temples of the living God.",
+   "expect": [
+    "Now is the accepted time, now is the day of salvation (verse 2).",
+    "Paradoxes of the apostolic life: sorrowful yet always rejoicing (verses 8 to 10).",
+    "Not being unequally yoked with unbelievers (verses 14 to 16).",
+    "The promise that God will be a Father and the Saints His sons and daughters (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    10,
+    14,
+    16,
+    17,
+    18
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Isaiah 49:8",
+     "Paul quotes Isaiah's word about the acceptable time and the day of salvation."
+    ],
+    [
+     2,
+     2,
+     "Alma 34:31-32",
+     "Amulek also declares that now is the time and this life is the day to prepare to meet God."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 133:5",
+     "The latter-day call to go out from Babylon and be clean echoes the same passage of Isaiah that Paul uses."
+    ],
+    [
+     16,
+     16,
+     "Leviticus 26:12",
+     "God's promise to walk among His people and be their God comes from the law of Moses."
+    ],
+    [
+     18,
+     18,
+     "Mosiah 5:7",
+     "Through covenant, King Benjamin's people became the sons and daughters of Christ."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Paul, rejoicing over good news brought by Titus.",
+   "to": "The Corinthian Saints, who had responded well to his hard letter.",
+   "where": "Paul picks up the story he began in chapter 2, writing about AD 56. When he reached Macedonia he had no rest, with conflicts outside and fears within. Then Titus arrived with the news that the Corinthians had received Paul's sorrowful letter with grief that led them to repent. Paul is overjoyed. He explains the difference between godly sorrow, which leads to repentance and salvation, and the sorrow of the world, which leads to death. The chapter is a tender picture of reconciliation between a leader and the people he loves.",
+   "expect": [
+    "A call to cleanse ourselves and perfect holiness (verse 1).",
+    "God, who comforts the downcast, comforting Paul through Titus (verse 6).",
+    "Godly sorrow compared with the sorrow of the world (verse 10).",
+    "The fruits of real repentance: care, eagerness and zeal (verse 11)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    9,
+    10,
+    11,
+    16
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Mormon 2:13-14",
+     "Mormon saw the sorrow of the world in his people, whose sorrowing was not unto repentance."
+    ],
+    [
+     9,
+     10,
+     "Alma 42:29",
+     "Alma asks Corianton to let his sins trouble him with the kind of trouble that leads to repentance."
+    ],
+    [
+     1,
+     1,
+     "Moroni 10:32",
+     "Moroni invites us to be perfected in Christ by denying ourselves of all ungodliness."
+    ],
+    [
+     5,
+     7,
+     "2 Corinthians 2:12-13",
+     "This chapter finishes the account begun earlier of Paul's restless search for Titus."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Paul, encouraging generous giving.",
+   "to": "The Corinthian Saints, who had begun a collection for the poor in Jerusalem a year earlier.",
+   "where": "Paul turns, about AD 56, to the collection for the poor Saints in Jerusalem that the Corinthians had started the year before. He holds up the Macedonian churches, who gave generously out of deep poverty because they first gave themselves to the Lord. He points to the ultimate example: Jesus Christ, who was rich yet became poor for our sakes. Paul asks for willing gifts according to what each person has, so that there may be equality, like the manna in the wilderness. He also explains that Titus and two trusted brethren will handle the money honestly in the sight of all.",
+   "expect": [
+    "The Macedonians giving beyond their means after first giving themselves to the Lord (verses 2 to 5).",
+    "Christ becoming poor so that we might be rich (verse 9).",
+    "A willing mind accepted according to what one has (verse 12).",
+    "Care that the funds be handled honestly before the Lord and men (verses 20 to 21)."
+   ],
+   "key": [
+    2,
+    5,
+    7,
+    9,
+    12,
+    14,
+    21
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Philippians 2:6-8",
+     "Paul describes how Christ, though equal with God, humbled Himself and took the form of a servant."
+    ],
+    [
+     12,
+     12,
+     "Mosiah 4:24",
+     "King Benjamin teaches the poor to say, I give not because I have not, but if I had I would give."
+    ],
+    [
+     13,
+     15,
+     "Doctrine and Covenants 78:5-6",
+     "The Lord teaches that the Saints must be equal in earthly things to be equal in heavenly things."
+    ],
+    [
+     15,
+     15,
+     "Exodus 16:18",
+     "Paul quotes the manna story, where no one who gathered much had extra and no one who gathered little lacked."
+    ],
+    [
+     14,
+     14,
+     "4 Nephi 1:3",
+     "After Christ's visit the Nephites had all things in common, with no rich or poor among them."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Paul, continuing his appeal for the Jerusalem collection.",
+   "to": "The Saints of Achaia, with Corinth as its chief city.",
+   "where": "Paul has boasted to the Macedonians that Achaia was ready a year ago, and now, about AD 56, he sends brethren ahead so the Corinthians' gift is ready before he arrives. He teaches principles of giving that still guide disciples: those who sow sparingly reap sparingly, and those who sow generously reap generously. Each should give as he decides in his heart, not grudgingly, for God loves a cheerful giver. God is able to supply all that is needed, and the gift will bring thanksgiving to God from the Saints who receive it. Paul ends with thanks for God's unspeakable gift.",
+   "expect": [
+    "Sowing sparingly or bountifully (verse 6).",
+    "God loves a cheerful giver (verse 7).",
+    "God able to make all grace abound for every good work (verse 8).",
+    "Thanks to God for His unspeakable gift (verse 15)."
+   ],
+   "key": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    15
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Moroni 7:8",
+     "Mormon teaches that a gift given grudgingly counts as though it had been kept back."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 6:33",
+     "The Lord tells Oliver Cowdery that whatever we sow we shall also reap."
+    ],
+    [
+     9,
+     9,
+     "Psalms 112:9",
+     "Paul quotes the psalm about the righteous man who has given to the poor."
+    ],
+    [
+     10,
+     10,
+     "Isaiah 55:10",
+     "God giving seed to the sower and bread to the eater comes from Isaiah."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 88:33",
+     "The Lord asks what a gift profits if the receiver does not rejoice in it or in the Giver."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Paul, answering critics who called him bold in letters but weak in person.",
+   "to": "The Corinthian Saints, and especially rival teachers who measured themselves by themselves.",
+   "where": "With chapter 10 the tone of the letter sharpens, and many readers think these last four chapters may come from a separate, sterner letter, though that is not certain. Writing about AD 56, Paul answers those who mocked him as weighty on paper but unimpressive in person. He says his weapons are not worldly but mighty through God to pull down strongholds and bring every thought captive to Christ. He refuses to compare himself with self-promoting teachers or to boast of other men's labors. The only approval that matters is the Lord's.",
+   "expect": [
+    "Paul pleading by the meekness and gentleness of Christ (verse 1).",
+    "Spiritual weapons that pull down strongholds and capture every thought (verses 4 to 5).",
+    "The charge that his letters are strong but his presence weak (verse 10).",
+    "Glorying in the Lord and seeking His approval, not self-commendation (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    12,
+    17,
+    18
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Ephesians 6:11-17",
+     "Paul describes the spiritual armor of God in full, ending with the sword of the Spirit."
+    ],
+    [
+     4,
+     4,
+     "Alma 31:5",
+     "Alma trusted the preaching of the word, which had more powerful effect than the sword."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 121:45",
+     "Letting virtue garnish our thoughts unceasingly is one way to bring every thought to Christ."
+    ],
+    [
+     7,
+     7,
+     "1 Samuel 16:7",
+     "The Lord reminds Samuel that man looks on the outward appearance, but the Lord looks on the heart."
+    ],
+    [
+     17,
+     17,
+     "Jeremiah 9:24",
+     "Paul again uses Jeremiah's call to glory only in knowing the Lord."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Paul, reluctantly boasting to answer false apostles.",
+   "to": "The Corinthian Saints, who had welcomed teachers preaching another Jesus.",
+   "where": "Paul, about AD 56, worries that the Corinthians, whom he presented to Christ like a pure bride, are being led astray as the serpent deceived Eve. Teachers who call themselves super apostles preach another Jesus and take money from the members. Paul calls them false apostles and notes that Satan himself can appear as an angel of light. Speaking as a fool, he then lists his true credentials: not polished speech but suffering for Christ, including beatings, a stoning, shipwrecks and constant danger. Above all he carries daily care for all the churches.",
+   "expect": [
+    "Paul's godly jealousy for the Church as a bride presented to Christ (verse 2).",
+    "Satan transformed into an angel of light (verses 13 to 15).",
+    "The long list of Paul's sufferings for the gospel (verses 23 to 27).",
+    "The daily care of all the churches (verse 28)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    13,
+    14,
+    23,
+    27,
+    28
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "2 Nephi 9:9",
+     "Jacob also warns of the being who beguiled our first parents and transforms himself into an angel of light."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 129:8",
+     "Joseph Smith gives a key for detecting the devil when he appears as an angel of light."
+    ],
+    [
+     3,
+     3,
+     "Genesis 3:13",
+     "Eve's words that the serpent beguiled her are the story Paul has in mind."
+    ],
+    [
+     25,
+     25,
+     "Acts 14:19",
+     "Luke tells how Paul was stoned at Lystra and left for dead, the stoning Paul mentions here."
+    ],
+    [
+     32,
+     33,
+     "Acts 9:23-25",
+     "Luke records Paul's escape from Damascus when disciples let him down the wall in a basket."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Paul, telling of a heavenly vision and his thorn in the flesh.",
+   "to": "The Corinthian Saints, who had pushed him to defend his apostleship.",
+   "where": "Still boasting reluctantly, about AD 56, Paul speaks of a man in Christ, almost certainly himself, who fourteen years earlier was caught up to the third heaven and paradise and heard things not lawful to utter. To keep him humble he was given a thorn in the flesh, which he never names. Three times he begged the Lord to remove it, and the Lord answered that His grace is sufficient and His strength is made perfect in weakness. Paul then reminds the Corinthians of the signs of an apostle shown among them and fears what he may find on his third visit.",
+   "expect": [
+    "A man caught up to the third heaven and paradise (verses 2 to 4).",
+    "The thorn in the flesh and Paul's thrice-repeated prayer (verses 7 to 8).",
+    "My grace is sufficient for thee (verse 9).",
+    "When I am weak, then am I strong (verse 10)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Doctrine and Covenants 131:1",
+     "Joseph Smith taught that the celestial glory itself has three heavens or degrees."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 76:114-116",
+     "Joseph and Sidney were also shown things not lawful for man to utter, understood only by the Spirit."
+    ],
+    [
+     9,
+     9,
+     "Ether 12:27",
+     "The Lord tells Moroni that He gives weakness so men may be humble, and His grace is sufficient."
+    ],
+    [
+     10,
+     10,
+     "Alma 26:12",
+     "Ammon knows he is weak, yet boasts of God, in whose strength he can do all things."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Paul, closing the letter with a warning and a blessing.",
+   "to": "The Corinthian Saints, especially those who had not yet repented.",
+   "where": "Paul ends the letter, about AD 56, by announcing his third visit to Corinth and warning that he will not spare those who keep sinning. Some had demanded proof that Christ speaks through him. Paul answers that Christ was crucified in weakness but lives by God's power, and that the members should examine themselves to see whether they are in the faith. He wishes for their perfection and would rather appear weak than see them do wrong. The letter closes with a call to be of one mind and live in peace, and a blessing naming the Father, the Son and the Holy Ghost.",
+   "expect": [
+    "Every word established by two or three witnesses (verse 1).",
+    "Examine yourselves, whether ye be in the faith (verse 5).",
+    "Be perfect, be of good comfort, be of one mind (verse 11).",
+    "A closing blessing that names the Lord Jesus Christ, God and the Holy Ghost (verse 14)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    8,
+    9,
+    11,
+    14
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Deuteronomy 19:15",
+     "The law of witnesses Paul cites comes from Moses: two or three witnesses establish a matter."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 6:28",
+     "The Lord applies the same law of witnesses to Joseph Smith and Oliver Cowdery."
+    ],
+    [
+     5,
+     5,
+     "Alma 5:14-15",
+     "Alma asks members of the Church a series of searching questions to examine their own hearts."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 20:28",
+     "Modern revelation testifies that the Father, Son and Holy Ghost are one God."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "schema": 1,
+ "book": "2 Peter",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Peter's farewell letter, urging Saints to grow in Christlike qualities, beware of false teachers, and hold to the promise of the Second Coming.",
+  "facts": [
+   [
+    "Written by",
+    "Simon Peter, who says his death is near (1:1, 14)"
+   ],
+   [
+    "Written to",
+    "Believers who share the Apostles' faith, likely the same readers as 1 Peter (3:1)"
+   ],
+   [
+    "When",
+    "Traditionally about AD 64 to 68, shortly before Peter's death in Rome"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "Peter writes this short letter as a last testament, knowing his death is near, much as Paul did in 2 Timothy. The Church was facing a new danger: teachers from within who twisted the gospel, lived immorally and mocked the idea that Christ would return. Peter answers with his own eyewitness testimony of the Transfiguration and with the sure word of prophecy. Much of chapter 2 closely parallels the letter of Jude. Some scholars question whether Peter wrote it, since it was slow to be accepted in the early church, but the letter names him and the Church accepts it as his. Joseph Smith drew on its teachings about calling and election and the more sure word of prophecy.",
+  "themes": [
+   "Partaking of the divine nature by adding Christlike qualities (1:4 to 8).",
+   "Making one's calling and election sure (1:10).",
+   "Apostolic witness and prophecy moved by the Holy Ghost (1:16 to 21).",
+   "God's judgment on false teachers and His rescue of the righteous (2:1 to 9).",
+   "The certainty of the Second Coming and the Lord's patience (3:8 to 13)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Growing in Christ",
+    "Divine nature, calling and election, and Peter's witness of the Transfiguration."
+   ],
+   [
+    2,
+    2,
+    "Warning against false teachers",
+    "Examples of judgment and a portrait of corrupt teachers."
+   ],
+   [
+    3,
+    3,
+    "The day of the Lord",
+    "Answering scoffers, the Lord's patience, and a call to holiness."
+   ]
+  ],
+  "expect": [
+   "Strong parallels between chapter 2 and the letter of Jude.",
+   "Doctrines that Joseph Smith explained further, such as the more sure word of prophecy.",
+   "A tone of urgency as Peter faces his death."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Simon Peter, servant and apostle of Jesus Christ.",
+   "to": "All who have obtained a faith as precious as that of the Apostles.",
+   "where": "Peter writes near the end of his life, likely in the mid AD 60s, knowing that he will soon put off his body as the Lord had shown him. He urges believers to become partakers of the divine nature by adding virtue, knowledge, temperance, patience, godliness, brotherly kindness and charity to their faith, and so make their calling and election sure. He bases his witness on what he saw on the Mount of Transfiguration, when the Father's voice honored His Son. He adds that there is a more sure word of prophecy, and that true prophecy comes as holy men are moved by the Holy Ghost.",
+   "expect": [
+    "The promise that we may become partakers of the divine nature (verse 4).",
+    "A ladder of Christlike qualities built on faith (verses 5 to 7).",
+    "Making one's calling and election sure (verse 10).",
+    "Peter's eyewitness memory of the Transfiguration, and prophecy that comes by the Holy Ghost, not by private will (verses 16 to 18 and 20 to 21)."
+   ],
+   "key": [
+    4,
+    5,
+    10,
+    16,
+    17,
+    19,
+    21
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Doctrine and Covenants 131:5",
+     "Joseph Smith taught that the more sure word of prophecy means knowing one is sealed up unto eternal life."
+    ],
+    [
+     5,
+     7,
+     "Doctrine and Covenants 4:6",
+     "The Lord's list for those who serve God: faith, virtue, knowledge, temperance, patience, brotherly kindness, godliness and charity."
+    ],
+    [
+     16,
+     18,
+     "Matthew 17:1-5",
+     "The Transfiguration, where Peter heard the Father say, This is my beloved Son."
+    ],
+    [
+     14,
+     14,
+     "John 21:18-19",
+     "The Lord had told Peter how he would die, which Peter now senses is near."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 68:4",
+     "Whatever servants speak when moved upon by the Holy Ghost shall be scripture."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Peter.",
+   "to": "Believers who will face false teachers within the Church.",
+   "where": "Peter warns that just as false prophets arose in ancient Israel, false teachers will rise among the Saints, denying the Lord who bought them and exploiting members for gain. He shows from history that God judges the wicked and delivers the righteous: the angels who sinned, the world in Noah's day, Sodom and Gomorrah, with Noah and Lot preserved. He describes these teachers in vivid terms, as springs without water and as followers of Balaam who loved payment. Promising freedom, they are themselves slaves of corruption, and turning back after knowing the truth leaves a person worse than before.",
+   "expect": [
+    "A warning of false teachers who would make merchandise of the Saints (verses 1 to 3).",
+    "Three examples of judgment and deliverance from Genesis (verses 4 to 9).",
+    "Balaam and the donkey that rebuked him (verses 15 to 16).",
+    "The danger of returning to sin after escaping it (verses 20 to 22)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    9,
+    15,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Nephi 26:29",
+     "Nephi defines priestcraft as preaching to get gain and praise rather than to build Zion."
+    ],
+    [
+     1,
+     1,
+     "Matthew 7:15",
+     "Jesus warns of false prophets who come in sheep's clothing."
+    ],
+    [
+     7,
+     8,
+     "Genesis 19:16",
+     "The angels take lingering Lot by the hand and bring him out of Sodom, the Lord being merciful to him."
+    ],
+    [
+     15,
+     16,
+     "Numbers 22:28",
+     "The Lord opens the mouth of Balaam's donkey to rebuke him."
+    ],
+    [
+     22,
+     22,
+     "Proverbs 26:11",
+     "The proverb of the dog returning to its vomit, quoted here."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Peter.",
+   "to": "Beloved Saints facing scoffers who doubted the Lord would return.",
+   "where": "In his final chapter Peter answers those who mocked the promise of Christ's coming, saying nothing had changed since creation. He reminds them that God's word once flooded the world and will one day purify it by fire. One day with the Lord is as a thousand years, and His seeming delay is patience, since He wants all to repent. The day of the Lord will come as a thief, and the elements will melt; so believers should live holy lives while looking for new heavens and a new earth. Peter closes by commending Paul's letters, which can be hard to understand.",
+   "expect": [
+    "Scoffers in the last days asking where the promise of His coming is (verses 3 to 4).",
+    "One day with the Lord as a thousand years (verse 8).",
+    "The Lord's patience, not willing that any should perish (verse 9).",
+    "Peter's comment that Paul's letters contain things hard to be understood (verses 15 to 16)."
+   ],
+   "key": [
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    13,
+    18
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Doctrine and Covenants 45:26",
+     "The Lord foretells that in the last days people will say that Christ delays His coming."
+    ],
+    [
+     8,
+     8,
+     "Abraham 3:4",
+     "Abraham learns that one day to the Lord is a thousand years by the reckoning of Kolob."
+    ],
+    [
+     8,
+     8,
+     "Psalms 90:4",
+     "Moses' psalm says a thousand years in God's sight are like yesterday."
+    ],
+    [
+     10,
+     13,
+     "Doctrine and Covenants 101:24-25",
+     "At the Lord's coming the elements will melt with fervent heat and all things will become new."
+    ],
+    [
+     10,
+     10,
+     "1 Thessalonians 5:2",
+     "Paul also teaches that the day of the Lord comes as a thief in the night."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

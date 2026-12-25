@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "book": "Colossians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's letter declaring that Christ is supreme over all creation and fully sufficient, against teachings that added rules and philosophies.",
+  "facts": [
+   [
+    "Written by",
+    "Paul, with Timothy (1:1)"
+   ],
+   [
+    "Written",
+    "About AD 60 to 62, likely from prison in Rome"
+   ],
+   [
+    "Written to",
+    "The church at Colosse in the Lycus Valley of Asia Minor"
+   ],
+   [
+    "Length",
+    "4 chapters"
+   ]
+  ],
+  "setting": "Colosse was a small city in the Lycus Valley, near Laodicea and Hierapolis, in what is now western Turkey. Paul had not visited it himself. The church was likely founded by Epaphras, a local convert, during Paul's long stay in Ephesus (1:7; 2:1). Epaphras brought Paul news of a teaching that mixed Christian faith with philosophy, Jewish food and festival rules, and the worship of angels. Paul answers by showing that Christ is the Creator, the head of the Church and the One in whom all the fulness of the Godhead dwells. Colossians shares much wording with Ephesians and was carried by Tychicus, likely together with the letter to Philemon, whose servant Onesimus was from Colosse (4:7 to 9).",
+  "themes": [
+   "Christ as Creator, head of the Church and firstborn from the dead (1:15 to 18).",
+   "Reconciliation through the blood of His cross (1:20 to 22).",
+   "Fulness found in Christ, not in human philosophy or rules (2:8 to 10).",
+   "Baptism as burial and rising with Christ (2:12).",
+   "Setting hearts on things above and putting on the new self (3:1 to 10).",
+   "Charity as the bond that holds all virtues together (3:14)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Christ above all",
+    "Who Christ is and why the Saints need no other source of fulness."
+   ],
+   [
+    3,
+    4,
+    "Life risen with Christ",
+    "New life, the household and closing greetings."
+   ]
+  ],
+  "expect": [
+   "Close parallels with Ephesians in wording and order.",
+   "A hymn-like passage about Christ in chapter 1.",
+   "A long list of Paul's companions at the end."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, with Timothy.",
+   "to": "The Saints at Colosse, a congregation founded by Epaphras.",
+   "where": "Paul writes, likely from prison in Rome about AD 60 to 62, to a church he had never visited. He thanks God for their faith and love, learned from Epaphras, and prays that they will be filled with knowledge of God's will and walk worthy of the Lord. He then gives a sweeping description of Christ: the image of the invisible God, the firstborn, by whom all things were created and hold together, the head of the Church and the firstborn from the dead, who reconciled all things through the blood of His cross. Paul rejoices in suffering for the Church and preaches Christ in you, the hope of glory.",
+   "expect": [
+    "A prayer to walk worthy of the Lord and increase in knowledge (verses 9 to 11).",
+    "A hymn-like passage on Christ's role in Creation and redemption (verses 15 to 20).",
+    "Christ in you, the hope of glory (verse 27).",
+    "Paul's aim to present every person perfect in Christ (verse 28)."
+   ],
+   "key": [
+    9,
+    10,
+    13,
+    14,
+    15,
+    16,
+    20,
+    27
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "Moses 1:33",
+     "The Lord tells Moses that He created worlds without number by the Son, as Paul teaches that all things were created by Christ."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 93:21",
+     "Christ declares that He was in the beginning with the Father and is the Firstborn, the title Paul uses here."
+    ],
+    [
+     15,
+     17,
+     "Mosiah 3:8",
+     "King Benjamin calls Jesus Christ the Creator of all things from the beginning."
+    ],
+    [
+     14,
+     14,
+     "Ephesians 1:7",
+     "Paul uses almost the same words in Ephesians about redemption through His blood and the forgiveness of sins."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul.",
+   "to": "The Saints at Colosse and nearby Laodicea, being pulled toward false teachings.",
+   "where": "Paul explains why he writes: some were trying to lead the Colossians away with persuasive philosophy, human traditions, strict rules about food and holy days, and the worship of angels. Paul answers that all the fulness of the Godhead dwells bodily in Christ, so the Saints are complete in Him. Through baptism they were buried and raised with Christ, and He nailed to His cross the record that stood against them. The ceremonial rules were a shadow of things to come, while the substance belongs to Christ. Paul urges them to stay rooted and built up in Him rather than in rules that only look wise.",
+   "expect": [
+    "Rooted, built up and established in Christ (verses 6 to 7).",
+    "A warning against philosophy and vain deceit (verse 8).",
+    "Baptism as burial and rising with Christ (verse 12).",
+    "The law's observances called a shadow of things to come (verses 16 to 17)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14
+   ],
+   "links": [
+    [
+     12,
+     12,
+     "Romans 6:4",
+     "Paul gives the same picture of baptism to the Romans: buried with Christ and raised to walk in newness of life."
+    ],
+    [
+     16,
+     17,
+     "Mosiah 13:30-31",
+     "Abinadi teaches that the law of performances and ordinances held types of things to come, like Paul's shadow."
+    ],
+    [
+     2,
+     2,
+     "Mosiah 18:21",
+     "Alma asked the baptized to have hearts knit together in love, the same image Paul uses."
+    ],
+    [
+     9,
+     9,
+     "John 1:14",
+     "John testifies that the Word was made flesh, the truth behind Paul's fulness of the Godhead dwelling bodily."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul.",
+   "to": "The Saints at Colosse, risen with Christ through baptism.",
+   "where": "Having taught that the Saints were raised with Christ, Paul draws out what that means for daily life. They should set their hearts on things above, where Christ is, and put to death sins such as immorality, greed, anger and lying. Like changing clothes, they put off the old self and put on the new, in which divisions of race and class fade because Christ is all. They are to clothe themselves in mercy, kindness, meekness, forgiveness and above all charity, let Christ's peace rule, and teach one another with songs. Short counsel for wives, husbands, children, parents, servants and masters follows.",
+   "expect": [
+    "Seek those things which are above (verses 1 to 2).",
+    "The old self and the new self pictured as clothing (verses 9 to 12).",
+    "Charity, the bond of perfectness (verse 14).",
+    "Do everything in the name of the Lord Jesus (verse 17)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    10,
+    12,
+    13,
+    14,
+    17
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Moroni 7:47",
+     "Mormon defines charity as the pure love of Christ that endures forever, the virtue Paul puts above all others."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 64:9-10",
+     "The Lord requires His people to forgive all, as Paul urges the Saints to forgive as Christ forgave them."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 25:12",
+     "The Lord delights in the song of the heart, matching Paul's call to sing with grace in the heart."
+    ],
+    [
+     18,
+     21,
+     "Ephesians 6:1-4",
+     "Paul gives a longer version of this household counsel in Ephesians, likely written about the same time."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, closing the letter in his own hand.",
+   "to": "The Saints at Colosse, with greetings for Laodicea and a word for Archippus.",
+   "where": "Paul finishes his household counsel with a word to masters, then asks for steady prayer, especially that God will open a door for him to preach though he is in chains. He urges wise, gracious speech toward outsiders, seasoned with salt. The rest of the chapter is a rich list of companions: Tychicus and Onesimus carry the letter, while Aristarchus, Mark, Justus, Epaphras, Luke the beloved physician and Demas send greetings. Paul asks that this letter be shared with Laodicea and that the Colossians read the letter from Laodicea in turn, then signs with his own hand.",
+   "expect": [
+    "Speech seasoned with salt (verse 6).",
+    "Onesimus, the runaway servant of Philemon, now a faithful brother (verse 9).",
+    "Mark, once a cause of dispute, now back at Paul's side (verse 10).",
+    "A letter from Laodicea that has not survived (verse 16)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    9,
+    12,
+    14,
+    17
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Philemon 1:10-11",
+     "Paul's letter to Philemon tells the story of Onesimus, whom Paul now calls a faithful and beloved brother."
+    ],
+    [
+     10,
+     10,
+     "Acts 15:37-39",
+     "Mark once caused a sharp split between Paul and Barnabas, so his presence here shows a healed relationship."
+    ],
+    [
+     6,
+     6,
+     "Matthew 5:13",
+     "Speech seasoned with salt recalls Jesus's call for disciples to be the salt of the earth."
+    ],
+    [
+     14,
+     14,
+     "2 Timothy 4:11",
+     "Luke, the beloved physician, stays with Paul to the very end of his life."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

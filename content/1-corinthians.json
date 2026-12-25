@@ -1,0 +1,895 @@
+{
+ "schema": 1,
+ "book": "1 Corinthians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's letter to a gifted but divided branch in Corinth, answering their problems with Christ crucified, charity and the hope of the resurrection.",
+  "facts": [
+   [
+    "Written by",
+    "Paul the Apostle, with Sosthenes (1:1)"
+   ],
+   [
+    "Written to",
+    "The Church of God at Corinth, a young branch Paul founded (1:2)"
+   ],
+   [
+    "Written",
+    "About AD 55, from Ephesus (16:8)"
+   ],
+   [
+    "Length",
+    "16 chapters"
+   ]
+  ],
+  "setting": "Corinth was a wealthy Roman colony on the narrow isthmus joining mainland Greece to the Peloponnese, with a harbor on each sea. Merchants, sailors, freed slaves and seekers of every religion passed through, and the city was known for its pagan temples and loose morals. Paul arrived about AD 50 on his second mission and stayed a year and a half, first working with Aquila and Priscilla as a tentmaker (Acts 18). After he left, Apollos and others taught there. A few years later, while Paul was in Ephesus, he heard from Chloe's household about quarrels in the branch and received a letter from the members with questions. First Corinthians is his reply. It deals with divisions, immorality, lawsuits, marriage, food offered to idols, worship, spiritual gifts and the resurrection, and it shows how the gospel applies to everyday life in a pagan city.",
+  "themes": [
+   "Unity in Christ instead of loyalty to favorite leaders (1:10 to 13; 3:4 to 9).",
+   "The wisdom of God revealed by the Spirit, which the world counts foolish (1:18 to 25; 2:9 to 14).",
+   "The body as a temple of the Holy Ghost, bought with a price (3:16 to 17; 6:19 to 20).",
+   "Spiritual gifts given for the good of the whole body of Christ (12:4 to 27).",
+   "Charity as the greatest gift, which never fails (13:1 to 13).",
+   "The Resurrection of Christ and of all mankind, with bodies of differing glory (15:20 to 22, 40 to 42)."
+  ],
+  "structure": [
+   [
+    1,
+    4,
+    "Divisions and true wisdom",
+    "Paul answers the factions with the message of the cross and the role of servants of Christ."
+   ],
+   [
+    5,
+    6,
+    "Moral problems in the branch",
+    "A case of serious sin, lawsuits among members, and the body as a temple."
+   ],
+   [
+    7,
+    7,
+    "Questions about marriage",
+    "Counsel for married, unmarried and widowed members, given in answer to their letter."
+   ],
+   [
+    8,
+    10,
+    "Food offered to idols",
+    "Using freedom with love, Paul's own example, and lessons from ancient Israel."
+   ],
+   [
+    11,
+    14,
+    "Worship and spiritual gifts",
+    "Order in meetings, the Lord's Supper, gifts of the Spirit and the more excellent way of charity."
+   ],
+   [
+    15,
+    15,
+    "The Resurrection",
+    "Witnesses of the risen Christ and the promise that all will rise."
+   ],
+   [
+    16,
+    16,
+    "Collection and farewell",
+    "Giving for the poor in Jerusalem, travel plans and greetings."
+   ]
+  ],
+  "expect": [
+   "Paul often begins a new topic with now concerning, answering questions the Corinthians had written him (7:1; 8:1; 12:1).",
+   "Practical, sometimes sharp correction mixed with deep doctrine and great tenderness.",
+   "Some of the Bible's best loved chapters, such as chapter 13 on charity and chapter 15 on the Resurrection.",
+   "Teachings that modern revelation explains further, including baptism for the dead and degrees of glory (15:29, 40 to 42)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, an Apostle, writing with Sosthenes, likely from Ephesus.",
+   "to": "The Church of God at Corinth, a young branch troubled by rival groups.",
+   "where": "Paul writes to the Saints in Corinth, a busy Greek port city, about AD 55, a few years after he founded the branch there. He has heard from Chloe's household that members are splitting into camps, each claiming Paul, Apollos, Peter or Christ. Paul pleads for unity and reminds them that only Christ was crucified for them. He then contrasts the wisdom of the world with the message of the cross, which looks foolish to many but is the power of God to save. God chooses the weak and humble so that no one can boast except in the Lord.",
+   "expect": [
+    "Paul's thanks for the Corinthians' spiritual gifts before he turns to their problems (verses 4 to 7).",
+    "The plea that there be no divisions among them (verses 10 to 13).",
+    "The preaching of the cross called foolishness to some and the power of God to others (verses 18 to 25).",
+    "God choosing the foolish and weak things of the world to confound the wise and mighty (verses 26 to 29)."
+   ],
+   "key": [
+    9,
+    10,
+    13,
+    18,
+    23,
+    24,
+    27,
+    31
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Isaiah 29:14",
+     "Paul draws on Isaiah's prophecy that the wisdom of the wise would perish when God does His marvelous work."
+    ],
+    [
+     19,
+     21,
+     "2 Nephi 9:28-29",
+     "Jacob likewise warns that the learned who ignore God's counsel are foolish, though learning is good when they hearken."
+    ],
+    [
+     26,
+     28,
+     "Doctrine and Covenants 1:19",
+     "In the latter days the Lord again sends the weak things of the world to break down the mighty and strong."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 38:27",
+     "The Lord's command, be one, matches Paul's plea for the Saints to be joined in one mind."
+    ],
+    [
+     31,
+     31,
+     "Jeremiah 9:23-24",
+     "Paul's call to glory only in the Lord comes from Jeremiah, who taught not to boast of wisdom, might or riches."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, recalling how he first preached in Corinth.",
+   "to": "The Corinthian Saints, who prized eloquence and worldly wisdom.",
+   "where": "Paul reminds the Corinthians that when he first came to their city, about AD 50 or 51, he did not try to impress them with polished speech. He came in weakness and fear, preaching only Christ crucified, so that their faith would rest on the power of God and not on human cleverness. He then explains that there is a deeper wisdom of God, hidden from the rulers of this world, which can only be known by revelation through the Spirit. This chapter is one of the Bible's clearest teachings on how spiritual truth is learned.",
+   "expect": [
+    "Paul's decision to know nothing among them except Jesus Christ and Him crucified (verse 2).",
+    "Faith resting on the power of God rather than on the wisdom of men (verses 4 to 5).",
+    "The things God has prepared, which eye has not seen, revealed by His Spirit (verses 9 to 10).",
+    "The contrast between the natural man and the person who is spiritual (verses 14 to 16)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    9,
+    10,
+    11,
+    14,
+    16
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Isaiah 64:4",
+     "Paul adapts Isaiah's words that no eye has seen what God has prepared for those who wait for Him."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 76:10",
+     "The Lord uses the same words in the vision of the degrees of glory, promising to reveal such things by His Spirit."
+    ],
+    [
+     14,
+     14,
+     "Mosiah 3:19",
+     "King Benjamin also teaches that the natural man is an enemy to God until he yields to the Holy Spirit."
+    ],
+    [
+     16,
+     16,
+     "Isaiah 40:13",
+     "Paul's question about who has known the mind of the Lord comes from Isaiah."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, writing as the one who planted the Church in Corinth.",
+   "to": "The Corinthian Saints, still quarreling over which teacher they follow.",
+   "where": "Paul continues his answer to the divisions at Corinth, written about AD 55. He tells the members they are still like babies who need milk, because their envy and strife show they are not yet spiritual. Paul planted and Apollos watered, but God gave the growth, so no servant deserves a following. He then pictures the Church as a building on the one foundation of Jesus Christ, warning that each person's work will be tested by fire. Finally he teaches that the Saints themselves are the temple of God, where His Spirit dwells.",
+   "expect": [
+    "The image of milk for those not ready for meat (verses 1 to 2).",
+    "Paul planting, Apollos watering and God giving the increase (verses 6 to 7).",
+    "Building on Jesus Christ as the only true foundation, with each work tried by fire (verses 10 to 15).",
+    "The Saints as the temple of God in whom the Spirit dwells (verses 16 to 17)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    11,
+    13,
+    16,
+    17,
+    23
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Doctrine and Covenants 19:22",
+     "The Lord likewise tells Martin Harris that some cannot yet bear meat and must first receive milk."
+    ],
+    [
+     11,
+     11,
+     "Helaman 5:12",
+     "Helaman teaches his sons to build on the rock of the Redeemer, the same sure foundation Paul names."
+    ],
+    [
+     16,
+     17,
+     "Doctrine and Covenants 93:35",
+     "Modern revelation also calls man a temple of God and warns that a defiled temple will be destroyed."
+    ],
+    [
+     19,
+     19,
+     "Job 5:13",
+     "Paul quotes Job: God catches the wise in their own craftiness."
+    ],
+    [
+     20,
+     20,
+     "Psalms 94:11",
+     "Paul's second proof text comes from the Psalm saying the Lord knows the thoughts of men are vain."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, defending his ministry as a steward and spiritual father.",
+   "to": "The Corinthian Saints, some of whom had grown proud and critical of him.",
+   "where": "Still addressing the factions at Corinth, about AD 55, Paul asks the Saints to see Apollos and himself as servants and stewards of God's mysteries, answerable to the Lord rather than to human judges. With gentle irony he contrasts the Corinthians, who feel full and rich, with the Apostles, who are hungry, homeless and treated as the scum of the world. He writes as a father to his children, sends Timothy to remind them of his ways, and warns the proud that the kingdom of God is a matter of power, not talk.",
+   "expect": [
+    "Stewards of the mysteries of God, who must be found faithful (verses 1 to 2).",
+    "A warning not to judge before the Lord comes to reveal the hidden counsels of hearts (verse 5).",
+    "A moving list of what the Apostles endure, answering abuse with blessing (verses 9 to 13).",
+    "Paul as their father in the gospel, sending Timothy to them (verses 15 to 17)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    7,
+    10,
+    12,
+    15,
+    20
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Doctrine and Covenants 72:3-4",
+     "The Lord requires every steward to give an account and promises the faithful and wise an inheritance."
+    ],
+    [
+     1,
+     2,
+     "Luke 12:42-43",
+     "Jesus' parable of the faithful and wise steward stands behind Paul's picture of Apostles as stewards."
+    ],
+    [
+     12,
+     12,
+     "Mosiah 2:14",
+     "Like Paul working with his own hands, King Benjamin labored to support himself so as not to burden his people."
+    ],
+    [
+     20,
+     20,
+     "1 Thessalonians 1:5",
+     "Paul reminds the Thessalonians that his gospel came not in word only but in power and the Holy Ghost."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul, giving apostolic direction on a grave sin.",
+   "to": "The Corinthian branch, which had tolerated serious immorality.",
+   "where": "Paul has heard that a man in the Corinthian branch is living with his father's wife, a sin even pagans condemned, and that the members are proud rather than grieved. Writing about AD 55, perhaps near the Passover season, he directs them to remove the man from fellowship so that his spirit might yet be saved. He uses the image of leaven, which Jews swept from their homes before Passover, to show how sin spreads through a group, and calls Christ our Passover lamb. He also clarifies an earlier letter: he meant not to mix with sinning members, not to withdraw from the world.",
+   "expect": [
+    "The purpose of discipline: that the person's spirit may be saved in the day of the Lord (verse 5).",
+    "A little leaven spreading through the whole lump (verses 6 to 8).",
+    "Christ named as our Passover, sacrificed for us (verse 7).",
+    "Mention of an earlier letter from Paul that we no longer have (verse 9)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    11,
+    13
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Exodus 12:21-23",
+     "Christ our Passover points back to the lamb whose blood on the doorposts made the destroyer pass over Israel."
+    ],
+    [
+     6,
+     8,
+     "Exodus 12:15",
+     "At Passover Israel put all leaven out of their homes, the custom behind Paul's call to purge the old leaven."
+    ],
+    [
+     13,
+     13,
+     "Deuteronomy 17:7",
+     "Paul's command to put away the wicked person echoes a refrain of the law of Moses."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 82:21",
+     "Modern revelation uses similar language of being delivered to the buffetings of Satan until the day of redemption."
+    ],
+    [
+     11,
+     13,
+     "3 Nephi 18:31-32",
+     "The risen Lord taught that an unrepentant person is not numbered among His people, yet should still be ministered to."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Paul, correcting the Corinthians on lawsuits and sexual sin.",
+   "to": "Corinthian Saints who were suing one another and excusing immorality.",
+   "where": "Writing about AD 55, Paul rebukes members who take their disputes against each other to pagan courts, reminding them that the Saints will one day judge the world and even angels. Better to suffer wrong than to wrong a brother. He then lists sins that keep people out of the kingdom of God, while rejoicing that some of the Corinthians had been washed, sanctified and justified through Christ. In a city known for its immorality, he teaches that the body belongs to the Lord, is a temple of the Holy Ghost, and was bought with a price.",
+   "expect": [
+    "The Saints who will one day judge the world and even angels (verses 2 to 3).",
+    "Hope for change: such were some of you, but you are washed and sanctified (verse 11).",
+    "All things lawful but not all things helpful (verse 12).",
+    "The body as a temple of the Holy Ghost, bought with a price (verses 19 to 20)."
+   ],
+   "key": [
+    2,
+    7,
+    9,
+    11,
+    12,
+    15,
+    19,
+    20
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "3 Nephi 27:20",
+     "The Savior teaches that we are sanctified by receiving the Holy Ghost, as Paul says the Corinthians were."
+    ],
+    [
+     16,
+     16,
+     "Genesis 2:24",
+     "Paul quotes the creation teaching that a man and wife become one flesh."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 88:15",
+     "Modern revelation teaches that the spirit and the body together are the soul of man, so both belong to God."
+    ],
+    [
+     20,
+     20,
+     "1 Peter 1:18-19",
+     "Peter explains the price: we were redeemed with the precious blood of Christ, a lamb without blemish."
+    ],
+    [
+     2,
+     3,
+     "Matthew 19:28",
+     "Jesus promised His Apostles they would sit on thrones judging Israel, part of what the Saints judging means."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Paul, answering questions the Corinthians had sent him in a letter.",
+   "to": "Married and unmarried members at Corinth, including widows and those married to unbelievers.",
+   "where": "Here Paul turns to questions the Corinthians had written to him about, around AD 55. He gives counsel on marriage, on staying with a spouse who is not a believer, on remaining in one's station in life, and on whether to marry in a time of present distress. He is careful to mark which teachings come from the Lord and which are his own judgment. The Joseph Smith Translation adds that parts of this counsel were meant for those called to the ministry, and Doctrine and Covenants 74 explains verse 14. Read in that light, the chapter honors marriage while urging single-hearted devotion to the Lord.",
+   "expect": [
+    "Mutual duty and kindness between husband and wife (verses 3 to 5).",
+    "Paul separating the Lord's command from his own counsel (verses 10 to 12 and 25).",
+    "A believing spouse sanctifying the home and the children, explained in Doctrine and Covenants 74 (verse 14).",
+    "Keeping the commandments of God mattering more than circumcision (verse 19)."
+   ],
+   "key": [
+    3,
+    7,
+    10,
+    14,
+    19,
+    23,
+    29,
+    31
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Doctrine and Covenants 74:1-5",
+     "This revelation explains verse 14, describing the contention over circumcising the children of mixed marriages."
+    ],
+    [
+     1,
+     2,
+     "Doctrine and Covenants 49:15-16",
+     "The Lord declares that marriage is ordained of God and that whoever forbids it is not of Him."
+    ],
+    [
+     10,
+     11,
+     "Matthew 19:6",
+     "Paul's charge not to separate repeats the Lord's teaching that what God joins man should not put asunder."
+    ],
+    [
+     18,
+     19,
+     "Moroni 8:8",
+     "Mormon records the Lord's word that the law of circumcision is done away in Christ."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Paul, answering a question about food offered to idols.",
+   "to": "Corinthian Saints proud of their knowledge, and the weaker members affected by their example.",
+   "where": "In Corinth, much of the meat sold in the market or served at feasts had first been offered in pagan temples. Some members reasoned that idols are nothing, so the meat was harmless. Writing about AD 55, Paul agrees that there is one God, the Father, and one Lord, Jesus Christ, but warns that knowledge alone puffs up while love builds up. If a member's freedom causes a newer convert to fall back into idol worship, that freedom has wounded someone for whom Christ died. Paul would rather never eat meat than cause a brother to stumble.",
+   "expect": [
+    "Knowledge that puffs up compared with charity that edifies (verse 1).",
+    "A clear statement of one God the Father and one Lord Jesus Christ (verse 6).",
+    "Liberty becoming a stumbling block to the weak (verses 9 to 12).",
+    "Paul's resolve to give up meat rather than offend a brother (verse 13)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    6,
+    9,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Moroni 7:47",
+     "Mormon defines the charity that edifies: the pure love of Christ that endures forever."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 76:24",
+     "Modern revelation, like Paul, teaches that the worlds were created by and through the Son."
+    ],
+    [
+     4,
+     6,
+     "Deuteronomy 6:4",
+     "Paul's confession of one God builds on Israel's great declaration that the Lord is one."
+    ],
+    [
+     9,
+     13,
+     "Romans 14:21",
+     "Paul gives the same counsel to Rome: avoid anything that makes a brother stumble."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Paul, defending his rights and conduct as an Apostle.",
+   "to": "The Corinthian Saints, some of whom questioned his apostleship.",
+   "where": "Continuing his point about giving up freedoms for others, Paul uses himself as an example, about AD 55. As an Apostle who has seen the risen Lord, he has every right to be supported by the Church, as the law of Moses and Jesus Himself allowed. Yet he has chosen to preach without charge so nothing would hinder the gospel. He has become all things to all people, a Jew to the Jews and weak to the weak, to save some. He closes with the image of the Isthmian Games held near Corinth, urging disciplined effort for an incorruptible crown.",
+   "expect": [
+    "Paul's witness that he has seen Jesus Christ the Lord (verse 1).",
+    "The ox that should not be muzzled, applied to gospel workers (verses 9 to 14).",
+    "Becoming all things to all men to save some (verses 19 to 22).",
+    "Running the race and striving for an incorruptible crown (verses 24 to 27)."
+   ],
+   "key": [
+    1,
+    14,
+    16,
+    19,
+    22,
+    24,
+    25,
+    27
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Deuteronomy 25:4",
+     "Paul quotes the law of Moses forbidding a muzzle on the ox that treads out the grain."
+    ],
+    [
+     14,
+     14,
+     "Luke 10:7",
+     "The Lord ordained that preachers live by the gospel, as He taught when He sent out the Seventy."
+    ],
+    [
+     16,
+     16,
+     "Jacob 1:19",
+     "Jacob felt the same weight: the sins of the people would rest on him if he did not teach them diligently."
+    ],
+    [
+     24,
+     25,
+     "2 Timothy 4:7-8",
+     "Near his death Paul says he has finished the race and a crown of righteousness awaits him."
+    ],
+    [
+     27,
+     27,
+     "Doctrine and Covenants 20:32-33",
+     "Like Paul's fear of becoming a castaway, modern revelation warns that a person may fall from grace."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Paul, drawing lessons from Israel's history and the sacrament.",
+   "to": "The Corinthian Saints, tempted to take part in pagan temple feasts.",
+   "where": "Paul warns the Corinthians, about AD 55, not to be overconfident. Ancient Israel was baptized, as it were, in the cloud and the sea, ate manna and drank from the rock, which was Christ, yet many fell in the wilderness through idolatry, immorality and murmuring. Their story was written as a warning for us. Paul then contrasts the Lord's table with pagan sacrificial meals: one cannot share in both. He ends with practical counsel on food and conscience, and a rule for all of life: do everything to the glory of God.",
+   "expect": [
+    "Christ as the spiritual Rock that followed Israel (verse 4).",
+    "God's promise of a way to escape every temptation (verse 13).",
+    "The sacrament cup and bread as communion with Christ's blood and body (verses 16 to 17).",
+    "Doing whatever we do to the glory of God (verse 31)."
+   ],
+   "key": [
+    4,
+    6,
+    11,
+    12,
+    13,
+    16,
+    21,
+    31
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Exodus 17:6",
+     "The rock in Horeb that Moses struck for water is the rock Paul identifies with Christ."
+    ],
+    [
+     1,
+     2,
+     "Exodus 14:21-22",
+     "Israel passing through the divided sea is what Paul calls being baptized unto Moses."
+    ],
+    [
+     13,
+     13,
+     "Alma 13:28",
+     "Alma teaches to watch and pray so that we are not tempted above what we can bear."
+    ],
+    [
+     16,
+     17,
+     "3 Nephi 18:7",
+     "The risen Lord gave the Nephites the bread in remembrance of His body, with the promise of His Spirit."
+    ],
+    [
+     26,
+     26,
+     "Psalms 24:1",
+     "Paul quotes the Psalm declaring that the earth and its fulness belong to the Lord."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Paul, correcting practices in Corinthian worship meetings.",
+   "to": "The Corinthian Saints as they gathered for prayer, prophecy and the Lord's Supper.",
+   "where": "Paul addresses two problems in the Corinthian meetings, about AD 55. First he discusses customs of head covering for men and women who pray or prophesy, grounding his advice in the order of creation while affirming that in the Lord neither man nor woman is without the other. Then he rebukes the way they were holding the Lord's Supper, eaten with a common meal where some went hungry and others drank too much. He recounts the Savior's words at the Last Supper, the earliest written account of them, and calls each person to examine himself before partaking.",
+   "expect": [
+    "An invitation to follow Paul as he follows Christ (verse 1).",
+    "Man and woman needing each other in the Lord (verses 11 to 12).",
+    "The earliest written account of the Lord's Supper (verses 23 to 26).",
+    "Examining ourselves before partaking, lest we eat unworthily (verses 27 to 29)."
+   ],
+   "key": [
+    1,
+    3,
+    11,
+    23,
+    24,
+    25,
+    26,
+    28
+   ],
+   "links": [
+    [
+     23,
+     25,
+     "Luke 22:19-20",
+     "Paul's account of the bread and cup closely matches Luke's record of the Last Supper."
+    ],
+    [
+     27,
+     29,
+     "3 Nephi 18:28-29",
+     "The risen Lord likewise warned the Nephites that eating and drinking unworthily brings damnation to the soul."
+    ],
+    [
+     24,
+     25,
+     "Moroni 4:3",
+     "The sacrament prayer echoes the purpose Paul gives: to eat in remembrance of the Son."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 131:1-3",
+     "Modern revelation teaches that the highest glory requires the new and everlasting covenant of marriage."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Paul, teaching about spiritual gifts.",
+   "to": "The Corinthian Saints, who prized showy gifts such as tongues.",
+   "where": "Paul now answers questions about spiritual gifts, around AD 55. The Corinthians had come from pagan worship and tended to rank gifts, valuing tongues above others. Paul teaches that every true gift comes from the same Spirit, Lord and God, and is given for the good of all. He lists many gifts, then compares the Church to a human body in which every part is needed and honored. No member can say to another, I have no need of you. He closes by urging them to seek the best gifts and points to a more excellent way, which chapter 13 will describe.",
+   "expect": [
+    "No one can truly say Jesus is the Lord except by the Holy Ghost (verse 3).",
+    "The list of gifts given by the same Spirit (verses 8 to 11).",
+    "The Church as one body with many members (verses 12 to 27).",
+    "Offices God has set in the Church, beginning with apostles and prophets (verse 28)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    11,
+    12,
+    21,
+    26,
+    27
+   ],
+   "links": [
+    [
+     4,
+     11,
+     "Moroni 10:8-17",
+     "Moroni gives a parallel list of spiritual gifts, all coming from the Spirit of Christ to each person as He wills."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 46:11-14",
+     "Every person is given a gift so that all may profit, including the gift to know or to believe that Jesus is the Christ."
+    ],
+    [
+     28,
+     28,
+     "Ephesians 4:11-13",
+     "Paul again lists apostles, prophets and teachers, given to perfect the Saints until all come to unity."
+    ],
+    [
+     8,
+     10,
+     "Articles of Faith 1:7",
+     "Joseph Smith's statement of belief names many of the same gifts: tongues, prophecy, revelation and healing."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Paul, describing the more excellent way he promised at the end of chapter 12.",
+   "to": "The Corinthian Saints, who prized gifts but lacked love for one another.",
+   "where": "Set between Paul's teachings on spiritual gifts in chapters 12 and 14, written about AD 55, this short chapter is one of the best loved in the Bible. Paul shows that tongues, prophecy, knowledge, faith and even great sacrifice are worth nothing without charity. He then describes what charity does and does not do, and teaches that while gifts will one day cease, charity never fails. Our present understanding is partial, like a dim reflection, but one day we will see face to face. Mormon taught almost the same words to his people in Moroni 7.",
+   "expect": [
+    "Great gifts and sacrifices that profit nothing without charity (verses 1 to 3).",
+    "The long description of what charity is and does (verses 4 to 7).",
+    "Seeing through a glass darkly now, but face to face later (verse 12).",
+    "Faith, hope and charity, with charity the greatest (verse 13)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    12,
+    13
+   ],
+   "links": [
+    [
+     4,
+     8,
+     "Moroni 7:45-47",
+     "Mormon teaches the same qualities of charity and defines it as the pure love of Christ that endures forever."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 76:94",
+     "Those in the celestial glory see as they are seen and know as they are known, as Paul hoped to."
+    ],
+    [
+     13,
+     13,
+     "Ether 12:28",
+     "The Lord tells Moroni that faith, hope and charity bring people unto Him."
+    ],
+    [
+     2,
+     2,
+     "Matthew 17:20",
+     "Faith that could remove mountains recalls Jesus' promise about faith as small as a mustard seed."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Paul, giving rules for the use of spiritual gifts in Church meetings.",
+   "to": "The Corinthian Saints, whose meetings had become noisy with uninterpreted tongues.",
+   "where": "Paul applies the law of love from chapter 13 to how the Corinthians worship, about AD 55. Speaking in tongues without interpretation built up only the speaker, while prophecy, meaning inspired teaching in a known language, built up the whole Church. He would rather speak five words that teach than ten thousand that no one understands. He sets limits so that meetings are orderly: speakers take turns, tongues are interpreted, and others weigh what is said. God is not the author of confusion but of peace, and everything should be done decently and in order.",
+   "expect": [
+    "Prophecy preferred over tongues because it edifies the Church (verses 1 to 5).",
+    "The uncertain sound of a trumpet as a picture of unclear speech (verse 8).",
+    "Praying and singing with both the spirit and the understanding (verse 15).",
+    "God as the author of peace, not confusion (verses 33 and 40); the Joseph Smith Translation changes the word speak to rule in verse 34."
+   ],
+   "key": [
+    1,
+    3,
+    8,
+    12,
+    15,
+    19,
+    33,
+    40
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Doctrine and Covenants 50:22",
+     "True teaching by the Spirit leaves both the speaker and the hearer edified and rejoicing together."
+    ],
+    [
+     33,
+     33,
+     "Doctrine and Covenants 132:8",
+     "The Lord declares that His house is a house of order, not a house of confusion."
+    ],
+    [
+     26,
+     31,
+     "Doctrine and Covenants 46:2",
+     "Modern revelation directs that Church meetings be conducted as the Holy Spirit guides."
+    ],
+    [
+     21,
+     21,
+     "Isaiah 28:11-12",
+     "Paul quotes Isaiah's word that the Lord would speak to His people with another tongue, yet they would not hear."
+    ],
+    [
+     1,
+     1,
+     "Revelation 19:10",
+     "John learns that the testimony of Jesus is the spirit of prophecy, the gift Paul urges the Saints to seek."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Paul, bearing witness of the risen Christ and teaching about the resurrection.",
+   "to": "Corinthian Saints, some of whom were saying there is no resurrection of the dead.",
+   "where": "This is the Bible's longest teaching on the resurrection, written about AD 55. Paul first restates the core of the gospel: Christ died for our sins, was buried and rose the third day, and was seen by Peter, the Twelve, more than five hundred people at once, James, all the Apostles and finally Paul himself. If Christ is not risen, faith is vain. But Christ is risen, the firstfruits of all who sleep. Paul then explains that resurrected bodies differ in glory, like the sun, moon and stars, a teaching opened further in Doctrine and Covenants 76. He ends in triumph over death.",
+   "expect": [
+    "The list of witnesses who saw the risen Lord (verses 5 to 8).",
+    "As in Adam all die, so in Christ all are made alive (verse 22).",
+    "A passing reference to baptism for the dead (verse 29).",
+    "Bodies of different glory compared to the sun, moon and stars (verses 40 to 42); the Joseph Smith Translation adds telestial bodies to verse 40."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    20,
+    22,
+    29,
+    40,
+    55
+   ],
+   "links": [
+    [
+     29,
+     29,
+     "Doctrine and Covenants 128:16",
+     "Joseph Smith quotes this verse as he teaches the Saints about baptism for the dead."
+    ],
+    [
+     40,
+     42,
+     "Doctrine and Covenants 76:96-98",
+     "The vision of the degrees of glory compares the celestial, terrestrial and telestial to the sun, moon and stars."
+    ],
+    [
+     22,
+     22,
+     "Alma 11:42-44",
+     "Amulek testifies that all, both wicked and righteous, will be raised with spirit and body restored."
+    ],
+    [
+     54,
+     57,
+     "Mosiah 16:7-8",
+     "Abinadi also proclaims that because Christ rose, the grave has no victory and death has no sting."
+    ],
+    [
+     58,
+     58,
+     "Mosiah 5:15",
+     "King Benjamin likewise pleads for his people to be steadfast and immovable, always abounding in good works."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Paul, closing his letter from Ephesus with plans and greetings.",
+   "to": "The Corinthian Saints, with words about Timothy, Apollos and local leaders.",
+   "where": "Paul ends his letter, written from Ephesus about AD 55 before the feast of Pentecost, with practical matters. He asks the Corinthians to set aside money each first day of the week for a collection for the poor Saints in Jerusalem. He shares his travel plans through Macedonia, explains that a great door for the work has opened in Ephesus, and asks them to welcome Timothy. He honors the household of Stephanas, sends greetings from Aquila and Priscilla, and signs the letter in his own hand with a final plea to watch, stand fast and do all things with love.",
+   "expect": [
+    "Giving on the first day of the week as God has prospered each person (verse 2).",
+    "A great and effectual door opened, along with many adversaries (verse 9).",
+    "Watch, stand fast in the faith, be strong, and let all be done with charity (verses 13 to 14).",
+    "Paul signing the letter in his own hand (verse 21)."
+   ],
+   "key": [
+    2,
+    9,
+    13,
+    14,
+    15,
+    21,
+    24
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Romans 15:25-26",
+     "Paul later tells the Romans he is taking the gifts of Macedonia and Achaia to the poor Saints in Jerusalem."
+    ],
+    [
+     2,
+     2,
+     "Acts 20:7",
+     "The disciples gathered on the first day of the week to break bread, as Paul assumes here."
+    ],
+    [
+     8,
+     9,
+     "Acts 19:8-10",
+     "Luke describes the open door in Ephesus, where Paul taught for two years so that all Asia heard the word."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 9:14",
+     "The Lord also tells His servants to stand fast in the work and promises they will be lifted up."
+    ],
+    [
+     19,
+     19,
+     "Acts 18:26",
+     "Aquila and Priscilla, who send greetings, had taught Apollos the way of God more perfectly in Ephesus."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

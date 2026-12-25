@@ -1,0 +1,500 @@
+{
+ "schema": 1,
+ "book": "Moses",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Visions and writings of Moses, restored through Joseph Smith's inspired revision of Genesis, that open with God showing Moses His purposes and retell the creation, the Fall and the world before the Flood.",
+  "facts": [
+   [
+    "Written by",
+    "Moses, as revealed to Joseph Smith"
+   ],
+   [
+    "Revealed",
+    "June 1830 to February 1831, in Pennsylvania, New York and Ohio"
+   ],
+   [
+    "Covers",
+    "From the creation to the days of Noah before the Flood"
+   ],
+   [
+    "Length",
+    "8 chapters"
+   ],
+   [
+    "Related to",
+    "Genesis 1 to 6, revised in the Joseph Smith Translation"
+   ]
+  ],
+  "setting": "In June 1830, only weeks after the Church was organized, Joseph Smith began a careful, inspired revision of the Bible, starting with Genesis. The first result was a vision given to Moses on a high mountain, which has no counterpart in Genesis, followed by a fuller account of the creation, the Garden of Eden, the Fall, the family of Adam and Eve, the prophet Enoch and his city of Zion, and the time of Noah. These pages taught the early Saints that the gospel of Jesus Christ, with faith, repentance, baptism and the Holy Ghost, was preached from the beginning. Portions were printed in Church newspapers in the 1830s and 1840s, and in 1851 Elder Franklin D. Richards gathered them into the Pearl of Great Price in Liverpool, England. The book of Moses was accepted as scripture in 1880.",
+  "themes": [
+   "God's work and glory is to bring to pass the immortality and eternal life of man (1:39).",
+   "Each person is a child of God, and remembering it gives power to resist Satan (1:13 to 16).",
+   "The Fall was part of God's plan, and Adam and Eve rejoiced in it (5:10 to 11).",
+   "The gospel of Jesus Christ and its ordinances were taught to Adam from the beginning (6:52 to 62).",
+   "Zion is a people of one heart and one mind with no poor among them (7:18).",
+   "God weeps over His children's wickedness, yet His Chosen pleads for them (7:28 to 39)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The vision of Moses",
+    "Moses sees God, learns he is a son of God, casts out Satan and learns God's purpose."
+   ],
+   [
+    2,
+    3,
+    "The creation",
+    "God tells Moses how He created the heavens, the earth and mankind, spiritually before naturally."
+   ],
+   [
+    4,
+    5,
+    "The Fall and the first family",
+    "Satan's rebellion, the Fall, the gospel taught to Adam and Eve, and Cain's murder of Abel."
+   ],
+   [
+    6,
+    7,
+    "Enoch and Zion",
+    "Adam's righteous line, Enoch's preaching and visions, and the city of Zion taken up into heaven."
+   ],
+   [
+    8,
+    8,
+    "Noah before the Flood",
+    "Noah preaches repentance and baptism, but the world grows corrupt and violent."
+   ]
+  ],
+  "expect": [
+   "Familiar Genesis stories with much added: whole conversations and visions that the Bible does not have (1:1 to 42; 6:26 to 68).",
+   "Christ named and taught from the very beginning, as the Only Begotten by whom all things were made (1:32 to 33; 5:7 to 9).",
+   "God speaking in the first person, I, God, through the creation chapters (2:1 to 31).",
+   "Enoch's long vision, one of the most sweeping in scripture, from the Flood to the Millennium (7:21 to 67)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "God speaking to Moses face to face, with Moses' own words and his confrontation with Satan.",
+   "to": "Moses, on a high mountain sometime after the burning bush and before he led Israel out of Egypt.",
+   "where": "Revealed to Joseph Smith in June 1830, likely in Harmony, Pennsylvania, as he began his inspired revision of the Bible. It forms a prologue to Genesis that the Bible does not have. Moses sees God, learns he is a son of God in the similitude of the Only Begotten, and is left weak, realizing that man is nothing compared to God. Satan then demands worship, and Moses casts him out by calling on God in the name of the Only Begotten. God shows him worlds without number and reveals the purpose of it all.",
+   "expect": [
+    "God tells Moses he is His son, in the similitude of the Only Begotten (verses 4 to 6).",
+    "Moses learns that man is nothing, yet he is a son of God (verses 10 and 13).",
+    "Moses resists Satan by calling on God and casts him out in the name of the Only Begotten (verses 12 to 22).",
+    "God's work and glory is to bring to pass the immortality and eternal life of man (verse 39)."
+   ],
+   "key": [
+    2,
+    6,
+    10,
+    13,
+    20,
+    33,
+    39
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Exodus 33:11",
+     "Exodus also records that the Lord spoke with Moses face to face, as one speaks to a friend."
+    ],
+    [
+     12,
+     22,
+     "Matthew 4:10",
+     "Like Moses, the Savior told Satan to depart and declared that only God is to be worshipped."
+    ],
+    [
+     17,
+     17,
+     "Exodus 3:2-4",
+     "Moses refers back to his call from the burning bush, told in Exodus."
+    ],
+    [
+     32,
+     33,
+     "Doctrine and Covenants 76:24",
+     "Joseph's vision of the glories also teaches that worlds were created by and through the Son."
+    ],
+    [
+     41,
+     41,
+     "2 Nephi 3:9",
+     "Joseph of Egypt foresaw a latter-day seer great like unto Moses, the one God promises to raise up to restore lost words."
+    ]
+   ]
+  },
+  "2": {
+   "who": "God, speaking to Moses in the first person.",
+   "to": "Moses, who is told to write what he hears.",
+   "where": "Revealed to Joseph Smith between June and October 1830 as part of his inspired revision of Genesis. This chapter parallels Genesis 1, the six days of creation, but God speaks in the first person and says plainly that He created all things by His Only Begotten. The account moves from light, sky, land and plants to sun, moon, animals and finally man and woman, made in the image of God and His Only Begotten. Read beside Genesis 1 and Abraham 4, it shows the same creation from three angles.",
+   "expect": [
+    "God creates by His Only Begotten from the beginning (verse 1).",
+    "Creation proceeds by God's word, and it was done as He spoke (verse 5).",
+    "Man and woman created in the image of God and His Only Begotten (verses 26 to 27).",
+    "All that God made was very good (verse 31)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    26,
+    27,
+    28,
+    31
+   ],
+   "links": [
+    [
+     1,
+     31,
+     "Genesis 1:1-2",
+     "This chapter is the inspired version of Genesis 1, the six days of creation."
+    ],
+    [
+     1,
+     1,
+     "Abraham 4:1",
+     "Abraham's account describes the same creation as the Gods organizing the heavens and the earth."
+    ],
+    [
+     1,
+     1,
+     "John 1:1-3",
+     "John also testifies that all things were made by the Word, Jesus Christ."
+    ],
+    [
+     26,
+     27,
+     "Genesis 1:26-27",
+     "The Bible's let us make man in our image is clarified here as the Father speaking to His Only Begotten."
+    ]
+   ]
+  },
+  "3": {
+   "who": "God, speaking to Moses.",
+   "to": "Moses, about the seventh day, the spiritual creation and the Garden of Eden.",
+   "where": "Revealed to Joseph Smith between June and October 1830, paralleling Genesis 2. God rests on the seventh day and sanctifies it, then explains something Genesis does not: all things were created spiritually before they were naturally on the earth, and there was not yet flesh on the earth. God forms Adam from the dust, plants the garden in Eden, and gives the command about the tree of knowledge with a striking addition, that Adam may choose for himself. Eve is created as a help meet, and the two become one flesh.",
+   "expect": [
+    "God blesses and sanctifies the seventh day (verses 2 to 3).",
+    "All things were created spiritually before they were naturally upon the earth (verse 5).",
+    "Adam may choose for himself, though God forbids the fruit (verse 17).",
+    "Man and wife shall cleave together and be one flesh (verse 24)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    9,
+    17,
+    18,
+    24
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Genesis 2:7",
+     "This is the inspired version of Genesis 2, where God forms man from dust and breathes life into him."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 29:31-32",
+     "The Lord also revealed that He created all things first spiritually, then temporally."
+    ],
+    [
+     7,
+     7,
+     "Abraham 5:7",
+     "Abraham adds that God put the man's own spirit into the body He had formed."
+    ],
+    [
+     24,
+     24,
+     "Matthew 19:5-6",
+     "Jesus quoted this verse to teach that what God joins together, man should not separate."
+    ],
+    [
+     2,
+     3,
+     "Exodus 20:11",
+     "The Sabbath commandment rests on God resting on the seventh day and hallowing it."
+    ]
+   ]
+  },
+  "4": {
+   "who": "God, speaking to Moses.",
+   "to": "Moses, about the origin of Satan and the Fall of Adam and Eve.",
+   "where": "Revealed to Joseph Smith between June and October 1830, paralleling Genesis 3. Before telling of the serpent, God explains that Satan came before Him in the premortal council offering to redeem all mankind and asking for God's honor, while the Beloved Son said, Thy will be done. Satan rebelled, sought to destroy agency, and was cast down. The chapter then tells of the serpent, the fruit, the discovery of nakedness, the consequences for each party, the coats of skins, and the cherubim guarding the tree of life. It frames the Fall as part of God's plan.",
+   "expect": [
+    "Satan's offer and the Beloved Son's answer in the premortal council (verses 1 to 2).",
+    "Satan sought to destroy the agency of man (verse 3).",
+    "Enmity between the serpent and the woman's seed, a promise of a Redeemer (verse 21).",
+    "God clothes Adam and Eve with coats of skins (verse 27)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    21,
+    26,
+    31
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Abraham 3:27-28",
+     "Abraham saw the same council where one like the Son of Man was chosen and another became angry and fell."
+    ],
+    [
+     3,
+     4,
+     "Revelation 12:7-9",
+     "John saw war in heaven and the dragon, the Devil and Satan, cast out with his angels."
+    ],
+    [
+     5,
+     31,
+     "Genesis 3:4-6",
+     "This chapter is the inspired version of the account of the serpent and the Fall in Genesis 3."
+    ],
+    [
+     22,
+     25,
+     "2 Nephi 2:22-25",
+     "Lehi teaches that without the Fall there would be no children and no joy: Adam fell that men might be."
+    ],
+    [
+     28,
+     31,
+     "Alma 42:2-5",
+     "Alma explains that the cherubim kept the tree of life so mankind would have a probation to repent."
+    ]
+   ]
+  },
+  "5": {
+   "who": "God, telling Moses the story of Adam and Eve's family after they left the garden.",
+   "to": "Moses, and readers learning how the gospel was taught from the beginning.",
+   "where": "Revealed to Joseph Smith between June and October 1830, expanding Genesis 4. Outside Eden, Adam and Eve work, raise children and call on God. An angel teaches Adam that his sacrifices point to the Only Begotten, and Adam and Eve rejoice that the Fall opened the way to children and redemption. Many of their children choose Satan. Cain, loving Satan more than God, makes a secret pact to murder for gain, kills Abel and is shut out from God's presence. The chapter shows that the gospel, and the opposing secret combinations, began with the first family.",
+   "expect": [
+    "Sacrifice is a likeness of the sacrifice of the Only Begotten (verses 6 to 8).",
+    "Adam and Eve rejoice in the purpose of their transgression (verses 10 to 11).",
+    "Cain enters a secret covenant with Satan to murder and get gain (verses 29 to 31).",
+    "The gospel was preached from the beginning by angels, God's voice and the Holy Ghost (verse 58)."
+   ],
+   "key": [
+    5,
+    7,
+    8,
+    10,
+    11,
+    31,
+    32,
+    58
+   ],
+   "links": [
+    [
+     32,
+     35,
+     "Genesis 4:8-10",
+     "This chapter is the inspired version of Genesis 4, where Cain slays Abel and asks if he is his brother's keeper."
+    ],
+    [
+     7,
+     7,
+     "Alma 34:14",
+     "Amulek teaches that the law of sacrifice pointed every whit to the great and last sacrifice of the Son of God."
+    ],
+    [
+     11,
+     11,
+     "2 Nephi 2:25",
+     "Lehi echoes Eve's insight: Adam fell that men might be, and men are that they might have joy."
+    ],
+    [
+     29,
+     31,
+     "Helaman 6:26-27",
+     "Mormon traces the Gadianton oaths back to the same being who plotted with Cain to hide Abel's murder."
+    ],
+    [
+     20,
+     20,
+     "Hebrews 11:4",
+     "By faith Abel offered a more excellent sacrifice than Cain."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator recording Adam's descendants, then Enoch preaching, including what God taught Adam.",
+   "to": "The people of Enoch's day, and readers learning the plan of salvation as first taught to Adam.",
+   "where": "Revealed to Joseph Smith in late 1830, expanding the short genealogy of Genesis 5. Adam's righteous line keeps a book of remembrance in a pure language. Enoch, a young man who feels slow of speech, is called to preach repentance; he anoints his eyes with clay and becomes a seer. In his preaching he recounts how God taught Adam faith, repentance, baptism and the Holy Ghost, and how Adam himself was baptized and born of the Spirit. It is one of the clearest statements of the gospel in scripture, given in the oldest setting.",
+   "expect": [
+    "A book of remembrance kept in a pure and undefiled language (verses 5 to 6).",
+    "Enoch, called though slow of speech, is promised his mouth will be filled (verses 31 to 34).",
+    "Adam is taught to believe, repent and be baptized in the name of the Only Begotten (verse 52).",
+    "Born again by water, the Spirit and the blood, and this is the plan of salvation (verses 59 to 62)."
+   ],
+   "key": [
+    5,
+    31,
+    34,
+    52,
+    57,
+    59,
+    62,
+    64
+   ],
+   "links": [
+    [
+     25,
+     26,
+     "Genesis 5:21-24",
+     "Genesis gives only a few verses on Enoch walking with God; this chapter restores his calling and preaching."
+    ],
+    [
+     59,
+     60,
+     "John 3:5",
+     "Jesus taught Nicodemus that one must be born of water and of the Spirit to enter God's kingdom."
+    ],
+    [
+     33,
+     33,
+     "Joshua 24:15",
+     "Enoch's call to choose this day to serve the Lord is echoed by Joshua to Israel."
+    ],
+    [
+     49,
+     49,
+     "Alma 42:10",
+     "Alma also describes fallen mankind as carnal, sensual and devilish by nature."
+    ],
+    [
+     35,
+     36,
+     "John 9:6-7",
+     "Like Enoch, a blind man anointed his eyes with clay, washed, and was made to see."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Enoch, telling of his visions and of the Lord's words to him.",
+   "to": "The people Enoch preached to, and all who read of the city of Zion.",
+   "where": "Revealed to Joseph Smith in December 1830 as part of his inspired work on Genesis. Enoch preaches with such power that the earth trembles and enemies flee. His people become Zion, of one heart and one mind with no poor among them, and the city is eventually taken up into heaven. In vision Enoch sees God weep over His children, sees the Flood, the Savior's death and resurrection, and the latter-day gathering when truth springs from the earth and the New Jerusalem meets his city. It gave the early Saints a vivid pattern for building Zion.",
+   "expect": [
+    "Zion defined: one heart, one mind, righteousness, and no poor (verse 18).",
+    "The God of heaven weeps over the wickedness of His children (verses 28 to 33).",
+    "Enoch sees the Son of Man lifted up on the cross (verses 47 and 55 to 56).",
+    "Righteousness from heaven and truth from the earth will gather the elect to a New Jerusalem (verses 62 to 64)."
+   ],
+   "key": [
+    18,
+    21,
+    28,
+    32,
+    33,
+    47,
+    62,
+    69
+   ],
+   "links": [
+    [
+     62,
+     62,
+     "Psalms 85:11",
+     "The psalm also speaks of truth springing out of the earth and righteousness looking down from heaven, often linked to the Book of Mormon and the Restoration."
+    ],
+    [
+     18,
+     18,
+     "4 Nephi 1:15-17",
+     "After Christ's visit the Nephites lived much like Enoch's Zion, with no contention and all one in Christ."
+    ],
+    [
+     69,
+     69,
+     "Hebrews 11:5",
+     "Hebrews says Enoch was translated and did not see death because he pleased God."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 45:11-12",
+     "The Lord speaks of Enoch's city as reserved until a day of righteousness comes."
+    ],
+    [
+     66,
+     66,
+     "Luke 21:25-26",
+     "The sea troubled and men's hearts failing them for fear are signs the Savior also gave of His coming."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, recording the days of Methuselah, Lamech and Noah.",
+   "to": "Readers learning why the Flood came and how Noah preached before it.",
+   "where": "Revealed to Joseph Smith in February 1831, expanding Genesis 5 and 6, and the last chapter of the book of Moses. Methuselah is left on earth so the Lord's covenant with Enoch can be fulfilled through Noah. Noah is ordained after God's own order and preaches faith, repentance, baptism in the name of Jesus Christ and the Holy Ghost, but the people mock him and seek his life. Wickedness and violence fill the earth, and God announces that all flesh will be destroyed. The book ends on the edge of the Flood.",
+   "expect": [
+    "Methuselah remains so the covenant to Enoch could be fulfilled through Noah (verses 2 to 3).",
+    "Noah is ordained and sent to declare the gospel as Enoch did (verse 19).",
+    "Noah preaches baptism in the name of Jesus Christ and the gift of the Holy Ghost (verse 24).",
+    "The earth is corrupt and filled with violence (verses 28 to 30)."
+   ],
+   "key": [
+    2,
+    13,
+    17,
+    19,
+    24,
+    25,
+    27,
+    30
+   ],
+   "links": [
+    [
+     22,
+     26,
+     "Genesis 6:5-6",
+     "Genesis says it repented the Lord; this inspired version has Noah grieving that man had been made."
+    ],
+    [
+     27,
+     27,
+     "Genesis 6:9",
+     "Noah is described in both accounts as just and perfect in his generation, walking with God."
+    ],
+    [
+     19,
+     24,
+     "2 Peter 2:5",
+     "Peter calls Noah a preacher of righteousness, which this chapter shows in detail."
+    ],
+    [
+     28,
+     30,
+     "Joseph Smith—Matthew 1:41-43",
+     "The Savior compared the days before His coming to the days of Noah, when people did not see the flood coming."
+    ],
+    [
+     24,
+     24,
+     "Acts 2:38",
+     "Noah's message matches Peter's at Pentecost: repent, be baptized in Jesus' name, and receive the Holy Ghost."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

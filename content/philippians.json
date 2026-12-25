@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "book": "Philippians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's warm letter of thanks and joy to the Saints at Philippi, written while he was in chains.",
+  "facts": [
+   [
+    "Written by",
+    "Paul, with Timothy (1:1)"
+   ],
+   [
+    "Written",
+    "About AD 61 to 62, likely from house arrest in Rome"
+   ],
+   [
+    "Written to",
+    "The church at Philippi in Macedonia, his first congregation in Europe"
+   ],
+   [
+    "Length",
+    "4 chapters"
+   ]
+  ],
+  "setting": "Philippi was a Roman colony in Macedonia, proud of its ties to Rome and settled in part by retired soldiers. Paul founded the church there on his second mission, about AD 50, after a vision called him to Macedonia. Lydia, a jailer and their households were among the first converts (Acts 16). The Philippians supported Paul with gifts more than once, and when they heard he was imprisoned they sent Epaphroditus with help (4:15 to 18). Paul writes back from confinement, most likely in Rome, to thank them, to report on his situation and to encourage unity. Though he faces possible execution, the words joy and rejoice appear again and again, making this one of the most personal and hopeful of his letters.",
+  "themes": [
+   "Joy in Christ whatever the circumstances (1:18; 4:4).",
+   "Christ's humility and exaltation as the pattern for disciples (2:5 to 11).",
+   "Unity and putting others first (2:2 to 4; 4:2).",
+   "Righteousness through faith in Christ rather than outward credentials (3:7 to 9).",
+   "Pressing forward toward the prize of God's calling (3:13 to 14).",
+   "Contentment and the peace of God (4:6 to 7, 11 to 13)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Paul's chains and the gospel's progress",
+    "Thanks for the Saints and Paul's outlook on life and death."
+   ],
+   [
+    2,
+    2,
+    "The mind of Christ",
+    "Christ's humility as the model for unity, with Timothy and Epaphroditus as examples."
+   ],
+   [
+    3,
+    3,
+    "Knowing Christ",
+    "Warnings against trust in the flesh and pressing toward the mark."
+   ],
+   [
+    4,
+    4,
+    "Rejoice and be content",
+    "Peace, praiseworthy thoughts, thanks for the gift and greetings."
+   ]
+  ],
+  "expect": [
+   "The words joy and rejoice on nearly every page.",
+   "A poetic passage about Christ in chapter 2 that may be an early Christian hymn.",
+   "Paul speaking openly of his feelings and his possible death."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, with Timothy, writing from imprisonment.",
+   "to": "The Saints at Philippi, with their bishops and deacons.",
+   "where": "Paul writes to the first congregation he founded in Europe (Acts 16), likely from house arrest in Rome about AD 61 to 62. He thanks God for their partnership in the gospel and is confident that God will finish the good work He began in them. Far from sinking under his chains, Paul reports that they have helped spread the gospel, even through the palace. Facing possible death, he weighs whether to live or die and concludes that either way Christ will be honored, though he expects to remain and help them. He urges them to stand firm together without fear.",
+   "expect": [
+    "Joy amid hardship, a theme that runs through the whole letter (verses 4 and 18).",
+    "God will finish the good work He began (verse 6).",
+    "For me to live is Christ, and to die is gain (verse 21).",
+    "Suffering for Christ described as a gift (verse 29)."
+   ],
+   "key": [
+    3,
+    6,
+    9,
+    12,
+    20,
+    21,
+    23,
+    27
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Acts 16:12-15",
+     "Luke records the founding of the Philippian church, beginning with Lydia's baptism by a riverside."
+    ],
+    [
+     21,
+     24,
+     "Alma 40:11-12",
+     "Alma explains that righteous spirits enter paradise at death, helping explain why Paul calls departing to be with Christ far better."
+    ],
+    [
+     29,
+     30,
+     "Matthew 5:10-12",
+     "Jesus taught that those persecuted for His sake are blessed, the same outlook Paul shows here."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul.",
+   "to": "The Saints at Philippi.",
+   "where": "Paul pleads with the Philippians to be of one mind, putting others ahead of themselves. He grounds this in the example of Christ, in a passage many scholars believe was an early Christian hymn (verses 6 to 11): though in the form of God, Christ humbled Himself, took the form of a servant and obeyed even to death on a cross, so God exalted Him above every name. The Saints are to work out their salvation with fear and trembling, knowing God works in them, and to shine as lights in a crooked world. Paul closes with plans to send Timothy and warm words for Epaphroditus, who nearly died serving him.",
+   "expect": [
+    "Christ's descent and exaltation as a pattern for the disciple (verses 5 to 11).",
+    "Every knee shall bow and every tongue confess (verses 10 to 11).",
+    "Work out your own salvation, for God is working in you (verses 12 to 13).",
+    "Timothy and Epaphroditus held up as examples of selfless service (verses 19 to 30)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    8,
+    10,
+    12,
+    13,
+    15
+   ],
+   "links": [
+    [
+     10,
+     11,
+     "Isaiah 45:23",
+     "Paul applies to Jesus the Lord's oath in Isaiah that every knee will bow and every tongue swear."
+    ],
+    [
+     10,
+     11,
+     "Mosiah 27:31",
+     "Alma the Younger also testifies that every knee will bow and every tongue confess at the last day."
+    ],
+    [
+     12,
+     12,
+     "Mormon 9:27",
+     "Moroni uses the same phrase, urging readers to work out their own salvation with fear and trembling."
+    ],
+    [
+     7,
+     8,
+     "Mosiah 15:7",
+     "Abinadi describes the Son submitting to death, His will swallowed up in the Father's, echoing Paul's obedient unto death."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul.",
+   "to": "The Saints at Philippi, warned against teachers who insisted on circumcision.",
+   "where": "Paul warns the Philippians about teachers who demanded circumcision and trusted in outward credentials. If anyone could boast in such things, Paul could: circumcised on the eighth day, of the tribe of Benjamin, a Pharisee and a zealous persecutor. Yet he counts it all as loss compared with knowing Christ and gaining a righteousness that comes through faith. He admits he is not yet perfect but presses toward the prize of God's high calling. He grieves over those who live as enemies of the cross and reminds the Saints that their true home is in heaven, from where Christ will come and make their bodies like His glorious body.",
+   "expect": [
+    "Paul's list of credentials and why he set them aside (verses 4 to 8).",
+    "Knowing Christ, the power of His Resurrection and the fellowship of His sufferings (verse 10).",
+    "Forgetting what is behind and pressing toward the mark (verses 13 to 14).",
+    "The promise of a glorified resurrected body (verse 21)."
+   ],
+   "key": [
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
+    20,
+    21
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Acts 22:3",
+     "Paul tells a Jerusalem crowd of his strict training under Gamaliel, the background to the credentials he lists here."
+    ],
+    [
+     20,
+     21,
+     "Alma 11:43-44",
+     "Amulek teaches that the body will be restored to its perfect frame, matching Paul's hope of a glorious resurrected body."
+    ],
+    [
+     14,
+     14,
+     "1 Corinthians 9:24",
+     "Paul uses the same race image elsewhere, urging the Saints to run so as to win the prize."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul.",
+   "to": "The Saints at Philippi, including two women, Euodias and Syntyche.",
+   "where": "In his closing chapter Paul asks two faithful women who labored with him to be of one mind, and calls on the Saints to rejoice always. He promises that prayer offered with thanksgiving brings the peace of God, which passes all understanding, and urges them to fill their minds with whatever is true, honest, pure and lovely. Paul then thanks them for the gift Epaphroditus brought, explaining that he has learned to be content in plenty or in need and can do all things through Christ. He sends greetings, including from Saints in Caesar's household.",
+   "expect": [
+    "Rejoice in the Lord always (verse 4).",
+    "A list of praiseworthy things echoed in the thirteenth article of faith (verse 8).",
+    "Learning contentment in every circumstance (verses 11 to 13).",
+    "Believers in Caesar's household, a hint that the gospel had reached the imperial staff (verse 22)."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    8,
+    11,
+    13,
+    19
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Articles of Faith 1:13",
+     "Joseph Smith closes the Articles of Faith by echoing Paul's call to seek whatever is virtuous, lovely and praiseworthy."
+    ],
+    [
+     13,
+     13,
+     "Alma 26:12",
+     "Ammon likewise declares that in the Lord's strength he can do all things."
+    ],
+    [
+     7,
+     7,
+     "John 14:27",
+     "Jesus promised His disciples a peace unlike the world's, the peace Paul says will keep their hearts."
+    ],
+    [
+     11,
+     11,
+     "Alma 29:3",
+     "Alma reminds himself to be content with what the Lord has allotted him, the lesson Paul says he learned."
+    ],
+    [
+     3,
+     3,
+     "Revelation 20:12",
+     "The book of life, where Paul's fellow laborers' names are written, appears again at the Final Judgment."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

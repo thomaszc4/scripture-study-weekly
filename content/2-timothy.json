@@ -1,0 +1,262 @@
+{
+ "schema": 1,
+ "book": "2 Timothy",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's farewell letter to Timothy, written from prison as he faced death, urging his son in the gospel to endure and preach the word.",
+  "facts": [
+   [
+    "Written by",
+    "Paul (1:1)"
+   ],
+   [
+    "Written",
+    "Traditionally about AD 64 to 67, during a final imprisonment in Rome"
+   ],
+   [
+    "Written to",
+    "Timothy, likely still at Ephesus"
+   ],
+   [
+    "Length",
+    "4 chapters"
+   ]
+  ],
+  "setting": "Second Timothy reads as Paul's last testament. He is again a prisoner in Rome, this time in chains and expecting execution (1:16 to 17; 4:6). Christian tradition holds that he was beheaded under the emperor Nero, likely in the mid 60s AD. Many friends have left him, and he writes to Timothy, his closest companion, to come quickly and bring Mark. Like 1 Timothy and Titus, the letter is counted among the Pastoral Epistles, and some modern scholars question whether Paul wrote it, though its many personal details have led others to see it as his own. Its message is a charge to hand the gospel on faithfully, to endure hardship and to hold to the scriptures as false teaching spreads.",
+  "themes": [
+   "Stirring up the gift of God without fear (1:6 to 7).",
+   "Passing the gospel on to faithful teachers (2:2).",
+   "Enduring hardship as a good soldier (2:3; 3:12).",
+   "Perilous last days and a form of godliness without power (3:1 to 5).",
+   "The worth of inspired scripture (3:15 to 17).",
+   "Finishing the course and keeping the faith (4:7 to 8)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Endure and pass it on",
+    "Courage, faithfulness and the qualities of the Lord's servant."
+   ],
+   [
+    3,
+    4,
+    "Last days and last words",
+    "Perilous times, the scriptures, Paul's final charge and personal news."
+   ]
+  ],
+  "expect": [
+   "A tender, personal tone from a mentor facing death.",
+   "Names of many friends, some faithful and some who left.",
+   "Some of the most quoted verses in the New Testament, such as 4:7."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, a prisoner in Rome near the end of his life.",
+   "to": "Timothy, whom Paul calls his dearly beloved son.",
+   "where": "This is likely Paul's last letter, written from a harsher imprisonment in Rome, traditionally about AD 64 to 67, not long before his martyrdom. Paul remembers Timothy's tears and the sincere faith first found in his grandmother Lois and mother Eunice. He urges Timothy to stir up the gift he received by the laying on of Paul's hands, for God has given a spirit not of fear but of power, love and a sound mind. Paul is not ashamed of his chains, because he knows whom he has believed. He notes that many in Asia have turned away, but Onesiphorus searched Rome to find and refresh him.",
+   "expect": [
+    "Faith passed down through three generations (verse 5).",
+    "Not a spirit of fear but of power, love and a sound mind (verse 7).",
+    "A holy calling given in Christ before the world began (verse 9).",
+    "I know whom I have believed (verse 12)."
+   ],
+   "key": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Alma 56:47-48",
+     "Helaman's young warriors had faith because their mothers taught them, like Timothy's faith from Lois and Eunice."
+    ],
+    [
+     5,
+     5,
+     "Acts 16:1",
+     "Luke introduces Timothy as the son of a believing Jewish mother and a Greek father."
+    ],
+    [
+     9,
+     9,
+     "Alma 13:3",
+     "Alma teaches that the faithful were called and prepared from the foundation of the world, echoing Paul's holy calling before the world began."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 16:7-8",
+     "Abinadi testifies that Christ broke the bands of death, the victory Paul describes as abolishing death."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 4:19",
+     "Nephi, in his own sorrow, declares that he knows in whom he has trusted."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, writing from prison.",
+   "to": "Timothy, whom Paul is training to carry the work forward.",
+   "where": "Paul asks Timothy to pass the gospel on to faithful people who can teach others, and to endure hardship like a good soldier, an athlete who competes by the rules and a hardworking farmer. Though Paul is chained, the word of God is not bound. He quotes a faithful saying: if we die with Christ we will live with Him, and if we endure we will reign with Him. Timothy should avoid quarrels about words and empty talk, such as the false claim that the resurrection had already happened. He should be a vessel of honor, flee youthful passions and correct opponents with gentleness, hoping God will lead them to repent.",
+   "expect": [
+    "Teaching that passes from teacher to teacher (verse 2).",
+    "Images of the soldier, the athlete and the farmer (verses 3 to 6).",
+    "Study to show yourself approved unto God (verse 15).",
+    "The Lord's servant must be gentle and patient (verses 24 to 25)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    11,
+    12,
+    15,
+    21,
+    24
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Romans 6:8",
+     "Paul tells the Romans the same truth: if we be dead with Christ, we shall also live with Him."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 11:21-22",
+     "The Lord counsels Hyrum Smith to first obtain and study His word, much like Paul's charge to Timothy."
+    ],
+    [
+     19,
+     19,
+     "Numbers 16:5",
+     "Paul's saying that the Lord knows those who are His recalls Moses's words during Korah's rebellion."
+    ],
+    [
+     24,
+     25,
+     "Doctrine and Covenants 121:41-42",
+     "The Lord teaches that priesthood influence must come by persuasion, gentleness, meekness and love, as Paul counsels."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul.",
+   "to": "Timothy.",
+   "where": "Paul warns that perilous times will come in the last days, when people will love themselves, money and pleasure more than God, and will have a form of godliness while denying its power. Such people resist the truth as Jannes and Jambres, the names Jewish tradition gave Pharaoh's magicians, resisted Moses. Paul contrasts them with his own faith and endurance through persecution at Antioch, Iconium and Lystra, and warns that all who live godly lives in Christ will face persecution. Timothy should continue in what he learned, for he has known the holy scriptures from childhood, and all scripture given by inspiration is profitable for doctrine and righteousness.",
+   "expect": [
+    "A list of traits of the last days (verses 1 to 5).",
+    "A form of godliness denying the power thereof, words the Lord repeated to Joseph Smith (verse 5).",
+    "Persecution as the lot of all who live godly (verse 12).",
+    "Scripture given by inspiration and profitable for teaching (verses 15 to 17)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    12,
+    14,
+    15,
+    16
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Joseph Smith—History 1:19",
+     "In the First Vision the Lord used Paul's words about a form of godliness that denies its power to describe the creeds of the day."
+    ],
+    [
+     8,
+     8,
+     "Exodus 7:11-12",
+     "Pharaoh's magicians, whom Jewish tradition named Jannes and Jambres, copied Moses's sign until Aaron's rod prevailed."
+    ],
+    [
+     15,
+     16,
+     "2 Nephi 4:15",
+     "Nephi's soul delighted in the scriptures, which he wrote for his children's learning and profit."
+    ],
+    [
+     11,
+     11,
+     "Acts 14:19",
+     "Luke tells how Paul was stoned at Lystra and left for dead, one of the persecutions he recalls here."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, awaiting execution.",
+   "to": "Timothy, urged to come to Rome before winter.",
+   "where": "In his last recorded words, Paul solemnly charges Timothy to preach the word in season and out of season, for a time is coming when people will not endure sound doctrine and will gather teachers who tell them what they want to hear. Paul senses his death is near: he has fought a good fight, finished his course and kept the faith, and a crown of righteousness awaits him and all who love the Lord's appearing. He then shares personal news. Demas has left him, only Luke remains, and he asks Timothy to bring Mark, his cloak and his parchments. At his first hearing no one stood with him, yet the Lord strengthened him.",
+   "expect": [
+    "Preach the word in season and out of season (verse 2).",
+    "Itching ears and teachers chosen to suit desires (verses 3 to 4).",
+    "I have fought a good fight, I have finished my course (verse 7).",
+    "Mark, once left behind, now called profitable for the ministry (verse 11)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    17
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "2 Nephi 28:3-9",
+     "Nephi foresaw churches in the last days teaching false, vain and foolish doctrines that please the people."
+    ],
+    [
+     6,
+     6,
+     "Philippians 2:17",
+     "Paul had earlier spoken of being offered as a sacrifice for the faith of the Saints."
+    ],
+    [
+     8,
+     8,
+     "1 Corinthians 9:25",
+     "Paul contrasts athletes' perishable crowns with the incorruptible crown he now expects."
+    ],
+    [
+     17,
+     17,
+     "Daniel 6:22",
+     "Paul's deliverance from the mouth of the lion recalls the Lord shutting the lions' mouths for Daniel."
+    ],
+    [
+     11,
+     11,
+     "Colossians 4:14",
+     "Luke the beloved physician, with Paul during an earlier imprisonment, stays with him to the end."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

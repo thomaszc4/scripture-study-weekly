@@ -1,0 +1,713 @@
+{
+ "schema": 1,
+ "book": "Hebrews",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A sermon in letter form showing that Jesus Christ is greater than angels, Moses and the Levitical priesthood, and urging believers not to turn back.",
+  "facts": [
+   [
+    "Written by",
+    "Not named in the text; traditionally Paul, and Latter-day Saints have long accepted his authorship"
+   ],
+   [
+    "Written to",
+    "Jewish Christians, likely tempted to return to the old rites under pressure"
+   ],
+   [
+    "When",
+    "Likely the AD 60s, while the temple in Jerusalem still stood"
+   ],
+   [
+    "Length",
+    "13 chapters"
+   ]
+  ],
+  "setting": "Hebrews was written for believers who knew the law of Moses well, likely Jewish Christians who had already suffered for their faith and were weary. Some may have been drawn back toward the temple sacrifices and the familiar priesthood of Aaron. The author answers by showing that everything in the old system was a shadow pointing to Christ. He is the Son above angels, a faithful Son over God's house where Moses was a servant, and a high priest after the order of Melchizedek who offered Himself once for all. The letter quotes the Psalms and the law extensively. It moves back and forth between teaching and warning, and its eleventh chapter gathers the great examples of faith. The work never names its author, and early Christians debated who wrote it; tradition, followed by the Church, attributes it to Paul.",
+  "themes": [
+   "Christ is better: better than angels, Moses and the Levitical priests (1:4; 3:3; 7:22).",
+   "Christ as the great high priest after the order of Melchizedek (5:6; 7:24 to 25).",
+   "His one sacrifice fulfilling the tabernacle and the Day of Atonement (9:11 to 12; 10:10).",
+   "A new and better covenant written in the heart (8:6 to 10).",
+   "Faith that endures without seeing the promise (11:1, 13).",
+   "Repeated warnings not to drift, harden or turn away (2:1; 3:12; 6:4 to 6; 10:26)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "The Son above the angels",
+    "Christ as Creator and heir, and why He became lower than angels for a time."
+   ],
+   [
+    3,
+    4,
+    "Greater than Moses, and God's rest",
+    "Christ as Son over God's house and the warning from Israel in the wilderness."
+   ],
+   [
+    5,
+    7,
+    "High priest after Melchizedek",
+    "Christ called of God, a call to maturity, and the meaning of Melchizedek."
+   ],
+   [
+    8,
+    10,
+    "Better covenant, sanctuary and sacrifice",
+    "The heavenly tabernacle, the new covenant and the once for all offering."
+   ],
+   [
+    11,
+    12,
+    "Faith and endurance",
+    "The great examples of faith and the call to run the race."
+   ],
+   [
+    13,
+    13,
+    "Closing counsel",
+    "Practical teachings, a benediction and greetings."
+   ]
+  ],
+  "expect": [
+   "Many quotations from the Psalms, read as words about or by Christ.",
+   "Detailed references to the tabernacle and its rituals, which are worth reviewing in Exodus and Leviticus.",
+   "Teaching that alternates with strong warnings and warm encouragement."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The author of Hebrews, traditionally Paul, though the letter names no writer.",
+   "to": "Jewish Christians tempted to drift back to the old system, and the Son of God, who is the subject of the chapter.",
+   "where": "Hebrews opens like a sermon rather than a letter. Writing about the AD 60s, before the temple fell, the author declares that God, who once spoke through prophets, has now spoken through His Son, the Creator and heir of all things, who cleansed our sins and sat down at God's right hand. A chain of Old Testament quotations, mostly from the Psalms, then shows that the Son is greater than the angels. This sets up the book's whole argument: Christ is better than everything the old covenant offered.",
+   "expect": [
+    "A rich description of the Son as the brightness of God's glory and the express image of His person (verse 3).",
+    "Seven Old Testament quotations used to show the Son's rank above angels (verses 5 to 13).",
+    "The Son as Creator of the worlds, a teaching echoed in modern revelation (verses 2 and 10).",
+    "Angels described as ministering spirits sent to help heirs of salvation (verse 14)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    13,
+    14
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Moses 1:33",
+     "God tells Moses He created worlds without number by the Son, His Only Begotten."
+    ],
+    [
+     5,
+     5,
+     "Psalms 2:7",
+     "The royal psalm where the Lord declares, Thou art my Son, quoted here of Christ."
+    ],
+    [
+     13,
+     13,
+     "Psalms 110:1",
+     "The invitation to sit at the Lord's right hand until enemies become a footstool, the most quoted psalm in the New Testament."
+    ],
+    [
+     14,
+     14,
+     "Moroni 7:29-31",
+     "Mormon teaches that angels have not ceased to minister, subject to Christ and sent to prepare the way for His word."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The author of Hebrews, continuing his sermon.",
+   "to": "Believers in danger of drifting, and Jesus, who became like His brethren to save them.",
+   "where": "After proving the Son greater than angels, the author pauses to warn: if the law given through angels carried penalties, how can anyone escape who neglects so great a salvation? He then explains why the exalted Son was made, for a little while, lower than the angels. Reading Psalm 8, he shows that Jesus took on flesh and blood, tasted death for everyone, broke the devil's power over death, and so became a merciful and faithful high priest. The high priest theme that fills the book begins here.",
+   "expect": [
+    "The first of several warnings in Hebrews, against letting the message slip away (verses 1 to 3).",
+    "Psalm 8 applied to Jesus, made lower than the angels and then crowned with glory (verses 6 to 9).",
+    "Christ calling the sanctified His brethren and not being ashamed of them (verses 11 to 12).",
+    "His own suffering as the reason He can help those who are tempted (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    3,
+    9,
+    10,
+    14,
+    15,
+    17,
+    18
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "Psalms 8:4-6",
+     "The psalm asking what man is, that God remembers him, read here as fulfilled in Jesus."
+    ],
+    [
+     12,
+     12,
+     "Psalms 22:22",
+     "The psalm of suffering that begins My God, why hast thou forsaken me also promises to declare God's name to the brethren."
+    ],
+    [
+     17,
+     18,
+     "Alma 7:11-12",
+     "Alma teaches that Christ took on our pains and infirmities so He would know how to succor His people."
+    ],
+    [
+     14,
+     15,
+     "2 Nephi 9:10",
+     "Jacob rejoices that God prepared an escape from the awful monster of death and hell, as Christ destroys the power of death."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The author of Hebrews.",
+   "to": "The holy brethren, partakers of the heavenly calling, invited to consider Jesus.",
+   "where": "Having shown Christ greater than angels, the author now shows Him greater than Moses, the most honored figure in Jewish faith. Moses was faithful as a servant in God's house; Christ is the Son over the house, and we are that house if we hold fast. The author then quotes Psalm 95 and recalls Israel in the wilderness, who heard God yet hardened their hearts and could not enter His rest. The warning is pointed: the same unbelief could keep these Christians out too.",
+   "expect": [
+    "Christ compared to Moses: a son over the house versus a faithful servant in it (verses 2 to 6).",
+    "The repeated word To day, urging response now while the invitation stands (verses 7, 13 and 15).",
+    "A call to exhort one another daily so no one is hardened by sin (verse 13).",
+    "Unbelief named as the reason Israel could not enter the rest (verse 19)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    19
+   ],
+   "links": [
+    [
+     7,
+     11,
+     "Psalms 95:7-11",
+     "The psalm quoted here, recalling the provocation in the wilderness and God's oath about His rest."
+    ],
+    [
+     2,
+     5,
+     "Numbers 12:7",
+     "The Lord calls Moses faithful in all mine house, the phrase Hebrews builds on."
+    ],
+    [
+     8,
+     11,
+     "Doctrine and Covenants 84:23-24",
+     "Modern revelation explains that Israel's hardened hearts kept them from the rest of the Lord, the fulness of His glory."
+    ],
+    [
+     15,
+     19,
+     "Alma 12:36-37",
+     "Alma uses the same first provocation to plead with his people not to harden their hearts but to enter God's rest."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The author of Hebrews.",
+   "to": "Believers urged to labor to enter God's rest, and to come boldly to Christ, their high priest.",
+   "where": "The author continues his reading of Psalm 95. Since God still says To day long after Joshua led Israel into Canaan, a deeper rest must remain for God's people, like God's own rest on the seventh day of Creation. Hearing the word is not enough; it must be mixed with faith. He reminds readers that God's word is living and sharp, seeing every thought. Then he turns to comfort: we have a great high priest who was tempted in all points as we are, yet without sin, so we may come boldly to the throne of grace.",
+   "expect": [
+    "The word rest used for the Sabbath, the promised land and the eternal presence of God (verses 3 to 10).",
+    "In verse 8, Jesus is the Greek form of Joshua, the leader who brought Israel into Canaan.",
+    "The word of God described as sharper than any twoedged sword (verse 12).",
+    "A high priest who feels our infirmities, and an invitation to come boldly to the throne of grace (verses 15 to 16)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Genesis 2:2",
+     "God resting on the seventh day, the first rest Hebrews points to."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 6:2",
+     "The Lord calls His word quick and powerful, sharper than a two-edged sword, in nearly the same words."
+    ],
+    [
+     12,
+     12,
+     "Helaman 3:29",
+     "Mormon describes the word of God as quick and powerful, dividing asunder the snares of the devil."
+    ],
+    [
+     15,
+     15,
+     "Mosiah 15:5",
+     "Abinadi teaches that the Son suffered temptation and yielded not, as Hebrews says He was tempted yet without sin."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The author of Hebrews.",
+   "to": "Believers who should be teachers by now, and Christ, called of God as high priest.",
+   "where": "Here the author begins his main subject, Christ as high priest. Every high priest is taken from among men, can be patient with the weak, and must be called of God as Aaron was. Christ did not take the honor to Himself; the Father called Him a priest forever after the order of Melchizedek, quoting Psalm 110. In His mortal days He prayed with strong crying and tears and learned obedience through suffering. The author then pauses, gently scolding readers who still need milk when they should be ready for solid food.",
+   "expect": [
+    "The principle that no one takes priestly honor to himself but must be called of God, as Aaron was (verse 4).",
+    "The first mention of the order of Melchizedek, which the book develops later (verses 6 and 10).",
+    "A tender picture of the Savior's prayers with strong crying and tears, likely recalling Gethsemane (verses 7 to 8).",
+    "The image of milk for beginners and strong meat for the mature (verses 12 to 14)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Articles of Faith 1:5",
+     "A man must be called of God by prophecy and the laying on of hands, as Aaron was called."
+    ],
+    [
+     4,
+     4,
+     "Exodus 28:1",
+     "The Lord calls Aaron and his sons to minister in the priest's office."
+    ],
+    [
+     6,
+     6,
+     "Psalms 110:4",
+     "The oath that the Messiah is a priest forever after the order of Melchizedek."
+    ],
+    [
+     7,
+     8,
+     "Doctrine and Covenants 19:18-19",
+     "The Savior describes, in His own words, the suffering that made Him tremble and bleed, yet He finished His work."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 107:2-4",
+     "This priesthood is named for Melchizedek but is really the Holy Priesthood after the Order of the Son of God."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The author of Hebrews.",
+   "to": "Believers urged to go on toward perfection and to hold fast to the hope set before them.",
+   "where": "The author urges readers to move beyond the first principles of the gospel toward maturity. He then gives one of the Bible's sternest warnings: those who have been fully enlightened, tasted the heavenly gift and shared in the Holy Ghost, and then turn away, crucify the Son of God afresh. Yet he is confident of better things for his readers. He closes with assurance from Abraham's story: God confirmed His promise with an oath, so our hope is an anchor of the soul, reaching within the veil where Jesus has gone before us.",
+   "expect": [
+    "A list of the doctrine of Christ's foundations: repentance, faith, baptisms, laying on of hands, resurrection and judgment (verses 1 to 2).",
+    "The grave warning about falling away after full light, which modern revelation ties to the sons of perdition (verses 4 to 6).",
+    "God swearing by Himself to Abraham, because there was no one greater to swear by (verses 13 to 14).",
+    "Hope as an anchor of the soul, sure and steadfast (verse 19)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    10,
+    12,
+    18,
+    19
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Articles of Faith 1:4",
+     "The first principles and ordinances of the gospel, much like the foundation listed here."
+    ],
+    [
+     4,
+     6,
+     "Doctrine and Covenants 76:31-35",
+     "Those who deny the Spirit after receiving it crucify the Son unto themselves and put Him to an open shame."
+    ],
+    [
+     13,
+     14,
+     "Genesis 22:16-17",
+     "God swears by Himself to bless and multiply Abraham after the offering of Isaac."
+    ],
+    [
+     19,
+     19,
+     "Ether 12:4",
+     "Moroni says hope that comes of faith is an anchor to the souls of men, sure and steadfast."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The author of Hebrews.",
+   "to": "Jewish believers who prized the Levitical priesthood, and Christ, the high priest after Melchizedek's order.",
+   "where": "This chapter explains why Melchizedek matters. Drawing on Genesis 14 and Psalm 110, the author notes that Abraham paid tithes to Melchizedek and received his blessing, so in a sense Levi paid tithes through Abraham. If perfection had come through the Levitical priesthood, there would be no need for another priest after a different order. Jesus, from the tribe of Judah, holds a priesthood based on an endless life and confirmed by God's oath. Because He lives forever, He can save to the uttermost all who come to God by Him.",
+   "expect": [
+    "Melchizedek as king of righteousness and king of peace (verse 2).",
+    "Verse 3 describes the priesthood itself in the Joseph Smith Translation, which reads that this order is without father or mother, not Melchizedek the man.",
+    "The point that a change of priesthood brings a change of the law (verses 11 to 12).",
+    "Christ, who ever lives to make intercession, able to save to the uttermost (verse 25)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    11,
+    12,
+    16,
+    22,
+    25
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Genesis 14:18-20",
+     "The original account of Melchizedek, king of Salem, blessing Abram and receiving his tithes."
+    ],
+    [
+     1,
+     4,
+     "Alma 13:14-19",
+     "Alma adds that Melchizedek preached repentance, established peace in Salem and was called the prince of peace."
+    ],
+    [
+     17,
+     21,
+     "Psalms 110:4",
+     "The Lord's oath that the Messiah is a priest forever after the order of Melchizedek."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 107:2-4",
+     "The higher priesthood is named for Melchizedek but is the Holy Priesthood after the Order of the Son of God."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The author of Hebrews.",
+   "to": "Believers learning that Christ ministers in a better sanctuary under a better covenant.",
+   "where": "The author sums up his point: our high priest is seated at God's right hand and serves in the true tabernacle in heaven. The earthly tabernacle was only a copy and shadow, made after the pattern shown to Moses on the mount. Christ mediates a better covenant built on better promises. To prove that God always intended a new covenant, the author quotes at length from Jeremiah 31, the longest Old Testament quotation in the New Testament. God promised to write His laws in hearts and to remember sins no more.",
+   "expect": [
+    "The heavenly sanctuary as the reality behind the earthly tabernacle (verses 2 and 5).",
+    "Moses told to build everything according to the pattern shown him on the mount (verse 5).",
+    "Jeremiah's prophecy of a new covenant written in the heart (verses 8 to 12).",
+    "The old covenant described as growing old and ready to vanish (verse 13)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Exodus 25:40",
+     "The Lord tells Moses to make the tabernacle after the pattern shown him in the mount."
+    ],
+    [
+     8,
+     12,
+     "Jeremiah 31:31-34",
+     "The prophecy of a new covenant quoted here nearly in full."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 84:57",
+     "In modern times the Lord calls the Book of Mormon the new covenant and asks the Saints to remember it."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The author of Hebrews.",
+   "to": "Believers familiar with the tabernacle, now shown how Christ fulfills it.",
+   "where": "The author walks through the tabernacle: the holy place with its candlestick and table, and behind the veil the Holy of Holies with the ark of the covenant. Only the high priest entered there, once a year on the Day of Atonement, and not without blood. Those rites could not cleanse the conscience. Christ, by His own blood, entered once into the true holy place, heaven itself, and obtained eternal redemption. Like a testament that takes effect at death, the new covenant was sealed by His death, and He will appear a second time to those who wait for Him.",
+   "expect": [
+    "A detailed tour of the tabernacle and its furnishings (verses 1 to 5).",
+    "The Day of Atonement, when the high priest entered the Holy of Holies once a year (verse 7).",
+    "Christ's blood purging the conscience from dead works (verse 14).",
+    "The word once repeated to stress that His sacrifice is complete (verses 12, 26 and 28)."
+   ],
+   "key": [
+    7,
+    11,
+    12,
+    14,
+    15,
+    22,
+    24,
+    28
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Leviticus 16:15",
+     "On the Day of Atonement the high priest brought the blood within the veil and sprinkled it on the mercy seat."
+    ],
+    [
+     19,
+     20,
+     "Exodus 24:8",
+     "Moses sprinkles the people and declares the blood of the covenant, the scene recalled here."
+    ],
+    [
+     12,
+     14,
+     "Alma 34:10-14",
+     "Amulek explains that the law pointed to a great and last sacrifice, infinite and eternal, the Son of God."
+    ],
+    [
+     27,
+     27,
+     "Alma 12:27",
+     "Alma teaches that men are appointed to die and after death come to judgment."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The author of Hebrews.",
+   "to": "Believers who had suffered for their faith and now needed patience to endure.",
+   "where": "The author completes his argument. Yearly sacrifices could never take away sins; they were only a shadow. Quoting Psalm 40, he shows Christ coming to do God's will, offering His own body once for all. Because the way into the holiest is now open through Jesus, believers should draw near with true hearts, hold fast, and keep meeting together. A sharp warning follows about willfully rejecting the Son after receiving the truth. Then he encourages them: remember how you once endured loss joyfully. Do not throw away your confidence; the just shall live by faith.",
+   "expect": [
+    "Psalm 40 placed in the Savior's mouth: Lo, I come to do thy will (verses 5 to 9).",
+    "Christ's one sacrifice contrasted with priests who stand daily offering (verses 11 to 14).",
+    "An invitation to enter through the veil, which is His flesh (verses 19 to 22).",
+    "Encouragement not to forsake assembling together, and a reminder of earlier faithfulness under persecution (verses 25 and 32 to 34)."
+   ],
+   "key": [
+    4,
+    10,
+    12,
+    14,
+    19,
+    22,
+    25,
+    35
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Psalms 40:6-8",
+     "The psalm in which the speaker says sacrifice was not desired, and Lo, I come to do thy will."
+    ],
+    [
+     16,
+     17,
+     "Jeremiah 31:33-34",
+     "The new covenant promise, repeated here, of laws written in hearts and sins remembered no more."
+    ],
+    [
+     18,
+     18,
+     "3 Nephi 9:19-20",
+     "The risen Lord ends sacrifice by shedding of blood and asks instead for a broken heart and a contrite spirit."
+    ],
+    [
+     25,
+     25,
+     "Moroni 6:5-6",
+     "The Nephite church met together oft to pray, to strengthen one another and to take the sacrament."
+    ],
+    [
+     38,
+     38,
+     "Habakkuk 2:4",
+     "The prophet's line that the just shall live by faith, quoted here and by Paul in Romans and Galatians."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The author of Hebrews.",
+   "to": "Believers needing endurance, given a gallery of faithful men and women from the Old Testament.",
+   "where": "Hebrews 11 is the Bible's great chapter on faith. After describing faith as the assurance of things hoped for, the author walks through Israel's history: Abel, Enoch, Noah, Abraham and Sarah, Isaac, Jacob, Joseph, Moses, Rahab and many more. Each acted on God's word before seeing the outcome. Many died without receiving the promises, seeing them only from afar as strangers and pilgrims seeking a heavenly country. The chapter ends by saying they will not be made perfect without us, a phrase Joseph Smith tied to the work for the dead.",
+   "expect": [
+    "A definition of faith as the substance of things hoped for and the evidence of things not seen (verse 1); the Joseph Smith Translation reads assurance for substance.",
+    "The repeated words By faith opening example after example (verses 4 to 31).",
+    "Abraham's offering of Isaac, trusting that God could raise him from the dead (verses 17 to 19).",
+    "The closing promise that the faithful of old will be made perfect together with us (verse 40)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    8,
+    13,
+    17,
+    40
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Ether 12:6",
+     "Moroni defines faith as things hoped for and not seen, adding that the witness comes after the trial of faith."
+    ],
+    [
+     1,
+     1,
+     "Alma 32:21",
+     "Alma teaches that faith is not a perfect knowledge but hope for things not seen which are true."
+    ],
+    [
+     5,
+     5,
+     "Moses 7:69",
+     "The Pearl of Great Price tells how Enoch and his city walked with God and were taken up."
+    ],
+    [
+     17,
+     19,
+     "Jacob 4:5",
+     "Jacob calls Abraham's offering of Isaac a similitude of God and His Only Begotten Son."
+    ],
+    [
+     39,
+     40,
+     "Doctrine and Covenants 128:15",
+     "Joseph Smith quotes this verse to teach that the dead cannot be made perfect without us, nor we without them."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The author of Hebrews.",
+   "to": "Weary believers, urged to run their race with patience and to accept the Lord's correction.",
+   "where": "With the heroes of chapter 11 as a great cloud of witnesses, the author urges readers to lay aside every weight and run with patience, looking to Jesus, who endured the cross. Hardship, he says, is the Father's loving discipline, quoting Proverbs. He warns against bitterness and against trading a birthright as Esau did. Finally he contrasts Sinai, with its fire and fear, with Mount Zion, the heavenly city and church of the firstborn. A kingdom that cannot be shaken calls for reverent service, for God is a consuming fire.",
+   "expect": [
+    "The image of a race run before a cloud of witnesses (verses 1 to 2).",
+    "Chastening as proof of the Father's love, taken from Proverbs 3 (verses 5 to 11).",
+    "Esau's lost birthright as a warning (verses 16 to 17).",
+    "Mount Sinai contrasted with Mount Zion and the church of the firstborn (verses 18 to 24)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    9,
+    11,
+    14,
+    22,
+    23
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Proverbs 3:11-12",
+     "The proverb quoted here: despise not the Lord's correction, for He corrects those He loves."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 95:1",
+     "The Lord tells the Saints He chastens those He loves to prepare a way for their deliverance."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 81:5",
+     "The Lord asks His servants to lift up the hands which hang down and strengthen the feeble knees."
+    ],
+    [
+     16,
+     17,
+     "Genesis 25:33-34",
+     "Esau sells his birthright for a meal and so despises it."
+    ],
+    [
+     22,
+     24,
+     "Doctrine and Covenants 76:66-69",
+     "The vision of the celestial kingdom uses these same words: Mount Zion, an innumerable company of angels, the church of the Firstborn and just men made perfect."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The author of Hebrews, closing his message.",
+   "to": "The believers he addresses, with greetings to their leaders and news of Timothy.",
+   "where": "The final chapter turns to practical counsel: love one another, welcome strangers, remember prisoners, honor marriage, avoid greed and follow faithful leaders. At its center stands the confession that Jesus Christ is the same yesterday, today and forever. Just as sin offerings were burned outside the camp, Jesus suffered outside the city gate, so believers should go to Him, bearing His reproach and offering sacrifices of praise and good works. The author closes with a beautiful blessing on the great shepherd of the sheep, news that Timothy is free, and greetings from Italy.",
+   "expect": [
+    "Hospitality to strangers, since some have entertained angels unawares (verse 2).",
+    "The Lord's promise never to leave or forsake His people (verse 5).",
+    "Jesus Christ the same yesterday, today and forever (verse 8).",
+    "A closing benediction naming Jesus the great shepherd of the sheep (verses 20 to 21)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    12,
+    15,
+    16,
+    20
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Genesis 18:2-3",
+     "Abraham runs to welcome three visitors, an example of entertaining heavenly messengers unawares."
+    ],
+    [
+     5,
+     5,
+     "Joshua 1:5",
+     "The Lord promises Joshua, I will not fail thee, nor forsake thee."
+    ],
+    [
+     8,
+     8,
+     "Moroni 10:19",
+     "Moroni testifies that Christ is the same yesterday, today and forever, so His gifts are not done away."
+    ],
+    [
+     11,
+     12,
+     "Leviticus 16:27",
+     "On the Day of Atonement the sin offerings were carried outside the camp and burned."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

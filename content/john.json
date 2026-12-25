@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "John",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A witness of Jesus as the eternal Son of God, written so that readers might believe and have life through His name.",
   "facts": [
@@ -77,12 +78,1035 @@
     29,
     41
    ]
+  },
+  "2": {
+   "who": "John narrates; Jesus, His mother, the servants and temple critics speak.",
+   "to": "Guests at a wedding in Cana, Jesus's new disciples, and merchants and leaders in the Jerusalem temple.",
+   "where": "Early in the ministry, about AD 30, Jesus attends a wedding in Cana with His mother and first disciples. When the wine runs out, He turns about six large stone jars of water into fine wine, the first of the signs John records. At Passover in Jerusalem He drives the merchants and money changers from the temple. When asked for a sign, He speaks of raising the temple in three days, which the disciples later understand as His body. John notes that Jesus knew what was in every heart.",
+   "expect": [
+    "Mary's simple instruction to the servants to do whatever He says (verse 5).",
+    "Water for Jewish purification becoming the best wine, saved until now (verses 6 to 10).",
+    "Signs that manifest His glory and lead disciples to believe (verse 11).",
+    "The temple of His body, understood only after the Resurrection (verses 19 to 22)."
+   ],
+   "key": [
+    4,
+    5,
+    10,
+    11,
+    16,
+    19,
+    21,
+    25
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Psalms 69:9",
+     "The psalm the disciples remembered: zeal for God's house consuming the faithful servant."
+    ],
+    [
+     19,
+     21,
+     "Doctrine and Covenants 93:35",
+     "Modern revelation calls the human body a tabernacle of God, even a temple."
+    ],
+    [
+     13,
+     16,
+     "Matthew 21:12-13",
+     "The other Gospels place a cleansing of the temple in the final week, showing Jesus did this at the end as well."
+    ],
+    [
+     13,
+     16,
+     "Malachi 3:1",
+     "Malachi foretold that the Lord would come suddenly to His temple, as Jesus does here at Passover."
+    ]
+   ]
+  },
+  "3": {
+   "who": "John narrates; Jesus teaches Nicodemus, and John the Baptist bears witness of Jesus.",
+   "to": "Nicodemus, a Pharisee and ruler of the Jews, and later John the Baptist's own disciples.",
+   "where": "During Passover in Jerusalem, Nicodemus comes to Jesus by night, and Jesus teaches that one must be born again, of water and of the Spirit, to enter God's kingdom. He compares His coming crucifixion to the bronze serpent Moses lifted up and speaks of the Father's love in giving His Son. Later in the Judean countryside, as Jesus's disciples baptize, John the Baptist tells his followers that he rejoices as the bridegroom's friend and that Jesus must increase while he decreases.",
+   "expect": [
+    "New birth of water and of the Spirit as the doorway to the kingdom (verses 3 and 5).",
+    "The Spirit compared to wind, unseen yet felt (verse 8).",
+    "God's love for the world as the reason for the Son's coming (verses 16 and 17).",
+    "John the Baptist's humble joy in another's success (verses 29 and 30)."
+   ],
+   "key": [
+    3,
+    5,
+    8,
+    14,
+    16,
+    17,
+    19,
+    30
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Moses 6:59-60",
+     "The Lord teaches Adam that all must be born again of water, Spirit and blood, the oldest statement of this doctrine."
+    ],
+    [
+     14,
+     15,
+     "Helaman 8:14-15",
+     "Nephi, son of Helaman, explains the brazen serpent as a type of Christ, the one to look to and live."
+    ],
+    [
+     3,
+     7,
+     "Mosiah 27:25-26",
+     "Alma the Younger learns that all people must be born again and become new creatures to inherit the kingdom."
+    ],
+    [
+     14,
+     14,
+     "Numbers 21:8-9",
+     "The account of Moses lifting the brass serpent on a pole so that the bitten could look and live."
+    ],
+    [
+     19,
+     21,
+     "Doctrine and Covenants 93:31-32",
+     "Light comes to all, and condemnation comes to those who refuse to receive it."
+    ]
+   ]
+  },
+  "4": {
+   "who": "John narrates; Jesus talks with a Samaritan woman, His disciples and a royal official.",
+   "to": "A woman of Samaria at Jacob's well, the townspeople of Sychar, the disciples, and a nobleman from Capernaum.",
+   "where": "Traveling from Judea to Galilee, Jesus rests at Jacob's well near Sychar in Samaria and asks a Samaritan woman for a drink, crossing old lines of race and custom. He offers her living water, reveals He knows her life, teaches worship in spirit and truth, and plainly tells her He is the Messiah. She leaves her water jar and brings her town to Him, and many believe. Back in Cana, He heals a nobleman's dying son in Capernaum with a word, the second sign John numbers.",
+   "expect": [
+    "Living water that becomes a spring within, welling up to eternal life (verses 10 and 14).",
+    "One of the plainest statements in John that Jesus is the Messiah (verses 25 and 26).",
+    "Fields already white for harvest (verse 35).",
+    "Believers moving from someone's testimony to their own witness (verses 39 to 42)."
+   ],
+   "key": [
+    10,
+    14,
+    23,
+    24,
+    26,
+    34,
+    35,
+    42
+   ],
+   "links": [
+    [
+     10,
+     14,
+     "1 Nephi 11:25",
+     "In Lehi's dream the fountain of living waters stands for the love of God, the same gift Jesus offers at the well."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 130:22",
+     "Modern revelation teaches that the Father has a body of flesh and bones, which helps read God is a Spirit in context."
+    ],
+    [
+     35,
+     35,
+     "Doctrine and Covenants 4:4",
+     "The Lord tells latter-day servants that the field is white already to harvest."
+    ],
+    [
+     10,
+     10,
+     "Jeremiah 2:13",
+     "Through Jeremiah, the Lord calls Himself the fountain of living waters forsaken for broken cisterns."
+    ],
+    [
+     5,
+     5,
+     "Genesis 48:22",
+     "Jacob gives Joseph an extra portion, traditionally tied to the land near Shechem where this well stands."
+    ]
+   ]
+  },
+  "5": {
+   "who": "John narrates; Jesus heals and then answers Jewish leaders who accuse Him.",
+   "to": "A man disabled for thirty-eight years at the pool of Bethesda, and leaders angered by a Sabbath healing.",
+   "where": "At a feast in Jerusalem Jesus heals a man who had waited by the pool of Bethesda for thirty-eight years, telling him to take up his bed on the Sabbath. When leaders object and seek to kill Him for calling God His Father, Jesus gives a long discourse on His relationship with the Father: the Son does what He sees the Father do, gives life, and has been given all judgment. He foretells the resurrection of all the dead and names four witnesses for Himself: John, His works, the Father, and the scriptures, including Moses.",
+   "expect": [
+    "The question Wilt thou be made whole, asked before any healing (verse 6).",
+    "The Son doing only what He sees the Father do (verses 19 and 30).",
+    "All who are in the graves hearing His voice and coming forth (verses 28 and 29).",
+    "The scriptures, Moses included, testifying of Christ (verses 39 and 46)."
+   ],
+   "key": [
+    6,
+    8,
+    19,
+    24,
+    25,
+    29,
+    39,
+    46
+   ],
+   "links": [
+    [
+     28,
+     29,
+     "Doctrine and Covenants 76:15-17",
+     "Joseph Smith and Sidney Rigdon were pondering verse 29 of this chapter when they received the vision of the degrees of glory."
+    ],
+    [
+     25,
+     25,
+     "Doctrine and Covenants 138:57",
+     "The dead hearing the Son's voice continues as faithful messengers preach to the spirits in prison."
+    ],
+    [
+     46,
+     46,
+     "1 Nephi 22:20-21",
+     "Nephi identifies the prophet like unto Moses as the Holy One of Israel, the one Moses wrote of."
+    ],
+    [
+     39,
+     39,
+     "2 Nephi 25:26",
+     "Nephi's people talk, preach and write of Christ so their children know the source of forgiveness."
+    ],
+    [
+     22,
+     27,
+     "3 Nephi 27:14",
+     "The risen Lord tells the Nephites that all will stand before Him to be judged, as the Father has committed judgment to the Son."
+    ]
+   ]
+  },
+  "6": {
+   "who": "John narrates; Jesus feeds a multitude, walks on the sea and teaches in the Capernaum synagogue; Philip, Andrew and Peter speak.",
+   "to": "A great crowd by the Sea of Galilee, His disciples in the storm, and the synagogue audience in Capernaum.",
+   "where": "Near Passover, about a year before His death, Jesus feeds about five thousand men from a boy's five barley loaves and two fish, then withdraws when the crowd wants to make Him king. That night He comes to His disciples walking on the stormy sea. The next day in Capernaum He teaches that He is the bread of life, greater than the manna, and that His flesh and blood must be taken in to have eternal life. Many disciples turn away at this hard saying, but Peter answers for the Twelve that Jesus has the words of eternal life.",
+   "expect": [
+    "Leftovers gathered so that nothing is lost (verses 12 and 13).",
+    "The first of John's I am sayings: I am the bread of life (verse 35).",
+    "The promise that whoever comes to Him will not be cast out (verse 37).",
+    "Peter's loyal answer when many walk away (verses 66 to 69)."
+   ],
+   "key": [
+    11,
+    20,
+    27,
+    35,
+    37,
+    51,
+    63,
+    68
+   ],
+   "links": [
+    [
+     53,
+     56,
+     "3 Nephi 20:8",
+     "Giving the sacrament to the Nephites, the Lord teaches that those who eat and drink of it will never hunger nor thirst."
+    ],
+    [
+     31,
+     35,
+     "Exodus 16:15",
+     "The first manna in the wilderness, the bread from heaven Jesus says pointed to Himself."
+    ],
+    [
+     35,
+     35,
+     "Alma 5:34",
+     "Alma relays the Lord's invitation to come and eat and drink of the bread and waters of life freely."
+    ],
+    [
+     45,
+     45,
+     "Isaiah 54:13",
+     "Isaiah's promise that all God's children will be taught of the Lord, which Jesus cites."
+    ]
+   ]
+  },
+  "7": {
+   "who": "John narrates; Jesus teaches in the temple while His brothers, the crowds, officers and Nicodemus debate Him.",
+   "to": "His unbelieving brothers, the divided crowds at the feast, temple officers, and the chief priests and Pharisees.",
+   "where": "About six months before His death, at the Feast of Tabernacles in the autumn, Jesus goes up to Jerusalem quietly after His brothers urge Him to show Himself. Midway through the feast He teaches openly in the temple, and people argue over whether He is the Christ. On the last great day, when water rites recalled God's provision in the desert, He cries out that the thirsty should come to Him for living water, meaning the Spirit. Officers sent to arrest Him return saying no one ever spoke like this man, and Nicodemus urges a fair hearing.",
+   "expect": [
+    "Doing God's will as the way to know whether a doctrine is true (verse 17).",
+    "A call to judge righteous judgment, not by appearance (verse 24).",
+    "Rivers of living water flowing from believers, explained as the Spirit (verses 37 to 39).",
+    "Temple officers won over by His words (verse 46)."
+   ],
+   "key": [
+    16,
+    17,
+    24,
+    29,
+    37,
+    38,
+    46,
+    51
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Alma 32:27",
+     "Alma invites people to experiment upon the word, the same test of living a teaching to know its truth."
+    ],
+    [
+     24,
+     24,
+     "Moroni 7:15-16",
+     "Mormon explains the way to judge: whatever invites to do good and believe in Christ is of God."
+    ],
+    [
+     37,
+     37,
+     "2 Nephi 9:50",
+     "Jacob echoes Isaiah's invitation for every one who thirsts to come to the waters."
+    ],
+    [
+     38,
+     38,
+     "Ezekiel 47:1",
+     "Ezekiel saw waters flowing out from the temple, an image behind rivers of living water."
+    ],
+    [
+     42,
+     42,
+     "Micah 5:2",
+     "The prophecy that the ruler of Israel would come from Bethlehem, which the crowd recalls."
+    ]
+   ]
+  },
+  "8": {
+   "who": "John narrates; Jesus teaches in the temple and debates with scribes, Pharisees and other listeners.",
+   "to": "A woman accused of adultery and her accusers, the Pharisees, and Jews who claim Abraham as their father.",
+   "where": "Still in Jerusalem around the Feast of Tabernacles, Jesus is brought a woman caught in adultery as a test. He invites the one without sin to throw the first stone, the accusers leave, and He sends her away to sin no more. In the temple treasury He declares Himself the light of the world and speaks of His Father as His witness. A long exchange follows on true freedom, being children of Abraham, and the devil as a liar. It climaxes when He claims the divine name, saying before Abraham was, I am, and they take up stones.",
+   "expect": [
+    "Mercy that does not excuse sin: go, and sin no more (verse 11).",
+    "I am the light of the world, perhaps spoken near the feast's great lamps (verse 12).",
+    "Truth that makes free, and the Son who makes free indeed (verses 32 and 36).",
+    "Before Abraham was, I am, echoing the name God gave Moses (verse 58)."
+   ],
+   "key": [
+    7,
+    11,
+    12,
+    29,
+    31,
+    32,
+    36,
+    58
+   ],
+   "links": [
+    [
+     58,
+     58,
+     "Exodus 3:14",
+     "At the burning bush God named Himself I AM; Jesus's words claim that same identity."
+    ],
+    [
+     58,
+     58,
+     "Doctrine and Covenants 39:1-3",
+     "The Lord names Himself the Great I AM, even Jesus Christ, the light that shines in darkness."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 88:6-7",
+     "Modern revelation explains the light of Christ that shines in the sun and in all things."
+    ],
+    [
+     56,
+     56,
+     "Helaman 8:17",
+     "Nephi, son of Helaman, also testifies that Abraham saw Christ's coming and rejoiced."
+    ],
+    [
+     44,
+     44,
+     "Moses 4:4",
+     "Satan is named the father of all lies, who seeks to deceive and lead men captive."
+    ]
+   ]
+  },
+  "9": {
+   "who": "John narrates; Jesus heals a man born blind, who then debates with the Pharisees.",
+   "to": "A man blind from birth, his neighbors and parents, His disciples, and Pharisees who question the healing.",
+   "where": "In Jerusalem, likely soon after the Feast of Tabernacles, the disciples ask whose sin caused a man's blindness, and Jesus says it is so God's works can be shown. He puts clay on the man's eyes and sends him to wash in the pool of Siloam, and he comes back seeing. Because it is the Sabbath, the Pharisees interrogate him and his frightened parents. The man grows bolder with each question, from calling Jesus a man, to a prophet, to one from God, and is cast out. Jesus finds him, and he worships Him as the Son of God.",
+   "expect": [
+    "Suffering not traced to sin but turned to God's glory (verses 2 and 3).",
+    "The plain witness of experience: once blind, now I see (verse 25).",
+    "A growing understanding of who Jesus is (verses 11, 17, 33 and 38).",
+    "Spiritual blindness in those who claim to see (verses 39 to 41)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    25,
+    31,
+    33,
+    38,
+    39
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Mosiah 3:5",
+     "King Benjamin foretold that the Lord Omnipotent would come in a body of clay and cause the blind to see."
+    ],
+    [
+     39,
+     39,
+     "Isaiah 42:7",
+     "Isaiah's servant would open blind eyes, the work Jesus does both physically and spiritually."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 88:6-7",
+     "The light of Christ fills creation, the deeper meaning of His claim to be the world's light."
+    ],
+    [
+     32,
+     33,
+     "Isaiah 29:18",
+     "Isaiah foresaw a day when the eyes of the blind would see out of darkness."
+    ]
+   ]
+  },
+  "10": {
+   "who": "John narrates; Jesus speaks as the Good Shepherd and answers challengers at the Feast of Dedication.",
+   "to": "Pharisees and others in Jerusalem, divided over His words, and listeners in Solomon's porch.",
+   "where": "Continuing from the healing of the blind man, Jesus describes Himself as the door of the sheepfold and the good shepherd who knows His sheep by name and lays down His life for them, by His own power to take it again. He speaks of other sheep not of this fold. Months later, at the winter Feast of Dedication, He walks in Solomon's porch, declares that no one can pluck His sheep from His or the Father's hand, and that He and the Father are one. Facing stones again, He withdraws beyond the Jordan, where many believe.",
+   "expect": [
+    "Sheep that know the shepherd's voice and will not follow strangers (verses 3 to 5).",
+    "Abundant life as the purpose of His coming (verse 10).",
+    "Other sheep, a verse the Savior applied to the Nephites (verse 16).",
+    "Power to lay down His life and take it again (verses 17 and 18)."
+   ],
+   "key": [
+    3,
+    10,
+    11,
+    14,
+    16,
+    18,
+    28,
+    30
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "3 Nephi 15:21",
+     "The risen Lord tells the Nephites that they are the other sheep He spoke of in Jerusalem."
+    ],
+    [
+     16,
+     16,
+     "3 Nephi 16:1-3",
+     "He adds that still other sheep, the lost tribes, will hear His voice too."
+    ],
+    [
+     17,
+     18,
+     "2 Nephi 2:8",
+     "Lehi teaches that the Holy Messiah lays down His life and takes it again to bring the resurrection."
+    ],
+    [
+     27,
+     27,
+     "Mosiah 26:21",
+     "The Lord tells Alma that whoever will hear His voice shall be His sheep."
+    ],
+    [
+     34,
+     36,
+     "Psalms 82:6",
+     "The psalm Jesus quotes, where God calls those to whom His word came gods and children of the Most High."
+    ]
+   ]
+  },
+  "11": {
+   "who": "John narrates; Jesus, Martha, Mary, Thomas and the high priest Caiaphas speak.",
+   "to": "The family of Lazarus in Bethany, the disciples, mourners from Jerusalem, and the Jewish council.",
+   "where": "Shortly before His last Passover, Jesus hears that His friend Lazarus is sick but waits two days, saying the illness is for God's glory. By the time He reaches Bethany, near Jerusalem, Lazarus has been in the tomb four days. Jesus tells Martha He is the resurrection and the life, weeps with Mary and the mourners, and calls Lazarus out of the grave. This greatest of John's signs moves many to believe but leads the council, at Caiaphas's urging, to plan His death. Jesus withdraws to a town called Ephraim.",
+   "expect": [
+    "Delay that serves a greater purpose (verses 4 to 6 and 15).",
+    "Martha's confession of faith before the miracle (verses 25 to 27).",
+    "The shortest verse, Jesus wept, showing His compassion (verse 35).",
+    "Caiaphas unknowingly prophesying that one man would die for the people (verses 49 to 52)."
+   ],
+   "key": [
+    4,
+    25,
+    26,
+    27,
+    35,
+    40,
+    43,
+    44
+   ],
+   "links": [
+    [
+     25,
+     26,
+     "Mosiah 16:7-8",
+     "Abinadi testifies that because Christ rose, the grave has no victory and death's sting is swallowed up in Him."
+    ],
+    [
+     33,
+     35,
+     "Moses 7:28-29",
+     "Enoch saw the God of heaven weep over His children, revealing a God who feels for us."
+    ],
+    [
+     35,
+     35,
+     "3 Nephi 17:21-22",
+     "The risen Lord wept again among the Nephites as He blessed their little children."
+    ],
+    [
+     51,
+     52,
+     "1 Nephi 22:25",
+     "Nephi foresees the Lord gathering His scattered children from the four quarters of the earth into one fold."
+    ]
+   ]
+  },
+  "12": {
+   "who": "John narrates; Mary anoints Jesus, crowds hail Him, Greeks seek Him, and Jesus speaks of His coming death; a voice speaks from heaven.",
+   "to": "His friends at Bethany, Judas, the Passover crowds, Greeks who want to see Him, and the people in Jerusalem.",
+   "where": "Six days before Passover, at a supper in Bethany, Mary anoints Jesus's feet with costly ointment, and He defends her against Judas, saying it is for His burial. The next day crowds wave palm branches as He rides into Jerusalem on a young donkey. When Greeks ask to see Him, He says His hour has come, using the image of a grain of wheat that must die to bear fruit. The Father's voice answers His prayer from heaven. John closes Jesus's public ministry by noting the unbelief Isaiah foretold and Jesus's final appeal to believe in the light.",
+   "expect": [
+    "An extravagant gift of love that filled the house with fragrance (verse 3).",
+    "A grain of wheat falling into the ground to bear much fruit (verse 24).",
+    "Jesus troubled in soul yet choosing His hour (verse 27).",
+    "Rulers who believed but loved the praise of men more (verses 42 and 43)."
+   ],
+   "key": [
+    3,
+    7,
+    13,
+    24,
+    26,
+    27,
+    32,
+    46
+   ],
+   "links": [
+    [
+     32,
+     33,
+     "3 Nephi 27:14",
+     "The risen Lord explains to the Nephites that He was lifted up on the cross to draw all men unto Him."
+    ],
+    [
+     38,
+     38,
+     "Mosiah 14:1",
+     "Abinadi quotes the same opening of Isaiah 53, applying it to the suffering Messiah."
+    ],
+    [
+     41,
+     41,
+     "2 Nephi 11:2",
+     "Nephi confirms that Isaiah truly saw the Redeemer, as John says here."
+    ],
+    [
+     13,
+     15,
+     "Psalms 118:25-26",
+     "The crowd's cry of Hosanna, save now, and their blessing come from this festival psalm."
+    ],
+    [
+     42,
+     43,
+     "Doctrine and Covenants 121:35",
+     "The Lord warns of hearts set on the world that aspire to the honors of men."
+    ]
+   ]
+  },
+  "13": {
+   "who": "John narrates; Jesus washes His disciples' feet and speaks with Peter, the beloved disciple and Judas.",
+   "to": "The Twelve gathered for the Last Supper in Jerusalem.",
+   "where": "On the evening before His death, at a final supper with the Twelve, Jesus rises, wraps a towel around Himself and washes His disciples' feet, overcoming Peter's protest. He tells them to follow His example of humble service. Troubled in spirit, He reveals that one of them will betray Him, and Judas leaves into the night. Jesus then gives a new commandment to love one another as He has loved them, the mark by which all will know His disciples, and foretells Peter's three denials. This opens John's long account of the Savior's final teachings.",
+   "expect": [
+    "Love to the end, the theme of everything that follows (verse 1).",
+    "Peter moving from refusing the washing to asking for more (verses 8 and 9).",
+    "Judas going out, and John's note that it was night (verse 30).",
+    "A new commandment to love as He loved (verses 34 and 35)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    14,
+    15,
+    17,
+    34,
+    35
+   ],
+   "links": [
+    [
+     4,
+     15,
+     "Doctrine and Covenants 88:139-141",
+     "The Lord restored the ordinance of the washing of feet, to be done after the pattern in this chapter of John."
+    ],
+    [
+     34,
+     35,
+     "Moroni 7:47-48",
+     "Mormon calls charity the pure love of Christ, given to His true followers who pray for it."
+    ],
+    [
+     18,
+     18,
+     "Psalms 41:9",
+     "The psalm about a trusted friend who shared bread and then lifted his heel, fulfilled in Judas."
+    ],
+    [
+     34,
+     35,
+     "Mosiah 18:21",
+     "Alma's people are commanded to have their hearts knit together in unity and love one toward another."
+    ]
+   ]
+  },
+  "14": {
+   "who": "John narrates; Jesus teaches the apostles, answering questions from Thomas, Philip and Judas (not Iscariot).",
+   "to": "The eleven apostles at the Last Supper.",
+   "where": "In the upper room on His last night, Jesus comforts the troubled apostles. He promises to prepare a place for them in His Father's house and to come again, and calls Himself the way, the truth and the life. He tells Philip that whoever has seen Him has seen the Father. He promises another Comforter, the Holy Ghost, who will teach them all things and bring His words to their memory, and He promises that He and the Father will come to those who love and obey Him. He leaves them His peace before they rise to go.",
+   "expect": [
+    "Many mansions and a promise to return (verses 2 and 3).",
+    "I am the way, the truth, and the life (verse 6).",
+    "Love shown by keeping His commandments (verses 15, 21 and 23).",
+    "The Holy Ghost as teacher and reminder, and a peace unlike the world's (verses 26 and 27)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    15,
+    16,
+    23,
+    26,
+    27
+   ],
+   "links": [
+    [
+     23,
+     23,
+     "Doctrine and Covenants 130:3",
+     "Joseph Smith taught that this verse describes a personal appearance of the Father and the Son."
+    ],
+    [
+     16,
+     17,
+     "Doctrine and Covenants 88:3-4",
+     "The Lord sends another Comforter, the Holy Spirit of promise, the same one He promised in John's testimony."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 98:18",
+     "The Lord repeats these comforting words to the persecuted Saints in Missouri in 1833."
+    ],
+    [
+     6,
+     6,
+     "2 Nephi 31:21",
+     "Nephi testifies that the doctrine of Christ is the only way and name by which we can be saved."
+    ],
+    [
+     26,
+     26,
+     "Moroni 10:5",
+     "Moroni promises that by the power of the Holy Ghost we may know the truth of all things."
+    ]
+   ]
+  },
+  "15": {
+   "who": "John narrates; Jesus continues His final teachings to the apostles.",
+   "to": "The eleven apostles, on His last night before the Crucifixion.",
+   "where": "Continuing His farewell teaching, perhaps as they walk from the upper room toward the Mount of Olives, Jesus calls Himself the true vine, His Father the gardener, and His disciples the branches. They can bear fruit only by abiding in Him, and fruitful branches are pruned to bear more. He commands them to love one another as He has loved them, calls them friends rather than servants, and reminds them that He chose and ordained them. He warns that the world will hate them as it hated Him, and promises the Spirit of truth to testify of Him.",
+   "expect": [
+    "Abide, repeated again and again, as the secret of a fruitful life (verses 4 to 7).",
+    "Pruning as a sign of care, not rejection (verse 2).",
+    "Fulness of joy as the purpose of His words (verse 11).",
+    "Friends of Christ, chosen and ordained by Him (verses 14 to 16)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    9,
+    11,
+    13,
+    15,
+    16
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Jacob 5:3",
+     "Zenos's allegory also pictures the Lord tending, pruning and grafting a tree that stands for His covenant people."
+    ],
+    [
+     14,
+     15,
+     "Doctrine and Covenants 84:63",
+     "The Lord calls latter-day apostles and high priests His friends, as He did the first apostles."
+    ],
+    [
+     26,
+     26,
+     "3 Nephi 11:32",
+     "The Savior teaches the Nephites that the Holy Ghost bears record of the Father and of Him."
+    ],
+    [
+     5,
+     5,
+     "Alma 26:12",
+     "Ammon confesses that in his own strength he is nothing, but in God's strength he can do all things."
+    ],
+    [
+     25,
+     25,
+     "Psalms 69:4",
+     "The psalm Jesus cites about those who hated Him without a cause."
+    ]
+   ]
+  },
+  "16": {
+   "who": "John narrates; Jesus finishes His farewell teaching, with puzzled questions from the disciples.",
+   "to": "The eleven apostles, on the night of His betrayal.",
+   "where": "Concluding His teaching on the way to Gethsemane, Jesus warns the apostles that they will be cast out and even killed by people who think they serve God. He explains that it is better for them that He leave, so the Comforter can come to guide them into all truth and show them things to come. He speaks of a little while when they will not see Him, and compares their coming sorrow to a woman in labor whose pain turns to joy. He promises the Father's love, foresees their scattering, and assures them that He has overcome the world.",
+   "expect": [
+    "The Spirit of truth guiding into all truth and showing things to come (verse 13).",
+    "Sorrow turned to joy, like a mother after childbirth (verses 20 to 22).",
+    "Asking the Father in His name so joy may be full (verses 23 and 24).",
+    "Good cheer in tribulation, because He has overcome the world (verse 33)."
+   ],
+   "key": [
+    7,
+    13,
+    20,
+    22,
+    24,
+    27,
+    32,
+    33
+   ],
+   "links": [
+    [
+     33,
+     33,
+     "Doctrine and Covenants 68:6",
+     "The Lord again tells His servants to be of good cheer and not fear, for He is with them."
+    ],
+    [
+     12,
+     13,
+     "Doctrine and Covenants 78:18",
+     "The Lord tells the Saints they cannot bear all things now, but He will lead them along."
+    ],
+    [
+     13,
+     13,
+     "2 Nephi 32:5",
+     "Nephi promises that the Holy Ghost will show those who receive it all things they should do."
+    ],
+    [
+     23,
+     24,
+     "3 Nephi 18:20",
+     "The Savior promises the Nephites that what they ask the Father in His name, if right and in faith, will be given."
+    ],
+    [
+     7,
+     7,
+     "Acts 2:4",
+     "At Pentecost the promised Comforter came and filled the disciples with the Holy Ghost."
+    ]
+   ]
+  },
+  "17": {
+   "who": "John records Jesus's prayer to the Father.",
+   "to": "Heavenly Father, on behalf of the apostles and all who will believe through their word.",
+   "where": "At the close of the Last Supper teachings, on the night before His death, Jesus lifts His eyes to heaven and prays aloud. Often called the Intercessory or High Priestly Prayer, it asks the Father to glorify the Son with the glory He had before the world was. He defines eternal life as knowing the Father and the Son, reports that He has finished the Father's work, and prays for His disciples to be kept from evil and sanctified by truth. Finally He prays that all believers may be one as He and the Father are one.",
+   "expect": [
+    "Eternal life defined as knowing the only true God and Jesus Christ (verse 3).",
+    "Glory shared with the Father before the world was (verses 5 and 24).",
+    "Disciples in the world but not of the world (verses 14 to 16).",
+    "Oneness like that of the Father and the Son, for all future believers (verses 20 to 23)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    11,
+    15,
+    17,
+    21,
+    23
+   ],
+   "links": [
+    [
+     20,
+     23,
+     "3 Nephi 19:23",
+     "The risen Lord prays for the Nephite disciples and all who believe their words, that they may be one as He and the Father are one."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 132:24",
+     "Modern revelation repeats this definition of eternal lives: to know the only true God and Jesus Christ whom He sent."
+    ],
+    [
+     5,
+     5,
+     "Abraham 3:27",
+     "Abraham sees the premortal Son of Man offer Himself to be sent, showing the glory He had before the world was."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 38:27",
+     "The Lord tells the Saints to be one, for if they are not one they are not His."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 93:24",
+     "The Lord defines truth as knowledge of things as they are, were and will be."
+    ]
+   ]
+  },
+  "18": {
+   "who": "John narrates; Jesus, Judas's band, Peter, Annas, Caiaphas's servants and Pilate act and speak.",
+   "to": "The arresting party in the garden, the high priests and their servants, and the Roman governor Pilate.",
+   "where": "After His prayer, Jesus crosses the Kidron valley to a garden where Judas arrives with soldiers and officers. When Jesus says I am he, they fall back to the ground, and He gives Himself up while protecting His disciples. Peter strikes Malchus with a sword and is told to put it away. Jesus is questioned by Annas, then sent to Caiaphas, while Peter denies Him three times by a fire. Early in the morning He is brought to Pilate, tells him His kingdom is not of this world, and Pilate, finding no fault, offers to release Him, but the crowd chooses Barabbas.",
+   "expect": [
+    "Jesus stepping forward, knowing all that will happen (verse 4).",
+    "The power of I am he, which sends the soldiers backward (verses 5 and 6).",
+    "The Father's cup that He chooses to drink (verse 11).",
+    "A kingdom not of this world, and Pilate's question What is truth (verses 36 to 38)."
+   ],
+   "key": [
+    4,
+    6,
+    8,
+    11,
+    20,
+    27,
+    36,
+    37
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "3 Nephi 11:11",
+     "The risen Lord tells the Nephites He drank from the bitter cup the Father gave Him."
+    ],
+    [
+     37,
+     37,
+     "Doctrine and Covenants 93:24-26",
+     "Christ, who came to bear witness of the truth, is called the Spirit of truth and received a fulness of all truth."
+    ],
+    [
+     36,
+     36,
+     "Daniel 2:44",
+     "Daniel foresaw a kingdom set up by the God of heaven that would never be destroyed."
+    ],
+    [
+     12,
+     14,
+     "Isaiah 53:7",
+     "Isaiah foresaw the servant led like a lamb to the slaughter without resisting."
+    ]
+   ]
+  },
+  "19": {
+   "who": "John, an eyewitness, narrates; Pilate, the chief priests, soldiers and Jesus speak.",
+   "to": "Pilate and the crowd, the soldiers at the cross, Jesus's mother and the beloved disciple, and Joseph of Arimathea and Nicodemus.",
+   "where": "On the day of preparation for Passover, Pilate has Jesus scourged and mocked with thorns and purple, then presents Him to the crowd, still finding no fault. Pressed with the charge that he is no friend of Caesar, Pilate hands Him over. Jesus carries His cross to Golgotha and is crucified beneath a sign naming Him King of the Jews. From the cross He entrusts His mother to the beloved disciple, says I thirst, and then It is finished. A soldier pierces His side, and Joseph and Nicodemus bury Him in a new tomb in a nearby garden.",
+   "expect": [
+    "Behold the man and Behold your King, spoken by Pilate (verses 5 and 14).",
+    "Power over Jesus given only from above (verse 11).",
+    "Tender care for His mother even on the cross (verses 26 and 27).",
+    "Scriptures fulfilled in the garments, the unbroken bones and the piercing (verses 24, 36 and 37)."
+   ],
+   "key": [
+    5,
+    11,
+    17,
+    26,
+    27,
+    30,
+    34,
+    35
+   ],
+   "links": [
+    [
+     24,
+     24,
+     "Psalms 22:18",
+     "The psalm that foretold the casting of lots for the sufferer's clothing."
+    ],
+    [
+     36,
+     36,
+     "Exodus 12:46",
+     "No bone of the Passover lamb was to be broken; Jesus dies as the true Passover Lamb."
+    ],
+    [
+     34,
+     37,
+     "Doctrine and Covenants 45:51-52",
+     "The Lord foretells a day when the Jews will look on His wounds and know He is the One who was crucified."
+    ],
+    [
+     1,
+     3,
+     "1 Nephi 19:9",
+     "Nephi foresaw the Lord being scourged, smitten and spit upon, and suffering it because of His loving kindness."
+    ],
+    [
+     37,
+     37,
+     "Zechariah 12:10",
+     "Zechariah's prophecy that Jerusalem would look on Him whom they pierced and mourn."
+    ]
+   ]
+  },
+  "20": {
+   "who": "John narrates; Mary Magdalene, Peter, the beloved disciple, angels, Thomas and the risen Jesus speak.",
+   "to": "Mary Magdalene at the tomb, the gathered disciples, and Thomas eight days later.",
+   "where": "Early on the first day of the week Mary Magdalene finds the tomb open and runs to tell Peter and the beloved disciple, who race there and find the grave clothes neatly placed. Mary stays weeping, and the risen Jesus speaks her name, making her the first to see Him. That evening He appears to the disciples behind shut doors, shows His wounds, sends them as the Father sent Him, and gives them the Holy Ghost. Eight days later Thomas sees and confesses My Lord and my God. John then states why he wrote his book.",
+   "expect": [
+    "The beloved disciple seeing the grave clothes and believing (verses 7 and 8).",
+    "Mary recognizing the Lord when He calls her by name (verse 16).",
+    "Peace be unto you, spoken three times (verses 19, 21 and 26).",
+    "A blessing on those who believe without seeing, and John's purpose for writing (verses 29 to 31)."
+   ],
+   "key": [
+    8,
+    16,
+    17,
+    19,
+    21,
+    27,
+    29,
+    31
+   ],
+   "links": [
+    [
+     29,
+     29,
+     "3 Nephi 12:2",
+     "The Savior blesses Nephites who will believe the testimony of those who saw Him, though they have not seen."
+    ],
+    [
+     27,
+     27,
+     "Doctrine and Covenants 6:37",
+     "The Lord invites Oliver Cowdery, too, to behold His wounds and the prints of the nails."
+    ],
+    [
+     29,
+     29,
+     "Alma 32:21",
+     "Alma teaches that faith hopes for things not seen which are true."
+    ],
+    [
+     17,
+     18,
+     "Doctrine and Covenants 76:22-23",
+     "Joseph Smith and Sidney Rigdon add their own witness that He lives, seen at the right hand of God."
+    ],
+    [
+     22,
+     23,
+     "Doctrine and Covenants 132:46",
+     "Modern revelation restores the power to bind on earth and in heaven and to remit sins by the Lord's word."
+    ]
+   ]
+  },
+  "21": {
+   "who": "John narrates as the beloved disciple; the risen Jesus speaks with Peter and the others.",
+   "to": "Seven disciples fishing on the Sea of Galilee, Peter especially, and the beloved disciple.",
+   "where": "Back in Galilee after the Resurrection, Peter and six others fish all night and catch nothing. At dawn a figure on the shore tells them to cast on the right side, the net fills with 153 large fish, and the beloved disciple recognizes the Lord. Jesus feeds them bread and fish by a fire of coals. He then asks Peter three times whether he loves Him and charges him each time to feed His lambs and sheep, foretelling Peter's death. When Peter asks about John, Jesus says it is not Peter's concern if John tarries until He comes.",
+   "expect": [
+    "A second miraculous catch, recalling the first call of the fishermen (verse 6).",
+    "Peter plunging into the sea to reach the Lord (verse 7).",
+    "Three questions of love answering three denials, each with a charge to feed (verses 15 to 17).",
+    "The saying about the beloved disciple tarrying, clarified in modern revelation (verses 22 and 23)."
+   ],
+   "key": [
+    6,
+    7,
+    12,
+    15,
+    17,
+    19,
+    22,
+    25
+   ],
+   "links": [
+    [
+     20,
+     23,
+     "Doctrine and Covenants 7:1-3",
+     "A revelation through Joseph Smith shows John asked for power over death and was granted to tarry until the Lord comes."
+    ],
+    [
+     22,
+     23,
+     "3 Nephi 28:6-7",
+     "Three Nephite disciples receive the same desire John received and will not taste of death."
+    ],
+    [
+     3,
+     6,
+     "Luke 5:6",
+     "Early in the ministry, a similar catch after a fruitless night led these fishermen to follow Jesus."
+    ],
+    [
+     15,
+     17,
+     "1 Peter 5:2",
+     "Peter later passes on this charge, telling elders to feed the flock of God willingly."
+    ],
+    [
+     15,
+     19,
+     "Doctrine and Covenants 27:12",
+     "Peter, James and John, whom Jesus commissioned, restored apostolic keys to Joseph Smith and Oliver Cowdery."
+    ]
+   ]
   }
  },
  "insights": {},
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-05"
+ }
 }

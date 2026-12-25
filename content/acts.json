@@ -1,18 +1,1422 @@
 {
  "schema": 1,
  "book": "Acts",
- "overview": null,
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Luke's account of how the risen Christ, through the Holy Ghost and His Apostles, spread the gospel from Jerusalem to Rome.",
+  "facts": [
+   [
+    "Written by",
+    "Luke, the physician and companion of Paul, as a sequel to his Gospel (1:1; Colossians 4:14)"
+   ],
+   [
+    "Written for",
+    "Theophilus, and through him believers and inquirers in the wider Roman world"
+   ],
+   [
+    "Covers",
+    "About AD 30 to 62, from the Ascension to Paul's two years under guard in Rome"
+   ],
+   [
+    "Where",
+    "Jerusalem, Judea and Samaria, Syria, Asia Minor, Greece, and finally Rome"
+   ],
+   [
+    "Length",
+    "28 chapters"
+   ]
+  ],
+  "setting": "Acts continues the Gospel of Luke. After forty days of teaching, the risen Lord ascends and the Holy Ghost comes at Pentecost. The first half follows Peter and the Church in Jerusalem as it grows amid arrests and the martyrdom of Stephen. Persecution scatters believers to Samaria and beyond, Saul of Tarsus is converted, and Peter learns through revelation that Gentiles may enter the Church without first living the law of Moses. The second half follows Paul on three missionary journeys through what is now Turkey and Greece, then his arrest in Jerusalem, his hearings before Roman governors and King Agrippa, and his voyage and shipwreck on the way to Rome. In several places Luke writes as we, which suggests he traveled with Paul. The book likely ends about AD 62 with Paul still preaching in Rome.",
+  "themes": [
+   "The Holy Ghost directing the Church: He comes with power, guides missionaries and confirms decisions (2:4; 13:2; 15:28; 16:6 to 7).",
+   "Apostles as witnesses of the risen Christ, called to testify everywhere (1:8; 2:32; 10:39 to 41).",
+   "The gospel opened to all nations, Jew and Gentile alike, by revelation (10:34 to 35; 15:7 to 11).",
+   "Faith, repentance, baptism and the gift of the Holy Ghost by the laying on of hands (2:38; 8:14 to 17; 19:5 to 6).",
+   "Courage and joy in persecution, trusting that God's work cannot be overthrown (5:29, 38 to 41; 20:24).",
+   "Councils and priesthood order guiding a growing Church (6:3 to 6; 14:23; 15:6 to 29)."
+  ],
+  "structure": [
+   [
+    1,
+    7,
+    "The Church in Jerusalem",
+    "The Ascension, Pentecost, healing and preaching by Peter and John, and the martyrdom of Stephen."
+   ],
+   [
+    8,
+    12,
+    "Into Judea, Samaria and toward the Gentiles",
+    "Philip in Samaria, Saul's conversion, Peter and Cornelius, the church at Antioch, and Herod's persecution."
+   ],
+   [
+    13,
+    14,
+    "Paul's first mission",
+    "Barnabas and Paul sent out from Antioch to Cyprus and the cities of Galatia."
+   ],
+   [
+    15,
+    15,
+    "The council at Jerusalem",
+    "Apostles and elders decide that Gentile converts need not live the law of Moses."
+   ],
+   [
+    16,
+    20,
+    "Paul's second and third missions",
+    "The gospel carried into Macedonia, Greece and Ephesus, ending with Paul's farewell to the Ephesian elders."
+   ],
+   [
+    21,
+    26,
+    "Arrest and trials",
+    "Paul seized at the temple and heard before the council, Felix, Festus and King Agrippa."
+   ],
+   [
+    27,
+    28,
+    "The voyage to Rome",
+    "Storm and shipwreck, Malta, and Paul preaching in Rome."
+   ]
+  ],
+  "expect": [
+   "Long speeches by Peter, Stephen and Paul that summarize the gospel and Israel's history.",
+   "Many miracles, visions and angels, often at turning points in the story.",
+   "Passages where the narrator says we, as if Luke traveled with Paul (16:10; 20:5; 27:1).",
+   "Paul's conversion told three times, in chapters 9, 22 and 26."
+  ],
+  "sources": []
+ },
  "chapters": {
+  "1": {
+   "who": "Luke, writing a second account to Theophilus, tells of the risen Lord's last days with His Apostles.",
+   "to": "Theophilus first, then the story of the Eleven and the gathered disciples in Jerusalem.",
+   "where": "Luke opens his sequel to the Gospel of Luke in Jerusalem, about AD 30. For forty days the risen Savior teaches the Apostles about the kingdom of God, promises the Holy Ghost, and charges them to witness from Jerusalem to the ends of the earth. He ascends from the Mount of Olives while angels promise He will return the same way. The disciples pray together, and Matthias is chosen to fill the place Judas left, keeping the Twelve whole as witnesses of the Resurrection.",
+   "expect": [
+    "The Lord's charge in verse 8, which sets the outline of the whole book: Jerusalem, Judea and Samaria, then the wider world.",
+    "Two angels promising in verse 11 that Jesus will come again in the same way He went.",
+    "A new Apostle chosen through prayer, with the requirement that he be a witness of the Resurrection (verses 21 to 26)."
+   ],
+   "key": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    14,
+    22,
+    26
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "Luke 24:50-51",
+     "Luke closes his Gospel with the same Ascension near Bethany, so Acts picks up exactly where the first book ended."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 45:48",
+     "The Savior ascended from Olivet, and modern revelation says He will set His foot on that same mount when He returns."
+    ],
+    [
+     20,
+     20,
+     "Psalms 109:8",
+     "Peter applies this psalm's line about another taking his office to filling Judas's place among the Twelve."
+    ],
+    [
+     21,
+     26,
+     "Doctrine and Covenants 107:23",
+     "Modern revelation defines the Twelve as special witnesses of Christ's name, the very role Matthias was chosen to fill."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Luke narrates; Peter preaches the main sermon, standing with the other eleven Apostles.",
+   "to": "Jews and converts to Judaism gathered at Jerusalem from many nations for the feast.",
+   "where": "On the day of Pentecost, about AD 30, fifty days after Passover, the Holy Ghost comes upon the disciples in Jerusalem with a sound like wind and tongues like fire. Visitors from across the Roman world hear the Apostles in their own languages. Peter explains the event as Joel's prophecy fulfilled, testifies that God raised Jesus and made Him Lord and Christ, and calls the people to repent and be baptized. About three thousand join the Church, which then lives in unity, prayer and shared means.",
+   "expect": [
+    "Peter quoting Joel and two psalms to show that the Spirit's coming and the Resurrection were foretold (verses 16 to 35).",
+    "The pattern of the gospel in verse 38: repentance, baptism in Christ's name, and the gift of the Holy Ghost.",
+    "A picture of the early Saints sharing goods and meeting daily with gladness (verses 42 to 47)."
+   ],
+   "key": [
+    1,
+    4,
+    17,
+    24,
+    32,
+    36,
+    38,
+    42
+   ],
+   "links": [
+    [
+     16,
+     21,
+     "Joel 2:28-32",
+     "Peter quotes this prophecy of the Spirit poured out on all flesh as fulfilled at Pentecost."
+    ],
+    [
+     17,
+     21,
+     "Joseph Smith—History 1:41",
+     "Moroni also quoted this chapter of Joel to Joseph Smith and said it was soon to be fulfilled, so the prophecy reaches into the latter days."
+    ],
+    [
+     25,
+     28,
+     "Psalms 16:8-11",
+     "Peter cites this psalm, in which the Holy One is not left to corruption, as David's witness of Christ's Resurrection."
+    ],
+    [
+     1,
+     4,
+     "Doctrine and Covenants 109:36-37",
+     "At the Kirtland Temple dedication Joseph Smith prayed for a Pentecost of cloven tongues and a rushing wind upon the Saints."
+    ],
+    [
+     38,
+     38,
+     "3 Nephi 27:20",
+     "The risen Christ gives the Nephites the same command: repent, be baptized in His name, and be sanctified by the Holy Ghost."
+    ]
+   ]
+  },
   "3": {
    "who": "Peter.",
    "to": "The people at Solomon's porch in the temple.",
    "where": "After healing a man lame from birth, Peter testifies of Jesus and quotes Moses on the Prophet to come. Compare 3 Nephi 20."
+  },
+  "4": {
+   "who": "Luke narrates; Peter, filled with the Holy Ghost, speaks for himself and John.",
+   "to": "The high priest's family and the council in Jerusalem, and then the gathered believers.",
+   "where": "Still in Jerusalem, about AD 30 to 31, the temple leaders and Sadducees arrest Peter and John for preaching the Resurrection after the lame man was healed. Before the council Peter boldly declares that the man stands whole by the name of Jesus, whom they crucified, and that salvation comes through no other name. Ordered to stop, the Apostles say they must speak what they have seen. The Saints pray for boldness, the place is shaken, and the Church lives with one heart, sharing all things, as Barnabas does with his land.",
+   "expect": [
+    "Peter's testimony in verse 12 that there is no other name by which we must be saved.",
+    "The council noticing that these unschooled men had been with Jesus (verse 13).",
+    "The believers' prayer quoting Psalm 2, and the answer of a shaken room and renewed boldness (verses 24 to 31).",
+    "Barnabas, who will become Paul's companion, introduced as a generous Levite from Cyprus (verses 36 to 37)."
+   ],
+   "key": [
+    10,
+    12,
+    13,
+    19,
+    20,
+    29,
+    31,
+    32
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Psalms 118:22",
+     "Peter applies this psalm's rejected stone that becomes the head of the corner to Jesus."
+    ],
+    [
+     12,
+     12,
+     "Mosiah 3:17",
+     "King Benjamin's angel teaches the same truth: no other name or means of salvation but Christ."
+    ],
+    [
+     25,
+     26,
+     "Psalms 2:1-2",
+     "The Saints quote this psalm of rulers gathering against the Lord's anointed as fulfilled in the Crucifixion."
+    ],
+    [
+     32,
+     35,
+     "4 Nephi 1:3",
+     "After Christ's visit the Nephites also had all things common, with no rich and poor among them."
+    ],
+    [
+     32,
+     32,
+     "Moses 7:18",
+     "Enoch's people were called Zion because they were of one heart and one mind, as the early believers were."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Luke narrates; Peter, the Apostles and the Pharisee Gamaliel speak.",
+   "to": "The Church in Jerusalem, the crowds bringing their sick, and the Jewish council.",
+   "where": "In Jerusalem, about AD 31, Ananias and Sapphira pretend to give the full price of their land and die after lying to the Holy Ghost, and great fear comes on the Church. Miracles multiply, even people hoping for Peter's shadow to fall on them. Jailed again, the Apostles are freed by an angel and return to teach in the temple. Before the council Peter declares they must obey God rather than men, and the respected Gamaliel counsels caution: a work of God cannot be overthrown. Beaten and released, the Apostles rejoice to suffer for Christ.",
+   "expect": [
+    "The sin of Ananias and Sapphira described as lying not to men but to God (verses 3 to 4).",
+    "An angel opening the prison doors and sending the Apostles back to the temple (verses 19 to 20).",
+    "Peter's answer to the council in verse 29 and Gamaliel's counsel in verses 38 to 39."
+   ],
+   "key": [
+    3,
+    4,
+    14,
+    19,
+    29,
+    31,
+    39,
+    41
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Joshua 7:1",
+     "Like Achan, who secretly kept what was devoted to God, Ananias held back part of an offering and brought judgment on himself."
+    ],
+    [
+     18,
+     20,
+     "Alma 14:26-28",
+     "Alma and Amulek were also freed from prison by the power of God and went straight back into the city."
+    ],
+    [
+     38,
+     39,
+     "Doctrine and Covenants 3:1",
+     "Gamaliel's reasoning matches the Lord's word to Joseph Smith that God's works cannot be frustrated."
+    ],
+    [
+     41,
+     41,
+     "Matthew 5:10-12",
+     "The Apostles live the Beatitude that those persecuted for Christ's sake should rejoice."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Luke narrates the choosing of seven helpers and the arrest of Stephen.",
+   "to": "The growing Church in Jerusalem, Greek-speaking and Hebrew-speaking members alike.",
+   "where": "In Jerusalem, a few years after Pentecost, Greek-speaking Jewish believers complain that their widows are overlooked in the daily care. The Twelve ask the members to choose seven men full of the Spirit and wisdom, then set them apart by prayer and the laying on of hands so the Apostles can focus on prayer and the word. One of the seven, Stephen, works great miracles and out-argues opponents from several synagogues. They bring false witnesses against him before the council, setting up his great speech and martyrdom.",
+   "expect": [
+    "How the Apostles solve a real problem of neglect by delegating it to worthy, Spirit-filled men (verses 1 to 6).",
+    "Stephen and Philip named among the seven, both important later in Acts (verse 5).",
+    "Stephen's face appearing like an angel's before the council (verse 15)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    15
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "James 1:27",
+     "Caring for widows in their affliction, the problem the seven were called to solve, is what James calls pure religion."
+    ],
+    [
+     6,
+     6,
+     "Moroni 3:1-4",
+     "Nephite disciples likewise called men to serve by prayer and the laying on of hands."
+    ],
+    [
+     15,
+     15,
+     "Mosiah 13:5",
+     "Abinadi's face also shone before a hostile council, like Moses' on Sinai, as he bore testimony before his death."
+    ],
+    [
+     15,
+     15,
+     "Exodus 34:29-30",
+     "Moses' face shone after speaking with God, a likely echo in Stephen's angelic look while accused of speaking against Moses."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Stephen, one of the seven, in his defense before the council.",
+   "to": "The high priest and the Jewish council (Sanhedrin) in Jerusalem.",
+   "where": "Accused of speaking against the temple and the law, Stephen answers with a sweeping review of Israel's history: God's promises to Abraham, Joseph sold by his brothers yet sent to save them, and Moses rejected by his own people yet sent as their deliverer. He shows that God was never confined to one land or a house made with hands, and that Israel has a long pattern of resisting the prophets. When he charges the council with doing the same to the Just One, they stone him outside the city, likely about AD 33 to 35. Stephen sees Jesus standing at God's right hand and dies forgiving them, while a young man named Saul looks on.",
+   "expect": [
+    "A pattern of God's chosen deliverers first rejected by their own brothers: Joseph, then Moses (verses 9 to 10 and 25 to 35).",
+    "Moses' prophecy of a prophet like himself, which Stephen applies to Jesus (verse 37).",
+    "Stephen's vision of the heavens opened and the Son of Man at God's right hand (verses 55 to 56).",
+    "Saul introduced at the stoning, watching over the witnesses' clothes (verse 58)."
+   ],
+   "key": [
+    9,
+    35,
+    37,
+    48,
+    51,
+    55,
+    56,
+    60
+   ],
+   "links": [
+    [
+     37,
+     37,
+     "3 Nephi 20:23",
+     "The risen Christ tells the Nephites He is the very prophet Moses foretold, the one Stephen points to."
+    ],
+    [
+     42,
+     43,
+     "Amos 5:25-27",
+     "Stephen quotes Amos's rebuke of Israel for carrying idols through the wilderness."
+    ],
+    [
+     48,
+     50,
+     "Isaiah 66:1-2",
+     "Stephen cites Isaiah: heaven is God's throne and earth His footstool, so no house can contain Him."
+    ],
+    [
+     55,
+     56,
+     "Doctrine and Covenants 76:23",
+     "Joseph Smith and Sidney Rigdon also saw the Son on the right hand of God, as Stephen did."
+    ],
+    [
+     60,
+     60,
+     "Luke 23:34",
+     "Stephen's dying plea for his killers echoes the Savior's prayer for forgiveness on the cross."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Luke narrates the ministry of Philip, with Peter and John visiting Samaria.",
+   "to": "Samaritans, the former sorcerer Simon, and an Ethiopian court official.",
+   "where": "After Stephen's death, about AD 34 to 35, Saul leads a fierce persecution and the believers scatter, preaching as they go. Philip takes the gospel to Samaria, where many, including the sorcerer Simon, are baptized. Peter and John come from Jerusalem to give the Holy Ghost by the laying on of hands, and Peter sharply rebukes Simon for trying to buy that power. Then an angel sends Philip to the desert road toward Gaza, where he teaches an Ethiopian treasurer from Isaiah 53 and baptizes him. The gospel is now moving outward, as promised in Acts 1:8.",
+   "expect": [
+    "Baptism by Philip followed by the gift of the Holy Ghost through the Apostles' hands, two separate ordinances (verses 12 to 17).",
+    "Peter's rebuke of Simon for thinking God's gift could be bought (verses 18 to 23).",
+    "The Ethiopian reading Isaiah 53 and asking whom the prophet meant (verses 30 to 35)."
+   ],
+   "key": [
+    4,
+    12,
+    15,
+    17,
+    20,
+    30,
+    35,
+    37
+   ],
+   "links": [
+    [
+     14,
+     17,
+     "Doctrine and Covenants 20:41",
+     "Modern revelation describes the same ordinance: confirming the baptized by the laying on of hands for the gift of the Holy Ghost."
+    ],
+    [
+     18,
+     21,
+     "Doctrine and Covenants 121:36-37",
+     "Simon learns what this revelation teaches: the powers of heaven are handled only on principles of righteousness."
+    ],
+    [
+     32,
+     33,
+     "Mosiah 14:7-8",
+     "Abinadi quoted these same lines of Isaiah 53 to King Noah's priests to testify of Christ."
+    ],
+    [
+     36,
+     38,
+     "Mosiah 18:10",
+     "Alma asks his hearers at the waters of Mormon the same question: what stands in the way of being baptized?"
+    ]
+   ]
+  },
+  "9": {
+   "who": "Luke narrates the conversion of Saul and then Peter's ministry along the coast.",
+   "to": "Saul of Tarsus, the disciple Ananias in Damascus, and believers at Lydda and Joppa.",
+   "where": "Probably about AD 34 to 36, Saul sets out for Damascus with letters to arrest believers. Near the city a light from heaven strikes him down and the risen Jesus speaks to him. Blind for three days, he is healed and baptized by Ananias, whom the Lord sends despite his fears, and Saul at once preaches Christ in the synagogues. Escaping plots in Damascus and Jerusalem, he is sent home to Tarsus with Barnabas having vouched for him. Meanwhile Peter heals Aeneas at Lydda and raises Tabitha at Joppa, setting the stage for the Gentile mission.",
+   "expect": [
+    "The Lord asking Saul why he persecutes Him, which shows that to harm the Saints is to harm Christ (verses 4 to 5).",
+    "Ananias obeying a hard call, and the Lord naming Saul a chosen vessel to the Gentiles, kings and Israel (verses 13 to 16).",
+    "Barnabas standing up for Saul when the Jerusalem disciples were afraid of him (verse 27).",
+    "Peter raising Tabitha, a woman known for her good works (verses 36 to 41)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    15,
+    18,
+    20,
+    27,
+    40
+   ],
+   "links": [
+    [
+     3,
+     9,
+     "Mosiah 27:11-12",
+     "Alma the Younger, also a persecutor of the Church, was struck to the earth by a heavenly messenger and changed forever."
+    ],
+    [
+     3,
+     6,
+     "Acts 26:12-18",
+     "Paul later retells this vision before King Agrippa, adding the Lord's words about sending him to the Gentiles."
+    ],
+    [
+     23,
+     25,
+     "2 Corinthians 11:32-33",
+     "Paul himself recalls being lowered in a basket through the wall of Damascus to escape."
+    ],
+    [
+     16,
+     16,
+     "2 Corinthians 11:24-27",
+     "The Lord promised to show Saul how much he would suffer, and Paul later lists those beatings, shipwrecks and perils."
+    ],
+    [
+     40,
+     41,
+     "Mark 5:41-42",
+     "Peter had watched Jesus raise Jairus's daughter with a similar command to arise, and now does the same in His name."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Luke narrates; an angel, the Spirit, Peter and Cornelius all speak.",
+   "to": "Cornelius, a Roman centurion, his household and friends in Caesarea.",
+   "where": "About AD 38 to 40, a devout Gentile officer named Cornelius sees an angel who tells him to send for Peter at Joppa. The next day Peter, praying on a housetop, sees a sheet of clean and unclean animals and hears that he must not call common what God has cleansed. When Cornelius's men arrive, the Spirit tells Peter to go with them. In Caesarea Peter declares that God is no respecter of persons and testifies of Jesus's life, death and Resurrection. The Holy Ghost falls on the Gentile listeners, and Peter commands that they be baptized, opening the gospel to the Gentiles.",
+   "expect": [
+    "Visions given to two men at once, each preparing the way for the other (verses 3 to 6 and 9 to 20).",
+    "Peter learning that the vision was about people, not food (verse 28).",
+    "Peter's short summary of the Savior's ministry, death and Resurrection (verses 36 to 43).",
+    "The Holy Ghost poured out on Gentiles before their baptism, as a sign of God's acceptance (verses 44 to 47)."
+   ],
+   "key": [
+    2,
+    4,
+    15,
+    28,
+    34,
+    35,
+    43,
+    44
+   ],
+   "links": [
+    [
+     11,
+     14,
+     "Leviticus 11:46-47",
+     "The law of Moses separated clean and unclean animals, the distinction the voice in Peter's vision sets aside."
+    ],
+    [
+     34,
+     35,
+     "2 Nephi 26:33",
+     "Nephi teaches the same truth Peter learns: God denies none who come to Him, and all are alike to Him, Jew and Gentile."
+    ],
+    [
+     34,
+     34,
+     "Doctrine and Covenants 1:35",
+     "The Lord repeats in modern revelation that He is no respecter of persons."
+    ],
+    [
+     43,
+     43,
+     "Jacob 7:11",
+     "Peter says all the prophets witness of Christ, and Jacob says no prophet has written without speaking of Him."
+    ],
+    [
+     44,
+     48,
+     "3 Nephi 15:22-23",
+     "The risen Christ taught that the Gentiles would be converted through His disciples' preaching and the Holy Ghost, as happens here."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Luke narrates; Peter explains himself to the Church, and Barnabas and Agabus appear.",
+   "to": "Jewish believers in Jerusalem, then the new mixed congregation at Antioch in Syria.",
+   "where": "Back in Jerusalem, about AD 40, some Jewish believers object that Peter ate with uncircumcised men. Peter tells the whole story of his vision and the Spirit falling on Cornelius's household, and the Church accepts that God has granted repentance to the Gentiles too. Meanwhile scattered believers preach to Greeks in Antioch, and many convert. Barnabas is sent there, brings Saul from Tarsus, and the two teach for a year in the city where disciples are first called Christians. When the prophet Agabus foretells a famine, the Antioch Saints send relief to Judea.",
+   "expect": [
+    "Peter's question in verse 17: who was he to withstand God?",
+    "The Church's response in verse 18, praising God for the Gentiles' repentance unto life.",
+    "Antioch becoming the second great center of the Church, where the name Christian begins (verses 19 to 26).",
+    "Gentile converts sending aid to the poor Saints in Judea (verses 28 to 30)."
+   ],
+   "key": [
+    9,
+    15,
+    17,
+    18,
+    21,
+    23,
+    26,
+    29
+   ],
+   "links": [
+    [
+     15,
+     16,
+     "Acts 1:5",
+     "Peter recalls the Savior's promise of baptism with the Holy Ghost, now fulfilled among Gentiles too."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 107:33",
+     "Modern revelation charges the Twelve to build up the Church in all nations, first to the Gentiles and then to the Jews."
+    ],
+    [
+     26,
+     26,
+     "Alma 46:15",
+     "Long before Antioch, Nephite believers gladly took upon them the name of Christ and were called Christians."
+    ],
+    [
+     29,
+     29,
+     "Mosiah 18:27",
+     "Alma's people also gave to those in need, each according to what he had, as the Antioch Saints did."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Luke narrates Herod's persecution, Peter's escape and Herod's death.",
+   "to": "The Church in Jerusalem, Peter, and King Herod Agrippa I.",
+   "where": "About AD 44, King Herod Agrippa I, grandson of Herod the Great, kills the Apostle James, brother of John, with the sword and jails Peter during Passover week. While the Church prays without ceasing, an angel wakes Peter, his chains fall off, and the iron gate opens by itself. He goes to the home of Mary, mother of John Mark, where the praying Saints at first cannot believe the servant girl Rhoda. Later, at Caesarea, Herod accepts praise as a god and is struck down. The word of God keeps growing.",
+   "expect": [
+    "The first of the Twelve to be martyred, James, killed by Herod (verse 2).",
+    "Constant prayer by the Church while Peter waits in prison, and the surprise when it is answered (verses 5 and 12 to 16).",
+    "Herod's sudden end for taking glory that belonged to God, contrasted with the growth of the word (verses 21 to 24)."
+   ],
+   "key": [
+    2,
+    5,
+    7,
+    11,
+    12,
+    17,
+    23,
+    24
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Matthew 20:22-23",
+     "Jesus told James and John they would drink of His cup, and James becomes the first of the Twelve to die for Him."
+    ],
+    [
+     7,
+     11,
+     "Daniel 6:22",
+     "Like Daniel, Peter testifies that the Lord sent His angel to deliver him from a king's hand."
+    ],
+    [
+     5,
+     5,
+     "James 5:16",
+     "The Church's earnest prayer for Peter shows what James teaches about the power of a righteous person's fervent prayer."
+    ],
+    [
+     21,
+     23,
+     "Daniel 4:30-31",
+     "Nebuchadnezzar was also humbled the moment he took glory for himself, much as Herod was."
+    ],
+    [
+     23,
+     23,
+     "Doctrine and Covenants 59:21",
+     "Herod's sin was failing to give God the glory, the very thing this revelation says most offends Him."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Luke narrates; Saul, now called Paul, preaches the main sermon.",
+   "to": "Leaders at Antioch, the governor of Cyprus, and the synagogue at Antioch in Pisidia.",
+   "where": "About AD 46 to 47, the Holy Ghost directs the leaders at Antioch in Syria to set apart Barnabas and Saul, and they begin the first missionary journey. On Cyprus, Paul strikes the sorcerer Elymas blind and the Roman governor believes. John Mark turns back at Perga. In the synagogue at Antioch in Pisidia, Paul reviews Israel's history from Egypt to David and testifies that Jesus, David's promised descendant, was crucified and raised, offering a forgiveness the law of Moses could not give. Many Gentiles rejoice, but jealous leaders drive the missionaries out.",
+   "expect": [
+    "A call that comes by the Holy Ghost and is carried out by fasting, prayer and the laying on of hands (verses 2 to 3).",
+    "The first use of the name Paul, from here on his usual name (verse 9).",
+    "Paul's sermon pattern: Israel's history, Jesus as David's heir, and the Resurrection as promised in the psalms (verses 16 to 41).",
+    "The turn to the Gentiles in verses 46 to 48, backed by a prophecy from Isaiah."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    23,
+    30,
+    38,
+    39,
+    46
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Articles of Faith 1:5",
+     "Barnabas and Saul are called of God by revelation and the laying on of hands, as the fifth article of faith describes."
+    ],
+    [
+     22,
+     22,
+     "1 Samuel 13:14",
+     "Paul cites the Lord's choice of David as a man after His own heart, recorded when Saul was rejected."
+    ],
+    [
+     38,
+     39,
+     "2 Nephi 2:5",
+     "Lehi likewise teaches that by the law no flesh is justified, which is why the forgiveness Christ offers is needed."
+    ],
+    [
+     47,
+     47,
+     "1 Nephi 21:6",
+     "Paul's text from Isaiah about a light to the Gentiles is also among the Isaiah chapters Nephi copied from the brass plates."
+    ],
+    [
+     51,
+     51,
+     "Doctrine and Covenants 75:20",
+     "The Lord gives modern missionaries the same instruction to shake off the dust of their feet as a witness."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Luke narrates the rest of Paul and Barnabas's first missionary journey.",
+   "to": "Jews and Gentiles in Iconium, Lystra and Derbe, and the home church at Antioch in Syria.",
+   "where": "Still about AD 47 to 48, in the region of Galatia in what is now central Turkey, Paul and Barnabas win many converts at Iconium but flee a plot to stone them. At Lystra Paul heals a man lame from birth, and the crowd hails the two as the gods Jupiter and Mercury. The missionaries tear their clothes and point the people to the living Creator. Soon after, enemies stir up the crowd and Paul is stoned and left for dead, yet he rises and goes on. Returning through the cities, they strengthen the converts, ordain elders, and report to Antioch that God has opened the door of faith to the Gentiles.",
+   "expect": [
+    "Paul healing a lame man much as Peter did at the temple (verses 8 to 10).",
+    "Barnabas and Paul refusing worship and insisting they are mortal men (verses 14 to 15).",
+    "The honest teaching in verse 22 that entering God's kingdom involves much tribulation.",
+    "Elders ordained in every branch with prayer and fasting (verse 23)."
+   ],
+   "key": [
+    3,
+    9,
+    10,
+    15,
+    17,
+    22,
+    23,
+    27
+   ],
+   "links": [
+    [
+     8,
+     10,
+     "Acts 3:6-8",
+     "Paul's healing of the lame man at Lystra mirrors Peter's healing at the temple gate, showing the same power at work."
+    ],
+    [
+     14,
+     15,
+     "Mosiah 2:10-11",
+     "King Benjamin also told his people he was no more than a mortal man, subject to weakness like them."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 58:3-4",
+     "The Lord tells the Saints in Missouri the same thing: after much tribulation come the blessings."
+    ],
+    [
+     23,
+     23,
+     "Titus 1:5",
+     "Paul later asks Titus to ordain elders in every city, the same pattern he and Barnabas followed here."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Luke narrates; Peter, James, Paul and Barnabas speak at the council in Jerusalem.",
+   "to": "The apostles and elders in Jerusalem, and the Gentile believers in Antioch, Syria and Cilicia.",
+   "where": "About AD 49 to 50, teachers from Judea insist that Gentile converts must be circumcised and keep the law of Moses to be saved. Paul and Barnabas take the question to the apostles and elders in Jerusalem. Peter recalls how God gave the Holy Ghost to Gentiles and says all are saved through the grace of Christ. James, quoting Amos, proposes that Gentiles be asked only to avoid idol offerings, sexual sin, strangled meat and blood. A letter carries the decision to Antioch, where it brings great comfort. Afterward Paul and Barnabas part ways over John Mark, and Paul sets out with Silas.",
+   "expect": [
+    "A doctrinal question settled by council, testimony and revelation rather than by one person (verses 6 to 29).",
+    "Peter's witness in verse 11 that Jew and Gentile alike are saved through the grace of the Lord Jesus.",
+    "The phrase in verse 28 that the decision seemed good to the Holy Ghost and to the council.",
+    "A sharp disagreement between two good missionaries, Paul and Barnabas (verses 36 to 40)."
+   ],
+   "key": [
+    1,
+    8,
+    9,
+    11,
+    14,
+    20,
+    28,
+    31
+   ],
+   "links": [
+    [
+     1,
+     11,
+     "Moroni 8:8",
+     "The Savior told Mormon that the law of circumcision is done away in Him, the same conclusion the council reaches."
+    ],
+    [
+     10,
+     10,
+     "Galatians 5:1",
+     "Paul later urges the Galatians not to take up again the yoke of bondage that Peter describes here."
+    ],
+    [
+     16,
+     17,
+     "Amos 9:11-12",
+     "James quotes Amos on rebuilding David's fallen tabernacle so that the Gentiles who bear God's name may seek Him."
+    ],
+    [
+     25,
+     28,
+     "Doctrine and Covenants 107:27",
+     "The council speaks with one accord, as modern revelation asks presiding quorums to decide in unity."
+    ],
+    [
+     37,
+     39,
+     "2 Timothy 4:11",
+     "The rift heals: near the end of his life Paul asks for Mark, calling him useful for the ministry."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Luke narrates, writing as we from verse 10, which suggests he joined Paul at Troas.",
+   "to": "Timothy, Lydia, a slave girl, the Philippian jailer and the magistrates of Philippi.",
+   "where": "On his second missionary journey, about AD 49 to 51, Paul adds young Timothy to his company at Lystra. Blocked by the Spirit from preaching in Asia and Bithynia, Paul sees a vision of a man pleading for help in Macedonia, and the gospel crosses into Europe. At Philippi, a Roman colony, Lydia the purple seller is baptized with her household. When Paul casts a spirit out of a fortune-telling slave girl, her owners have Paul and Silas beaten and jailed. At midnight they pray and sing, an earthquake opens the prison, and the jailer and his family are baptized.",
+   "expect": [
+    "The Spirit closing some doors before opening the right one through a night vision (verses 6 to 10).",
+    "Lydia, whose heart the Lord opened, becoming the first named convert in Europe (verses 14 to 15).",
+    "Paul and Silas singing hymns in the stocks at midnight (verse 25).",
+    "The jailer's question and Paul's answer in verses 30 to 31."
+   ],
+   "key": [
+    6,
+    9,
+    10,
+    14,
+    25,
+    26,
+    30,
+    31
+   ],
+   "links": [
+    [
+     12,
+     15,
+     "Philippians 1:3-5",
+     "Paul later writes warmly to the Philippian Saints, thanking God for their fellowship from the first day."
+    ],
+    [
+     25,
+     26,
+     "Ether 12:13",
+     "Moroni says it was faith that brought down the prison of Alma and Amulek, as God freed Paul and Silas here."
+    ],
+    [
+     30,
+     31,
+     "Alma 22:15-16",
+     "Lamoni's father asks Aaron nearly the same question and is taught to repent and call on God in faith."
+    ],
+    [
+     16,
+     18,
+     "Mark 1:23-25",
+     "Like the spirit Jesus silenced in Capernaum, this spirit announces the truth, and Paul casts it out in Christ's name."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Luke narrates; Paul preaches in synagogues and on Mars Hill.",
+   "to": "Jews and Greeks in Thessalonica and Berea, and the philosophers of Athens.",
+   "where": "Continuing through Greece, about AD 50 to 51, Paul reasons from the scriptures in the synagogue at Thessalonica that the Messiah had to suffer and rise. Jealous opponents start a riot and accuse the believers of turning the world upside down. In Berea the people search the scriptures daily to test his words. In Athens, troubled by the city's idols, Paul speaks on the Areopagus, or Mars Hill. Starting from an altar to an unknown god, he teaches that the Creator does not live in temples, that all people are His offspring, and that He will judge the world through the man He raised from the dead.",
+   "expect": [
+    "The Bereans praised for receiving the word eagerly and checking it daily against the scriptures (verse 11).",
+    "Paul meeting the Athenians where they are, beginning with their own altar and poets (verses 22 to 28).",
+    "The teaching that all people are God's offspring, so God is not like an idol of metal or stone (verses 28 to 29)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    11,
+    24,
+    27,
+    28,
+    31
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Alma 17:2",
+     "Like the Bereans, the sons of Mosiah searched the scriptures diligently so they could know the word of God."
+    ],
+    [
+     22,
+     28,
+     "Alma 18:26-28",
+     "Ammon also began with what King Lamoni already believed, a Great Spirit, and then taught him the true God."
+    ],
+    [
+     28,
+     29,
+     "Doctrine and Covenants 76:24",
+     "Modern revelation confirms that the inhabitants of the worlds are begotten sons and daughters unto God."
+    ],
+    [
+     28,
+     29,
+     "Hebrews 12:9",
+     "The New Testament also calls God the Father of our spirits, which fits Paul's word that we are His offspring."
+    ],
+    [
+     31,
+     31,
+     "Mormon 3:20",
+     "Mormon likewise testifies that every person will stand before Christ's judgment seat."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Luke narrates Paul's stay in Corinth, his return east, and the arrival of Apollos.",
+   "to": "Jews and Greeks in Corinth, the Roman governor Gallio, and believers at Ephesus.",
+   "where": "About AD 50 to 52, Paul comes to Corinth, a busy Greek port, and works as a tentmaker with Aquila and Priscilla, Jewish believers expelled from Rome. When the synagogue rejects him, he teaches next door, and even the synagogue ruler Crispus believes. The Lord tells Paul in a vision not to fear, and he stays a year and a half. The governor Gallio, whose time in office helps date Paul's travels, refuses to hear the Jews' case. Paul then sails to Ephesus, Jerusalem and Antioch, and starts a third journey. In Ephesus, Priscilla and Aquila teach the gifted Apollos the way of God more perfectly.",
+   "expect": [
+    "Paul supporting himself by his trade so as not to burden the converts (verse 3).",
+    "The Lord's comfort in verses 9 to 10: He has many people in this city.",
+    "A married couple, Priscilla and Aquila, quietly teaching a powerful preacher (verse 26)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    26,
+    28
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Jacob 1:19",
+     "Like Paul shaking his garments, Jacob taught that faithful teachers keep the people's blood off their garments by teaching diligently."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 100:3",
+     "The Lord comforts Joseph Smith with nearly the same promise He gave Paul: He has much people in this place."
+    ],
+    [
+     2,
+     3,
+     "Romans 16:3-4",
+     "Paul later greets Priscilla and Aquila in Rome, praising them for risking their lives for him."
+    ],
+    [
+     24,
+     28,
+     "1 Corinthians 3:6",
+     "Paul later describes Apollos's work in Corinth: Paul planted, Apollos watered, and God gave the increase."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Luke narrates Paul's long ministry at Ephesus and the riot of the silversmiths.",
+   "to": "Disciples of John the Baptist, the people of Ephesus, and the province of Asia.",
+   "where": "On his third journey, about AD 52 to 55, Paul spends over two years at Ephesus, a great city famous for its temple of the goddess Diana (Artemis). He finds twelve disciples who know only John's baptism, baptizes them in Jesus's name and gives them the Holy Ghost by laying on hands. God works unusual miracles through him, while seven sons of Sceva are overpowered when they misuse Jesus's name. Converts burn costly books of magic. As the gospel spreads, Demetrius and the idol makers fear for their trade and fill the theater with an angry crowd until the town clerk calms them.",
+   "expect": [
+    "Paul asking whether these disciples had received the Holy Ghost, and then baptizing them again with authority (verses 2 to 6).",
+    "The evil spirit that knows Jesus and Paul but not the sons of Sceva (verse 15).",
+    "New converts burning their books of magic, worth a great sum, in public (verse 19).",
+    "Business interests, not doctrine, driving the riot (verses 24 to 27)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    10,
+    15,
+    18,
+    20,
+    21
+   ],
+   "links": [
+    [
+     2,
+     6,
+     "Moroni 2:1-3",
+     "The risen Christ gave His Nephite disciples the same power Paul uses: to give the Holy Ghost by the laying on of hands."
+    ],
+    [
+     3,
+     5,
+     "Doctrine and Covenants 22:1-2",
+     "Modern revelation also teaches that earlier baptisms without proper authority must be replaced by the new covenant."
+    ],
+    [
+     13,
+     16,
+     "Matthew 7:22-23",
+     "Using the Lord's name without knowing Him avails nothing, as the Savior warned and the sons of Sceva learned."
+    ],
+    [
+     24,
+     27,
+     "1 Nephi 22:23",
+     "Nephi warns against religion built up to get gain, the motive behind Demetrius's riot."
+    ],
+    [
+     21,
+     21,
+     "Romans 15:23-25",
+     "Paul tells the Roman Saints of this same plan: first Jerusalem, then Rome."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Luke narrates, again writing as we; Paul gives a farewell address at Miletus.",
+   "to": "Believers at Troas and the elders of the Church at Ephesus.",
+   "where": "About AD 56 to 57, Paul revisits Macedonia and Greece, then heads toward Jerusalem with gifts for the poor. At Troas, during a long Sunday evening meeting to break bread, a young man named Eutychus falls from a window and is taken up dead, and Paul restores him. At Miletus Paul calls the Ephesian elders and gives a tender farewell. He reminds them how he taught publicly and from house to house, warns that wolves will come and some of their own will lead disciples astray, and commends them to God. They kneel, pray and weep together at the ship.",
+   "expect": [
+    "Disciples meeting on the first day of the week to break bread (verse 7).",
+    "Paul's resolve in verse 24 to finish his course with joy whatever awaits him.",
+    "His warning in verses 29 to 30 of wolves from outside and false teachers from within.",
+    "A saying of Jesus found nowhere in the Gospels: it is more blessed to give than to receive (verse 35)."
+   ],
+   "key": [
+    7,
+    10,
+    21,
+    24,
+    27,
+    28,
+    32,
+    35
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Moroni 6:6",
+     "The Nephite Church also met together often to partake of bread and wine in remembrance of the Lord."
+    ],
+    [
+     9,
+     10,
+     "1 Kings 17:21-22",
+     "Paul stretching himself over Eutychus recalls Elijah reviving the widow's son the same way."
+    ],
+    [
+     26,
+     27,
+     "Mosiah 2:27-28",
+     "Near the end of his ministry King Benjamin, like Paul, gathers his people to rid his garments of their blood."
+    ],
+    [
+     29,
+     30,
+     "3 Nephi 14:15",
+     "The Savior warned of false prophets who are ravening wolves, the danger Paul foresees for the Church."
+    ],
+    [
+     33,
+     34,
+     "Mosiah 2:14",
+     "Benjamin, like Paul, labored with his own hands so as not to burden those he served."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Luke narrates as an eyewitness, traveling with Paul to Jerusalem.",
+   "to": "Believers along the coast, James and the elders in Jerusalem, and the crowd at the temple.",
+   "where": "About AD 57, Paul sails from Miletus to Tyre and Caesarea. At each stop believers, moved by the Spirit, warn him of what awaits in Jerusalem, and the prophet Agabus binds himself with Paul's belt to show he will be bound. Paul answers that he is ready to die for the Lord Jesus. In Jerusalem, James and the elders ask him to join four men in a temple vow to show he still honors the law. Near the end of the week, Jews from Asia accuse him of bringing Greeks into the temple, a mob drags him out, and Roman soldiers rescue him. On the castle stairs he asks to speak to the people.",
+   "expect": [
+    "Warnings by the Spirit that do not forbid Paul's journey but prepare him for it (verses 4 and 10 to 14).",
+    "Philip the evangelist and his four daughters who prophesied (verses 8 to 9).",
+    "Paul's answer in verse 13 and the Saints' reply, the will of the Lord be done (verse 14).",
+    "A false rumor about Trophimus that nearly costs Paul his life (verses 28 to 29)."
+   ],
+   "key": [
+    4,
+    11,
+    13,
+    14,
+    20,
+    24,
+    28,
+    39
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Joel 2:28",
+     "Philip's prophesying daughters show Joel's promise that sons and daughters would prophesy being fulfilled."
+    ],
+    [
+     10,
+     11,
+     "Jeremiah 13:1",
+     "Agabus acts out his prophecy with a girdle, as Jeremiah was once told to use a linen girdle as a sign."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 135:4",
+     "Like Paul going up to Jerusalem, Joseph Smith went to Carthage knowing the danger, calm and ready to die."
+    ],
+    [
+     14,
+     14,
+     "Luke 22:42",
+     "The Saints' words, the will of the Lord be done, echo the Savior's own submission in Gethsemane."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Paul, speaking in Hebrew (likely Aramaic) from the castle stairs; Luke narrates.",
+   "to": "The crowd at the temple in Jerusalem, then a Roman centurion and commander.",
+   "where": "Standing above the crowd that had just tried to kill him, about AD 57, Paul tells his own story. He was raised in Jerusalem under Gamaliel and once persecuted the Way, but the risen Jesus appeared to him near Damascus. Ananias restored his sight and told him to be baptized and wash away his sins, and later, praying in the temple, Paul was sent to the Gentiles. At that word the crowd erupts. The commander orders him questioned under the whip, but Paul reveals that he is a Roman citizen by birth, and the soldiers back away. The next day he is brought before the Jewish council.",
+   "expect": [
+    "Paul's second account of his conversion, with details not given in chapter 9, such as Ananias's charge in verses 14 to 16.",
+    "A small difference from Acts 9:7 about what the companions heard (verse 9); the Joseph Smith Translation of Acts 9:7 brings the two accounts into agreement.",
+    "The crowd listening quietly until Paul mentions the Gentiles (verses 21 to 22).",
+    "Paul's Roman citizenship protecting him from being scourged (verses 25 to 29)."
+   ],
+   "key": [
+    3,
+    8,
+    10,
+    14,
+    15,
+    16,
+    21,
+    25
+   ],
+   "links": [
+    [
+     6,
+     11,
+     "Acts 9:3-8",
+     "Luke's own earlier account of the Damascus road vision, which Paul now retells in his defense."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 39:10",
+     "The Lord used nearly the same words to call James Covel: arise and be baptized, washing away sins and calling on His name."
+    ],
+    [
+     3,
+     3,
+     "Acts 5:34",
+     "Paul's teacher Gamaliel is the respected Pharisee who once counseled the council to leave the Apostles alone."
+    ],
+    [
+     17,
+     21,
+     "Acts 13:46-47",
+     "The call Paul received in the temple to go to the Gentiles is the mission he later carried out, as he declared at Antioch in Pisidia."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Luke narrates; Paul, the high priest, the Lord, Paul's nephew and the commander Lysias all speak.",
+   "to": "The Jewish council, then the Roman officers who move Paul to the governor Felix.",
+   "where": "Before the council in Jerusalem, about AD 57, Paul is struck at the high priest's command and answers sharply before learning who gave the order. Seeing Pharisees and Sadducees in the room, he declares that he is on trial for the hope of the resurrection, and the council splits. That night the Lord stands by Paul and tells him to be of good cheer, for he must also testify in Rome. More than forty men vow not to eat until they kill him, but Paul's nephew learns of the plot. The commander Claudius Lysias sends Paul by night, under heavy guard, to Governor Felix at Caesarea.",
+   "expect": [
+    "Paul's quick apology in verse 5 when he learns he spoke against the high priest.",
+    "The division in the council over resurrection, angels and spirits (verses 6 to 9).",
+    "The Lord personally comforting Paul in verse 11 and promising Rome.",
+    "A young relative's courage saving Paul's life (verses 16 to 22)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    8,
+    11,
+    16,
+    29
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Matthew 23:27",
+     "Paul calls the high priest a whited wall, much as Jesus called hypocrites whited sepulchres."
+    ],
+    [
+     5,
+     5,
+     "Exodus 22:28",
+     "Paul quotes this law against speaking evil of the ruler of the people when he learns who Ananias is."
+    ],
+    [
+     6,
+     8,
+     "Alma 40:23",
+     "Against the Sadducees' denial, Alma testifies that soul and body will be restored in perfect frame."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 68:6",
+     "The Lord gives the same comfort today: be of good cheer, for He will stand by His servants as they bear record."
+    ],
+    [
+     12,
+     14,
+     "Helaman 1:11",
+     "Like Kishkumen's band among the Nephites, these men bind themselves by a solemn oath to murder and to keep it secret."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Luke narrates; the lawyer Tertullus accuses Paul, and Paul answers.",
+   "to": "Antonius Felix, Roman governor of Judea, and later his wife Drusilla.",
+   "where": "At Caesarea, the Roman capital of Judea, about AD 57, the high priest Ananias brings a hired speaker, Tertullus, who flatters Felix and calls Paul a troublemaker and ringleader of the Nazarenes. Paul calmly answers that no one can prove the charges, that he worships the God of his fathers, believes the law and the prophets, and hopes for the resurrection of both just and unjust. Felix delays a decision. Later he and Drusilla hear Paul speak of righteousness, self-control and the coming judgment, and Felix trembles but puts it off. Hoping for a bribe, he leaves Paul in custody for two years.",
+   "expect": [
+    "Paul's statement of faith in verses 14 to 16, including the resurrection of the just and unjust.",
+    "His aim in verse 16 to keep a conscience void of offense toward God and man.",
+    "Felix trembling at the message yet waiting for a more convenient season (verse 25).",
+    "Two years passing with Paul still in bonds (verse 27)."
+   ],
+   "key": [
+    5,
+    14,
+    15,
+    16,
+    21,
+    22,
+    25,
+    27
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Alma 11:44",
+     "Amulek teaches the same hope: the resurrection will come to all, the wicked and the righteous."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 135:4",
+     "On his way to Carthage, Joseph Smith used Paul's phrase, a conscience void of offense toward God and all men."
+    ],
+    [
+     25,
+     25,
+     "Alma 34:33-35",
+     "Amulek warns against putting off repentance, the very mistake Felix makes when he waits for a convenient season."
+    ]
+   ]
+  },
+  "25": {
+   "who": "Luke narrates; the new governor Festus speaks with the Jewish leaders, Paul and King Agrippa.",
+   "to": "Porcius Festus, the chief priests, King Herod Agrippa II and his sister Bernice.",
+   "where": "About AD 59, Porcius Festus replaces Felix. The Jerusalem leaders ask him to bring Paul to Jerusalem, planning to ambush him on the way. Festus hears the case at Caesarea instead, where the accusers cannot prove their charges. When Festus asks whether Paul will be tried in Jerusalem, Paul, as a Roman citizen, appeals to Caesar, and Festus agrees to send him. King Agrippa II and Bernice arrive, and Festus, puzzled by a dispute about a dead man named Jesus whom Paul says is alive, arranges for the king to hear Paul.",
+   "expect": [
+    "Another plot to kill Paul on the road, quietly avoided (verses 2 to 4).",
+    "Paul's appeal to Caesar, which sets his path to Rome (verses 10 to 12).",
+    "Festus summing up the heart of the dispute in verse 19: Jesus died, and Paul says He is alive."
+   ],
+   "key": [
+    3,
+    8,
+    10,
+    11,
+    12,
+    16,
+    19,
+    25
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Acts 23:11",
+     "The Lord had promised Paul he would testify in Rome, and his appeal to Caesar becomes the way."
+    ],
+    [
+     16,
+     16,
+     "John 7:51",
+     "Festus states a principle of fair hearing that Nicodemus also urged: no one should be judged before being heard."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 76:22",
+     "What Festus calls a strange claim, that Jesus is alive, is the very testimony Joseph Smith and Sidney Rigdon bore: He lives."
+    ]
+   ]
+  },
+  "26": {
+   "who": "Paul, defending himself; Festus and Agrippa respond.",
+   "to": "King Agrippa II, Bernice, Festus, and the leading men of Caesarea.",
+   "where": "At Caesarea, about AD 59, Paul gives his fullest defense before King Agrippa, a ruler well versed in Jewish customs. He describes his strict life as a Pharisee and his zeal in persecuting the Saints, then tells for the third time in Acts how the risen Jesus appeared to him at midday on the road to Damascus. Here he adds the Lord's commission: to open the Gentiles' eyes and turn them from darkness to light. He testifies that he only teaches what Moses and the prophets foretold. Festus says too much learning has made him mad, and Agrippa says Paul almost persuades him. All agree Paul has done nothing worthy of death.",
+   "expect": [
+    "Paul's question in verse 8: why should anyone find it incredible that God raises the dead?",
+    "The Lord's commission to Paul in verses 16 to 18, given more fully than in chapters 9 and 22.",
+    "Paul's simple statement in verse 19 that he was not disobedient to the heavenly vision.",
+    "Agrippa's famous response in verse 28 and Paul's reply in verse 29."
+   ],
+   "key": [
+    8,
+    16,
+    18,
+    19,
+    22,
+    23,
+    25,
+    28
+   ],
+   "links": [
+    [
+     13,
+     19,
+     "Joseph Smith—History 1:24-25",
+     "Joseph Smith said he felt much like Paul before Agrippa: mocked for his vision, yet he knew he had seen it and could not deny it."
+    ],
+    [
+     12,
+     16,
+     "Alma 36:6-9",
+     "Alma also retold how a heavenly messenger stopped him while he was fighting the Church, and told him to arise."
+    ],
+    [
+     18,
+     18,
+     "Isaiah 42:6-7",
+     "Paul's charge to open blind eyes and be a light to the Gentiles echoes the Lord's servant in Isaiah."
+    ],
+    [
+     20,
+     20,
+     "Matthew 3:8",
+     "Paul preaches works meet for repentance, as John the Baptist called for fruits meet for repentance."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Luke narrates as a fellow traveler, in vivid sailing detail.",
+   "to": "Paul, the centurion Julius, the ship's crew and 276 people on board.",
+   "where": "About AD 59 to 60, Paul sails for Rome as a prisoner under a kindly centurion named Julius. Late in the season, after the autumn fast, Paul warns that going on will bring loss, but the ship's master and owner prevail. A violent northeast wind called Euroclydon drives the ship for two weeks without sun or stars, and the crew throws gear and cargo overboard. An angel assures Paul that he will stand before Caesar and that every life will be spared. Paul encourages everyone to eat, gives thanks for bread, and at last the ship runs aground and breaks apart, yet all reach shore safely.",
+   "expect": [
+    "Paul's inspired warning ignored before the storm (verses 9 to 11).",
+    "The angel's promise in verses 23 to 24, and Paul's calm faith that it will be as God said (verse 25).",
+    "Paul, a prisoner, becoming the steady leader of the whole ship (verses 21 to 36).",
+    "Every one of the 276 souls brought safely to land (verses 37 and 44)."
+   ],
+   "key": [
+    10,
+    20,
+    22,
+    23,
+    24,
+    25,
+    35,
+    44
+   ],
+   "links": [
+    [
+     14,
+     19,
+     "Jonah 1:4-5",
+     "Like the sailors on Jonah's ship, this crew faces a great tempest and throws cargo into the sea to lighten the vessel."
+    ],
+    [
+     18,
+     20,
+     "1 Nephi 18:13-15",
+     "Nephi's family also endured a terrible storm at sea for days, when all hope seemed lost."
+    ],
+    [
+     20,
+     25,
+     "Doctrine and Covenants 122:7",
+     "The Lord told Joseph Smith that even fierce winds and the billowing deep would give him experience and be for his good."
+    ],
+    [
+     34,
+     34,
+     "Luke 21:18",
+     "Paul's promise that not a hair will fall echoes the Savior's assurance to His disciples in times of trial."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Luke narrates the end of the voyage and Paul's first years in Rome.",
+   "to": "The people of Malta, the Christians of Italy, and the Jewish leaders in Rome.",
+   "where": "Shipwrecked on Malta (Melita) about AD 60, the travelers are welcomed by the islanders. A viper fastens on Paul's hand, but he shakes it off unharmed, and he heals the father of Publius, the island's chief man, and many others. After three months they sail on, and believers come out along the road to meet Paul, who takes courage. In Rome he lives under guard in his own rented house. He explains his case to the Jewish leaders and teaches them about Jesus from Moses and the prophets. Some believe and some do not, and for two years Paul preaches openly, no one stopping him.",
+   "expect": [
+    "Paul unharmed by a viper's bite, as the Lord had promised His disciples (verses 3 to 6).",
+    "Healing by prayer and the laying on of hands on Malta (verses 8 to 9).",
+    "Paul quoting Isaiah on hearts that will not hear (verses 25 to 27).",
+    "An open ending: Paul still preaching boldly in Rome, with no one forbidding him (verses 30 to 31)."
+   ],
+   "key": [
+    5,
+    8,
+    15,
+    20,
+    23,
+    28,
+    30,
+    31
+   ],
+   "links": [
+    [
+     3,
+     6,
+     "Doctrine and Covenants 84:71-72",
+     "The Lord repeated to modern elders the promise Paul experienced: a serpent's poison would not harm them."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 42:44",
+     "Paul prays and lays hands on the sick, the pattern the Lord gives elders today for blessing the sick."
+    ],
+    [
+     26,
+     27,
+     "2 Nephi 16:9-10",
+     "Nephi copied the same words of Isaiah about a people who hear but do not understand."
+    ],
+    [
+     30,
+     31,
+     "Philippians 1:12-13",
+     "Writing likely from Rome, Paul says his chains have actually helped the gospel spread, even in the palace."
+    ]
+   ]
   }
  },
  "insights": {},
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-02"
+ }
 }

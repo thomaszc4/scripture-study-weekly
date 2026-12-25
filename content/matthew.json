@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Matthew",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The Gospel that shows Jesus as the promised King and Messiah, fulfilling the law and the prophets.",
   "facts": [
@@ -118,6 +119,52 @@
     17
    ]
   },
+  "4": {
+   "who": "Matthew narrates; Jesus answers the devil with scripture and then calls His first disciples.",
+   "to": "The devil in the wilderness, then the fishermen Simon Peter, Andrew, James and John, and the people of Galilee.",
+   "where": "After His baptism, about AD 30, Jesus fasts forty days in the wilderness of Judea and is tempted three times: to turn stones to bread, to leap from the temple, and to worship the devil for the world's kingdoms. Each time He answers from Deuteronomy. When John is imprisoned He moves to Capernaum by the Sea of Galilee, begins preaching repentance, calls four fishermen, and heals many. The chapter shows the Savior proving faithful before His ministry begins.",
+   "expect": [
+    "Each temptation is answered with It is written, quoting Deuteronomy (verses 4, 7 and 10).",
+    "The devil's challenge If thou be the Son of God comes right after the Father has declared Him His Son (verses 3 and 6).",
+    "Matthew sees Isaiah's great light dawning in Galilee (verses 14 to 16).",
+    "The fishermen leave their nets straightway and immediately (verses 20 and 22)."
+   ],
+   "key": [
+    1,
+    4,
+    10,
+    16,
+    17,
+    19,
+    23
+   ],
+   "links": [
+    [
+     1,
+     11,
+     "Moses 1:12-22",
+     "Moses also faced Satan's demand for worship and sent him away, calling on God and declaring that God alone is to be served."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 8:3",
+     "Jesus answers the first temptation with Moses's lesson from the manna: life depends on every word from God."
+    ],
+    [
+     15,
+     16,
+     "Isaiah 9:1-2",
+     "Isaiah's promise of light for Zebulun, Naphtali and Galilee is the prophecy Matthew sees fulfilled."
+    ],
+    [
+     1,
+     11,
+     "Hebrews 4:15",
+     "Because He was tempted in every way yet without sin, the Savior understands our weakness."
+    ]
+   ]
+  },
   "5": {
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
@@ -132,6 +179,1042 @@
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
    "where": "The Sermon on the Mount ends. Compare 3 Nephi 14."
+  },
+  "8": {
+   "who": "Matthew narrates; Jesus heals and teaches, and a centurion, a scribe and the disciples speak with Him.",
+   "to": "A leper, a Roman centurion, Peter's mother-in-law, would-be followers, the frightened disciples and two possessed men.",
+   "where": "Coming down from the Sermon on the Mount, Jesus shows His power in a quick series of miracles around Capernaum and the Sea of Galilee, about AD 31. He touches a leper, heals a centurion's servant from a distance, raises Peter's mother-in-law from a fever, calms a storm, and casts devils out of two men among the Gergesenes. Matthew shows that the One who taught with authority also acts with authority over disease, nature and evil spirits.",
+   "expect": [
+    "Jesus touches the leper, someone others would avoid (verse 3).",
+    "A Gentile soldier's faith surpasses what Jesus has found in Israel (verses 8 to 10).",
+    "Matthew links the healings to Isaiah's suffering servant (verse 17).",
+    "The cost of following Him: no place to lay His head (verses 19 to 22)."
+   ],
+   "key": [
+    3,
+    8,
+    10,
+    13,
+    17,
+    20,
+    26,
+    27
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Isaiah 53:4",
+     "Isaiah foretold that the Servant would bear our griefs and sorrows, which Matthew sees in the Savior's healings."
+    ],
+    [
+     16,
+     16,
+     "Mosiah 3:5-6",
+     "King Benjamin foretold that the Lord would come among men, heal the sick and cast out devils."
+    ],
+    [
+     4,
+     4,
+     "Leviticus 14:2-4",
+     "The law of Moses for a cleansed leper explains why Jesus sends the man to show himself to the priest."
+    ],
+    [
+     23,
+     27,
+     "Mark 4:35-41",
+     "Mark's account of the calming of the storm adds that Jesus was asleep on a pillow in the stern."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Matthew narrates, including his own call to follow Jesus.",
+   "to": "A paralyzed man, scribes and Pharisees, Matthew and his tax collector friends, John's disciples, a grieving ruler, a suffering woman, blind men and the multitudes.",
+   "where": "Back in Capernaum, His own city, Jesus forgives and heals a paralyzed man, calls Matthew from his tax booth, and eats with publicans and sinners. He answers questions about fasting with images of a bridegroom, new cloth and new wine. He heals a woman who touches His garment, raises a ruler's daughter, opens blind eyes and frees a man who could not speak. The chapter ends with His compassion for scattered people and His call for more laborers.",
+   "expect": [
+    "Jesus claims power on earth to forgive sins and proves it with a healing (verses 5 to 6).",
+    "Matthew, a tax collector, is called and follows at once (verse 9).",
+    "Jesus quotes Hosea: mercy, not sacrifice (verse 13).",
+    "Faith is named again and again in the healings (verses 2, 22 and 29)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    12,
+    13,
+    22,
+    36,
+    37
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Hosea 6:6",
+     "Jesus sends the Pharisees to learn Hosea's teaching that God desires mercy more than sacrifice."
+    ],
+    [
+     22,
+     22,
+     "Enos 1:5-8",
+     "Enos was told that his faith in Christ had made him whole, the same words spoken to the healed woman."
+    ],
+    [
+     36,
+     36,
+     "Numbers 27:17",
+     "Moses prayed that Israel would not be as sheep without a shepherd, the very image Jesus sees in the crowds."
+    ],
+    [
+     37,
+     38,
+     "Doctrine and Covenants 4:4",
+     "In this dispensation the Lord again calls laborers, saying the field is already white for harvest."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Jesus, as He calls, names and instructs the Twelve.",
+   "to": "The twelve Apostles as they are sent out on their first mission.",
+   "where": "In Galilee, about AD 31, Jesus gives the Twelve power over unclean spirits and disease, lists them by name, and sends them first to the lost sheep of Israel. He tells them to travel without purse or extra coat, to bless worthy homes, and to expect councils, scourging and family division. He comforts them with the Father's care for sparrows and promises rewards to all who receive His servants. This is the second of Matthew's five great sermons, a charge to missionaries.",
+   "expect": [
+    "The names of the Twelve, with Peter listed first (verses 2 to 4).",
+    "Freely ye have received, freely give, a rule for service (verse 8).",
+    "The Spirit will give them words when they stand before rulers (verses 19 to 20).",
+    "Even a cup of cold water given to a disciple will be rewarded (verse 42)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    16,
+    20,
+    22,
+    29,
+    39
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "Doctrine and Covenants 84:78-86",
+     "The Lord gives latter-day missionaries the same charge: no purse or scrip, and trust in Him for daily needs."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 60:15",
+     "Modern revelation repeats the instruction to shake off dust, adding to do it privately and not to provoke."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 100:5-6",
+     "The Lord promises latter-day servants, as He did the Twelve, that words will be given in the very hour."
+    ],
+    [
+     29,
+     31,
+     "Doctrine and Covenants 84:80",
+     "Faithful missionaries are promised that not a hair of their head will fall unnoticed."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Jesus, answering John's disciples and then teaching the crowds.",
+   "to": "Messengers from the imprisoned John the Baptist, the multitudes, and unrepentant Galilean towns.",
+   "where": "While Jesus preaches in Galilean towns, John the Baptist, now in Herod's prison, sends disciples to ask whether Jesus is the promised one. Jesus points to His works, then praises John as more than a prophet, the messenger foretold by Malachi. He rebukes Chorazin, Bethsaida and Capernaum for seeing mighty works without repenting, thanks the Father for revealing truth to the humble, and ends with one of the tenderest invitations in scripture: come unto me and find rest.",
+   "expect": [
+    "Jesus answers John with His works rather than a title, echoing Isaiah (verse 5).",
+    "John is identified as the messenger and the Elias who was to come (verses 10 and 14).",
+    "Truth hidden from the wise is revealed to babes (verse 25).",
+    "The invitation to take His yoke and find rest (verses 28 to 30)."
+   ],
+   "key": [
+    3,
+    5,
+    10,
+    11,
+    25,
+    28,
+    29,
+    30
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Malachi 3:1",
+     "Jesus identifies John as the messenger Malachi said would prepare the Lord's way."
+    ],
+    [
+     5,
+     5,
+     "Isaiah 35:5-6",
+     "Isaiah foretold blind eyes opened, deaf ears unstopped and the lame leaping, the works Jesus reports to John."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 27:7",
+     "Modern revelation says John was promised to Zacharias and filled with the spirit of Elias."
+    ],
+    [
+     28,
+     30,
+     "Mosiah 24:14-15",
+     "The Lord eased the burdens of Alma's people so they bore them with ease, a living example of His light burden."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Matthew narrates; Jesus answers the Pharisees and heals.",
+   "to": "Pharisees and scribes who accuse Him, a man with a withered hand, the crowds, and His family.",
+   "where": "In Galilee, opposition to Jesus hardens into a plot. On the Sabbath His disciples pluck grain and He heals a withered hand, teaching that He is Lord of the Sabbath and that doing good is lawful. Matthew sees Isaiah's gentle Servant in Him. When He frees a blind and mute man, the Pharisees credit Beelzebub, and Jesus warns of blasphemy against the Holy Ghost, of idle words, and of seeking signs. He closes by calling those who do the Father's will His true family.",
+   "expect": [
+    "Jesus cites David and the temple priests to defend His disciples (verses 3 to 6).",
+    "Isaiah's servant who will not break a bruised reed (verses 18 to 21).",
+    "The sin against the Holy Ghost that will not be forgiven (verses 31 to 32).",
+    "The sign of Jonah, pointing to three days in the earth (verses 39 to 40)."
+   ],
+   "key": [
+    8,
+    12,
+    18,
+    20,
+    31,
+    34,
+    40,
+    50
+   ],
+   "links": [
+    [
+     18,
+     21,
+     "Isaiah 42:1-4",
+     "Matthew quotes Isaiah's first Servant Song about one who brings justice gently, without breaking a bruised reed."
+    ],
+    [
+     3,
+     4,
+     "1 Samuel 21:6",
+     "The account of David eating the hallowed shewbread that Jesus uses to answer His critics."
+    ],
+    [
+     31,
+     32,
+     "Alma 39:6",
+     "Alma explains that denying the Holy Ghost after it has had place in you is unpardonable."
+    ],
+    [
+     36,
+     37,
+     "Alma 12:14",
+     "Alma teaches that our words, works and thoughts will condemn us at the judgment."
+    ],
+    [
+     40,
+     40,
+     "Jonah 1:17",
+     "Jonah's three days and nights in the great fish become a sign of the Savior's burial."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Jesus, teaching in parables by the sea and in a house; Matthew narrates.",
+   "to": "The crowds on the shore, then His disciples privately, then the people of Nazareth.",
+   "where": "Seated in a boat by the Sea of Galilee, Jesus teaches the crowds in parables: the sower, the wheat and tares, the mustard seed and the leaven. In a house He explains them to His disciples and adds the hidden treasure, the pearl of great price and the net. This is Matthew's third great sermon, all about the kingdom of heaven. The chapter ends with Jesus rejected in Nazareth, where unbelief limits the mighty works He does.",
+   "expect": [
+    "Why Jesus speaks in parables, and Isaiah's prophecy of hearing without understanding (verses 10 to 15).",
+    "Jesus Himself interprets the sower and the tares (verses 18 to 23 and 37 to 43).",
+    "Two parables about giving everything for the kingdom (verses 44 to 46).",
+    "Unbelief limits the works done in His hometown (verse 58)."
+   ],
+   "key": [
+    3,
+    11,
+    16,
+    23,
+    30,
+    31,
+    44,
+    46
+   ],
+   "links": [
+    [
+     24,
+     30,
+     "Doctrine and Covenants 86:1-7",
+     "The Lord explains the wheat and tares for the latter days, with the wheat gathered out first before the tares are burned."
+    ],
+    [
+     14,
+     15,
+     "Isaiah 6:9-10",
+     "Isaiah's call speaks of a people who hear but do not understand, the prophecy Jesus applies to the crowds."
+    ],
+    [
+     3,
+     8,
+     "Alma 32:37-41",
+     "Alma's sermon on the seed shows why some take root and bear fruit and others wither in the sun."
+    ],
+    [
+     35,
+     35,
+     "Psalms 78:2",
+     "The psalm about opening the mouth in a parable is the prophecy Matthew sees fulfilled."
+    ],
+    [
+     43,
+     43,
+     "Daniel 12:3",
+     "Daniel also saw the wise and righteous shining with heavenly brightness."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Matthew narrates the death of John and two of Jesus's greatest miracles.",
+   "to": "Herod and his court, the hungry multitude, the disciples on the sea, and Peter.",
+   "where": "Herod Antipas, hearing of Jesus, fears that John the Baptist has risen, and Matthew recounts how Herod had John beheaded at a birthday feast. Jesus withdraws to a desert place near the Sea of Galilee, yet with compassion heals the crowds and feeds about five thousand men, plus women and children, with five loaves and two fish. That night He walks on the stormy sea, Peter walks toward Him and begins to sink, and the disciples worship Him as the Son of God.",
+   "expect": [
+    "John dies for telling Herod his marriage was unlawful (verses 3 to 4).",
+    "Jesus tells the disciples, give ye them to eat (verse 16).",
+    "Peter walks on water until he looks at the wind (verses 29 to 31).",
+    "The first time the disciples together confess Him as the Son of God (verse 33)."
+   ],
+   "key": [
+    10,
+    14,
+    16,
+    19,
+    20,
+    27,
+    31,
+    33
+   ],
+   "links": [
+    [
+     15,
+     21,
+     "2 Kings 4:42-44",
+     "Elisha fed a hundred men with twenty loaves and had food left over, a smaller sign of what Jesus does here."
+    ],
+    [
+     19,
+     20,
+     "3 Nephi 20:6-7",
+     "Among the Nephites the risen Lord again provided bread and wine where none had been brought."
+    ],
+    [
+     22,
+     33,
+     "John 6:16-21",
+     "John's account of the walk on the water, where Jesus also says it is I, be not afraid."
+    ],
+    [
+     3,
+     4,
+     "Leviticus 18:16",
+     "The law of Moses forbade taking a brother's wife, the law John said Herod had broken."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Matthew narrates; Jesus answers critics, teaches His disciples and heals.",
+   "to": "Scribes and Pharisees from Jerusalem, the disciples, a Canaanite woman, and a hungry crowd of four thousand.",
+   "where": "Leaders from Jerusalem fault the disciples for not washing hands by the elders' tradition, and Jesus answers that their traditions set aside God's commandments, quoting Isaiah. He teaches that defilement comes from the heart, not from food. In the Gentile region of Tyre and Sidon a Canaanite mother's humble persistence wins healing for her daughter. Back by the Sea of Galilee He heals many and feeds four thousand men with seven loaves and a few fish.",
+   "expect": [
+    "Worship with the lips while the heart is far away (verses 8 to 9).",
+    "What comes out of the heart is what defiles (verses 18 to 19).",
+    "The Canaanite woman answers Him with faith and humility, and He praises her great faith (verses 27 to 28).",
+    "A second feeding miracle, with seven baskets left over (verses 36 to 38)."
+   ],
+   "key": [
+    3,
+    8,
+    9,
+    11,
+    19,
+    28,
+    32
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "Isaiah 29:13",
+     "The passage Jesus quotes: a people who honor God with their lips while their hearts are far from Him."
+    ],
+    [
+     8,
+     9,
+     "Joseph Smith—History 1:19",
+     "In the First Vision the Lord used the same words about lips, hearts and the commandments of men."
+    ],
+    [
+     24,
+     24,
+     "3 Nephi 15:21-24",
+     "The risen Lord explains to the Nephites how His ministry in person was to the house of Israel."
+    ],
+    [
+     18,
+     20,
+     "Mark 7:20-23",
+     "Mark's parallel lists the same evils that come from within and defile a person."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Jesus, with His disciples, and Peter who confesses Him as the Christ.",
+   "to": "Pharisees and Sadducees seeking a sign, then the disciples, especially Peter.",
+   "where": "After refusing to give the Pharisees and Sadducees a sign, Jesus warns His disciples against their leaven, meaning their doctrine. Near Caesarea Philippi, in the far north, about AD 32, He asks who they say He is, and Peter declares Him the Christ, the Son of the living God, a truth revealed by the Father. Jesus promises to build His church on revelation and gives Peter the keys of the kingdom. Then He begins to foretell His death and Resurrection and teaches the cost of discipleship.",
+   "expect": [
+    "Peter's testimony comes by revelation from the Father, not from men (verses 16 to 17).",
+    "Keys to bind and loose on earth and in heaven (verse 19).",
+    "Peter, just blessed, is rebuked when he resists the idea of the cross (verses 22 to 23).",
+    "What does it profit to gain the world and lose the soul (verse 26)."
+   ],
+   "key": [
+    6,
+    15,
+    16,
+    17,
+    18,
+    19,
+    24,
+    26
+   ],
+   "links": [
+    [
+     18,
+     19,
+     "Doctrine and Covenants 128:9-10",
+     "Joseph Smith quotes these verses as the precedent for the sealing power that binds on earth and in heaven."
+    ],
+    [
+     17,
+     17,
+     "Alma 5:45-46",
+     "Alma testifies that he came to know for himself by the Holy Spirit, the same kind of revelation Peter received."
+    ],
+    [
+     24,
+     24,
+     "3 Nephi 12:30",
+     "To the Nephites the Lord taught that denying ourselves is how we take up our cross."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 18:10",
+     "The Lord declares that the worth of souls is great in His sight."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Matthew narrates; the Father speaks from the cloud; Jesus teaches and heals.",
+   "to": "Peter, James and John on the mount, a father with a troubled son, and Peter about the temple tax.",
+   "where": "Six days after Peter's confession, Jesus takes Peter, James and John up a high mountain, where He is transfigured, Moses and Elijah appear, and the Father declares Him His beloved Son. Coming down, He teaches that John the Baptist fulfilled the role of Elias. Below, He heals a boy His disciples could not help and teaches about faith, prayer and fasting. He again foretells His death and, in Capernaum, has Peter pay the temple tax with a coin from a fish's mouth.",
+   "expect": [
+    "Moses and Elias (Elijah) appear with the transfigured Savior (verse 3).",
+    "The Father's voice: hear ye him (verse 5).",
+    "Faith as a grain of mustard seed can move mountains (verse 20).",
+    "Prayer and fasting for this kind (verse 21)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    8,
+    11,
+    20,
+    21
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 110:11-13",
+     "Moses and Elijah, who appeared on the mount, came again to the Kirtland Temple and restored priesthood keys."
+    ],
+    [
+     1,
+     9,
+     "Doctrine and Covenants 63:21",
+     "The Lord says the earth will be transfigured after the pattern shown to the Apostles on the mount."
+    ],
+    [
+     20,
+     20,
+     "Ether 12:30",
+     "The brother of Jared commanded the mountain Zerin to move, and by faith it was removed."
+    ],
+    [
+     10,
+     11,
+     "Malachi 4:5-6",
+     "The scribes' teaching that Elias must come first rests on Malachi's promise to send Elijah."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Jesus, teaching His disciples; Peter asks about forgiveness.",
+   "to": "The disciples, who have asked who is greatest in the kingdom.",
+   "where": "In Capernaum, near the end of His Galilean ministry, the disciples ask who will be greatest. Jesus sets a little child among them and teaches humility, care for the little ones, and the shepherd who leaves ninety and nine to find one lost sheep. He gives steps for resolving offenses within the church and promises His presence where two or three gather in His name. When Peter asks how often to forgive, Jesus answers seventy times seven and tells of the unforgiving servant. This is Matthew's fourth great sermon, on life together in the church.",
+   "expect": [
+    "Becoming as little children is required, not optional (verses 3 to 4).",
+    "The Father does not want even one little one to perish (verses 12 to 14).",
+    "Steps for making things right with a brother who trespasses (verses 15 to 17).",
+    "A debt of ten thousand talents forgiven, compared to a hundred pence withheld (verses 24 to 35)."
+   ],
+   "key": [
+    3,
+    4,
+    11,
+    12,
+    15,
+    20,
+    22,
+    35
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Mosiah 3:19",
+     "King Benjamin teaches that we put off the natural man and become as a child, submissive, meek and humble."
+    ],
+    [
+     21,
+     35,
+     "Doctrine and Covenants 64:9-10",
+     "The Lord requires us to forgive all men, warning that the one who will not forgive has the greater sin."
+    ],
+    [
+     15,
+     17,
+     "Doctrine and Covenants 42:88-89",
+     "Modern revelation gives the same pattern: go to the one who offended privately first, then to the elders."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 6:32",
+     "The Lord repeats His promise to be in the midst of two or three gathered in His name."
+    ],
+    [
+     12,
+     14,
+     "Luke 15:4-7",
+     "Luke's version of the lost sheep adds the joy in heaven over one sinner who repents."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Matthew narrates; Jesus answers Pharisees, blesses children and counsels a rich young man.",
+   "to": "Pharisees testing Him about divorce, the disciples, little children, a rich young man, and Peter.",
+   "where": "Jesus leaves Galilee for Judea beyond the Jordan on His way toward Jerusalem. Asked about divorce, He points back to the creation, when God made them male and female to become one flesh. He welcomes little children whom the disciples try to turn away. A rich young man who has kept the commandments asks what he still lacks and leaves sorrowful when told to sell all and follow. Jesus teaches that with God all things are possible and promises rewards to those who give up all for Him.",
+   "expect": [
+    "Jesus grounds marriage in the beginning of creation (verses 4 to 6).",
+    "Suffer little children to come unto me (verse 14).",
+    "What lack I yet, and the sorrowful answer (verses 20 to 22).",
+    "The Twelve will sit on twelve thrones judging Israel (verse 28)."
+   ],
+   "key": [
+    5,
+    6,
+    14,
+    17,
+    21,
+    26,
+    29,
+    30
+   ],
+   "links": [
+    [
+     4,
+     6,
+     "Moses 3:24",
+     "Jesus quotes the creation account of a man leaving his parents to cleave to his wife as one flesh."
+    ],
+    [
+     13,
+     15,
+     "3 Nephi 17:21-24",
+     "Among the Nephites the risen Lord took little children one by one, blessed them and wept."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 49:15-16",
+     "Modern revelation affirms that marriage is ordained of God and the two become one flesh."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 29:12",
+     "The Lord confirms that the Twelve who were with Him at Jerusalem will judge the house of Israel."
+    ],
+    [
+     21,
+     24,
+     "Jacob 2:18-19",
+     "Jacob teaches to seek the kingdom of God before riches, and to use riches to bless others."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Jesus, teaching in parable and answering a request; Matthew narrates.",
+   "to": "The disciples, the mother of James and John, the ten other Apostles, and two blind men near Jericho.",
+   "where": "On the road to Jerusalem, Jesus tells of a householder who pays laborers hired at the eleventh hour the same as those who worked all day, showing God's generosity. He foretells His betrayal, scourging, crucifixion and rising for the third time. When the mother of James and John asks for her sons to sit beside Him in glory, He speaks of the cup He must drink and teaches that greatness means service. Leaving Jericho, He opens the eyes of two blind men who cry out to the Son of David.",
+   "expect": [
+    "Every laborer receives a penny, whatever hour he began (verses 9 to 10).",
+    "Many called, but few chosen (verse 16).",
+    "The clearest prediction yet of His suffering, including crucifixion (verses 18 to 19).",
+    "The Son of man came to minister and give His life a ransom (verse 28)."
+   ],
+   "key": [
+    1,
+    15,
+    16,
+    19,
+    22,
+    26,
+    27,
+    28
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Doctrine and Covenants 33:3",
+     "The Lord tells latter-day laborers that it is the eleventh hour, the last call into His vineyard."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 121:34-36",
+     "Modern revelation repeats many are called, few chosen, and explains why: hearts set on the world."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 19:18",
+     "The Savior describes the bitter cup He drank, the cup He asks James and John about."
+    ],
+    [
+     26,
+     28,
+     "Mosiah 2:17",
+     "King Benjamin teaches that serving our fellow beings is serving God, the same view of greatness."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Matthew narrates the Savior's entry into Jerusalem and His first days teaching there.",
+   "to": "The crowds of Jerusalem, the moneychangers, the chief priests and elders, and the disciples.",
+   "where": "In the final week before His death, about AD 33, Jesus rides into Jerusalem on a colt as crowds spread garments and branches and cry Hosanna to the Son of David. He drives the buyers and sellers from the temple and heals the blind and lame there. Lodging in Bethany, He curses a fruitless fig tree as a sign. When the leaders question His authority, He answers with a question about John's baptism and two parables, the two sons and the wicked husbandmen, that expose their unbelief.",
+   "expect": [
+    "Zechariah's lowly King riding on a colt (verses 4 to 5).",
+    "The house of prayer turned into a den of thieves (verse 13).",
+    "A fig tree with leaves but no fruit (verse 19).",
+    "The stone the builders rejected becomes the head of the corner (verse 42)."
+   ],
+   "key": [
+    5,
+    9,
+    13,
+    22,
+    31,
+    37,
+    42,
+    43
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Zechariah 9:9",
+     "Zechariah foretold Jerusalem's King coming lowly, riding on a colt, the foal of an ass."
+    ],
+    [
+     9,
+     9,
+     "Psalms 118:26",
+     "The crowd's cry, blessed is he that cometh in the name of the Lord, comes from this psalm."
+    ],
+    [
+     13,
+     13,
+     "Isaiah 56:7",
+     "Jesus quotes Isaiah's promise that God's house will be called a house of prayer for all people."
+    ],
+    [
+     33,
+     41,
+     "Isaiah 5:1-7",
+     "Isaiah's song of the vineyard, with its hedge, tower and winepress, is the background of this parable."
+    ],
+    [
+     42,
+     44,
+     "Jacob 4:15-17",
+     "Jacob prophesied that the Jews would reject the stone that is their only sure foundation."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Jesus, teaching in the temple; Matthew narrates the questions put to Him.",
+   "to": "Chief priests and Pharisees, Herodians, Sadducees and a lawyer, each trying to trap Him.",
+   "where": "Still teaching in the temple during His last week, Jesus tells the parable of a king's marriage feast, where invited guests refuse and others are gathered from the highways, and one guest lacks a wedding garment. Then His opponents test Him in turn: Pharisees and Herodians about taxes to Caesar, Sadducees about the resurrection, and a lawyer about the greatest commandment. He answers each with wisdom, then asks them how David's son can also be David's Lord, and no one dares question Him further.",
+   "expect": [
+    "The man without a wedding garment (verses 11 to 13).",
+    "Render to Caesar what is Caesar's and to God what is God's (verse 21).",
+    "God is the God of the living (verse 32).",
+    "The two great commandments on which all the law hangs (verses 37 to 40)."
+   ],
+   "key": [
+    9,
+    12,
+    14,
+    21,
+    29,
+    32,
+    37,
+    39
+   ],
+   "links": [
+    [
+     37,
+     37,
+     "Deuteronomy 6:5",
+     "The first great commandment is Moses's charge to love the Lord with all the heart, soul and might."
+    ],
+    [
+     39,
+     39,
+     "Leviticus 19:18",
+     "The second great commandment, to love your neighbor as yourself, comes from the law of Moses."
+    ],
+    [
+     2,
+     10,
+     "Doctrine and Covenants 58:8-11",
+     "The Lord describes a latter-day supper to which all nations are invited, then the poor, lame and blind."
+    ],
+    [
+     30,
+     30,
+     "Doctrine and Covenants 132:15-16",
+     "Modern revelation explains why those not married by God's covenant neither marry nor are given in marriage after death."
+    ],
+    [
+     44,
+     44,
+     "Psalms 110:1",
+     "The psalm Jesus quotes, where David calls the Messiah his Lord."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Jesus, in His last public sermon at the temple.",
+   "to": "The multitude and His disciples, about the scribes and Pharisees, and finally to Jerusalem itself.",
+   "where": "On one of the last days before His arrest, Jesus warns the people in the temple courts against the scribes and Pharisees, who teach Moses's law but do not live it and seek honor from men. He then pronounces a series of woes on their hypocrisy: heavy burdens, show, careful tithing of herbs while neglecting justice and mercy, and clean outsides over dirty insides. He ends with a sorrowing lament over Jerusalem, which has refused to be gathered as chicks under a hen's wings.",
+   "expect": [
+    "The greatest among you shall be your servant (verses 11 to 12).",
+    "The weightier matters of the law: judgment, mercy and faith (verse 23).",
+    "Cleanse the inside of the cup first (verses 25 to 26).",
+    "The Savior's tender lament over Jerusalem (verse 37)."
+   ],
+   "key": [
+    3,
+    11,
+    12,
+    23,
+    26,
+    28,
+    37
+   ],
+   "links": [
+    [
+     37,
+     37,
+     "3 Nephi 10:4-6",
+     "The Lord used the image of a hen gathering her chickens again when He spoke to the Nephites after the destruction."
+    ],
+    [
+     23,
+     23,
+     "Micah 6:8",
+     "Micah sums up what God requires: justice, mercy and walking humbly, the weightier matters Jesus names."
+    ],
+    [
+     25,
+     26,
+     "Alma 60:23",
+     "Moroni cites God's teaching that the inward vessel must be cleansed first, then the outer."
+    ],
+    [
+     39,
+     39,
+     "Joseph Smith—Matthew 1:1",
+     "The Joseph Smith Translation places this verse at the start of the Olivet prophecy and adds that He will come in the clouds of heaven."
+    ],
+    [
+     35,
+     35,
+     "2 Chronicles 24:20-21",
+     "The account of the prophet Zechariah stoned in the court of the Lord's house."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Jesus, teaching privately on the Mount of Olives.",
+   "to": "His disciples, who ask when the temple will fall and what will signal His coming and the end of the world.",
+   "where": "Leaving the temple near the end of His ministry, Jesus foretells that not one stone will remain on another. On the Mount of Olives His disciples ask about the temple's fall and the sign of His coming. He speaks of false Christs, wars, famines, persecution, the abomination of desolation foretold by Daniel, and great tribulation, then of His coming in the clouds with power and the gathering of the elect. He closes with the fig tree, the days of Noah, and a call to watch and be ready. This begins Matthew's fifth great sermon.",
+   "expect": [
+    "Two questions are answered together: the temple's destruction and His Second Coming (verse 3).",
+    "Endurance to the end and the gospel preached to all nations (verses 13 to 14).",
+    "No one knows the day or hour (verse 36).",
+    "The Joseph Smith Translation, printed in the Pearl of Great Price, reorganizes this chapter and makes the two time frames clearer (verses 1 to 51)."
+   ],
+   "key": [
+    4,
+    6,
+    13,
+    14,
+    27,
+    30,
+    36,
+    44
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Joseph Smith—Matthew 1:1-55",
+     "Joseph Smith's inspired revision of this chapter separates the signs before Jerusalem's fall from those before the Second Coming."
+    ],
+    [
+     32,
+     33,
+     "Doctrine and Covenants 45:37-38",
+     "The Lord repeats the parable of the fig tree for the latter days in a revelation that retells this discourse."
+    ],
+    [
+     15,
+     15,
+     "Daniel 11:31",
+     "Daniel prophesied of a polluted sanctuary and the abomination that makes desolate."
+    ],
+    [
+     37,
+     39,
+     "Moses 8:20-21",
+     "Noah's people ignored his call to repent while eating, drinking and marrying, as Jesus says it will be before His coming."
+    ]
+   ]
+  },
+  "25": {
+   "who": "Jesus, continuing His teaching on the Mount of Olives.",
+   "to": "His disciples, who must watch and prepare for His coming.",
+   "where": "Still on the Mount of Olives in His last week, Jesus finishes His teaching on the Second Coming with three pictures of readiness. Ten virgins wait for a bridegroom, and only the five with oil go in. Servants receive talents, and those who use them well enter their lord's joy while the one who buried his is cast out. Finally the King separates the nations as sheep and goats, judging them by how they treated the hungry, the stranger, the sick and the prisoner.",
+   "expect": [
+    "Oil that cannot be borrowed at the last moment (verses 8 to 9).",
+    "Both faithful servants receive the same praise, though one gained more (verses 21 and 23).",
+    "The one-talent servant hides his talent out of fear (verse 25).",
+    "Service to the least of these is service to the King (verse 40)."
+   ],
+   "key": [
+    4,
+    10,
+    13,
+    15,
+    21,
+    29,
+    35,
+    40
+   ],
+   "links": [
+    [
+     1,
+     13,
+     "Doctrine and Covenants 45:56-57",
+     "The Lord explains that the wise virgins are those who have received truth and taken the Holy Spirit as their guide."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 33:17",
+     "Latter-day Saints are told to keep their lamps trimmed and burning, with oil, ready for the Bridegroom."
+    ],
+    [
+     18,
+     29,
+     "Doctrine and Covenants 60:2-3",
+     "The Lord rebukes those who hide their talent from fear of man and warns that it will be taken away."
+    ],
+    [
+     35,
+     40,
+     "Mosiah 4:26",
+     "King Benjamin teaches that feeding the hungry, clothing the naked and visiting the sick helps us retain a remission of sins."
+    ]
+   ]
+  },
+  "26": {
+   "who": "Matthew narrates the anointing, the Last Supper, Gethsemane, the arrest and Peter's denial.",
+   "to": "The Twelve, a woman who anoints Him, Judas, Peter, James and John, and the high priest's council.",
+   "where": "Two days before Passover, about AD 33, the chief priests plot His death and Judas agrees to betray Him for thirty pieces of silver. A woman anoints Him in Bethany for His burial. At the Passover meal He foretells His betrayal and gives the bread and cup as His body and blood. In Gethsemane He prays three times that the cup might pass, yet submits to the Father's will. Judas betrays Him with a kiss, the council condemns Him for blasphemy, and Peter denies Him three times before the cock crows.",
+   "expect": [
+    "The bread and cup given as His body and the blood of the new covenant (verses 26 to 28).",
+    "Not as I will, but as thou wilt (verse 39).",
+    "The spirit is willing but the flesh is weak (verse 41).",
+    "Jesus could call more than twelve legions of angels but chooses to fulfill the scriptures (verses 53 to 54)."
+   ],
+   "key": [
+    13,
+    26,
+    28,
+    39,
+    41,
+    42,
+    64,
+    75
+   ],
+   "links": [
+    [
+     36,
+     44,
+     "Doctrine and Covenants 19:16-19",
+     "The Savior describes in His own words the suffering that made Him tremble and bleed at every pore."
+    ],
+    [
+     26,
+     28,
+     "3 Nephi 18:7-11",
+     "Among the Nephites the risen Lord gave the bread and wine so His followers would always remember Him."
+    ],
+    [
+     15,
+     15,
+     "Zechariah 11:12",
+     "Zechariah's prophecy names a price of thirty pieces of silver."
+    ],
+    [
+     31,
+     31,
+     "Zechariah 13:7",
+     "Jesus quotes Zechariah: smite the shepherd, and the sheep will be scattered."
+    ],
+    [
+     28,
+     28,
+     "Exodus 24:8",
+     "Moses sealed the old covenant with the blood of the covenant, which Jesus fulfills with His own blood."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Matthew narrates the trial, Crucifixion, death and burial of Jesus.",
+   "to": "Judas, Pilate, the crowd and soldiers, the women who watched, and Joseph of Arimathea.",
+   "where": "Early on the day of His death, about AD 33, the council delivers Jesus to Pontius Pilate. Judas, filled with remorse, returns the silver and takes his own life. Pilate, warned by his wife, finds no fault, yet yields to the crowd, releases Barabbas, and washes his hands. Soldiers mock Jesus with a robe and crown of thorns, and He is crucified at Golgotha between two thieves. Darkness covers the land, He cries out to His Father and yields up His spirit, the temple veil tears, and Joseph of Arimathea lays Him in a new tomb.",
+   "expect": [
+    "Jesus stays silent before His accusers (verses 12 to 14).",
+    "The words of Psalm 22 on the cross (verse 46).",
+    "The veil of the temple torn from top to bottom (verse 51).",
+    "Saints rise from their graves after His Resurrection (verses 52 to 53)."
+   ],
+   "key": [
+    11,
+    22,
+    26,
+    35,
+    46,
+    50,
+    51,
+    54
+   ],
+   "links": [
+    [
+     46,
+     46,
+     "Psalms 22:1",
+     "The Savior's cry from the cross is the opening line of this psalm of suffering and trust."
+    ],
+    [
+     35,
+     35,
+     "Psalms 22:18",
+     "The psalm foretold that His garments would be divided and lots cast for His clothing."
+    ],
+    [
+     26,
+     30,
+     "1 Nephi 19:9",
+     "Nephi foresaw that the world would scourge, smite and spit upon the God of Israel, and He would suffer it in love."
+    ],
+    [
+     45,
+     45,
+     "3 Nephi 8:19-23",
+     "In the Americas the Savior's death was marked by three days of thick darkness."
+    ],
+    [
+     52,
+     53,
+     "Helaman 14:25",
+     "Samuel the Lamanite prophesied that at His Resurrection graves would open and saints would appear to many."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Matthew narrates; an angel and the risen Lord speak.",
+   "to": "Mary Magdalene and the other Mary, the guards and chief priests, and the eleven Apostles.",
+   "where": "At dawn on the first day of the week, after the Sabbath, the two Marys come to the tomb outside Jerusalem. An angel rolls back the stone and announces that Jesus is risen, and the risen Lord Himself meets the women as they run to tell the disciples. The chief priests bribe the guards to say His body was stolen. On a mountain in Galilee the risen Christ declares that all power is His and sends the eleven to teach and baptize all nations, promising to be with them always.",
+   "expect": [
+    "He is not here: for he is risen, as he said (verse 6).",
+    "Women are the first to see and worship the risen Lord (verse 9).",
+    "Even at this moment some doubted (verse 17).",
+    "The charge to teach all nations and baptize in the name of the Father, Son and Holy Ghost (verse 19)."
+   ],
+   "key": [
+    5,
+    6,
+    9,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "3 Nephi 11:10-15",
+     "The risen Lord let the Nephites feel the prints of the nails one by one, so they could witness He had risen."
+    ],
+    [
+     19,
+     19,
+     "3 Nephi 11:23-25",
+     "The Savior gave the Nephites the words of baptism in the name of the Father, the Son and the Holy Ghost."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 84:62",
+     "The Lord renews the Great Commission in our day: go into all the world, and send where you cannot go."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 76:22-23",
+     "Joseph Smith and Sidney Rigdon add their latter-day witness that the risen Christ lives."
+    ]
+   ]
   }
  },
  "insights": {
@@ -285,6 +1368,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-19"
+ }
 }

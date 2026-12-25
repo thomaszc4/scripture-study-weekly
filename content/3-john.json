@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "book": "3 John",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A personal letter from John praising Gaius for welcoming traveling missionaries and rebuking Diotrephes for refusing them.",
+  "facts": [
+   [
+    "Written by",
+    "The elder, traditionally John the Apostle (1:1)"
+   ],
+   [
+    "Written to",
+    "Gaius, a faithful member John loves (1:1)"
+   ],
+   [
+    "When",
+    "Likely about AD 90 to 100"
+   ],
+   [
+    "Length",
+    "1 chapter, 14 verses"
+   ]
+  ],
+  "setting": "Third John gives a rare look at everyday Church life late in the first century. Traveling missionaries went from place to place teaching, taking nothing from unbelievers, so they depended on members to house and feed them. Gaius had welcomed them generously. But a local leader named Diotrephes, who loved to be first, refused John's letter, spoke against him, turned away the brethren and even cast out those who helped them. John commends Gaius, warns about Diotrephes, and recommends Demetrius, likely the bearer of the letter. It is the shortest book in the Bible by word count.",
+  "themes": [
+   "Joy in children who walk in truth (1:4).",
+   "Hospitality to those who serve the Lord (1:5 to 8).",
+   "The danger of seeking preeminence (1:9 to 10).",
+   "Following good rather than evil (1:11)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Fellowhelpers to the truth",
+    "Praise for Gaius, a rebuke of Diotrephes, a good word for Demetrius and greetings."
+   ]
+  ],
+  "expect": [
+   "Real names and a real local conflict in the early Church.",
+   "A closing much like 2 John's, hoping to speak face to face."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The elder, traditionally John the Apostle.",
+   "to": "Gaius, a beloved and faithful member, with mention of Diotrephes and Demetrius.",
+   "where": "Late in the first century, John writes to his friend Gaius, praying for his health and rejoicing that he walks in truth. Gaius had cared for traveling brethren, missionaries who went out for the Lord's name and took nothing from Gentiles, and John urges him to keep sending them on their way well. In contrast, Diotrephes, eager for preeminence, rejected John's authority, refused to receive the brethren and cast out those who did. John counsels Gaius to follow good, commends Demetrius, and hopes to see him soon.",
+   "expect": [
+    "John's greatest joy, that his children walk in truth (verse 4).",
+    "Hospitality to missionaries as a way to be fellowhelpers to the truth (verses 5 to 8).",
+    "Diotrephes, who loved preeminence and opposed the Apostle (verses 9 to 10).",
+    "A simple test: whoever does good is of God (verse 11)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    11
+   ],
+   "links": [
+    [
+     5,
+     8,
+     "Doctrine and Covenants 84:88-90",
+     "The Lord promises that whoever receives, feeds and clothes His missionaries receives Him and will not lose a reward."
+    ],
+    [
+     5,
+     8,
+     "Matthew 10:40-42",
+     "Jesus says that whoever receives His messengers receives Him, and even a cup of water will be rewarded."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 121:39-40",
+     "Many who get a little authority begin to exercise unrighteous dominion, like Diotrephes."
+    ],
+    [
+     11,
+     11,
+     "Moroni 7:12-13",
+     "All good comes of God, and whatever invites to do good is inspired of God."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

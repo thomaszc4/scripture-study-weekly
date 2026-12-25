@@ -1,0 +1,271 @@
+{
+ "schema": 1,
+ "book": "1 Thessalonians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Likely Paul's earliest surviving letter, encouraging new converts under persecution and teaching about the Lord's Second Coming.",
+  "facts": [
+   [
+    "Written by",
+    "Paul, with Silvanus (Silas) and Timothy (1:1)"
+   ],
+   [
+    "Written",
+    "About AD 50 to 51, likely from Corinth"
+   ],
+   [
+    "Written to",
+    "The new church at Thessalonica in Macedonia"
+   ],
+   [
+    "Length",
+    "5 chapters"
+   ]
+  ],
+  "setting": "Thessalonica was the capital of Macedonia and a busy port on the main Roman road across the Balkans. Paul, Silas and Timothy came there on Paul's second mission after leaving Philippi, preached in the synagogue and gathered some Jews and many Gentiles, but opposition soon drove them out by night (Acts 17:1 to 10). Worried about the young converts, Paul sent Timothy back from Athens, and when Timothy rejoined him, likely in Corinth, Paul wrote this letter (3:1 to 6; Acts 18:5). Most scholars consider it the earliest of Paul's surviving letters and possibly the oldest book of the New Testament. It is warm and personal, and it answers the Saints' questions about members who had died before the Lord's return.",
+  "themes": [
+   "Faith, love and hope as marks of true converts (1:3; 5:8).",
+   "The gospel received in power and in the Holy Ghost (1:5).",
+   "Missionaries who serve with gentle love and honest labor (2:7 to 9).",
+   "Holiness and brotherly love as God's will (4:3, 9).",
+   "Hope for the dead and the Lord's coming in glory (4:13 to 17).",
+   "Watching as children of light (5:4 to 6)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "Thanks and memories",
+    "Paul recalls the Thessalonians' conversion, his ministry among them and Timothy's good report."
+   ],
+   [
+    4,
+    5,
+    "Instruction and hope",
+    "Holy living, the rising of the dead at Christ's coming and closing counsel."
+   ]
+  ],
+  "expect": [
+   "Each chapter closes with a reference to Christ's coming.",
+   "Much more personal memory than doctrine in the first three chapters.",
+   "Short, practical commands near the end."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, with Silvanus (Silas) and Timothy.",
+   "to": "The young church at Thessalonica.",
+   "where": "This is likely one of Paul's earliest letters, written from Corinth about AD 50 to 51, only months after he was forced to leave Thessalonica (Acts 17). He thanks God for the Saints' work of faith, labor of love and patience of hope. The gospel came to them not only in words but in power and the Holy Ghost, and they received it with joy despite affliction. Their conversion was so well known that news of how they turned from idols to the living God had spread through Macedonia and Achaia. They now wait for Christ's return from heaven.",
+   "expect": [
+    "Faith, love and hope named together (verse 3).",
+    "The gospel came in power and in the Holy Ghost (verse 5).",
+    "Turning from idols to serve the living God (verse 9).",
+    "Waiting for the Son from heaven, a theme of the whole letter (verse 10)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Acts 17:1-4",
+     "Luke tells how Paul reasoned three Sabbaths in the Thessalonian synagogue and won converts among Jews and Greeks."
+    ],
+    [
+     5,
+     5,
+     "2 Nephi 33:1",
+     "Nephi teaches that the power of the Holy Ghost carries the word to the heart, as Paul says the gospel came in power."
+    ],
+    [
+     3,
+     3,
+     "Moroni 7:42-44",
+     "Mormon also ties faith, hope and charity together as virtues that cannot be separated."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, with Silvanus and Timothy.",
+   "to": "The Saints at Thessalonica.",
+   "where": "Paul recalls how he and his companions came to Thessalonica after being beaten and jailed at Philippi. They preached boldly, without flattery or greed, gentle as a nursing mother and caring as a father. They even worked night and day at their trade so they would not be a burden. The Thessalonians received their message as the word of God, not of men, and suffered persecution from their own countrymen just as the Judean churches had. Paul longs to see them again but says Satan hindered him. He calls the Saints his hope, joy and crown at the Lord's coming.",
+   "expect": [
+    "Paul's defense of his motives as a missionary (verses 3 to 6).",
+    "Images of a nursing mother and a father (verses 7 and 11).",
+    "Missionaries supporting themselves by their own labor (verse 9).",
+    "The Saints as Paul's crown of rejoicing (verses 19 to 20)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    8,
+    9,
+    12,
+    13,
+    19
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Acts 16:22-24",
+     "Luke describes the beating and imprisonment at Philippi that Paul mentions here."
+    ],
+    [
+     9,
+     9,
+     "Mosiah 2:14",
+     "King Benjamin also labored with his own hands so as not to burden his people."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 18:15-16",
+     "The Lord speaks of the great joy of bringing souls to Him, the joy Paul feels for the Thessalonians."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, with Silvanus and Timothy.",
+   "to": "The Saints at Thessalonica.",
+   "where": "Unable to return himself, Paul stayed in Athens and sent Timothy to strengthen the Thessalonians and see whether their faith had survived persecution. He had warned them that trials would come. Timothy has now returned with good news of their faith and love, and Paul says this report has given him new life in his own distress. He prays night and day to see them again and to supply what is lacking in their faith, and he asks the Lord to make their love abound so they will be blameless when Christ comes with all His saints.",
+   "expect": [
+    "Trials as something the Saints were told to expect (verses 3 to 4).",
+    "Paul's relief at Timothy's report (verses 6 to 8).",
+    "A prayer for love to increase toward one another and all people (verse 12).",
+    "Christ's coming with all His saints (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    8,
+    10,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Acts 17:14-16",
+     "Luke tells how Paul went on to Athens while Silas and Timothy stayed behind, the setting for this chapter."
+    ],
+    [
+     12,
+     12,
+     "Mosiah 18:21",
+     "Alma likewise asks his people to have hearts knit together in love one toward another."
+    ],
+    [
+     3,
+     4,
+     "John 16:33",
+     "Jesus told His disciples they would have tribulation in the world but could be of good cheer."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, writing with Silvanus and Timothy.",
+   "to": "The Saints at Thessalonica, some of whom grieved for members who had died.",
+   "where": "Paul urges the Saints to keep growing in holiness, especially sexual purity, and to love one another more and more. He asks them to live quietly and work with their own hands so they will be respected by outsiders. Then he answers a worry: what happens to believers who die before Christ returns? Paul assures them that they need not grieve like those without hope. When the Lord descends with a shout and the trump of God, the dead in Christ will rise first, and the living will be caught up with them to meet the Lord and be with Him forever.",
+   "expect": [
+    "Sanctification described as God's will (verse 3).",
+    "Work with your own hands (verses 11 to 12).",
+    "Hope for those who sleep in Jesus (verses 13 to 14).",
+    "The dead in Christ rise first, then the living are caught up (verses 16 to 17)."
+   ],
+   "key": [
+    3,
+    7,
+    9,
+    11,
+    13,
+    14,
+    16,
+    17
+   ],
+   "links": [
+    [
+     16,
+     17,
+     "Doctrine and Covenants 88:96-98",
+     "Modern revelation describes the same scene: the living Saints quickened and caught up, the dead coming forth at the sound of the trump."
+    ],
+    [
+     13,
+     16,
+     "Doctrine and Covenants 45:45-46",
+     "The Lord promises that the Saints who have slept will come forth to meet Him, and those who slept in peace are blessed."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 42:42",
+     "The Lord's command not to be idle supports Paul's counsel to work with one's own hands."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul, with Silvanus and Timothy.",
+   "to": "The Saints at Thessalonica.",
+   "where": "Paul continues his teaching about the Second Coming. The day of the Lord will come like a thief in the night for those who are unprepared, but the Saints are children of light and need not be caught off guard. They should stay awake and sober, wearing faith and love as a breastplate and the hope of salvation as a helmet. The letter closes with a quick list of short commands: honor leaders, help the weak, never repay evil for evil, rejoice evermore, pray without ceasing, give thanks, do not quench the Spirit, test all things and hold to the good. Paul prays that God will sanctify them wholly.",
+   "expect": [
+    "The day of the Lord as a thief in the night (verse 2).",
+    "Children of light who watch and stay sober (verses 5 to 6).",
+    "A string of brief commands, including pray without ceasing (verses 16 to 22).",
+    "Spirit, soul and body preserved blameless (verse 23)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    17,
+    18,
+    21
+   ],
+   "links": [
+    [
+     2,
+     5,
+     "Doctrine and Covenants 106:4-5",
+     "The Lord repeats Paul's imagery: His coming overtakes the world as a thief, but the children of light will not be surprised."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 59:17",
+     "Isaiah's picture of the Lord's breastplate and helmet of salvation lies behind Paul's armor of faith, love and hope."
+    ],
+    [
+     17,
+     17,
+     "Alma 34:27",
+     "Amulek teaches that hearts should be drawn out in prayer continually, like Paul's pray without ceasing."
+    ],
+    [
+     21,
+     21,
+     "Moroni 7:16",
+     "Mormon gives a way to test all things: whatever invites to do good and believe in Christ is of God."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

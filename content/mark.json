@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Mark",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The shortest, fastest moving Gospel: Jesus as the Son of God who serves, heals and gives His life.",
   "facts": [
@@ -77,12 +78,754 @@
     35,
     41
    ]
+  },
+  "2": {
+   "who": "Mark narrates; Jesus teaches, heals and answers critics.",
+   "to": "A paralyzed man and his four friends, scribes and Pharisees, Levi the tax collector, and disciples of John.",
+   "where": "Back in Capernaum early in His Galilean ministry, Jesus is teaching in a crowded house when four men open the roof and lower their paralyzed friend to Him. He forgives the man's sins and then heals him, showing His authority. He calls Levi from his tax booth, eats with sinners, and answers questions about fasting and the Sabbath. Mark sets these five scenes side by side to show growing tension between Jesus and the religious leaders.",
+   "expect": [
+    "Four friends break through a roof, and Jesus sees their faith (verses 4 to 5).",
+    "Who can forgive sins but God only, the scribes ask (verse 7).",
+    "New wine needs new bottles (verse 22).",
+    "The Sabbath was made for man, and not man for the Sabbath (verse 27)."
+   ],
+   "key": [
+    5,
+    10,
+    14,
+    17,
+    22,
+    27,
+    28
+   ],
+   "links": [
+    [
+     3,
+     12,
+     "Matthew 9:2-8",
+     "Matthew's account of the same healing ends with the crowd glorifying God for giving such power to men."
+    ],
+    [
+     17,
+     17,
+     "Mosiah 26:30",
+     "The Lord told Alma that as often as His people repent He will forgive them."
+    ],
+    [
+     27,
+     28,
+     "Doctrine and Covenants 59:9-13",
+     "Modern revelation explains how the Lord's day is meant to bless us: rest, worship, the sacrament and joy."
+    ],
+    [
+     25,
+     26,
+     "1 Samuel 21:6",
+     "The account of David receiving the hallowed bread that Jesus cites."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Mark narrates; Jesus heals, calls the Twelve and answers accusations.",
+   "to": "A man with a withered hand, the crowds, the newly ordained Twelve, scribes from Jerusalem, and His family.",
+   "where": "In a Galilean synagogue Jesus heals a withered hand on the Sabbath, grieved by hardened hearts, and the Pharisees begin plotting with the Herodians. Crowds come from as far as Idumea, Tyre and Sidon. On a mountain He ordains twelve to be with Him and to preach, heal and cast out devils. When scribes from Jerusalem say He works by Beelzebub, He answers with the divided kingdom and warns about blasphemy against the Holy Ghost. He calls those who do God's will His family.",
+   "expect": [
+    "Jesus looks on His critics with anger, grieved at their hardness of heart (verse 5).",
+    "The Twelve are ordained first to be with Him, then to be sent forth (verse 14).",
+    "James and John are surnamed the sons of thunder (verse 17).",
+    "Some of His own friends think He is beside Himself (verse 21)."
+   ],
+   "key": [
+    4,
+    5,
+    14,
+    15,
+    27,
+    29,
+    35
+   ],
+   "links": [
+    [
+     14,
+     15,
+     "Doctrine and Covenants 107:23",
+     "Modern revelation describes the Twelve as special witnesses of the name of Christ in all the world."
+    ],
+    [
+     28,
+     29,
+     "Doctrine and Covenants 76:35",
+     "The vision of the degrees of glory describes those who deny the Holy Spirit after receiving it."
+    ],
+    [
+     35,
+     35,
+     "Mosiah 5:7",
+     "King Benjamin's people became the sons and daughters of Christ through covenant, a family made by doing His will."
+    ],
+    [
+     1,
+     6,
+     "Matthew 12:9-14",
+     "Matthew adds Jesus's question about lifting a sheep out of a pit on the Sabbath."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Jesus, teaching in parables from a boat and then calming a storm.",
+   "to": "The multitude on the shore, then the Twelve and those around them in private.",
+   "where": "Teaching from a boat on the Sea of Galilee, Jesus gives the parable of the sower and explains it privately. He adds the candle on its candlestick, the seed that grows secretly while the farmer sleeps, which only Mark records, and the mustard seed. That evening, crossing the lake, a great storm fills the boat while He sleeps on a pillow. Woken by frightened disciples, He commands the wind and sea, Peace, be still, and they ask what manner of man He is.",
+   "expect": [
+    "Jesus Himself explains the four kinds of ground (verses 14 to 20).",
+    "The parable of the seed growing by itself appears only in Mark (verses 26 to 29).",
+    "Master, carest thou not that we perish? (verse 38).",
+    "Peace, be still (verse 39)."
+   ],
+   "key": [
+    3,
+    14,
+    20,
+    21,
+    28,
+    31,
+    39,
+    41
+   ],
+   "links": [
+    [
+     3,
+     20,
+     "Alma 32:28",
+     "Alma compares the word to a seed that will swell and grow if we do not cast it out through unbelief."
+    ],
+    [
+     21,
+     21,
+     "3 Nephi 12:15",
+     "To the Nephites the Savior taught that a candle belongs on a candlestick to give light to all in the house."
+    ],
+    [
+     39,
+     39,
+     "Psalms 107:29",
+     "The psalm praises the Lord who makes the storm a calm and stills the waves."
+    ],
+    [
+     1,
+     20,
+     "Matthew 13:3-23",
+     "Matthew's version of the sower and its interpretation, told the same day by the sea."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Mark narrates three miracles of power and compassion.",
+   "to": "A man possessed by a legion of spirits, Jairus the synagogue ruler, a woman with a long illness, and Jairus's daughter.",
+   "where": "Across the Sea of Galilee in the Gentile country of the Gadarenes, Jesus frees a man who lived among the tombs, possessed by a legion of devils, and sends him home to tell what the Lord has done. Back on the Jewish side, Jairus begs Him to heal his dying daughter. On the way a woman who has suffered twelve years touches His clothes and is healed. Word comes that the girl has died, but Jesus says only believe, takes her hand and raises her.",
+   "expect": [
+    "The healed man, clothed and in his right mind, is sent to testify at home (verses 15 and 19).",
+    "Jesus feels power go out from Him and seeks out the woman (verse 30).",
+    "Be not afraid, only believe (verse 36).",
+    "Mark keeps the Aramaic words Talitha cumi (verse 41)."
+   ],
+   "key": [
+    15,
+    19,
+    28,
+    34,
+    36,
+    41,
+    42
+   ],
+   "links": [
+    [
+     19,
+     20,
+     "Alma 36:24",
+     "After his own deliverance Alma labored without ceasing to bring others to the joy he had tasted."
+    ],
+    [
+     36,
+     36,
+     "Mormon 9:27",
+     "Moroni pleads with us to doubt not, but be believing, and come to the Lord as in times of old."
+    ],
+    [
+     41,
+     42,
+     "3 Nephi 26:15",
+     "Among the Nephites too the risen Lord healed all their sick and raised a man from the dead."
+    ],
+    [
+     1,
+     20,
+     "Matthew 8:28-34",
+     "Matthew's shorter account of the same miracle mentions two possessed men."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Mark narrates; Jesus teaches, sends out the Twelve, feeds the five thousand and walks on the sea.",
+   "to": "The people of Nazareth, the Twelve, Herod's court, a hungry multitude, and the disciples in the storm.",
+   "where": "In Nazareth Jesus is rejected by those who knew Him as the carpenter, and He marvels at their unbelief. He sends the Twelve two by two with power over unclean spirits. Mark then tells how Herod had John the Baptist beheaded. When the Apostles return, Jesus invites them to rest apart, but crowds follow, and with compassion He teaches them and feeds five thousand men with five loaves and two fish. That night He walks to the disciples on the stormy sea.",
+   "expect": [
+    "Unbelief in Nazareth limits His mighty works (verses 5 to 6).",
+    "The Twelve go two by two and anoint the sick with oil (verses 7 and 13).",
+    "Come ye apart and rest a while (verse 31).",
+    "The crowd is like sheep without a shepherd (verse 34)."
+   ],
+   "key": [
+    4,
+    7,
+    12,
+    13,
+    31,
+    34,
+    41,
+    50
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Doctrine and Covenants 42:6",
+     "Latter-day missionaries are likewise sent two by two, preaching in the power of the Spirit."
+    ],
+    [
+     13,
+     13,
+     "James 5:14",
+     "James teaches that the elders should pray over the sick and anoint them with oil in the Lord's name."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 24:18",
+     "The Lord gave early latter-day missionaries the same instruction to travel without purse, scrip or two coats."
+    ],
+    [
+     34,
+     34,
+     "Ezekiel 34:5",
+     "Ezekiel lamented Israel scattered because there was no shepherd, the condition that moves Jesus to compassion."
+    ],
+    [
+     35,
+     44,
+     "John 6:9-13",
+     "John adds that the loaves came from a lad and that the fragments were gathered so nothing would be lost."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Mark narrates; Jesus answers critics, teaches about true defilement, and heals.",
+   "to": "Pharisees and scribes from Jerusalem, the crowd and disciples, a Greek woman of Syrophoenicia, and a deaf man.",
+   "where": "Leaders from Jerusalem object that the disciples eat with unwashed hands, and Mark explains Jewish washing customs for his likely Gentile readers. Jesus answers that they set aside God's commandment for human tradition, as with the Corban rule that excused neglect of parents, and teaches that evil comes from the heart, not from food. In the region of Tyre a Gentile mother's humble answer wins healing for her daughter. In the Decapolis He opens a deaf man's ears with the word Ephphatha.",
+   "expect": [
+    "Mark explains customs his readers may not know (verses 3 to 4).",
+    "The Corban tradition used to avoid caring for parents (verses 10 to 13).",
+    "Evil things come from within (verses 21 to 23).",
+    "He hath done all things well (verse 37)."
+   ],
+   "key": [
+    6,
+    8,
+    15,
+    21,
+    23,
+    28,
+    34,
+    37
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Joseph Smith—History 1:19",
+     "In the First Vision the Lord used the same words from Isaiah about lips, hearts and the commandments of men."
+    ],
+    [
+     10,
+     10,
+     "Exodus 20:12",
+     "The commandment to honor father and mother, which the Corban tradition was being used to avoid."
+    ],
+    [
+     32,
+     37,
+     "Isaiah 35:5-6",
+     "Isaiah foretold that deaf ears would be unstopped and the tongue of the dumb would sing."
+    ],
+    [
+     32,
+     35,
+     "3 Nephi 17:9",
+     "Among the Nephites the risen Lord likewise healed the deaf, the dumb and all who were afflicted."
+    ],
+    [
+     24,
+     30,
+     "Matthew 15:21-28",
+     "Matthew's account of the same mother, where Jesus praises her great faith."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Mark narrates; Jesus feeds, teaches, heals and foretells His death; Peter confesses Him.",
+   "to": "A hungry crowd of four thousand, sign-seeking Pharisees, the slow-to-understand disciples, a blind man, and Peter.",
+   "where": "Jesus feeds four thousand with seven loaves, refuses the Pharisees' demand for a sign, and warns His disciples about the leaven of the Pharisees and of Herod, though they think He means bread. At Bethsaida He heals a blind man in two stages. On the road near Caesarea Philippi, Peter declares Him the Christ. Jesus then begins openly teaching that He must suffer, die and rise, rebukes Peter's protest, and calls all who would follow Him to take up their cross.",
+   "expect": [
+    "Having eyes, see ye not? The disciples are slow to understand (verses 17 to 18).",
+    "A blind man first sees men as trees walking, then sees clearly (verses 24 to 25).",
+    "Peter's confession is the turning point of Mark's Gospel (verse 29).",
+    "Being ashamed of Christ and His words (verse 38)."
+   ],
+   "key": [
+    2,
+    12,
+    18,
+    25,
+    29,
+    31,
+    34,
+    36
+   ],
+   "links": [
+    [
+     22,
+     25,
+     "Doctrine and Covenants 50:24",
+     "Light from God grows brighter and brighter, like the blind man's sight coming in stages."
+    ],
+    [
+     38,
+     38,
+     "1 Nephi 8:25-28",
+     "In Lehi's dream some who tasted the fruit became ashamed when mocked and fell away."
+    ],
+    [
+     11,
+     12,
+     "Jacob 7:13-14",
+     "Sherem demanded a sign from Jacob, who refused to tempt God for one."
+    ],
+    [
+     27,
+     33,
+     "Matthew 16:13-23",
+     "Matthew's account of Peter's confession adds the promise of the keys of the kingdom."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Mark narrates the Transfiguration and what follows; Jesus teaches His disciples.",
+   "to": "Peter, James and John on the mount, a desperate father and his son, and the Twelve on the way to Capernaum.",
+   "where": "Jesus takes Peter, James and John up a high mountain, where He is transfigured, Elijah and Moses talk with Him, and the Father's voice says hear him. Below, a father brings a son with a spirit the disciples could not cast out, and cries for help with his unbelief. Passing through Galilee, Jesus again foretells His death. When the Twelve argue over who is greatest, He teaches them to be servants of all, to welcome children, not to forbid others doing good in His name, and to remove whatever causes sin.",
+   "expect": [
+    "His clothing becomes whiter than any fuller could make it (verse 3).",
+    "Lord, I believe; help thou mine unbelief (verse 24).",
+    "Some things come only by prayer and fasting (verse 29).",
+    "To be first, be last of all and servant of all (verse 35)."
+   ],
+   "key": [
+    2,
+    7,
+    23,
+    24,
+    29,
+    35,
+    37,
+    50
+   ],
+   "links": [
+    [
+     2,
+     8,
+     "2 Peter 1:16-18",
+     "Peter later testified that he was an eyewitness on the holy mount and heard the Father's voice."
+    ],
+    [
+     24,
+     24,
+     "Alma 32:27",
+     "Alma teaches that even a desire to believe is a place to start, like the father's honest plea."
+    ],
+    [
+     29,
+     29,
+     "Alma 17:3",
+     "The sons of Mosiah gave themselves to much prayer and fasting and taught with power from God."
+    ],
+    [
+     38,
+     40,
+     "Moroni 7:12-13",
+     "Mormon teaches that whatever invites people to do good and love God is of God."
+    ],
+    [
+     50,
+     50,
+     "Doctrine and Covenants 101:39-40",
+     "Covenant people are the salt of the earth, and salt that loses its savor is good for nothing."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Mark narrates; Jesus teaches on the way to Jerusalem.",
+   "to": "Pharisees asking about divorce, little children, a rich man, the Twelve, James and John, and blind Bartimaeus.",
+   "where": "Traveling through Judea beyond the Jordan toward Jerusalem, Jesus teaches that marriage goes back to the creation and should not be broken. He takes children in His arms and blesses them. A rich man kneels to ask about eternal life, and Jesus, loving him, invites him to sell all and follow, but he leaves grieved. Jesus foretells His death a third time, answers the request of James and John with a lesson on servant leadership, and at Jericho restores sight to blind Bartimaeus, who follows Him.",
+   "expect": [
+    "Jesus is much displeased when children are turned away (verse 14).",
+    "Jesus looks on the rich man and loves him before giving hard counsel (verse 21).",
+    "With God all things are possible (verse 27).",
+    "Bartimaeus throws off his garment, receives his sight and follows Jesus in the way (verses 50 to 52)."
+   ],
+   "key": [
+    9,
+    14,
+    15,
+    21,
+    27,
+    43,
+    45,
+    52
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "3 Nephi 9:22",
+     "The Savior's voice from heaven invited the Nephites to come unto Him as a little child, for of such is the kingdom of God."
+    ],
+    [
+     7,
+     9,
+     "Doctrine and Covenants 42:22",
+     "Modern revelation commands husbands to love their wives with all their hearts and cleave to them."
+    ],
+    [
+     23,
+     25,
+     "Doctrine and Covenants 56:16",
+     "The Lord warns rich men who will not give to the poor that their riches will canker their souls."
+    ],
+    [
+     45,
+     45,
+     "1 Timothy 2:5-6",
+     "Paul teaches that Christ, the one mediator, gave Himself a ransom for all."
+    ],
+    [
+     46,
+     52,
+     "Matthew 20:29-34",
+     "Matthew's account of the healing near Jericho mentions two blind men."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Mark narrates the Savior's entry into Jerusalem and the days that follow.",
+   "to": "The crowds, the moneychangers in the temple, the disciples, and the chief priests, scribes and elders.",
+   "where": "At the start of His final week, about AD 33, Jesus rides a colt from the Mount of Olives into Jerusalem amid shouts of Hosanna, looks around the temple, and returns to Bethany. The next morning He curses a leafy but fruitless fig tree, then drives out those buying and selling in the temple, calling it a house of prayer for all nations. When the disciples see the tree withered, He teaches faith, prayer and forgiveness. The leaders challenge His authority, and He answers with a question about John's baptism.",
+   "expect": [
+    "A colt on which no one had ever sat (verse 2).",
+    "Mark alone records the words of all nations in the temple quotation (verse 17).",
+    "Believe that ye receive them, and ye shall have them (verse 24).",
+    "Forgive when you pray, so the Father can forgive you (verses 25 to 26)."
+   ],
+   "key": [
+    9,
+    17,
+    22,
+    23,
+    24,
+    25,
+    30
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Doctrine and Covenants 88:119",
+     "The Lord commanded the early Saints to build a house of prayer, a house of God, as the temple was meant to be."
+    ],
+    [
+     23,
+     23,
+     "Jacob 4:6",
+     "Jacob testifies that with unshaken faith his people could command in Jesus's name and even mountains would obey."
+    ],
+    [
+     25,
+     26,
+     "3 Nephi 13:14-15",
+     "To the Nephites the Savior also taught that the Father forgives us as we forgive others."
+    ],
+    [
+     9,
+     9,
+     "Psalms 118:26",
+     "The crowd's blessing on the one who comes in the name of the Lord is drawn from this psalm."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Jesus, teaching in the temple during His last week; Mark narrates.",
+   "to": "Chief priests and elders, Pharisees and Herodians, Sadducees, a thoughtful scribe, the crowd, and His disciples.",
+   "where": "In the temple courts Jesus tells the parable of husbandmen who kill the owner's beloved son, and the leaders know it is about them. Pharisees and Herodians ask about taxes, and He answers render to Caesar. Sadducees mock the resurrection, and He shows that God is God of the living. A scribe asks for the first commandment and is told he is not far from the kingdom. Jesus warns against proud scribes, then points His disciples to a poor widow whose two mites were more than all the rich gave.",
+   "expect": [
+    "The beloved son is sent last of all (verse 6).",
+    "Love God with all heart, soul, mind and strength (verse 30).",
+    "A scribe who is not far from the kingdom of God (verse 34).",
+    "The widow cast in all she had, even all her living (verses 43 to 44)."
+   ],
+   "key": [
+    6,
+    10,
+    17,
+    27,
+    30,
+    31,
+    34,
+    44
+   ],
+   "links": [
+    [
+     29,
+     30,
+     "Deuteronomy 6:4-5",
+     "Jesus quotes the Shema, Israel's daily confession that the Lord is one and must be loved with all the heart."
+    ],
+    [
+     41,
+     44,
+     "Omni 1:26",
+     "Amaleki invites us to offer our whole souls to Christ, as the widow gave all she had."
+    ],
+    [
+     41,
+     44,
+     "Moroni 7:6-8",
+     "Mormon teaches that a gift counts before God only when given with real intent, not grudgingly."
+    ],
+    [
+     10,
+     11,
+     "Psalms 118:22",
+     "The psalm of the rejected stone becoming the head of the corner, which Jesus applies to Himself."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Jesus, prophesying privately on the Mount of Olives.",
+   "to": "Peter, James, John and Andrew, who ask when the temple will fall and what the signs will be.",
+   "where": "As Jesus leaves the temple a disciple admires its great stones, and Jesus foretells that every one will be thrown down, as happened when Rome destroyed the temple in AD 70. On the Mount of Olives four disciples ask privately about the signs. He warns of deceivers, wars, persecution before councils, the abomination of desolation and great affliction, then of His coming in clouds with power and the gathering of the elect. He ends with the fig tree and a repeated command to watch.",
+   "expect": [
+    "Only four disciples hear this discourse, named in Mark alone (verse 3).",
+    "The gospel must first be published among all nations (verse 10).",
+    "The Spirit will give words to those brought before rulers (verse 11).",
+    "The closing charge to all: Watch (verses 33 to 37)."
+   ],
+   "key": [
+    2,
+    5,
+    10,
+    13,
+    26,
+    31,
+    32,
+    37
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Joseph Smith—Matthew 1:1-55",
+     "Joseph Smith's inspired revision of the Olivet prophecy clarifies which signs belong to Jerusalem's fall and which to the Second Coming."
+    ],
+    [
+     24,
+     27,
+     "Doctrine and Covenants 45:39-44",
+     "The Lord retells these signs for our day: the sun darkened, stars falling, and His coming in the clouds with power."
+    ],
+    [
+     32,
+     32,
+     "Doctrine and Covenants 49:7",
+     "Modern revelation confirms that no one, not even the angels, knows the day and hour of His coming."
+    ],
+    [
+     33,
+     37,
+     "Doctrine and Covenants 133:10-11",
+     "The Lord calls all people to prepare and watch, for they know neither the day nor the hour."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Mark narrates the anointing, the Last Supper, Gethsemane, the arrest, the trial and Peter's denial.",
+   "to": "A woman who anoints Jesus, Judas, the Twelve, Peter, James and John, and the high priest's council.",
+   "where": "Two days before Passover, about AD 33, a woman pours costly spikenard on Jesus in Bethany, and Judas goes to the chief priests. In an upper room Jesus foretells His betrayal and gives the bread and cup as His body and blood. In Gethsemane He falls to the ground and prays, Abba, Father, that the cup might pass, yet yields to the Father's will while His disciples sleep. Judas betrays Him with a kiss, the council condemns Him when He declares I am, and Peter denies Him three times.",
+   "expect": [
+    "She hath done what she could (verse 8).",
+    "Mark preserves the Aramaic word Abba, an intimate name for Father (verse 36).",
+    "A young man flees naked, a detail only Mark gives (verses 51 to 52).",
+    "Jesus plainly answers I am when asked if He is the Christ (verse 62)."
+   ],
+   "key": [
+    8,
+    9,
+    22,
+    24,
+    34,
+    36,
+    38,
+    62
+   ],
+   "links": [
+    [
+     33,
+     36,
+     "Mosiah 3:7",
+     "King Benjamin foretold anguish so great that blood would come from every pore."
+    ],
+    [
+     33,
+     36,
+     "Alma 7:11-13",
+     "Alma teaches that the Savior took upon Him our pains, sicknesses and sins so He could succor His people."
+    ],
+    [
+     22,
+     24,
+     "Moroni 4:3",
+     "The sacrament prayer on the bread, given among the Nephites, asks that we eat in remembrance of His body."
+    ],
+    [
+     27,
+     27,
+     "Zechariah 13:7",
+     "The prophecy Jesus quotes about the shepherd struck and the sheep scattered."
+    ],
+    [
+     18,
+     20,
+     "Psalms 41:9",
+     "The psalm speaks of a trusted friend who ate bread with the sufferer and turned against him."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Mark narrates the trial before Pilate, the Crucifixion and the burial.",
+   "to": "Pilate, the crowd and soldiers, Simon of Cyrene, a Roman centurion, the watching women, and Joseph of Arimathea.",
+   "where": "At dawn the council hands Jesus over to Pilate, the Roman governor, in Jerusalem, about AD 33. Jesus says almost nothing. Stirred by the chief priests, the crowd chooses Barabbas and cries Crucify him, and Pilate gives in. Soldiers mock Him in purple with a crown of thorns, Simon of Cyrene carries His cross, and He is crucified at the third hour between two thieves. After three hours of darkness He cries out and dies, the temple veil tears, and a centurion confesses Him the Son of God. Joseph of Arimathea buries Him.",
+   "expect": [
+    "Jesus answers nothing, and Pilate marvels (verses 3 to 5).",
+    "Simon of Cyrene is named with his sons Alexander and Rufus, likely known to Mark's readers (verse 21).",
+    "The Aramaic cry Eloi, Eloi from Psalm 22 (verse 34).",
+    "A Gentile soldier is the first in Mark to call Him the Son of God after His death (verse 39)."
+   ],
+   "key": [
+    2,
+    5,
+    15,
+    17,
+    25,
+    34,
+    38,
+    39
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Mosiah 14:7",
+     "Abinadi quoted Isaiah's prophecy that the Messiah would be oppressed yet open not His mouth."
+    ],
+    [
+     28,
+     28,
+     "Isaiah 53:12",
+     "Isaiah foretold that the Servant would be numbered with the transgressors."
+    ],
+    [
+     15,
+     20,
+     "2 Nephi 6:9",
+     "Jacob was shown that after the Lord came in the flesh, His own people would scourge and crucify Him."
+    ],
+    [
+     33,
+     33,
+     "Helaman 14:27",
+     "Samuel the Lamanite foretold darkness over the face of the earth at the Savior's death."
+    ],
+    [
+     34,
+     34,
+     "Psalms 22:1",
+     "The Savior's cry is the first line of this psalm of suffering that ends in trust and praise."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Mark narrates; an angel at the tomb and the risen Lord speak.",
+   "to": "Mary Magdalene, Mary the mother of James, and Salome, then the doubting disciples and the eleven.",
+   "where": "Very early on the first day of the week, the women bring spices to the tomb near Jerusalem, wondering who will roll away the stone. They find it moved and a young man in white who tells them Jesus is risen and to tell His disciples and Peter. Verses 9 to 20, missing from some of the oldest manuscripts but kept in the King James Version, tell of appearances to Mary Magdalene, to two disciples and to the eleven, the commission to preach to every creature, and His ascension.",
+   "expect": [
+    "The angel singles out Peter, who had denied Him (verse 7).",
+    "The disciples at first do not believe the witnesses (verses 11 to 14).",
+    "Believe and be baptized, the Great Commission in Mark's words (verses 15 to 16).",
+    "Signs follow those who believe, words Moroni also records (verses 17 to 18)."
+   ],
+   "key": [
+    6,
+    7,
+    9,
+    15,
+    16,
+    17,
+    19,
+    20
+   ],
+   "links": [
+    [
+     15,
+     18,
+     "Mormon 9:22-24",
+     "Moroni records nearly the same commission and promised signs as words Jesus spoke to His disciples."
+    ],
+    [
+     17,
+     18,
+     "Doctrine and Covenants 84:65-72",
+     "The Lord repeats to latter-day elders the signs that will follow those who believe."
+    ],
+    [
+     16,
+     16,
+     "3 Nephi 11:33-34",
+     "To the Nephites the Savior also taught that whoever believes and is baptized will be saved."
+    ],
+    [
+     9,
+     11,
+     "John 20:11-18",
+     "John tells the fuller story of Mary Magdalene meeting the risen Lord at the tomb."
+    ],
+    [
+     19,
+     19,
+     "Moroni 7:27",
+     "Mormon testifies that Christ ascended and sits on the right hand of God, claiming mercy for us."
+    ]
+   ]
   }
  },
  "insights": {},
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-05"
+ }
 }

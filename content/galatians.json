@@ -1,0 +1,369 @@
+{
+ "schema": 1,
+ "book": "Galatians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's urgent letter defending the gospel of grace, teaching that we are justified by faith in Christ and made free to live by the Spirit.",
+  "facts": [
+   [
+    "Written by",
+    "Paul the Apostle, with the brethren who were with him (1:1 to 2)"
+   ],
+   [
+    "Written to",
+    "The branches of the Church in Galatia, in what is now central Turkey (1:2)"
+   ],
+   [
+    "Written",
+    "Likely in the early 50s AD; scholars debate the exact date and place"
+   ],
+   [
+    "Length",
+    "6 chapters"
+   ]
+  ],
+  "setting": "Paul had preached in Galatia and organized branches made up largely of Gentile converts. After he left, Jewish Christian teachers arrived insisting that these converts must be circumcised and keep the law of Moses to be true members of God's covenant people. They also questioned whether Paul was a real Apostle. The same question troubled the whole Church and was taken up by the Apostles in Jerusalem (Acts 15). Paul writes with alarm and deep feeling. He shows that his gospel came by revelation from Christ, that even Peter had to be corrected on this point, and that Abraham himself was counted righteous through faith. The law of Moses served as a schoolmaster to bring Israel to Christ. Now all who are baptized into Christ are one, are Abraham's seed, and are called to use their freedom to serve one another in love.",
+  "themes": [
+   "One true gospel, received by revelation from Jesus Christ (1:6 to 12).",
+   "Justification by faith in Christ rather than by the works of the law (2:16, 20 to 21).",
+   "The covenant with Abraham and the law as a schoolmaster to Christ (3:6 to 9, 24).",
+   "Unity in Christ and adoption as heirs of God (3:26 to 29; 4:4 to 7).",
+   "Freedom in Christ, used to serve one another in love (5:1, 13 to 14).",
+   "Walking in the Spirit and bearing its fruit (5:16 to 25)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Paul's gospel and his authority",
+    "Paul's call by revelation and his dealings with Peter, James and John."
+   ],
+   [
+    3,
+    4,
+    "Faith, the law and Abraham's promise",
+    "Arguments from scripture and experience that the promise comes through faith in Christ."
+   ],
+   [
+    5,
+    6,
+    "Freedom and life in the Spirit",
+    "Standing fast in liberty, the fruit of the Spirit and bearing one another's burdens."
+   ]
+  ],
+  "expect": [
+   "An urgent, even stern tone, with no thanksgiving at the start (1:6).",
+   "Paul's own life story used as evidence for his message (1:13 to 2:14).",
+   "Close reading of Old Testament passages about Abraham, Sarah and Hagar (3:6 to 18; 4:21 to 31).",
+   "Practical counsel at the end about kindness, giving and doing good (6:1 to 10)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, an Apostle called by Jesus Christ and God the Father, writing with the brethren who were with him.",
+   "to": "The branches of the Church in Galatia, a region in what is now central Turkey.",
+   "where": "Paul writes to branches he had founded in Galatia, likely in the early 50s AD, though scholars debate the exact date and which Galatian towns he means. Since he left, teachers had come insisting that Gentile converts must be circumcised and keep the law of Moses. Shocked that the Saints had turned so quickly, Paul skips his usual thanksgiving and declares that there is no other gospel. To prove his message came from Christ and not from men, he tells his own story: a zealous persecutor turned preacher by revelation, who met Peter and James in Jerusalem only after three years.",
+   "expect": [
+    "No thanksgiving at the opening, only astonishment that they have turned to another gospel (verse 6).",
+    "A curse on anyone, even an angel, who preaches a different gospel (verses 8 to 9).",
+    "Paul's gospel received by revelation of Jesus Christ, not taught by men (verses 11 to 12).",
+    "Paul's story from persecutor to preacher, and his visit with Peter and James (verses 13 to 19)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    12,
+    15,
+    16
+   ],
+   "links": [
+    [
+     6,
+     9,
+     "3 Nephi 11:39-40",
+     "The risen Lord warns that whoever declares more or less than His doctrine builds on a sandy foundation."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 18:34-36",
+     "The Lord tells the first Apostles of this dispensation that His words are not of man but of Him."
+    ],
+    [
+     13,
+     16,
+     "Acts 9:3-6",
+     "Luke records the vision near Damascus in which the risen Jesus revealed Himself to Saul."
+    ],
+    [
+     15,
+     15,
+     "Jeremiah 1:5",
+     "Like Jeremiah, Paul felt he had been set apart by God before he was born."
+    ],
+    [
+     18,
+     19,
+     "Acts 9:26-28",
+     "Luke tells of Paul's first visit to Jerusalem, when Barnabas brought him to the Apostles."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, continuing his account of his dealings with the leaders in Jerusalem.",
+   "to": "The Galatian Saints, being told that Gentiles must live as Jews.",
+   "where": "Paul continues his history, likely written in the early 50s AD. Fourteen years after his conversion he went up to Jerusalem by revelation with Barnabas and Titus, an uncircumcised Greek. The leading Apostles, James, Peter and John, did not require Titus to be circumcised and gave Paul the right hand of fellowship for his mission to the Gentiles. Later at Antioch, Peter stopped eating with Gentile members when visitors from Jerusalem arrived, and Paul corrected him openly. Paul concludes that no one is justified by the works of the law, but by faith in Christ, who lives in him.",
+   "expect": [
+    "The right hand of fellowship from James, Peter and John (verse 9).",
+    "Paul confronting Peter at Antioch over eating with Gentiles (verses 11 to 14).",
+    "Justified by faith in Christ, not by the works of the law (verse 16).",
+    "I am crucified with Christ, yet Christ lives in me (verse 20)."
+   ],
+   "key": [
+    2,
+    5,
+    9,
+    11,
+    16,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Acts 15:1-2",
+     "Luke records the dispute over circumcision that sent Paul and Barnabas to the Apostles in Jerusalem."
+    ],
+    [
+     16,
+     16,
+     "2 Nephi 2:5",
+     "Lehi likewise teaches that by the law no flesh is justified."
+    ],
+    [
+     21,
+     21,
+     "Mosiah 13:28",
+     "Abinadi taught that salvation does not come by the law alone, but through the Atonement God would make."
+    ],
+    [
+     11,
+     14,
+     "Acts 10:28",
+     "Peter had earlier learned in vision that he should call no man common or unclean, the lesson he briefly forgot here."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, reasoning from scripture about faith, law and Abraham.",
+   "to": "The Galatian Saints, whom he calls foolish for turning back to the law.",
+   "where": "Paul now argues from experience and scripture, likely in the early 50s AD. The Galatians received the Spirit by believing the gospel, not by keeping the law of Moses. Abraham himself was counted righteous because he believed God, and the gospel was preached to him with the promise that all nations would be blessed through him. The law came 430 years later and cannot cancel that covenant. It served as a schoolmaster, a guardian leading Israel to Christ. Now all who are baptized into Christ have put on Christ, are one in Him, and are Abraham's seed and heirs of the promise.",
+   "expect": [
+    "Abraham believing God and it being counted for righteousness (verse 6).",
+    "The gospel preached beforehand to Abraham (verse 8).",
+    "The law as a schoolmaster to bring us to Christ (verse 24).",
+    "All one in Christ, and heirs of Abraham's promise (verses 27 to 29)."
+   ],
+   "key": [
+    6,
+    8,
+    11,
+    13,
+    24,
+    27,
+    28,
+    29
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "Abraham 2:9-11",
+     "The Book of Abraham records the promise that all who receive the gospel will be counted as Abraham's seed."
+    ],
+    [
+     28,
+     28,
+     "2 Nephi 26:33",
+     "Nephi teaches that the Lord invites all to come, black and white, bond and free, male and female."
+    ],
+    [
+     29,
+     29,
+     "Doctrine and Covenants 84:33-34",
+     "Those who are faithful to the priesthood become the seed of Abraham and the elect of God."
+    ],
+    [
+     19,
+     24,
+     "Mosiah 13:29-30",
+     "Abinadi explains that the strict law of Moses was given to keep a stiffnecked people in remembrance of God."
+    ],
+    [
+     13,
+     13,
+     "Deuteronomy 21:23",
+     "Paul quotes the law's statement that one hanged on a tree is accursed, which Christ bore for us."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, pleading as a parent with his spiritual children.",
+   "to": "The Galatian Saints, who were returning to observances of the law.",
+   "where": "Paul continues his argument, likely in the early 50s AD, with the picture of an heir who is treated like a servant until he comes of age. In the fulness of time God sent His Son, born of a woman, to redeem those under the law so that they could be adopted as sons and daughters who cry Abba, Father. Why then go back to bondage? Paul recalls with tenderness how the Galatians first received him during an illness, and says he labors as in childbirth until Christ is formed in them. He closes with an allegory of Hagar and Sarah, two mothers representing bondage and freedom.",
+   "expect": [
+    "In the fulness of time God sent forth His Son, made of a woman (verse 4).",
+    "The Spirit in our hearts crying Abba, Father (verse 6).",
+    "Paul's travail until Christ is formed in the Saints (verse 19).",
+    "Hagar and Sarah as an allegory of two covenants (verses 22 to 31)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    16,
+    19,
+    28
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "1 Nephi 11:18-21",
+     "Nephi saw in vision the virgin who was the mother of the Son of God, bearing the child in her arms."
+    ],
+    [
+     5,
+     7,
+     "Romans 8:15-17",
+     "Paul teaches the Romans the same truth: the Spirit of adoption cries Abba, Father, and makes us joint-heirs with Christ."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 84:38",
+     "The Lord promises that all that the Father has shall be given to those who receive Him."
+    ],
+    [
+     22,
+     23,
+     "Genesis 21:9-10",
+     "Paul's allegory draws on Sarah's request that Hagar and her son be sent away."
+    ],
+    [
+     27,
+     27,
+     "Isaiah 54:1",
+     "Paul quotes Isaiah's call for the barren woman to sing, for her children will be many."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul, urging the Saints to stand fast in Christian liberty.",
+   "to": "The Galatian Saints, pressured to be circumcised.",
+   "where": "Having made his argument, Paul now applies it, likely in the early 50s AD. Christ has made the Saints free, so they should not take up the yoke of bondage again. If they seek to be justified by circumcision and the law, Christ will profit them nothing; what matters is faith that works through love. Yet freedom is not license. Paul teaches that the whole law is fulfilled in loving one's neighbor, and he contrasts the works of the flesh with the fruit of the Spirit. Those who live in the Spirit should walk in the Spirit.",
+   "expect": [
+    "Stand fast in the liberty with which Christ has made us free (verse 1).",
+    "Faith which works by love (verse 6).",
+    "The whole law fulfilled in loving your neighbor (verse 14).",
+    "The works of the flesh compared with the fruit of the Spirit (verses 19 to 23)."
+   ],
+   "key": [
+    1,
+    6,
+    13,
+    14,
+    16,
+    22,
+    23,
+    25
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "2 Nephi 2:27",
+     "Lehi teaches that through the great Mediator we are free to choose liberty and eternal life."
+    ],
+    [
+     16,
+     17,
+     "2 Nephi 2:28-29",
+     "Lehi urges his sons to choose life by the will of the Holy Spirit rather than death by the will of the flesh."
+    ],
+    [
+     22,
+     23,
+     "Doctrine and Covenants 4:6",
+     "The qualities the Lord lists for those who serve Him overlap with the fruit of the Spirit."
+    ],
+    [
+     14,
+     14,
+     "Leviticus 19:18",
+     "Loving your neighbor as yourself comes from the law of Moses, which Paul says it fulfills."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Paul, closing the letter in his own large handwriting.",
+   "to": "The Galatian Saints, and especially those who are spiritual.",
+   "where": "Paul ends his letter, likely in the early 50s AD, with practical counsel. Those who are spiritual should gently restore a member caught in a fault and bear one another's burdens. Each person will reap what he sows, so the Saints should not grow weary in doing good. Taking the pen himself, Paul writes in large letters that those pushing circumcision only want to avoid persecution and boast in others' flesh. He will glory only in the cross of Christ. What counts is becoming a new creature, and he bears in his body the marks of the Lord Jesus.",
+   "expect": [
+    "Restoring the fallen in a spirit of meekness and bearing one another's burdens (verses 1 to 2).",
+    "Whatever a man sows, that shall he also reap (verses 7 to 8).",
+    "Not growing weary in well doing (verse 9).",
+    "Glorying only in the cross, and becoming a new creature (verses 14 to 15)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Mosiah 18:8",
+     "Those baptized at the waters of Mormon covenanted to bear one another's burdens, that they may be light."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 64:33",
+     "The Lord says not to be weary in well doing, for out of small things comes that which is great."
+    ],
+    [
+     7,
+     8,
+     "Mosiah 7:30",
+     "Limhi recalls the Lord's word that those who sow filthiness will reap the chaff in the whirlwind."
+    ],
+    [
+     14,
+     14,
+     "2 Nephi 33:6",
+     "Nephi likewise glories in his Jesus, who redeemed his soul from hell."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

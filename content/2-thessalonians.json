@@ -1,0 +1,201 @@
+{
+ "schema": 1,
+ "book": "2 Thessalonians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A short follow-up letter that comforts persecuted Saints and corrects the idea that the Lord's coming had already arrived.",
+  "facts": [
+   [
+    "Written by",
+    "Paul, with Silvanus and Timothy (1:1; 3:17)"
+   ],
+   [
+    "Written",
+    "Likely about AD 51, a short time after 1 Thessalonians"
+   ],
+   [
+    "Written to",
+    "The church at Thessalonica in Macedonia"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "Not long after his first letter, Paul learned that the Thessalonian Saints were still enduring persecution and that some had been shaken by a report, possibly a forged letter, that the day of Christ had already come (2:2). Some members had apparently stopped working, perhaps believing the end was so near that daily labor no longer mattered. Paul, likely still in Corinth with Silas and Timothy, writes to steady them. He teaches that certain events, including a falling away and the revealing of a man of sin, must come first, and he calls the idle back to honest work. Some scholars question whether Paul wrote it, but the letter claims his authorship and he signs it with his own hand (3:17).",
+  "themes": [
+   "God's justice for the persecuted and for their persecutors (1:5 to 8).",
+   "The glory of Christ's coming with His angels (1:7 to 10).",
+   "A falling away before the Second Coming (2:3).",
+   "Loving the truth as protection from deception (2:10 to 12).",
+   "Honest work and steady well doing while waiting for the Lord (3:10 to 13)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Comfort in persecution",
+    "Thanks for growing faith and the promise of Christ's just judgment."
+   ],
+   [
+    2,
+    2,
+    "The day is not yet",
+    "The falling away and the man of sin that come before the Lord's return."
+   ],
+   [
+    3,
+    3,
+    "Work while you wait",
+    "Prayer, warnings against idleness and Paul's signature."
+   ]
+  ],
+  "expect": [
+   "Much shorter and sterner than 1 Thessalonians.",
+   "A difficult prophecy about the man of sin in chapter 2.",
+   "Practical, almost blunt counsel about work in chapter 3."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, with Silvanus and Timothy.",
+   "to": "The church at Thessalonica, still under persecution.",
+   "where": "Paul writes again, likely a short time after his first letter, about AD 51 and probably from Corinth. Paul thanks God that the Saints' faith is growing and their love abounding despite persecution. He assures them that God is just: their suffering shows they are being made worthy of His kingdom, and when the Lord Jesus is revealed from heaven with His angels in flaming fire, He will give rest to the faithful and judgment to those who reject God and the gospel. Paul prays that God will count them worthy of their calling and that Christ's name will be glorified in them.",
+   "expect": [
+    "Growing faith and abounding charity amid trials (verses 3 to 4).",
+    "Christ revealed from heaven in flaming fire (verses 7 to 8).",
+    "Christ glorified in His Saints (verses 10 and 12)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     7,
+     8,
+     "Doctrine and Covenants 133:41-42",
+     "Modern revelation describes the Lord's presence at His coming as melting fire, like Paul's flaming fire."
+    ],
+    [
+     8,
+     9,
+     "Malachi 4:1",
+     "Malachi foretold a burning day of the Lord for the proud and wicked, which Paul's words recall."
+    ],
+    [
+     4,
+     5,
+     "Matthew 5:10-12",
+     "Jesus taught that persecution for His sake brings great reward in heaven, as Paul tells the suffering Saints."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, with Silvanus and Timothy.",
+   "to": "Saints at Thessalonica unsettled by claims that the day of Christ had already come.",
+   "where": "Some in Thessalonica had been alarmed by a message, perhaps a letter falsely claiming to be from Paul, that the day of Christ was at hand. Paul calms them: that day will not come until there is first a falling away and a man of sin, the son of perdition, is revealed, exalting himself above God. The mystery of iniquity is already at work, but the Lord will destroy the Wicked one at His coming. Those who refuse to love the truth will be deceived. Paul thanks God that the Saints were chosen to salvation and urges them to stand fast and hold to what they were taught.",
+   "expect": [
+    "A falling away that must come before the Second Coming, which Latter-day Saints read as foretelling the Great Apostasy (verse 3).",
+    "The man of sin who sets himself up as God (verses 3 to 4).",
+    "Receiving the love of the truth as protection against deception (verse 10).",
+    "Stand fast and hold the teachings you received (verse 15)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    13,
+    15
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Joseph Smith—History 1:19",
+     "In the First Vision Joseph Smith learned that the churches of his day had a form of godliness but denied its power, a fruit of the falling away."
+    ],
+    [
+     3,
+     3,
+     "Amos 8:11-12",
+     "Amos foresaw a famine of hearing the words of the Lord, another prophecy Latter-day Saints link to an apostasy."
+    ],
+    [
+     4,
+     4,
+     "Isaiah 14:13-14",
+     "Like the man of sin, Lucifer in Isaiah seeks to exalt his throne and be like the Most High."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 11:4",
+     "Isaiah foretold that the Messiah would slay the wicked with the breath of His lips, as Paul says of Christ's coming."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, signing with his own hand.",
+   "to": "The Saints at Thessalonica, including some who had stopped working.",
+   "where": "Paul asks for prayers that the word of the Lord will spread and that he will be delivered from wicked men, and he trusts the Lord to keep the Saints. Then he addresses a problem: some members were living idly, perhaps expecting the Lord's immediate return, and acting as busybodies. Paul reminds them that he and his companions worked night and day to set an example, and he repeats his rule that anyone who will not work should not eat. The faithful should not grow weary in doing good, and those who disobey should be admonished as brothers, not treated as enemies. Paul signs the letter himself.",
+   "expect": [
+    "Prayer that the word may have free course (verse 1).",
+    "If any would not work, neither should he eat (verse 10).",
+    "Be not weary in well doing (verse 13).",
+    "Paul's own handwriting as a mark of a genuine letter (verse 17)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    8,
+    10,
+    13,
+    15,
+    17
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Doctrine and Covenants 42:42",
+     "The Lord tells the Saints not to be idle, since the idler should not eat the laborer's bread."
+    ],
+    [
+     8,
+     9,
+     "Acts 20:34",
+     "Paul reminds the Ephesian elders that his own hands supplied his needs, the same example he gives here."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 64:33",
+     "The Lord repeats Paul's counsel not to be weary in well-doing, for small things lead to great ones."
+    ],
+    [
+     14,
+     15,
+     "3 Nephi 18:32",
+     "The risen Lord asks the Nephites to keep ministering to those who stray, much like Paul's admonish him as a brother."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

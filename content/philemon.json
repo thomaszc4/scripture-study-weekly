@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "book": "Philemon",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A short, personal letter in which Paul asks a Christian slave owner to welcome back a runaway slave, Onesimus, as a brother in Christ.",
+  "facts": [
+   [
+    "Written by",
+    "Paul, with Timothy named as joining him (1:1)"
+   ],
+   [
+    "Written to",
+    "Philemon, a believer whose home hosted a branch of the Church, likely at Colossae (1:2)"
+   ],
+   [
+    "When",
+    "About AD 60 to 62, while Paul was a prisoner, traditionally in Rome"
+   ],
+   [
+    "Length",
+    "1 chapter, 25 verses"
+   ]
+  ],
+  "setting": "Philemon was a believer, likely in Colossae in Asia Minor, whose house served as a meeting place for the Saints. His slave Onesimus had left him, apparently under a cloud, and somehow found Paul, who was then a prisoner. Through Paul, Onesimus accepted the gospel. Roman law gave masters great power over runaway slaves, so his return was a real risk. Paul sent him home, likely alongside Tychicus, who carried the letter to the Colossians (Colossians 4:7 to 9). Rather than command, Paul appeals to Philemon's love and offers to pay any debt himself. The letter is a window into how the gospel reshaped relationships inside the early Church.",
+  "themes": [
+   "Love over command: Paul chooses to appeal rather than order (1:8 to 9).",
+   "Conversion changes a person: Onesimus, whose name means useful, has become useful indeed (1:10 to 11).",
+   "Brotherhood in Christ that reaches across social rank (1:16).",
+   "Standing in for another and paying a debt, a small picture of the Savior's role (1:17 to 19).",
+   "Gratitude for faithful Saints who refresh others (1:4 to 7)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "A plea for Onesimus",
+    "Greeting and thanks, Paul's appeal for Onesimus, his offer to pay, and closing greetings."
+   ]
+  ],
+  "expect": [
+   "A warm, tactful tone, with gentle wordplay and personal touches.",
+   "Familiar names from Paul's other letters, such as Mark, Luke and Epaphras.",
+   "No direct ruling on slavery as an institution, but a principle that undercuts it."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, a prisoner for Christ, writing with Timothy.",
+   "to": "Philemon, along with Apphia, Archippus and the Saints who met in Philemon's house.",
+   "where": "Paul writes from prison, about AD 60 to 62, likely in Rome, to a friend in Colossae. Philemon's slave Onesimus had run away and later joined the Church through Paul. Now Paul sends him home with a request: receive him not merely as a servant but as a dear brother. Paul offers to cover any loss himself and hints that Philemon will do even more than asked. The letter shows the gospel turning a broken relationship into a family bond.",
+   "expect": [
+    "Paul's choice to plead out of love rather than use his authority to command (verses 8 to 9).",
+    "The play on the name Onesimus, meaning useful, once unprofitable and now profitable (verses 10 to 11).",
+    "Paul's offer to take on whatever Onesimus owes, charging it to his own account (verses 18 to 19).",
+    "The hope that Philemon will receive Onesimus forever, as a brother in the Lord (verses 15 to 16)."
+   ],
+   "key": [
+    6,
+    9,
+    10,
+    11,
+    16,
+    17,
+    18,
+    21
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Colossians 4:9",
+     "Onesimus travels with Tychicus to Colossae, where Paul calls him a faithful and beloved brother who is one of them."
+    ],
+    [
+     23,
+     24,
+     "Colossians 4:10-14",
+     "The same companions, Aristarchus, Mark, Epaphras, Luke and Demas, send greetings in the letter to the Colossians."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 121:41-42",
+     "Paul leads by persuasion and love unfeigned rather than command, the pattern the Lord gives for using priesthood influence."
+    ],
+    [
+     16,
+     16,
+     "Galatians 3:28",
+     "In Christ there is neither bond nor free; Onesimus returns as a brother, not just a servant."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

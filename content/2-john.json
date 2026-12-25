@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "book": "2 John",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A brief note from John urging a beloved congregation to keep walking in truth and love and to turn away teachers who deny Christ came in the flesh.",
+  "facts": [
+   [
+    "Written by",
+    "The elder, traditionally John the Apostle (1:1)"
+   ],
+   [
+    "Written to",
+    "The elect lady and her children, likely a local congregation, though possibly a woman and her family (1:1)"
+   ],
+   [
+    "When",
+    "Likely about AD 90 to 100"
+   ],
+   [
+    "Length",
+    "1 chapter, 13 verses"
+   ]
+  ],
+  "setting": "Second John is one of the shortest books in the Bible, about the length of a single sheet of papyrus. The elder writes to the elect lady and her children. Many think this is a figure for a branch of the Church and its members, with the elect sister of the last verse being another branch, though some read it as a real woman and her family. The same false teaching that 1 John answers was spreading, carried by traveling teachers who denied that Jesus Christ came in the flesh. Since early Christians depended on hospitality, John warns the believers not to host and support such teachers. He hopes to visit soon and speak face to face.",
+  "themes": [
+   "Walking in truth (1:4).",
+   "The old commandment to love one another (1:5).",
+   "Love shown by keeping commandments (1:6).",
+   "Guarding against deceivers who deny Christ came in the flesh (1:7 to 11)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Truth and love",
+    "Greeting, a call to love and obey, a warning about deceivers and a closing hope to visit."
+   ]
+  ],
+  "expect": [
+   "Many words and ideas shared with 1 John.",
+   "A warm, personal tone in very few lines."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The elder, traditionally John the Apostle.",
+   "to": "The elect lady and her children, likely a branch of the Church and its members.",
+   "where": "Writing late in the first century, John rejoices that some of the lady's children are walking in truth. He repeats the commandment heard from the beginning, to love one another, and explains that love means walking in God's commandments. Then he warns that many deceivers have gone out who deny that Jesus Christ came in the flesh. Whoever stays in the doctrine of Christ has both the Father and the Son. Believers should not welcome such teachers into their homes or wish them success. John closes hoping to visit and talk face to face.",
+   "expect": [
+    "The phrase walking in truth, which ties this letter to 3 John (verse 4).",
+    "Love defined as walking after His commandments (verse 6).",
+    "A warning not to give hospitality to deceivers (verses 10 to 11).",
+    "John's wish to speak face to face rather than with paper and ink (verse 12)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 25:3",
+     "The Lord calls Emma Smith an elect lady, the same title used here."
+    ],
+    [
+     5,
+     6,
+     "John 13:34-35",
+     "The commandment from the beginning: love one another as Jesus loved us."
+    ],
+    [
+     6,
+     6,
+     "John 14:15",
+     "Jesus ties love to obedience: If ye love me, keep my commandments."
+    ],
+    [
+     9,
+     9,
+     "2 Nephi 31:21",
+     "Nephi calls the doctrine of Christ the only true doctrine of the Father, Son and Holy Ghost."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

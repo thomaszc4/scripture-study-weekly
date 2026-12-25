@@ -1,0 +1,336 @@
+{
+ "schema": 1,
+ "book": "Ephesians",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's letter on God's eternal plan to unite all things in Christ, and on living as one Church built on Him.",
+  "facts": [
+   [
+    "Written by",
+    "Paul (1:1), traditionally while a prisoner in Rome (3:1; 4:1)"
+   ],
+   [
+    "Written",
+    "About AD 60 to 62"
+   ],
+   [
+    "Written to",
+    "The Saints at Ephesus, and likely other churches in the province of Asia"
+   ],
+   [
+    "Length",
+    "6 chapters"
+   ]
+  ],
+  "setting": "Ephesus was a leading city of the Roman province of Asia, famous for its great temple to the goddess Artemis (Diana). Paul spent about three years there on his third mission, teaching daily and seeing the word spread through the region (Acts 19; 20:31). Ephesians is traditionally counted among the prison epistles, written while Paul was under guard, likely in Rome, and carried by Tychicus along with Colossians (6:21 to 22). A few early manuscripts lack the words at Ephesus, so many scholars think it was meant to circulate among several congregations. Unlike most of Paul's letters, it answers no single crisis. Instead it lifts the reader's eyes to God's eternal purposes and then shows how those purposes shape family, Church and daily life.",
+  "themes": [
+   "God's plan, laid before the world began, to gather all things together in Christ (1:4, 10).",
+   "Salvation as God's gift of grace, received through faith and shown in good works (2:8 to 10).",
+   "Jew and Gentile made one household on the foundation of apostles and prophets (2:14 to 20).",
+   "Church offices given to perfect the Saints and bring them to unity (4:11 to 13).",
+   "Putting off the old self and putting on the new (4:22 to 24).",
+   "Standing firm in the whole armor of God (6:11 to 17)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "God's eternal plan in Christ",
+    "Praise for blessings in Christ, grace that saves, and the mystery of Gentiles made fellow heirs."
+   ],
+   [
+    4,
+    6,
+    "Walking worthy of the calling",
+    "Unity and Church order, new life in Christ, the household, and the armor of God."
+   ]
+  ],
+  "expect": [
+   "Very long sentences of praise, especially in chapter 1.",
+   "The phrases in Christ and in heavenly places again and again.",
+   "Many parallels with Colossians, which was likely written at the same time."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, writing as an apostle and, by tradition, as a prisoner in Rome.",
+   "to": "The Saints at Ephesus and faithful believers in Christ everywhere.",
+   "where": "Paul opens his letter, likely written from Roman imprisonment about AD 60 to 62, with one long burst of praise (verses 3 to 14). He rejoices that God chose His people before the world was made, redeemed them through Christ's blood, and sealed them with the Holy Spirit of promise. He then prays that the Saints' eyes of understanding will be opened to see Christ raised above every power and made head of the Church. The chapter sets the tone for the whole letter: God's eternal plan, centered in Christ.",
+   "expect": [
+    "A long hymn of blessing that names the Father, the Son and the Holy Spirit in turn (verses 3 to 14).",
+    "The phrase dispensation of the fulness of times, when all things are gathered in Christ (verse 10).",
+    "Being sealed by the Holy Spirit of promise as a pledge of a future inheritance (verses 13 to 14).",
+    "A prayer for the spirit of wisdom and revelation (verses 17 to 19)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    10,
+    13,
+    17,
+    18,
+    22
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Doctrine and Covenants 27:13",
+     "The Lord repeats Paul's words about gathering all things in one in the dispensation of the fulness of times, now applied to the latter days."
+    ],
+    [
+     4,
+     5,
+     "Abraham 3:22-23",
+     "Abraham sees noble spirits chosen before they were born, giving context to Paul's teaching that God chose His people before the world was made."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 76:53",
+     "Modern revelation describes the faithful as sealed by the Holy Spirit of promise, the same phrase Paul uses."
+    ],
+    [
+     20,
+     22,
+     "Psalms 110:1",
+     "Christ seated at God's right hand with all things under His feet echoes this royal psalm."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul.",
+   "to": "Gentile converts in Ephesus who were once outside the covenant.",
+   "where": "Paul reminds the Ephesian Saints what they were before conversion: spiritually dead, following the ways of the world. God, rich in mercy, made them alive with Christ, and Paul stresses that this is a gift of grace received through faith. He then speaks to Gentile believers, once strangers to the covenants of Israel, and declares that Christ's sacrifice has broken down the wall that divided Jew from Gentile. Both now form one household built on apostles and prophets, with Christ as the chief cornerstone, growing together into a holy temple.",
+   "expect": [
+    "Saved by grace through faith as the gift of God (verses 8 to 9), followed at once by the good works God prepared (verse 10).",
+    "The middle wall of partition, likely an image drawn from the barrier that kept Gentiles out of the temple's inner courts (verse 14).",
+    "The Church pictured as a building on the foundation of apostles and prophets (verses 19 to 22)."
+   ],
+   "key": [
+    4,
+    5,
+    8,
+    10,
+    14,
+    19,
+    20,
+    22
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "2 Nephi 25:23",
+     "Nephi also teaches that we are saved by grace, adding after all we can do, a helpful companion to Paul's words."
+    ],
+    [
+     20,
+     20,
+     "Isaiah 28:16",
+     "Isaiah foretold a precious corner stone laid in Zion, the image Paul applies to Christ."
+    ],
+    [
+     20,
+     22,
+     "Helaman 5:12",
+     "Helaman likewise urges building on the rock of the Redeemer as the only sure foundation."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, calling himself a prisoner of Jesus Christ for the Gentiles.",
+   "to": "The Gentile Saints in Ephesus.",
+   "where": "Writing from prison, Paul explains the mystery revealed to him: that Gentiles are fellow heirs with Israel and members of the same body in Christ. He sees his calling to preach this to the nations as an unearned gift, calling himself less than the least of the Saints. The chapter then turns to one of Paul's most tender prayers. Kneeling before the Father, he asks that the Saints be strengthened by the Spirit, have Christ dwell in their hearts, and know a love of Christ that goes beyond knowledge. It closes with praise to God, who can do far more than we ask.",
+   "expect": [
+    "The mystery now revealed to apostles and prophets: Gentiles share the promise (verses 5 to 6).",
+    "Paul's humility about his own calling (verse 8).",
+    "The Father from whom every family in heaven and earth is named (verses 14 to 15).",
+    "A prayer to grasp the breadth, length, depth and height of Christ's love (verses 17 to 19)."
+   ],
+   "key": [
+    5,
+    6,
+    8,
+    9,
+    15,
+    17,
+    19,
+    20
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Acts 10:34-35",
+     "Peter's vision and Cornelius's conversion first opened the gospel to Gentiles, the mystery Paul now explains."
+    ],
+    [
+     9,
+     9,
+     "Moses 1:33",
+     "God tells Moses He created worlds without number by the Son, matching Paul's note that God created all things by Jesus Christ."
+    ],
+    [
+     17,
+     19,
+     "1 Nephi 11:22",
+     "Nephi learns that the love of God is most desirable above all things, the same love Paul prays the Saints will know."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul.",
+   "to": "The Saints at Ephesus, urged to live up to their calling.",
+   "where": "Paul now turns from doctrine to daily life, beginning the practical half of his letter. He pleads for unity, built on one Lord, one faith and one baptism, and explains that the risen Christ gave apostles, prophets, evangelists, pastors and teachers to perfect the Saints until all reach unity and maturity. Such a Church keeps members from being tossed about by every wind of doctrine. Paul then contrasts the old self with the new: put off lying, anger, theft and corrupt speech, and put on kindness and forgiveness, just as God for Christ's sake has forgiven us.",
+   "expect": [
+    "Seven ones that bind the Church together (verses 4 to 6).",
+    "Church officers given to perfect the Saints, a passage Latter-day Saints treasure as a pattern for an organized church (verses 11 to 14).",
+    "Be angry but do not sin, and do not let the sun set on your anger (verse 26).",
+    "Do not grieve the Holy Spirit, by whom you are sealed (verse 30)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    11,
+    12,
+    13,
+    14,
+    32
+   ],
+   "links": [
+    [
+     11,
+     13,
+     "Articles of Faith 1:6",
+     "Joseph Smith names the same offices of the Primitive Church that Paul lists as given to perfect the Saints."
+    ],
+    [
+     5,
+     5,
+     "Mosiah 18:21",
+     "Alma likewise asks the baptized at the waters of Mormon to have one faith and one baptism, with hearts knit in unity."
+    ],
+    [
+     8,
+     8,
+     "Psalms 68:18",
+     "Paul adapts this psalm of the Lord ascending on high and leading captivity captive."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 138:18-19",
+     "President Joseph F. Smith's vision shows Christ visiting the spirits of the dead, shedding light on His descent into the lower parts."
+    ],
+    [
+     26,
+     26,
+     "Psalms 4:4",
+     "Paul's counsel to be angry and sin not likely echoes this psalm as it read in the Greek Old Testament."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul.",
+   "to": "The Saints at Ephesus, including wives, husbands and households.",
+   "where": "Paul continues his counsel on Christian living. He asks the Saints to imitate God as dear children and to walk in love as Christ did, giving Himself as an offering. They once lived in darkness but are now light in the Lord, so they should avoid immorality, use their time wisely and be filled with the Spirit rather than wine, singing and giving thanks. The chapter ends with counsel on marriage, framed by mutual submission (verse 21) and centered on Christ's self-giving love for the Church as the model for a husband's love.",
+   "expect": [
+    "Children of light who expose darkness (verses 8 to 13).",
+    "Redeeming the time, an image of buying back opportunities (verse 16).",
+    "Be filled with the Spirit, shown in songs and thanksgiving (verses 18 to 20).",
+    "Marriage as a great mystery that points to Christ and the Church (verses 25 to 32)."
+   ],
+   "key": [
+    2,
+    8,
+    14,
+    16,
+    18,
+    20,
+    25,
+    31
+   ],
+   "links": [
+    [
+     31,
+     31,
+     "Genesis 2:24",
+     "Paul quotes the Creation account of a man and wife becoming one flesh to teach about Christ and the Church."
+    ],
+    [
+     14,
+     14,
+     "Isaiah 60:1",
+     "The call to awake and receive Christ's light likely draws on Isaiah's invitation to arise and shine."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 25:12",
+     "The Lord's word that the song of the heart is a prayer to Him matches Paul's call to sing in the heart to the Lord."
+    ],
+    [
+     25,
+     27,
+     "Revelation 19:7-8",
+     "John also pictures the Church as a bride made ready, clothed in the righteousness of the Saints."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Paul.",
+   "to": "Children, parents, servants and masters, then all the Saints.",
+   "where": "Paul finishes his household counsel: children are to honor their parents, fathers are not to provoke their children but raise them in the Lord, and servants and masters are to treat each other as before a Master in heaven. Then comes the letter's famous closing image. Since the real battle is against spiritual powers of darkness, the Saints must put on the whole armor of God: truth, righteousness, the gospel of peace, faith, salvation and the word of God, joined to constant prayer. Paul asks for prayers that he can speak boldly as an ambassador in chains, and sends Tychicus with news.",
+   "expect": [
+    "The first commandment with a promise, quoted from the Ten Commandments (verses 2 to 3).",
+    "Each piece of armor linked to a gospel virtue (verses 14 to 17).",
+    "Paul calls himself an ambassador in bonds (verse 20)."
+   ],
+   "key": [
+    1,
+    4,
+    10,
+    11,
+    12,
+    13,
+    17,
+    18
+   ],
+   "links": [
+    [
+     13,
+     17,
+     "Doctrine and Covenants 27:15-18",
+     "The Lord repeats Paul's whole armor of God almost word for word in an 1830 revelation, promising His Spirit as the sword."
+    ],
+    [
+     2,
+     3,
+     "Exodus 20:12",
+     "Paul quotes the fifth commandment and its promise of long life."
+    ],
+    [
+     14,
+     17,
+     "Isaiah 59:17",
+     "Isaiah pictures the Lord Himself wearing a breastplate of righteousness and helmet of salvation, armor Paul passes to the Saints."
+    ],
+    [
+     4,
+     4,
+     "Mosiah 4:14-15",
+     "King Benjamin also teaches parents to raise children in truth and soberness rather than strife."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

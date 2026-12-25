@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "book": "James",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A practical letter of wisdom teaching that true faith shows itself in patience, controlled speech, care for the poor and good works.",
+  "facts": [
+   [
+    "Written by",
+    "James, traditionally the brother of the Lord and a leader of the Church in Jerusalem (1:1)"
+   ],
+   [
+    "Written to",
+    "The twelve tribes scattered abroad, Jewish Christians living outside Judea (1:1)"
+   ],
+   [
+    "When",
+    "Likely about AD 45 to 62, before James's death"
+   ],
+   [
+    "Length",
+    "5 chapters"
+   ]
+  ],
+  "setting": "James was likely the brother of Jesus who did not believe during the Savior's ministry but became a witness of the Resurrection and later a leader in Jerusalem, prominent at the council in Acts 15. He writes to scattered Jewish believers, many of them poor and pressured by wealthy neighbors. His letter is less a single argument than a string of wise counsels, much like the book of Proverbs or the Sermon on the Mount, which it often echoes. Its practical focus on doing and not just hearing has made it beloved. For Latter-day Saints it holds special meaning, because James 1:5 led the young Joseph Smith to pray in the spring of 1820.",
+  "themes": [
+   "Trials that refine faith and build patience (1:2 to 4; 5:7 to 11).",
+   "Asking God for wisdom in faith (1:5 to 6).",
+   "Being doers of the word, not hearers only (1:22).",
+   "Faith that is alive through works (2:17 to 26).",
+   "Taming the tongue and seeking wisdom from above (3:2 to 18).",
+   "Humility before God and care for the poor (2:5; 4:10; 5:4)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Trials, wisdom and doing the word",
+    "Patience in trials, asking God, the source of temptation and pure religion."
+   ],
+   [
+    2,
+    2,
+    "Faith that works",
+    "No favoritism toward the rich, and faith shown through deeds."
+   ],
+   [
+    3,
+    4,
+    "The tongue and true wisdom",
+    "Controlling speech, heavenly wisdom, humility and trusting God's will."
+   ],
+   [
+    5,
+    5,
+    "Patience and prayer",
+    "Warning to the rich, patience until the Lord comes, and the prayer of faith."
+   ]
+  ],
+  "expect": [
+   "Short, punchy commands, about one in every two verses.",
+   "Many echoes of the Sermon on the Mount.",
+   "The verse that inspired the First Vision (1:5)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "James, who calls himself a servant of God and of the Lord Jesus Christ, traditionally the Lord's brother.",
+   "to": "The twelve tribes scattered abroad, meaning believers living away from the homeland.",
+   "where": "James likely writes from Jerusalem, where he led the Church, sometime about AD 45 to 62. His letter reads like a collection of wise sayings. He opens by teaching that trials build patience, and that anyone who lacks wisdom may ask God, who gives freely. He explains that temptation comes from our own desires, not from God, who is the source of every good gift. He ends by urging believers to be doers of the word and defines pure religion as caring for widows and orphans while staying unspotted from the world. Verse 5 later led Joseph Smith to the Sacred Grove.",
+   "expect": [
+    "Trials described as a test that produces patience (verses 2 to 4); the Joseph Smith Translation reads afflictions for temptations in verse 2.",
+    "The promise that God gives wisdom liberally to those who ask in faith (verses 5 to 6).",
+    "The image of a hearer who looks in a mirror and forgets his own face (verses 22 to 25).",
+    "A short definition of pure religion (verse 27)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    12,
+    17,
+    22,
+    27
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Joseph Smith—History 1:11-13",
+     "Young Joseph Smith read this verse, felt its power and decided to ask of God, leading to the First Vision."
+    ],
+    [
+     17,
+     17,
+     "Moroni 7:12",
+     "Mormon teaches that all things which are good come of God, as every good gift comes from the Father of lights."
+    ],
+    [
+     22,
+     25,
+     "Matthew 7:24-26",
+     "The Savior likens those who hear and do His sayings to a wise man building on rock."
+    ],
+    [
+     27,
+     27,
+     "Mosiah 4:26",
+     "King Benjamin asks his people to feed the hungry, clothe the naked and visit the sick to retain a remission of sins."
+    ]
+   ]
+  },
+  "2": {
+   "who": "James.",
+   "to": "Believers who were favoring the rich and claiming faith without matching deeds.",
+   "where": "James tackles two problems in the congregations. First, members were giving the best seats to the wealthy and pushing the poor aside, though God has chosen the poor to be rich in faith. He calls this a breach of the royal law to love one's neighbor. Second, some claimed faith yet ignored a brother or sister in need. James answers that faith without works is dead, pointing to Abraham's offering of Isaac and Rahab's protection of the spies. His teaching complements Paul's: true faith always shows itself in action.",
+   "expect": [
+    "A vivid scene of a rich man and a poor man entering the same meeting (verses 2 to 4).",
+    "The royal law, Thou shalt love thy neighbour as thyself (verse 8).",
+    "The repeated claim that faith without works is dead (verses 17, 20 and 26).",
+    "Abraham called the Friend of God (verse 23)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    10,
+    13,
+    17,
+    18,
+    26
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Leviticus 19:18",
+     "The law of Moses commands Israel to love thy neighbour as thyself, which James calls the royal law."
+    ],
+    [
+     15,
+     16,
+     "Mosiah 4:16-19",
+     "King Benjamin warns against turning away the beggar, since we are all beggars before God."
+    ],
+    [
+     21,
+     23,
+     "Genesis 15:6",
+     "Abram believed the Lord, and it was counted to him for righteousness, the verse James cites."
+    ],
+    [
+     14,
+     26,
+     "2 Nephi 25:23",
+     "Nephi teaches that we are saved by grace after all we can do, joining faith and effort as James does."
+    ],
+    [
+     1,
+     6,
+     "Jacob 2:17",
+     "Jacob urges the Nephites to think of their brethren as themselves and share their substance."
+    ]
+   ]
+  },
+  "3": {
+   "who": "James.",
+   "to": "Believers, especially those wishing to be teachers, warned about the power of the tongue.",
+   "where": "James turns to speech. Those who teach face a stricter judgment, he says, because everyone stumbles, and the tongue is the hardest part to control. Using everyday images, a bit in a horse's mouth, a ship's small rudder and a spark that sets a forest ablaze, he shows how something small steers or destroys much. It is wrong to bless God and curse people made in His image with the same mouth. He closes by contrasting earthly wisdom, full of envy and strife, with wisdom from above, which is pure, peaceable and full of mercy.",
+   "expect": [
+    "Word pictures of a bit, a rudder and a small fire (verses 3 to 6).",
+    "The point that no one can fully tame the tongue (verse 8).",
+    "A fountain that cannot give both sweet and bitter water (verses 11 to 12).",
+    "A list of the qualities of wisdom from above (verse 17)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    8,
+    10,
+    13,
+    17,
+    18
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Mosiah 4:30",
+     "King Benjamin warns that we must watch our thoughts, words and deeds or perish."
+    ],
+    [
+     9,
+     12,
+     "Moroni 7:11",
+     "Mormon uses the same image: a bitter fountain cannot bring forth good water."
+    ],
+    [
+     6,
+     10,
+     "Matthew 12:34-37",
+     "Jesus teaches that the mouth speaks from the heart and that words will justify or condemn us."
+    ]
+   ]
+  },
+  "4": {
+   "who": "James.",
+   "to": "Believers caught up in quarrels, worldliness, judging one another and confident planning.",
+   "where": "James traces quarrels back to selfish desires. People fight and covet, yet lack what they want because they do not ask, or ask for the wrong reasons. Friendship with the world, he warns, is enmity with God. His remedy is humility: submit to God, resist the devil, draw near to God, and He will draw near. He then forbids speaking evil of a brother, since only God is judge. Finally he warns merchants who plan a year ahead without God, for life is a vapor; they should say, If the Lord will.",
+   "expect": [
+    "Unanswered prayers explained by asking amiss (verses 2 to 3).",
+    "A series of short commands: submit, resist, draw nigh, cleanse, humble yourselves (verses 7 to 10).",
+    "Life compared to a mist that soon vanishes (verse 14).",
+    "A one verse definition of the sin of omission (verse 17)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    14,
+    17
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Proverbs 3:34",
+     "The proverb James quotes: God gives grace to the lowly."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 88:63",
+     "The Lord promises in modern revelation, Draw near unto me and I will draw near unto you."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 112:10",
+     "Be humble, and the Lord will lead you by the hand and answer your prayers."
+    ],
+    [
+     13,
+     15,
+     "Luke 12:19-20",
+     "The parable of the rich fool who planned for many years but lost his life that night."
+    ]
+   ]
+  },
+  "5": {
+   "who": "James.",
+   "to": "Rich oppressors first, then suffering believers waiting for the Lord's coming.",
+   "where": "James ends with a prophet's warning to the rich who hoarded wealth and cheated their workers; their rotting riches will testify against them. He then encourages the faithful to be patient like a farmer waiting for rain, since the Lord's coming draws near, and to look to the prophets and Job as examples. He forbids casual oaths. His closing counsel is about prayer: pray in trouble, sing when happy, call the elders to anoint and pray over the sick, and confess faults to one another. Elijah shows the power of a righteous person's prayer.",
+   "expect": [
+    "The cries of unpaid laborers reaching the ears of the Lord of sabaoth, meaning hosts (verse 4).",
+    "The patience of Job and the farmer as models (verses 7 to 11).",
+    "Instructions for anointing and blessing the sick, still followed in the Church today (verses 14 to 15).",
+    "Elijah's prayers that closed and opened the heavens (verses 17 to 18)."
+   ],
+   "key": [
+    7,
+    8,
+    11,
+    13,
+    14,
+    15,
+    16,
+    20
+   ],
+   "links": [
+    [
+     14,
+     15,
+     "Doctrine and Covenants 42:44",
+     "The Lord directs that elders be called to pray for and lay hands on the sick in His name."
+    ],
+    [
+     17,
+     18,
+     "1 Kings 18:42-45",
+     "Elijah prays on Carmel and a small cloud grows into a great rain."
+    ],
+    [
+     11,
+     11,
+     "Job 42:10-12",
+     "The end of the Lord in Job's story: He blessed Job's latter days more than his beginning."
+    ],
+    [
+     12,
+     12,
+     "Matthew 5:34-37",
+     "Jesus teaches swear not at all, but let your yea be yea, the same counsel James gives."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 18:15-16",
+     "The Lord describes the great joy of bringing even one soul to Him."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

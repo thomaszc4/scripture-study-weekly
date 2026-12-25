@@ -1,0 +1,919 @@
+{
+ "schema": 1,
+ "book": "Romans",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Paul's fullest explanation of the gospel: all have sinned, and all may be made right with God through faith in Jesus Christ and His grace.",
+  "facts": [
+   [
+    "Written by",
+    "The Apostle Paul, with Tertius as his scribe (1:1; 16:22)"
+   ],
+   [
+    "Written to",
+    "The Saints in Rome, Jewish and Gentile believers Paul had not yet met"
+   ],
+   [
+    "When",
+    "Likely about AD 56 to 57, near the end of Paul's third mission"
+   ],
+   [
+    "Where",
+    "Probably Corinth, before Paul carried an offering to Jerusalem (15:25 to 26)"
+   ],
+   [
+    "Length",
+    "16 chapters"
+   ]
+  ],
+  "setting": "By the mid 50s AD a church of both Jewish and Gentile believers had grown up in Rome, the capital of the empire, though no Apostle had yet founded it. Paul, planning to carry an offering to the poor in Jerusalem and then travel west to Spain, writes ahead to introduce himself and his message. Tension between Jewish and Gentile members, and questions about the law of Moses, shape much of the letter. Paul argues that Jews and Gentiles alike have sinned, that no one is justified by the works of the law, and that God's righteousness comes by grace through faith in Christ. He then asks what this means for Israel's covenant, and closes with practical counsel for life in the Church. Acts tells how Paul did reach Rome a few years later, as a prisoner. Latter-day Saints read Romans alongside the Book of Mormon's teachings on grace, the Fall and the Atonement.",
+  "themes": [
+   "All have sinned and need a Savior, Jew and Gentile alike (3:23).",
+   "Justification by grace through faith in Jesus Christ (3:24 to 26; 5:1).",
+   "Adam and Christ: death came through one, and life through the other (5:12 to 19).",
+   "New life through baptism and the Spirit, as children and heirs of God (6:3 to 4; 8:14 to 17).",
+   "God's covenant with Israel is not forgotten; Gentiles are grafted in, and Israel will be gathered (11:17 to 26).",
+   "Love as the fulfilling of the law, shown in daily life and patience with one another (12:9 to 21; 13:8 to 10)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "All under sin",
+    "Paul's greeting and theme, then the case that Gentiles and Jews alike need God's righteousness."
+   ],
+   [
+    4,
+    5,
+    "Justified by faith",
+    "Abraham as the pattern of faith, and peace with God through Christ, the second Adam."
+   ],
+   [
+    6,
+    8,
+    "New life in Christ",
+    "Dying to sin in baptism, the struggle with the flesh, and life in the Spirit."
+   ],
+   [
+    9,
+    11,
+    "Israel in God's plan",
+    "Why many in Israel stumbled, how Gentiles were grafted in, and the promise that Israel will be saved."
+   ],
+   [
+    12,
+    15,
+    "Living the gospel",
+    "A living sacrifice, gifts in one body, respect for government, love, and patience with the weak."
+   ],
+   [
+    16,
+    16,
+    "Greetings",
+    "Personal greetings to many Saints in Rome and a closing doxology."
+   ]
+  ],
+  "expect": [
+   "Long, carefully reasoned arguments, often answering an imagined objector with God forbid.",
+   "Many quotations from the Old Testament, especially Isaiah and the Psalms.",
+   "Words such as justified, grace, faith, law and works used again and again in specific senses.",
+   "A shift at chapter 12 from doctrine to practical counsel."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Paul, an Apostle called to the gospel, writing a letter.",
+   "to": "The Saints in Rome, a church of Jewish and Gentile believers that Paul had not yet visited.",
+   "where": "Paul likely writes from Corinth about AD 56 to 57, near the end of his third mission. He introduces himself and his message: Jesus Christ, descended from David and declared the Son of God with power by the Resurrection. He longs to visit Rome and states his theme, that the gospel is the power of God to save everyone who believes, Jew and Gentile. He then begins to show why all need it, describing how people who knew God through His creation turned to idols and fell into many sins.",
+   "expect": [
+    "Paul's theme in verses 16 to 17: he is not ashamed of the gospel, and the just shall live by faith.",
+    "The teaching that creation itself witnesses of God, leaving people without excuse (verses 19 to 20).",
+    "A downward slide that begins with not honoring God or giving thanks (verses 21 to 25).",
+    "A long list of sins showing humanity's need for a Savior (verses 28 to 32)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    16,
+    17,
+    20,
+    21,
+    25
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "2 Nephi 2:8",
+     "Lehi also teaches that the Messiah takes up His life again by the power of the Spirit, the first to rise from the dead."
+    ],
+    [
+     16,
+     16,
+     "1 Nephi 8:25-28",
+     "In Lehi's dream some who tasted the fruit grew ashamed under mockery and fell away, the opposite of Paul's stand."
+    ],
+    [
+     17,
+     17,
+     "Habakkuk 2:4",
+     "Paul's key text, the just shall live by faith, comes from the prophet Habakkuk."
+    ],
+    [
+     19,
+     20,
+     "Alma 30:44",
+     "Alma tells Korihor that the earth and the planets in their orbits all witness of a Supreme Creator."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Paul, reasoning with an imagined listener.",
+   "to": "The Roman Saints, especially those who judged others while trusting in the law and circumcision.",
+   "where": "Continuing his argument, Paul turns from the Gentile world to anyone who condemns others while doing the same things. God's goodness and patience are meant to lead people to repentance, and He will judge every person by his works, Jew and Gentile alike, with no partiality. Gentiles without the law can show it written in their hearts, while those who teach the law must live it. Paul concludes that a true Jew is one inwardly, and that real circumcision is of the heart, by the Spirit.",
+   "expect": [
+    "The warning in verse 1 that judging others condemns ourselves when we do the same.",
+    "God's goodness leading us to repentance (verse 4).",
+    "Judgment according to works for all, because God shows no partiality (verses 6 to 11).",
+    "Circumcision of the heart as the true mark of belonging to God (verses 28 to 29)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    11,
+    13,
+    15,
+    29
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Alma 41:3",
+     "Alma teaches that justice requires people to be judged by their works and the desires of their hearts."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 38:16",
+     "The Lord declares again in modern revelation that He is no respecter of persons."
+    ],
+    [
+     12,
+     15,
+     "2 Nephi 9:25-26",
+     "Jacob explains how the Atonement covers those who never had the law, which fits Paul's point about Gentiles without the law."
+    ],
+    [
+     28,
+     29,
+     "Deuteronomy 30:6",
+     "Moses promised that the Lord would circumcise Israel's hearts to love Him, the inward circumcision Paul describes."
+    ],
+    [
+     28,
+     29,
+     "Moroni 7:6-8",
+     "Mormon teaches that outward offerings without real intent count for nothing, much as Paul says outward signs alone do not."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Paul, answering objections in a running argument.",
+   "to": "The Roman Saints, both Jewish and Gentile believers.",
+   "where": "Paul grants that Israel had a great advantage, since God entrusted them with His word, but he insists that Jews and Gentiles alike are under sin. He strings together lines from the Psalms and Isaiah to show that no one is righteous on his own, and that the law reveals sin rather than removing it. Then comes the turning point: God's righteousness is now shown through faith in Jesus Christ to all who believe. All have sinned, and all may be justified freely by His grace through Christ's redemption, so that God is both just and the one who justifies. Faith does not cancel the law but upholds it.",
+   "expect": [
+    "A chain of Old Testament quotations proving that none are righteous by their own merit (verses 10 to 18).",
+    "The famous verse 23: all have sinned and come short of the glory of God.",
+    "Justification freely by grace through Christ's redemption and His blood (verses 24 to 26).",
+    "Paul's insistence in verse 31 that faith establishes the law rather than voiding it."
+   ],
+   "key": [
+    2,
+    10,
+    20,
+    22,
+    23,
+    24,
+    26,
+    31
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Psalms 14:1-3",
+     "Paul draws his opening lines from this psalm: there is none that does good, no, not one."
+    ],
+    [
+     20,
+     20,
+     "Mosiah 13:28",
+     "Abinadi teaches the same: salvation does not come by the law alone, but through the Atonement."
+    ],
+    [
+     23,
+     23,
+     "Alma 34:9",
+     "Amulek likewise says all are fallen and lost, and must perish without the Atonement."
+    ],
+    [
+     24,
+     24,
+     "2 Nephi 2:6-7",
+     "Lehi teaches that redemption comes through the Holy Messiah, full of grace, who offers Himself for sin."
+    ],
+    [
+     25,
+     26,
+     "Alma 42:15",
+     "Alma explains that the Atonement lets God be a perfect, just God and a merciful God also, like Paul's just and justifier."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Paul, teaching through the example of Abraham.",
+   "to": "The Roman Saints, especially Jewish believers who prized descent from Abraham.",
+   "where": "To show that righteousness has always come through faith, Paul turns to Abraham, the father of Israel. Genesis says Abraham believed God and it was counted to him for righteousness, and that happened before he was circumcised. So Abraham is the father of all who believe, circumcised or not, and David also speaks of the blessedness of those whose sins are forgiven. Abraham trusted God's promise of a son when he was about a hundred years old, giving glory to God. Paul says this was written for us too, who believe in God who raised Jesus for our justification.",
+   "expect": [
+    "The key text from Genesis 15:6, quoted in verse 3 and returned to throughout the chapter.",
+    "Abraham declared righteous before circumcision, making him father of Gentile believers too (verses 10 to 12).",
+    "Grace and the promise held together in verse 16; the Joseph Smith Translation of this verse speaks of faith and works, through grace.",
+    "Abraham's faith described as strong, not staggering, fully persuaded God could do what He promised (verses 19 to 21)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    11,
+    16,
+    20,
+    21,
+    25
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Genesis 15:6",
+     "Paul's main text: Abraham believed the Lord, and it was counted to him for righteousness."
+    ],
+    [
+     7,
+     8,
+     "Psalms 32:1-2",
+     "Paul quotes David's psalm on the blessedness of those whose sins are forgiven and covered."
+    ],
+    [
+     11,
+     12,
+     "Abraham 2:10",
+     "The Lord promised Abraham that all who receive the gospel will be counted his seed and call him father."
+    ],
+    [
+     16,
+     16,
+     "2 Nephi 25:23",
+     "Nephi adds his witness that it is by grace we are saved, after all we can do."
+    ],
+    [
+     17,
+     18,
+     "Genesis 17:5",
+     "Paul quotes the promise behind Abraham's new name: a father of many nations."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Paul, teaching about peace with God through Christ.",
+   "to": "The Roman Saints, Jewish and Gentile believers together.",
+   "where": "Having shown that we are justified by faith, Paul now describes its fruits: peace with God, access to His grace, and hope that does not disappoint because God's love fills our hearts through the Holy Ghost. Even trials build patience, experience and hope. The proof of God's love is that Christ died for us while we were still sinners and enemies. Paul then compares Adam and Christ: through one man came sin and death to all, but through one man, Jesus Christ, comes a far greater gift of grace and life. Where sin abounded, grace abounded much more.",
+   "expect": [
+    "A chain of growth from tribulation to patience, experience and hope (verses 3 to 5).",
+    "God's love shown in that Christ died for us while we were yet sinners (verse 8).",
+    "The only use of the word atonement in the King James New Testament (verse 11).",
+    "Adam and Christ set side by side: one brought death, the other brings life (verses 12 to 19)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    10,
+    11,
+    12,
+    19
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Mosiah 23:21-22",
+     "Alma's people learned that the Lord tries His people's patience and faith, and lifts up those who trust Him."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 34:3",
+     "The Lord testifies that He so loved the world that He gave His own life, as Paul proclaims here."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 2:22-25",
+     "Lehi explains the purpose of the Fall Paul describes: Adam fell that men might be, and men are that they might have joy."
+    ],
+    [
+     12,
+     19,
+     "Articles of Faith 1:2-3",
+     "These articles state that we answer for our own sins, not Adam's, and that all may be saved through Christ's Atonement."
+    ],
+    [
+     18,
+     19,
+     "Mosiah 3:16",
+     "King Benjamin's angel teaches the same parallel: as in Adam people fall, so Christ's blood atones."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Paul, answering the question of whether grace gives license to sin.",
+   "to": "The Roman Saints, who had been baptized into Christ.",
+   "where": "If grace abounds where sin abounds, should we keep sinning? Paul's answer is a firm no. Baptism means being buried with Christ in His death and rising to walk in newness of life, as He rose from the dead. Our old self is crucified with Him, so we should count ourselves dead to sin and alive to God. We become servants of whomever we choose to obey, either sin, which leads to death, or righteousness, which leads to holiness. The chapter ends with a clear contrast: sin pays wages of death, but God gives eternal life as a gift through Jesus Christ.",
+   "expect": [
+    "Baptism pictured as burial and resurrection with Christ (verses 3 to 5).",
+    "The call to yield ourselves, body and mind, as instruments of righteousness (verse 13).",
+    "Every person serving one master or another, sin or obedience (verses 16 to 18).",
+    "The contrast in verse 23 between wages earned and a gift given."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    11,
+    13,
+    14,
+    16,
+    23
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Doctrine and Covenants 128:12",
+     "Modern revelation explains that baptism by immersion is in the likeness of death and resurrection, as Paul teaches."
+    ],
+    [
+     4,
+     4,
+     "Mosiah 18:13-14",
+     "Alma and Helam were buried in the water and came forth rejoicing, filled with the Spirit, a picture of new life."
+    ],
+    [
+     6,
+     6,
+     "Mosiah 3:19",
+     "Putting off the old self matches King Benjamin's call to put off the natural man and become a saint through Christ."
+    ],
+    [
+     16,
+     16,
+     "Alma 3:27",
+     "Mormon says each person receives wages from whom he chooses to obey, close to Paul's teaching on servants."
+    ],
+    [
+     23,
+     23,
+     "2 Nephi 2:27",
+     "Lehi teaches that we are free to choose liberty and eternal life through Christ, or captivity and death."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Paul, writing in the first person about the struggle with sin.",
+   "to": "The Roman Saints, especially those who know the law of Moses.",
+   "where": "Paul uses marriage to explain how believers are freed from the law: as a widow may marry again, so through Christ's death we are freed to belong to the risen Christ and bear fruit for God. The law itself is holy, just and good, yet it makes sin visible, and sin uses the commandment to deceive. Paul then describes, in very personal words, the war between wanting to do good and failing to do it. The Joseph Smith Translation adjusts several verses to show that this struggle is overcome only in Christ. The chapter ends with a cry for deliverance and thanks to God through Jesus Christ.",
+   "expect": [
+    "The marriage comparison for leaving the old covenant for Christ (verses 1 to 4).",
+    "Paul's defense of the law as holy, just and good (verse 12).",
+    "The honest description of doing what one hates and failing to do what one wants (verses 15 to 23).",
+    "The cry in verse 24 and the answer of thanks through Jesus Christ in verse 25."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    12,
+    15,
+    22,
+    24,
+    25
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Exodus 20:17",
+     "Paul's example of how the law reveals sin is the tenth commandment, thou shalt not covet."
+    ],
+    [
+     18,
+     24,
+     "2 Nephi 4:17-19",
+     "Nephi uses the same cry, O wretched man that I am, as he mourns his weakness yet trusts in God."
+    ],
+    [
+     24,
+     25,
+     "Alma 36:18-20",
+     "Alma's deliverance came when he cried out to Jesus for mercy, the same answer Paul gives."
+    ],
+    [
+     14,
+     23,
+     "Ether 12:27",
+     "The Lord promises that His grace is sufficient and that He will make weak things strong for the humble."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Paul, teaching about life in the Spirit.",
+   "to": "The Roman Saints, as children and heirs of God.",
+   "where": "Following the struggle of chapter 7, Paul declares that there is now no condemnation for those in Christ who walk after the Spirit. The Spirit gives life, while a carnal mind leads to death. Those led by the Spirit are children of God, crying Abba, Father, and if children then heirs, joint-heirs with Christ. Present sufferings cannot compare with the coming glory, for which all creation waits. The Spirit helps us pray, and all things work together for good to those who love God. The chapter closes with a soaring witness that nothing can separate us from the love of God in Christ Jesus.",
+   "expect": [
+    "The contrast between being carnally minded and spiritually minded (verses 5 to 6).",
+    "The Spirit bearing witness that we are God's children and heirs with Christ (verses 14 to 17).",
+    "Comfort for trials: all things working together for good (verses 18 and 28).",
+    "Paul's closing witness of God's unbreakable love (verses 31 to 39)."
+   ],
+   "key": [
+    1,
+    6,
+    14,
+    16,
+    17,
+    18,
+    28,
+    39
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "2 Nephi 9:39",
+     "Jacob uses almost the same words: to be carnally minded is death, and to be spiritually minded is life eternal."
+    ],
+    [
+     16,
+     17,
+     "Doctrine and Covenants 84:38",
+     "Modern revelation explains what it means to be heirs of God: all that the Father has will be given."
+    ],
+    [
+     26,
+     26,
+     "3 Nephi 19:24",
+     "The Nephite disciples were given what they should pray, as Paul says the Spirit helps us know how to pray."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 90:24",
+     "The Lord promises that all things will work together for good for those who pray, believe and keep covenants."
+    ],
+    [
+     29,
+     30,
+     "Alma 13:3",
+     "Alma explains how God calls people from before the world according to His foreknowledge, while leaving them free to choose."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Paul, writing with deep sorrow for his own people.",
+   "to": "The Roman Saints, as Paul wrestles with why many in Israel have not accepted Christ.",
+   "where": "Chapters 9 to 11 form one section on Israel's place in God's plan. Paul begins by saying he would almost give up his own salvation for his kinsmen, to whom belong the covenants, the law, the promises and Christ Himself according to the flesh. Yet God's word has not failed, for not all who descend from Israel are counted as Israel; the children of the promise are. Using Isaac, Jacob and Esau, Moses and Pharaoh, and the potter and the clay, Paul defends God's right to call whom He will. He concludes that Gentiles have found righteousness by faith while many in Israel stumbled by seeking it through the law.",
+   "expect": [
+    "Paul's anguish for Israel in verses 1 to 3, much like Moses pleading for his people.",
+    "The teaching that God's chosen people are the children of the promise, not simply of the flesh (verses 6 to 8).",
+    "Hard verses on election and hardening (verses 11 to 22), which Latter-day Saints read in light of foreordination and agency.",
+    "Christ as the stumbling stone laid in Zion (verses 32 to 33)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    8,
+    16,
+    21,
+    30,
+    33
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Exodus 32:32",
+     "Moses also offered to be blotted out of God's book if Israel could not be forgiven."
+    ],
+    [
+     6,
+     8,
+     "2 Nephi 30:2",
+     "Nephi teaches that the covenant people are those who repent and believe in Christ, Jew or Gentile."
+    ],
+    [
+     11,
+     13,
+     "Abraham 3:22-23",
+     "The Lord showed Abraham that some were chosen before they were born, a key to Paul's teaching on election."
+    ],
+    [
+     20,
+     21,
+     "Jeremiah 18:6",
+     "Paul's image of the potter and the clay comes from the Lord's words to Israel through Jeremiah."
+    ],
+    [
+     32,
+     33,
+     "Jacob 4:15-16",
+     "Jacob foresaw the Jews stumbling over the stone that would become their only sure foundation."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Paul, continuing his discussion of Israel and the gospel.",
+   "to": "The Roman Saints, with Israel's salvation on his heart.",
+   "where": "Paul prays that Israel will be saved. They have zeal for God but not according to knowledge, seeking their own righteousness instead of God's. Christ is the end, or goal, of the law. Drawing on Deuteronomy, Paul says the word of faith is near: confess Jesus as Lord and believe that God raised Him, and you will be saved, Jew or Greek alike, for whoever calls on the Lord will be saved. But people cannot call on One they have not heard, and cannot hear without a preacher who is sent. Faith comes by hearing the word of God, and the Lord still stretches out His hands to Israel all day long.",
+   "expect": [
+    "Zeal without knowledge, a caution for any sincere believer (verse 2).",
+    "Confessing with the mouth and believing in the heart (verses 9 to 10).",
+    "Paul's chain of questions in verses 14 to 15 that ends with preachers who are sent.",
+    "The principle in verse 17 that faith comes by hearing the word of God."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    9,
+    12,
+    13,
+    15,
+    17
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Joel 2:32",
+     "Paul quotes Joel: whoever calls on the name of the Lord will be saved, the same verse Peter used at Pentecost."
+    ],
+    [
+     14,
+     15,
+     "Doctrine and Covenants 42:11",
+     "Modern revelation explains how preachers are sent: ordained by one with authority, known to the Church."
+    ],
+    [
+     15,
+     15,
+     "Mosiah 15:15-17",
+     "Abinadi also praised the beautiful feet of those who publish peace, past, present and future."
+    ],
+    [
+     17,
+     17,
+     "Alma 32:28",
+     "Alma compares the word to a seed: when heard and given place, it grows into faith."
+    ],
+    [
+     21,
+     21,
+     "2 Nephi 28:32",
+     "The Lord says through Nephi that His arm is lengthened out all the day long to those who will repent."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Paul, concluding his teaching on Israel and the Gentiles.",
+   "to": "The Roman Saints, especially Gentile believers tempted to look down on Israel.",
+   "where": "Has God cast away His people? Paul, himself a Benjamite, answers no. As in Elijah's day, when seven thousand stayed faithful, a remnant remains by grace. Israel's stumbling has opened salvation to the Gentiles, and their future return will be like life from the dead. Paul pictures Israel as a cultivated olive tree: some natural branches were broken off for unbelief, and wild Gentile branches were grafted in. Gentiles must not boast, for God can graft the natural branches back in. When the fulness of the Gentiles has come in, all Israel will be saved. Paul ends in wonder at the depth of God's wisdom.",
+   "expect": [
+    "A remnant chosen by grace, like those who never bowed to Baal (verses 2 to 5).",
+    "The olive tree allegory of natural and wild branches (verses 16 to 24).",
+    "A warning to Gentile believers against pride, and a call to remember both God's goodness and severity (verses 18 to 22).",
+    "The promise that Israel will be gathered after the fulness of the Gentiles comes in (verses 25 to 26)."
+   ],
+   "key": [
+    1,
+    5,
+    11,
+    17,
+    20,
+    22,
+    25,
+    33
+   ],
+   "links": [
+    [
+     16,
+     24,
+     "Jacob 5:3-4",
+     "Zenos's allegory of the tame and wild olive trees, preserved by Jacob, gives Paul's image a fuller history of Israel."
+    ],
+    [
+     23,
+     24,
+     "1 Nephi 10:14",
+     "Lehi foretold that after the Gentiles received the gospel the natural branches would be grafted back in."
+    ],
+    [
+     2,
+     4,
+     "1 Kings 19:18",
+     "Paul recalls the Lord's answer to Elijah: seven thousand in Israel had not bowed to Baal."
+    ],
+    [
+     25,
+     25,
+     "1 Nephi 15:13",
+     "Nephi explains the fulness of the Gentiles: in the latter days the gospel goes to the Gentiles and then back to Israel."
+    ],
+    [
+     33,
+     33,
+     "Mosiah 4:9",
+     "King Benjamin likewise urges belief in God, whose wisdom is beyond what we can comprehend."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Paul, turning from doctrine to practical counsel.",
+   "to": "The Roman Saints, as members of one body in Christ.",
+   "where": "With the word therefore, Paul moves from eleven chapters of doctrine to how believers should live. In view of God's mercies, they should offer themselves as a living sacrifice and be transformed by a renewed mind rather than shaped by the world. Like parts of one body, members have different gifts, such as prophecy, ministering, teaching, giving and mercy, and each should use his gift well. Paul then gives a rapid list of Christian virtues: sincere love, brotherly kindness, hope, patience, prayer, hospitality, and blessing those who persecute. He closes by forbidding revenge and urging the Saints to overcome evil with good.",
+   "expect": [
+    "The call in verses 1 to 2 to be a living sacrifice and transformed in mind.",
+    "The Church as one body with many members and gifts (verses 4 to 8).",
+    "Short, memorable commands, such as rejoicing with those who rejoice and weeping with those who weep (verses 9 to 16).",
+    "Leaving vengeance to God and answering an enemy with kindness (verses 17 to 21)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    6,
+    10,
+    12,
+    15,
+    21
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "3 Nephi 9:19-20",
+     "The risen Christ replaced burnt offerings with the sacrifice of a broken heart and a contrite spirit, a living sacrifice."
+    ],
+    [
+     4,
+     8,
+     "Doctrine and Covenants 46:11-12",
+     "Modern revelation teaches that every member has a gift of the Spirit, given so that all may benefit."
+    ],
+    [
+     15,
+     15,
+     "Mosiah 18:8-9",
+     "At the waters of Mormon, the baptismal covenant includes mourning with those who mourn and comforting those in need."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 82:23",
+     "The Lord tells the Saints to leave judgment with Him, for He will repay, as Paul teaches here."
+    ],
+    [
+     20,
+     20,
+     "Proverbs 25:21-22",
+     "Paul quotes this proverb about feeding a hungry enemy and heaping coals of fire on his head."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Paul, giving counsel on citizenship and love.",
+   "to": "The Roman Saints, living in the capital of the empire.",
+   "where": "Writing to believers in Rome itself, likely in the early years of Nero's reign, Paul teaches that civil government is part of God's order and should be respected. Rulers are meant to restrain evil and reward good, so Christians should obey the law, pay taxes and give honor where it is due, for conscience's sake and not only out of fear. The only debt they should keep owing is love, because love fulfills all the commandments about our neighbor. Paul ends with urgency: the night is nearly over, so wake up, cast off the works of darkness, put on the armor of light, and put on the Lord Jesus Christ.",
+   "expect": [
+    "Respect for government and law as a matter of conscience (verses 1 to 7).",
+    "Love summed up as the fulfilling of the law (verses 8 to 10).",
+    "A wake-up call: salvation is nearer than when we first believed (verse 11).",
+    "The command to put on the armor of light and to put on Christ (verses 12 to 14)."
+   ],
+   "key": [
+    1,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Doctrine and Covenants 134:1",
+     "Latter-day Saints believe governments were instituted of God for people's good, a view close to Paul's."
+    ],
+    [
+     1,
+     1,
+     "Articles of Faith 1:12",
+     "The twelfth article of faith commits the Saints to be subject to rulers and to obey, honor and sustain the law."
+    ],
+    [
+     7,
+     7,
+     "Matthew 22:21",
+     "Paul's counsel to pay what is due echoes the Savior's teaching to render to Caesar what is Caesar's."
+    ],
+    [
+     9,
+     10,
+     "Matthew 22:39-40",
+     "Jesus taught that loving one's neighbor is one of the two commandments on which the whole law hangs."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 27:15-18",
+     "The Lord invites modern Saints to put on His whole armor, much like Paul's armor of light."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Paul, counseling a divided congregation.",
+   "to": "Roman Saints who disagreed about food and holy days, both the strong and the weak in faith.",
+   "where": "The Roman church included Jewish and Gentile believers with different habits. Some ate only vegetables, perhaps to avoid meat offered to idols, and some kept certain days as holy. Paul tells them to welcome one another without arguing over opinions. Each person answers to the Lord, and all will stand before Christ's judgment seat, so they should stop judging one another. Though no food is unclean in itself, those who feel free should not put a stumbling block before a brother. The kingdom of God is not about food and drink but righteousness, peace and joy in the Holy Ghost.",
+   "expect": [
+    "Paul's counsel to receive those weak in the faith without quarreling over opinions (verse 1).",
+    "Living and dying unto the Lord, because we belong to Him (verses 7 to 9).",
+    "Every knee bowing and every tongue confessing to God (verses 10 to 12).",
+    "Choosing to give up a freedom rather than cause another to stumble (verses 13, 15 and 21)."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    10,
+    12,
+    13,
+    17,
+    19
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Isaiah 45:23",
+     "Paul quotes the Lord's oath in Isaiah that every knee will bow to Him."
+    ],
+    [
+     10,
+     12,
+     "Mosiah 27:31",
+     "Alma's sons hear the same truth: at the last day every knee will bow and every tongue confess."
+    ],
+    [
+     13,
+     13,
+     "1 Corinthians 8:13",
+     "Paul applies the same principle in Corinth: he would give up meat rather than make his brother stumble."
+    ],
+    [
+     3,
+     4,
+     "Matthew 7:1-2",
+     "Paul's warning against judging another's servant echoes the Savior's command to judge not."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Paul, closing his teaching and sharing his travel plans.",
+   "to": "The Roman Saints, Jewish and Gentile believers together.",
+   "where": "Paul asks the strong to bear with the weak and to please their neighbors, as Christ did not please Himself. The scriptures were written for our learning and hope. He prays that Jew and Gentile will glorify God with one voice, and he gathers Old Testament passages showing that the Gentiles were always meant to praise God. Paul then explains his calling as minister to the Gentiles, having preached from Jerusalem to Illyricum. He plans to bring an offering from Macedonia and Achaia to the poor Saints in Jerusalem, then visit Rome on the way to Spain, and he asks them to pray for him.",
+   "expect": [
+    "The purpose of scripture in verse 4: learning, patience, comfort and hope.",
+    "A string of Old Testament passages about Gentiles praising God (verses 9 to 12).",
+    "Paul's prayer that the God of hope will fill them with joy and peace (verse 13).",
+    "His plans to carry aid to Jerusalem and then go to Rome and Spain (verses 23 to 28)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    7,
+    13,
+    16,
+    20,
+    30
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "1 Nephi 19:23",
+     "Nephi likened the scriptures to his people for their profit and learning, as Paul says they were written for ours."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 21:10",
+     "Paul quotes Isaiah's root of Jesse, to whom the Gentiles will seek, a chapter Nephi also preserved."
+    ],
+    [
+     13,
+     13,
+     "Moroni 7:41",
+     "Mormon explains what Christians hope for: life eternal through Christ's Atonement and Resurrection."
+    ],
+    [
+     20,
+     21,
+     "3 Nephi 20:45",
+     "The risen Christ quoted the same prophecy from Isaiah: those not told will see, and those who had not heard will consider."
+    ],
+    [
+     25,
+     27,
+     "1 Corinthians 16:1-3",
+     "Paul organized this collection for the poor Saints in Jerusalem in his letters to the Corinthians as well."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Paul, writing from Corinth through his scribe Tertius, who adds his own greeting in verse 22.",
+   "to": "The Saints in Rome, with greetings to many named men and women who served in the Church there.",
+   "where": "Paul closes his letter to Rome, likely written from Corinth about AD 57, with a long list of greetings. He commends Phebe, a servant of the church at Cenchrea near Corinth, who probably carried the letter. More than twenty people are greeted by name, many of them women who labored in the Lord. After a short warning against those who cause division, Paul ends with praise to God for a gospel once hidden and now made known to all nations. The chapter is a window into how personal and close the early Church was.",
+   "expect": [
+    "How many women are named and honored for their work, including Phebe, Priscilla, Mary, Tryphena, Tryphosa and Persis (verses 1 to 15).",
+    "A sudden warning to avoid those who cause divisions and deceive with smooth words (verses 17 to 18).",
+    "The scribe Tertius stepping forward to greet the readers himself (verse 22).",
+    "A closing hymn of praise for the mystery kept secret since the world began (verses 25 to 27)."
+   ],
+   "key": [
+    1,
+    3,
+    17,
+    19,
+    20,
+    25,
+    26
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Acts 18:2-3",
+     "Priscilla and Aquila, greeted here, first met Paul in Corinth, where they worked side by side as tentmakers."
+    ],
+    [
+     1,
+     2,
+     "Acts 18:18",
+     "Cenchrea, the home church of Phebe, was the port near Corinth where Paul stopped before sailing for Syria."
+    ],
+    [
+     17,
+     18,
+     "Jacob 7:4",
+     "Sherem shows what Paul warns of: a man who used flattery and smooth speech to lead others away from Christ."
+    ],
+    [
+     20,
+     20,
+     "Genesis 3:15",
+     "God bruising Satan under the Saints' feet echoes the first promise that the woman's seed would crush the serpent."
+    ],
+    [
+     25,
+     26,
+     "Doctrine and Covenants 76:7-10",
+     "The Lord promises the faithful that He will reveal the hidden mysteries of His kingdom kept from days of old."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}
