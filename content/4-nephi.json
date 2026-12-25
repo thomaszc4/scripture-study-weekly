@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "4 Nephi",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A single chapter covering nearly three centuries after Christ's visit: about two hundred years of Zion-like peace, then a slow return to pride, division and secret combinations.",
   "facts": [
@@ -64,6 +65,38 @@
     24,
     26,
     34
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Acts 4:32",
+     "The believers in Jerusalem also had all things common, with no one claiming goods as his own."
+    ],
+    [
+     15,
+     17,
+     "Moses 7:18",
+     "Enoch's people were called Zion because they were of one heart and mind with no poor among them."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 38:27",
+     "The Lord's command to be one, or we are not His, describes what these people became."
+    ],
+    [
+     24,
+     26,
+     "Mormon 8:36-37",
+     "Moroni sees the same sins in the latter days: costly apparel, pride and churches that love money more than the poor."
+    ],
+    [
+     30,
+     33,
+     "3 Nephi 28:19-22",
+     "These verses fulfill what Mormon told of the three disciples: prisons, furnaces and wild beasts could not harm them."
+    ]
    ]
   }
  },
@@ -208,6 +241,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

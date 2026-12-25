@@ -88,6 +88,38 @@
     1,
     21,
     23
+   ],
+   "links": [
+    [
+     1,
+     17,
+     "Luke 3:23-38",
+     "Luke gives a second genealogy of Jesus, tracing it back through David and Abraham to Adam."
+    ],
+    [
+     23,
+     23,
+     "Isaiah 7:14",
+     "This is the sign Isaiah gave King Ahaz, which Matthew sees fulfilled in the birth of Jesus."
+    ],
+    [
+     18,
+     20,
+     "Alma 7:10",
+     "Alma foretold that the Son of God would be born of Mary, a virgin, by the power of the Holy Ghost."
+    ],
+    [
+     18,
+     20,
+     "1 Nephi 11:18-20",
+     "Nephi saw in vision the virgin who would be the mother of the Son of God."
+    ],
+    [
+     21,
+     21,
+     "Mosiah 3:8",
+     "An angel told King Benjamin the Savior's name would be Jesus Christ and His mother would be called Mary."
+    ]
    ]
   },
   "2": {
@@ -102,6 +134,38 @@
     2,
     11,
     13
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Micah 5:2",
+     "The scribes answer Herod from Micah, who named Bethlehem as the birthplace of Israel's ruler."
+    ],
+    [
+     15,
+     15,
+     "Hosea 11:1",
+     "Hosea's words about God calling His son out of Egypt are applied to the young Jesus."
+    ],
+    [
+     17,
+     18,
+     "Jeremiah 31:15",
+     "Jeremiah's picture of Rachel weeping for her children is applied to the grief in Bethlehem."
+    ],
+    [
+     2,
+     2,
+     "Helaman 14:5",
+     "Samuel the Lamanite promised the Nephites a new star as a sign of the Savior's birth."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 1:21",
+     "On the other side of the world the new star appeared, just as Samuel had said."
+    ]
    ]
   },
   "3": {
@@ -117,6 +181,38 @@
     11,
     15,
     17
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "1 Nephi 10:7-10",
+     "Lehi foresaw a prophet who would cry in the wilderness and baptize the Messiah, the Lamb of God."
+    ],
+    [
+     3,
+     3,
+     "Isaiah 40:3",
+     "Matthew quotes Isaiah's voice crying in the wilderness to prepare the Lord's way."
+    ],
+    [
+     13,
+     17,
+     "2 Nephi 31:5-9",
+     "Nephi explains why the holy Son of God was baptized: to show obedience and mark the gate we must enter."
+    ],
+    [
+     17,
+     17,
+     "3 Nephi 11:7",
+     "The Father introduced His Beloved Son to the Nephites with nearly the same words."
+    ],
+    [
+     1,
+     6,
+     "Doctrine and Covenants 84:27-28",
+     "Modern revelation says John was ordained by an angel when eight days old to make straight the Lord's way."
+    ]
    ]
   },
   "4": {
@@ -168,17 +264,113 @@
   "5": {
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
-   "where": "On a mountain in Galilee: the Sermon on the Mount begins. Compare 3 Nephi 12."
+   "where": "On a mountain in Galilee: the Sermon on the Mount begins. Compare 3 Nephi 12.",
+   "links": [
+    [
+     3,
+     3,
+     "3 Nephi 12:1-3",
+     "In the Nephite sermon the Savior first blesses those who believe and adds that the poor in spirit come unto Him."
+    ],
+    [
+     3,
+     12,
+     "Luke 6:20-23",
+     "Luke records a shorter set of blessings spoken to the disciples on a plain."
+    ],
+    [
+     17,
+     18,
+     "3 Nephi 15:4-5",
+     "After His Resurrection the Lord tells the Nephites the law of Moses is now fulfilled in Him."
+    ],
+    [
+     38,
+     38,
+     "Exodus 21:24",
+     "This is the law of equal penalty that Jesus quotes and then raises to a higher standard."
+    ],
+    [
+     48,
+     48,
+     "3 Nephi 12:48",
+     "As the risen Lord He adds Himself: be perfect even as I, or your Father, is perfect."
+    ]
+   ]
   },
   "6": {
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
-   "where": "The Sermon on the Mount continues. Compare 3 Nephi 13."
+   "where": "The Sermon on the Mount continues. Compare 3 Nephi 13.",
+   "links": [
+    [
+     9,
+     13,
+     "3 Nephi 13:9-13",
+     "The Nephite version of the Lord's Prayer is shorter, without the requests for the kingdom to come and for daily bread."
+    ],
+    [
+     9,
+     13,
+     "Luke 11:2-4",
+     "Luke places the prayer after a disciple asks Jesus to teach them how to pray."
+    ],
+    [
+     19,
+     21,
+     "Jacob 2:18-19",
+     "Jacob teaches to seek the kingdom of God before riches, and then to use riches to bless others."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 88:67",
+     "Modern revelation promises that an eye single to God's glory fills the whole body with light."
+    ],
+    [
+     25,
+     25,
+     "3 Nephi 13:25",
+     "In the Nephite sermon the Savior turns to the twelve He has chosen when He tells them to take no thought for food and clothing."
+    ]
+   ]
   },
   "7": {
    "who": "Jesus.",
    "to": "His disciples and the multitudes.",
-   "where": "The Sermon on the Mount ends. Compare 3 Nephi 14."
+   "where": "The Sermon on the Mount ends. Compare 3 Nephi 14.",
+   "links": [
+    [
+     1,
+     5,
+     "3 Nephi 14:1-5",
+     "The risen Lord taught the Nephites the same warning about the mote and the beam."
+    ],
+    [
+     7,
+     8,
+     "Doctrine and Covenants 4:7",
+     "The Lord renews this promise in modern revelation: ask and receive, knock and it will be opened."
+    ],
+    [
+     13,
+     14,
+     "2 Nephi 31:17-18",
+     "Nephi names the gate as repentance and baptism and the narrow path as the one that leads to eternal life."
+    ],
+    [
+     16,
+     20,
+     "Moroni 7:5",
+     "Mormon also teaches that people are known by their works, since good works come from good people."
+    ],
+    [
+     24,
+     27,
+     "Helaman 5:12",
+     "Helaman urges his sons to build on the rock of the Redeemer so the devil's storms have no power over them."
+    ]
+   ]
   },
   "8": {
    "who": "Matthew narrates; Jesus heals and teaches, and a centurion, a scribe and the disciples speak with Him.",

@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Jonah",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A reluctant prophet runs from God, is rescued, preaches to Israel's enemy, and is upset when God forgives them.",
   "facts": [
@@ -90,7 +91,33 @@
    ],
    "who": "The narrator; the Lord, Jonah, the sailors.",
    "to": "Jonah.",
-   "where": "Called to preach to Nineveh, Jonah flees by ship from Joppa toward Tarshish. A storm comes, he is thrown into the sea, and a great fish swallows him."
+   "where": "Called to preach to Nineveh, Jonah flees by ship from Joppa toward Tarshish. A storm comes, he is thrown into the sea, and a great fish swallows him.",
+   "links": [
+    [
+     17,
+     17,
+     "Matthew 12:40",
+     "Jesus names Jonah's three days and nights in the fish as a sign of his own burial and resurrection."
+    ],
+    [
+     4,
+     15,
+     "1 Nephi 18:15-21",
+     "A storm also threatened Lehi's ship because of rebellion and ceased once the brothers repented and Nephi prayed."
+    ],
+    [
+     3,
+     3,
+     "Psalms 139:7-10",
+     "The psalmist teaches what Jonah learns: there is no fleeing from the Lord's presence, even at sea."
+    ],
+    [
+     1,
+     1,
+     "2 Kings 14:25",
+     "Jonah son of Amittai also appears in the history of the kings as a prophet in the days of Jeroboam II."
+    ]
+   ]
   },
   "2": {
    "expect": [
@@ -104,7 +131,33 @@
    ],
    "who": "Jonah.",
    "to": "The Lord, in prayer.",
-   "where": "From inside the fish, Jonah prays a psalm of thanks. The fish puts him on dry land."
+   "where": "From inside the fish, Jonah prays a psalm of thanks. The fish puts him on dry land.",
+   "links": [
+    [
+     7,
+     7,
+     "Alma 36:17-20",
+     "Like Jonah, Alma in his deepest anguish remembered the Lord, cried to him and was delivered into joy."
+    ],
+    [
+     4,
+     7,
+     "1 Kings 8:38-39",
+     "Solomon prayed that those in distress who turned toward the temple would be heard, just as Jonah was."
+    ],
+    [
+     3,
+     6,
+     "Doctrine and Covenants 122:7",
+     "The Lord told Joseph Smith in Liberty Jail that even if cast into the deep, such trials would be for his good."
+    ],
+    [
+     9,
+     9,
+     "Psalms 3:8",
+     "The psalmist also declares that salvation belongs to the Lord."
+    ]
+   ]
   },
   "3": {
    "expect": [
@@ -118,7 +171,33 @@
    ],
    "who": "The Lord, Jonah, the king of Nineveh.",
    "to": "The people of Nineveh.",
-   "where": "Called a second time, Jonah preaches. Nineveh repents in sackcloth, and God turns from the destruction He had spoken of."
+   "where": "Called a second time, Jonah preaches. Nineveh repents in sackcloth, and God turns from the destruction He had spoken of.",
+   "links": [
+    [
+     5,
+     10,
+     "Matthew 12:41",
+     "Jesus holds up the people of Nineveh, who repented at Jonah's preaching, as a witness against his own generation."
+    ],
+    [
+     10,
+     10,
+     "Jeremiah 18:7-8",
+     "Jeremiah teaches the principle seen here: when a nation turns from evil, the Lord withholds the judgment he spoke."
+    ],
+    [
+     5,
+     9,
+     "Joel 2:12-13",
+     "Joel calls for the same kind of fasting and turning to a gracious God who may relent."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord promises that those who repent and forsake their sins are forgiven and their sins remembered no more."
+    ]
+   ]
   },
   "4": {
    "expect": [
@@ -132,7 +211,33 @@
    ],
    "who": "Jonah and the Lord.",
    "to": "Each other.",
-   "where": "Jonah is angry that Nineveh was spared. The Lord uses a gourd that grows and withers to teach compassion for a city of 120,000 people."
+   "where": "Jonah is angry that Nineveh was spared. The Lord uses a gourd that grows and withers to teach compassion for a city of 120,000 people.",
+   "links": [
+    [
+     2,
+     2,
+     "Exodus 34:6-7",
+     "Jonah's complaint quotes the Lord's own description of himself to Moses as merciful, gracious and slow to anger."
+    ],
+    [
+     1,
+     4,
+     "Luke 15:28-32",
+     "The elder brother angry at his father's mercy to the prodigal mirrors Jonah's anger at mercy shown to Nineveh."
+    ],
+    [
+     10,
+     11,
+     "Doctrine and Covenants 18:10-11",
+     "The Lord's concern for the people of Nineveh reflects the truth that the worth of souls is great in his sight."
+    ],
+    [
+     3,
+     3,
+     "1 Kings 19:4",
+     "Elijah also asked the Lord to take his life in a moment of discouragement."
+    ]
+   ]
   }
  },
  "insights": {
@@ -747,6 +852,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }

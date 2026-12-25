@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Enos",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Jacob's son Enos tells of his all-day wrestle in prayer, his forgiveness through faith in Christ, and his pleading for the Nephites, the Lamanites, and the record itself.",
   "facts": [
@@ -62,6 +63,38 @@
     11,
     16,
     27
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Ephesians 6:4",
+     "Enos credits his father for raising him in the nurture and admonition of the Lord, the very phrase Paul uses to fathers."
+    ],
+    [
+     5,
+     8,
+     "Mark 5:34",
+     "The Lord tells Enos his faith has made him whole, the same words Jesus spoke to the woman healed by touching His garment."
+    ],
+    [
+     13,
+     16,
+     "Doctrine and Covenants 10:46-48",
+     "The Lord later confirms that ancient Nephite prophets prayed for the gospel to reach the Lamanites and that their prayers would be granted."
+    ],
+    [
+     15,
+     15,
+     "Matthew 21:22",
+     "The promise Enos leaned on, asking in faith believing you will receive, matches the Savior's teaching on prayer."
+    ],
+    [
+     27,
+     27,
+     "John 14:2",
+     "Enos looks forward to a place prepared in the mansions of the Father, as Jesus promised His disciples."
+    ]
    ]
   }
  },
@@ -176,6 +209,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

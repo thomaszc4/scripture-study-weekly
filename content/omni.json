@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Omni",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Five record keepers in turn fill the last space on the small plates, ending with Amaleki's account of King Mosiah's flight to Zarahemla.",
   "facts": [
@@ -62,6 +63,38 @@
     17,
     20,
     26
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "2 Kings 25:7",
+     "The Bible records Zedekiah carried captive to Babylon and his sons slain, the event that dates the departure of Zarahemla's people."
+    ],
+    [
+     15,
+     16,
+     "Helaman 8:21",
+     "Nephi the son of Helaman later explains that Mulek, a son of Zedekiah, escaped, and his seed lived among the Nephites."
+    ],
+    [
+     20,
+     22,
+     "Ether 1:33",
+     "The engraved stone's account of Coriantumr's fathers leaving the great tower is told in full in the book of Ether."
+    ],
+    [
+     22,
+     22,
+     "Genesis 11:9",
+     "Genesis tells of the tower where the Lord confounded the language and scattered the people, the origin of the Jaredites."
+    ],
+    [
+     26,
+     26,
+     "3 Nephi 9:20",
+     "Amaleki's call to offer your whole souls to Christ anticipates the Savior's request for a broken heart and a contrite spirit."
+    ]
    ]
   }
  },
@@ -144,6 +177,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "3 Nephi",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The heart of the Book of Mormon: the signs of Christ's birth and death, then the risen Lord's own ministry among the Nephites.",
   "facts": [
@@ -103,7 +104,39 @@
    ],
    "who": "Mormon tells the story; the Lord's voice comes to Nephi.",
    "to": "Nephi, who prays for his people.",
-   "where": "Among the Nephites, about the time of Christ's birth. Unbelievers set a day to kill those who believe Samuel the Lamanite's prophecy, and the sign comes: a night without darkness."
+   "where": "Among the Nephites, about the time of Christ's birth. Unbelievers set a day to kill those who believe Samuel the Lamanite's prophecy, and the sign comes: a night without darkness.",
+   "links": [
+    [
+     15,
+     21,
+     "Helaman 14:3-4",
+     "The day, night and day of light, and the new star, all come exactly as Samuel the Lamanite foretold."
+    ],
+    [
+     5,
+     6,
+     "2 Peter 3:3-4",
+     "Peter foresaw scoffers asking where the promise of Christ's coming was; unbelievers here claim the time for Samuel's sign has passed."
+    ],
+    [
+     14,
+     14,
+     "Mosiah 15:2-3",
+     "Abinadi explained how Christ is the Father and the Son, which helps make sense of the Lord's words to Nephi here."
+    ],
+    [
+     14,
+     14,
+     "John 1:11",
+     "John writes that He came unto His own; the Lord uses the same words the night before His birth."
+    ],
+    [
+     25,
+     25,
+     "Matthew 5:18",
+     "Jesus later taught that not a jot or tittle of the law would pass until all was fulfilled, the truth these believers learned."
+    ]
+   ]
   },
   "2": {
    "expect": [
@@ -116,7 +149,27 @@
    ],
    "who": "Mormon narrates.",
    "to": "The reader.",
-   "where": "The years after the sign. People begin to forget it, wickedness and the Gadianton robbers grow, and converted Lamanites join the Nephites."
+   "where": "The years after the sign. People begin to forget it, wickedness and the Gadianton robbers grow, and converted Lamanites join the Nephites.",
+   "links": [
+    [
+     1,
+     2,
+     "Luke 16:31",
+     "Jesus taught that some will not believe though one rose from the dead; within years these people explain away the signs they saw."
+    ],
+    [
+     2,
+     3,
+     "Helaman 16:22-23",
+     "Even before the signs came, Satan spread doubt and contention; now he uses the same means to make the signs seem a trick."
+    ],
+    [
+     12,
+     12,
+     "Alma 46:12",
+     "The converted Lamanites take up arms for their rights, worship and liberty, the same causes Moroni wrote on the title of liberty."
+    ]
+   ]
   },
   "3": {
    "expect": [
@@ -130,7 +183,33 @@
    ],
    "who": "Giddianhi, the robber leader, writes; Lachoneus answers by acting.",
    "to": "Lachoneus, the Nephite chief judge.",
-   "where": "Giddianhi demands surrender. Lachoneus gathers all the people into one place and appoints Gidgiddoni as chief captain."
+   "where": "Giddianhi demands surrender. Lachoneus gathers all the people into one place and appoints Gidgiddoni as chief captain.",
+   "links": [
+    [
+     7,
+     7,
+     "Proverbs 1:10-15",
+     "The father in Proverbs warns his son against sinners who say cast in your lot with us; Giddianhi makes that very offer to Lachoneus."
+    ],
+    [
+     9,
+     9,
+     "Helaman 6:26-27",
+     "Giddianhi boasts that his society is ancient; Mormon explains it was handed down from Satan's plot with Cain."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 115:5-6",
+     "In modern scripture gathering is a defense and a refuge from the storm, as gathering into one place protects the Nephites here."
+    ],
+    [
+     12,
+     15,
+     "Mosiah 7:33",
+     "Limhi's promise that the Lord delivers those who turn to Him with full purpose of heart is what Lachoneus urges on his people."
+    ]
+   ]
   },
   "4": {
    "expect": [
@@ -144,7 +223,27 @@
    ],
    "who": "Mormon narrates.",
    "to": "The reader.",
-   "where": "The robbers attack the gathered Nephites, are defeated, and their leader Zemnarihah is hanged. The people praise God for their deliverance."
+   "where": "The robbers attack the gathered Nephites, are defeated, and their leader Zemnarihah is hanged. The people praise God for their deliverance.",
+   "links": [
+    [
+     4,
+     4,
+     "Genesis 41:35-36",
+     "Joseph stored grain against seven years of famine; the Nephites lay up seven years of provisions and outlast the robbers."
+    ],
+    [
+     8,
+     10,
+     "Psalms 20:7",
+     "Some trust in chariots and horses, but the faithful remember the name of the Lord; the Nephites fall to the earth in prayer before battle."
+    ],
+    [
+     31,
+     33,
+     "Exodus 15:1-2",
+     "Israel sang to the Lord after crossing the Red Sea; the Nephites break into song and praise after their deliverance."
+    ]
+   ]
   },
   "5": {
    "expect": [
@@ -158,7 +257,33 @@
    ],
    "who": "Mormon speaks in his own voice.",
    "to": "Later readers.",
-   "where": "The Nephites repent and preach. Mormon introduces himself as a disciple of Jesus Christ and explains how he keeps the record."
+   "where": "The Nephites repent and preach. Mormon introduces himself as a disciple of Jesus Christ and explains how he keeps the record.",
+   "links": [
+    [
+     8,
+     9,
+     "John 21:25",
+     "John said the world could not hold the books if everything were written; Mormon says he cannot write a hundredth part."
+    ],
+    [
+     12,
+     12,
+     "Mosiah 18:30",
+     "Mormon is named for the land where Alma baptized at the waters of Mormon, a place remembered there with great love."
+    ],
+    [
+     21,
+     23,
+     "Genesis 49:22",
+     "Jacob blessed Joseph as a fruitful bough whose branches run over the wall; Mormon rejoices in the Lord's mercy to Joseph's seed."
+    ],
+    [
+     24,
+     26,
+     "Isaiah 11:12",
+     "Isaiah foretold that the Lord would gather the dispersed of Israel from the four corners of the earth, as Mormon testifies."
+    ]
+   ]
   },
   "6": {
    "expect": [
@@ -172,7 +297,39 @@
    ],
    "who": "Mormon narrates.",
    "to": "The reader.",
-   "where": "Peace and wealth bring pride and class divisions. Prophets who testify of Christ are secretly put to death, and secret combinations work to overthrow the government."
+   "where": "Peace and wealth bring pride and class divisions. Prophets who testify of Christ are secretly put to death, and secret combinations work to overthrow the government.",
+   "links": [
+    [
+     12,
+     14,
+     "Moses 7:18",
+     "Enoch's Zion had no poor among them; the Nephites split into ranks by riches and learning, and the church is broken up."
+    ],
+    [
+     13,
+     13,
+     "1 Peter 3:9",
+     "Peter taught not to return railing for railing; the humble here bear railing without reviling in return."
+    ],
+    [
+     18,
+     18,
+     "Hebrews 10:26",
+     "Hebrews warns of sinning wilfully after receiving the truth; Mormon stresses that these people knew God's will and rebelled anyway."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 121:35",
+     "Hearts set on the world and the honors of men are the same snare Satan uses here to puff people up after power."
+    ],
+    [
+     28,
+     29,
+     "Ether 8:15-16",
+     "The covenant these judges and lawyers make is the old one handed down from Cain that Moroni describes among the Jaredites."
+    ]
+   ]
   },
   "7": {
    "expect": [
@@ -186,7 +343,39 @@
    ],
    "who": "Mormon narrates; Nephi ministers.",
    "to": "The divided Nephites.",
-   "where": "The government breaks into tribes. Nephi preaches with great power, casts out devils and raises his brother from the dead."
+   "where": "The government breaks into tribes. Nephi preaches with great power, casts out devils and raises his brother from the dead.",
+   "links": [
+    [
+     8,
+     8,
+     "2 Peter 2:22",
+     "Mormon uses the same proverb Peter used, of the dog returning to its vomit and the sow to the mire."
+    ],
+    [
+     19,
+     19,
+     "3 Nephi 19:4",
+     "The brother Nephi raised from the dead is named later as Timothy, one of the Twelve the risen Lord chose."
+    ],
+    [
+     19,
+     20,
+     "Mark 16:17",
+     "Jesus promised believers would cast out devils in His name; Nephi does so in the name of Jesus before His visit."
+    ],
+    [
+     24,
+     25,
+     "Mosiah 18:10",
+     "Alma taught that baptism is a witness before God of a covenant made; Nephi's converts are baptized as that same witness."
+    ],
+    [
+     23,
+     25,
+     "Acts 2:38",
+     "Peter preached repentance and baptism for the remission of sins, the same message Nephi preaches in this land."
+    ]
+   ]
   },
   "8": {
    "expect": [
@@ -200,7 +389,33 @@
    ],
    "who": "Mormon narrates.",
    "to": "The reader.",
-   "where": "The thirty-fourth year: a great storm, earthquakes and fires at the time of Christ's death, then three days of thick darkness."
+   "where": "The thirty-fourth year: a great storm, earthquakes and fires at the time of Christ's death, then three days of thick darkness.",
+   "links": [
+    [
+     19,
+     23,
+     "Helaman 14:20-23",
+     "Samuel foretold three days of darkness, broken rocks, and tempests at Christ's death; here every part comes to pass."
+    ],
+    [
+     20,
+     23,
+     "Exodus 10:21-22",
+     "Egypt's plague was a thick darkness that could be felt for three days; the Nephites can feel the vapor of darkness for three days."
+    ],
+    [
+     5,
+     19,
+     "Matthew 27:45",
+     "Darkness covered the land at Jerusalem during the crucifixion, while this land was shaken and then darkened."
+    ],
+    [
+     5,
+     23,
+     "1 Nephi 12:4-5",
+     "Nephi saw this very scene in vision six centuries earlier: lightning, earthquakes, sunken and burned cities, then a vapor of darkness."
+    ]
+   ]
   },
   "9": {
    "expect": [
@@ -214,7 +429,39 @@
    ],
    "who": "The voice of Jesus Christ, heard in the darkness.",
    "to": "All the people who were spared.",
-   "where": "In the darkness after the destruction. He names the destroyed cities and invites the survivors to return to Him with a broken heart and a contrite spirit."
+   "where": "In the darkness after the destruction. He names the destroyed cities and invites the survivors to return to Him with a broken heart and a contrite spirit.",
+   "links": [
+    [
+     16,
+     17,
+     "John 1:11-12",
+     "The Lord's words in the darkness closely follow John's: He came to His own, and those who received Him became sons of God."
+    ],
+    [
+     19,
+     20,
+     "Psalms 51:16-17",
+     "David taught that God desires a broken and contrite heart more than burnt offering; the Lord now ends blood sacrifice."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 59:8",
+     "The same sacrifice of a broken heart and contrite spirit is asked of Latter-day Saints."
+    ],
+    [
+     18,
+     18,
+     "Revelation 1:8",
+     "The Lord calls Himself Alpha and Omega, the beginning and the end, as He does to John in Revelation."
+    ],
+    [
+     22,
+     22,
+     "Matthew 18:3-4",
+     "Jesus taught at Jerusalem that one must become as a little child to enter the kingdom, the invitation He gives here."
+    ]
+   ]
   },
   "10": {
    "expect": [
@@ -228,7 +475,39 @@
    ],
    "who": "The voice of Jesus Christ, then Mormon.",
    "to": "The house of Israel who were spared; then the reader.",
-   "where": "Silence, then the voice again: how often He would have gathered them as a hen gathers her chickens. The darkness lifts."
+   "where": "Silence, then the voice again: how often He would have gathered them as a hen gathers her chickens. The darkness lifts.",
+   "links": [
+    [
+     4,
+     6,
+     "Matthew 23:37",
+     "Jesus used the same picture of a hen gathering her chicks when He wept over Jerusalem, which also would not be gathered."
+    ],
+    [
+     4,
+     6,
+     "Doctrine and Covenants 10:65",
+     "In this dispensation the Lord repeats the hen and chickens promise, gathering all who will not harden their hearts."
+    ],
+    [
+     9,
+     13,
+     "1 Nephi 12:4-6",
+     "Six centuries earlier Nephi saw this very darkness, quaking and destruction lift, and then the Lamb descend to the survivors."
+    ],
+    [
+     16,
+     16,
+     "Helaman 8:19-20",
+     "Nephi the son of Helaman also names Zenos and Zenock among the prophets who testified of Christ and were slain for it."
+    ],
+    [
+     17,
+     17,
+     "Alma 46:24",
+     "Moroni recalls the prophecy of Jacob that a remnant of Joseph's seed would be preserved, like the unworn part of his coat."
+    ]
+   ]
   },
   "11": {
    "expect": [
@@ -242,7 +521,39 @@
    ],
    "who": "The Father's voice, then the risen Jesus Christ.",
    "to": "About 2,500 people gathered at the temple in Bountiful, then Nephi and the twelve disciples.",
-   "where": "At the temple in Bountiful. Jesus descends, invites the people to feel the prints of the nails, gives authority to baptize and teaches His doctrine."
+   "where": "At the temple in Bountiful. Jesus descends, invites the people to feel the prints of the nails, gives authority to baptize and teaches His doctrine.",
+   "links": [
+    [
+     3,
+     7,
+     "1 Kings 19:12",
+     "Like the still small voice Elijah heard, the Father's voice here is quiet yet pierces to the center."
+    ],
+    [
+     7,
+     7,
+     "Matthew 3:17",
+     "The Father introduces His Beloved Son in nearly the same words He spoke at Jesus' baptism in the Jordan."
+    ],
+    [
+     14,
+     15,
+     "John 20:27",
+     "The risen Lord invited Thomas to feel His hands and side; here He invites a whole multitude, one by one."
+    ],
+    [
+     23,
+     26,
+     "Doctrine and Covenants 20:72-74",
+     "The restored Church received the same pattern of baptism: authority, the person called by name, and full immersion."
+    ],
+    [
+     31,
+     39,
+     "2 Nephi 31:17-21",
+     "Nephi had already called faith, repentance, baptism, the Holy Ghost and enduring to the end the doctrine of Christ."
+    ]
+   ]
   },
   "12": {
    "expect": [
@@ -256,7 +567,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude and the twelve at the temple.",
-   "where": "At the temple in Bountiful. This sermon parallels the Sermon on the Mount (Matthew 5), with changes for this people."
+   "where": "At the temple in Bountiful. This sermon parallels the Sermon on the Mount (Matthew 5), with changes for this people.",
+   "links": [
+    [
+     1,
+     48,
+     "Matthew 5:1-48",
+     "The parallel sermon in Galilee; compare the added blessings for believing the twelve and the call to come unto Christ."
+    ],
+    [
+     19,
+     20,
+     "3 Nephi 9:19-20",
+     "The voice in the darkness had already replaced burnt offerings with the sacrifice of a broken heart and contrite spirit."
+    ],
+    [
+     14,
+     16,
+     "Doctrine and Covenants 103:9",
+     "The Lord tells the latter day Saints that they too were set to be a light to the world."
+    ],
+    [
+     38,
+     45,
+     "Luke 6:27-36",
+     "Luke records the same teaching on loving enemies, turning the other cheek and being merciful as the Father is."
+    ],
+    [
+     48,
+     48,
+     "Moroni 10:32",
+     "Moroni explains how the call to be perfect is reached: by coming unto Christ and being perfected in Him through grace."
+    ]
+   ]
   },
   "13": {
    "expect": [
@@ -270,7 +613,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude; from verse 25 the twelve in particular.",
-   "where": "At the temple in Bountiful. Parallels Matthew 6: prayer, fasting, treasures in heaven."
+   "where": "At the temple in Bountiful. Parallels Matthew 6: prayer, fasting, treasures in heaven.",
+   "links": [
+    [
+     1,
+     34,
+     "Matthew 6:1-34",
+     "The parallel in Matthew; notice the prayer here leaves out the plea for the kingdom to come and for daily bread."
+    ],
+    [
+     9,
+     13,
+     "Luke 11:2-4",
+     "Luke gives a shorter form of the Lord's Prayer, taught when a disciple asked Jesus how to pray."
+    ],
+    [
+     6,
+     6,
+     "Alma 34:26",
+     "Amulek likewise urges pouring out the soul to God in private places, away from the eyes of others."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 88:67",
+     "A modern revelation expands the single eye: an eye single to God's glory fills the whole body with light."
+    ],
+    [
+     33,
+     33,
+     "Jacob 2:18-19",
+     "Jacob applies the same order of priorities: seek the kingdom of God first, then riches only to bless others."
+    ]
+   ]
   },
   "14": {
    "expect": [
@@ -284,7 +659,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude.",
-   "where": "At the temple in Bountiful. Parallels Matthew 7: judge not, ask and receive, the wise and foolish builders."
+   "where": "At the temple in Bountiful. Parallels Matthew 7: judge not, ask and receive, the wise and foolish builders.",
+   "links": [
+    [
+     1,
+     27,
+     "Matthew 7:1-27",
+     "The closing part of the Sermon on the Mount, given nearly word for word to the people at Bountiful."
+    ],
+    [
+     1,
+     2,
+     "Moroni 7:18",
+     "Mormon teaches how to judge rightly by the light of Christ, warning that the same judgment returns to us."
+    ],
+    [
+     7,
+     8,
+     "Doctrine and Covenants 88:63",
+     "The Lord renews the promise to ask, seek and knock, adding that He draws near to those who draw near to Him."
+    ],
+    [
+     16,
+     20,
+     "Moroni 7:5",
+     "Mormon quotes the rule of knowing people by their works and builds his teaching on judging good and evil from it."
+    ],
+    [
+     24,
+     27,
+     "Helaman 5:12",
+     "Helaman names the rock: Christ the Redeemer, the only foundation that stands when the devil's storms beat upon us."
+    ]
+   ]
   },
   "15": {
    "expect": [
@@ -298,7 +705,33 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude, then the twelve.",
-   "where": "At the temple. He explains that the law of Moses is fulfilled in Him and that these people are the other sheep of John 10."
+   "where": "At the temple. He explains that the law of Moses is fulfilled in Him and that these people are the other sheep of John 10.",
+   "links": [
+    [
+     4,
+     8,
+     "Alma 34:13-14",
+     "Amulek taught that the whole law of Moses pointed to the great and last sacrifice and would end in it."
+    ],
+    [
+     5,
+     5,
+     "Matthew 5:17",
+     "In Galilee Jesus said He came not to destroy the law but to fulfil it; here He says plainly that He gave it."
+    ],
+    [
+     17,
+     21,
+     "John 10:16",
+     "The other sheep saying from John's Gospel, which Jesus now explains was spoken about these people."
+    ],
+    [
+     22,
+     24,
+     "Matthew 15:24",
+     "In His mortal ministry Jesus said He was sent only to the lost sheep of Israel, which fits His words here."
+    ]
+   ]
   },
   "16": {
    "expect": [
@@ -312,7 +745,33 @@
    ],
    "who": "Jesus Christ.",
    "to": "The twelve and the multitude.",
-   "where": "At the temple. He speaks of still other sheep, of the Gentiles, and quotes Isaiah 52:8 to 10."
+   "where": "At the temple. He speaks of still other sheep, of the Gentiles, and quotes Isaiah 52:8 to 10.",
+   "links": [
+    [
+     1,
+     4,
+     "2 Nephi 29:12-13",
+     "The Lord promises that the Jews, the Nephites and the lost tribes will each keep records and read one another's."
+    ],
+    [
+     4,
+     5,
+     "Doctrine and Covenants 110:11",
+     "Moses restored the keys of gathering Israel from the four parts of the earth and leading the ten tribes."
+    ],
+    [
+     6,
+     7,
+     "1 Nephi 13:34-36",
+     "Nephi saw that the fulness of the gospel would come to the Gentiles in a record written by his own seed."
+    ],
+    [
+     18,
+     20,
+     "Isaiah 52:8-10",
+     "The passage Jesus quotes: watchmen seeing eye to eye and the Lord baring His arm before all nations."
+    ]
+   ]
   },
   "17": {
    "expect": [
@@ -326,7 +785,33 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude, their sick and their little children.",
-   "where": "At the temple at the end of the first day. He heals their sick, prays for them, and blesses their children one by one while angels encircle them."
+   "where": "At the temple at the end of the first day. He heals their sick, prays for them, and blesses their children one by one while angels encircle them.",
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 138:11",
+     "President Joseph F. Smith pondered the scriptures and the eyes of his understanding were opened, as Jesus counsels here."
+    ],
+    [
+     7,
+     9,
+     "Matthew 15:30-31",
+     "In Galilee great crowds also laid the lame, blind and maimed at Jesus' feet, and He healed them."
+    ],
+    [
+     11,
+     21,
+     "Mark 10:13-16",
+     "Jesus took little children in His arms and blessed them; here He blesses them one by one and weeps."
+    ],
+    [
+     16,
+     17,
+     "1 Corinthians 2:9",
+     "Paul's words that eye has not seen nor ear heard echo the multitude's witness of the Savior's prayer."
+    ]
+   ]
   },
   "18": {
    "expect": [
@@ -340,7 +825,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The twelve and the multitude.",
-   "where": "At the temple at the end of the first day. He gives the sacrament, teaches them to pray and to watch always, then ascends to heaven."
+   "where": "At the temple at the end of the first day. He gives the sacrament, teaches them to pray and to watch always, then ascends to heaven.",
+   "links": [
+    [
+     1,
+     11,
+     "Luke 22:19-20",
+     "At the Last Supper Jesus gave the bread and cup in remembrance of His body and blood, as He does here."
+    ],
+    [
+     7,
+     7,
+     "Moroni 4:3",
+     "The sacrament prayers Moroni preserved use this chapter's promise: always remember Him and have His Spirit."
+    ],
+    [
+     18,
+     18,
+     "Luke 22:31",
+     "Jesus warned Peter that Satan desired to sift him as wheat; He gives the same warning to the multitude."
+    ],
+    [
+     28,
+     29,
+     "1 Corinthians 11:27-29",
+     "Paul taught that eating and drinking unworthily brings condemnation, and told each person to examine himself."
+    ],
+    [
+     36,
+     37,
+     "Moroni 2:2",
+     "Moroni records the words Jesus spoke as He touched the twelve, giving them power to confer the Holy Ghost."
+    ]
+   ]
   },
   "19": {
    "expect": [
@@ -354,7 +871,39 @@
    ],
    "who": "The twelve disciples, then Jesus Christ.",
    "to": "The multitude the next day, then the Father in prayer.",
-   "where": "The second day. The twelve teach and are baptized, the Holy Ghost falls on them, and Jesus prays for them."
+   "where": "The second day. The twelve teach and are baptized, the Holy Ghost falls on them, and Jesus prays for them.",
+   "links": [
+    [
+     11,
+     13,
+     "2 Nephi 31:13",
+     "Nephi promised that baptism with real intent is followed by the baptism of fire and of the Holy Ghost."
+    ],
+    [
+     13,
+     14,
+     "Acts 2:3-4",
+     "At Pentecost the apostles were filled with the Holy Ghost as tongues like fire rested on them."
+    ],
+    [
+     20,
+     29,
+     "John 17:20-23",
+     "Jesus' prayer in Jerusalem also asked that believers become one, as the Father is in Him and He in them."
+    ],
+    [
+     25,
+     25,
+     "Matthew 17:2",
+     "On the mount of transfiguration Jesus' face shone and His clothing became white as light."
+    ],
+    [
+     4,
+     4,
+     "3 Nephi 7:19",
+     "This is where Mormon tells how Nephi raised his brother Timothy from the dead after he was stoned."
+    ]
+   ]
   },
   "20": {
    "expect": [
@@ -368,7 +917,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude on the second day.",
-   "where": "He provides the sacrament bread and wine and teaches the covenant with Israel, quoting Micah, Moses (as in Acts 3) and Isaiah 52."
+   "where": "He provides the sacrament bread and wine and teaches the covenant with Israel, quoting Micah, Moses (as in Acts 3) and Isaiah 52.",
+   "links": [
+    [
+     32,
+     45,
+     "Isaiah 52:1-15",
+     "Jesus quotes much of Isaiah 52 here, in a new order: Zion awaking, the watchmen, the call to depart, and the marred servant."
+    ],
+    [
+     36,
+     37,
+     "Doctrine and Covenants 113:7-10",
+     "Joseph Smith explained these verses: Zion putting on strength means the priesthood, and loosing the bands means returning to God."
+    ],
+    [
+     23,
+     23,
+     "Deuteronomy 18:15-19",
+     "The original promise of a prophet like Moses, which Jesus declares He fulfills."
+    ],
+    [
+     23,
+     27,
+     "Acts 3:22-26",
+     "Peter used the same chain of scriptures, Moses, Samuel and the covenant with Abraham, to testify of Jesus."
+    ],
+    [
+     16,
+     17,
+     "Micah 5:8-9",
+     "The source of the image of the remnant of Jacob as a lion among the beasts of the forest."
+    ]
+   ]
   },
   "21": {
    "expect": [
@@ -382,7 +963,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude.",
-   "where": "He gives the sign of when the gathering of Israel will begin: the coming forth of these words among the Gentiles. He quotes Micah 5."
+   "where": "He gives the sign of when the gathering of Israel will begin: the coming forth of these words among the Gentiles. He quotes Micah 5.",
+   "links": [
+    [
+     12,
+     21,
+     "Micah 5:8-15",
+     "Jesus quotes this passage from Micah about the remnant of Jacob and the Lord cutting off idols and strongholds."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 52:15",
+     "Kings shutting their mouths at what they had not been told, now tied to the coming forth of the record."
+    ],
+    [
+     9,
+     9,
+     "Isaiah 29:14",
+     "Isaiah's promise of a marvelous work and a wonder, which this verse places in the latter days."
+    ],
+    [
+     11,
+     11,
+     "Acts 3:23",
+     "Peter's warning that those who will not hear the prophet like Moses will be cut off from the people."
+    ],
+    [
+     23,
+     24,
+     "Doctrine and Covenants 84:2-4",
+     "A modern revelation names the place where the city New Jerusalem will be built by the gathering of the Saints."
+    ]
+   ]
   },
   "22": {
    "expect": [
@@ -396,7 +1009,33 @@
    ],
    "who": "Jesus Christ, quoting Isaiah.",
    "to": "The multitude, as part of His teaching on the covenant.",
-   "where": "He recites Isaiah 54: Israel as a wife and mother restored to the Lord with everlasting kindness."
+   "where": "He recites Isaiah 54: Israel as a wife and mother restored to the Lord with everlasting kindness.",
+   "links": [
+    [
+     1,
+     17,
+     "Isaiah 54:1-17",
+     "Jesus quotes the whole of Isaiah 54 to the Nephites, the Lord's promise of everlasting kindness to Israel."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 82:14",
+     "The image of enlarging borders and strengthening stakes is applied to the growth of Zion in the latter days."
+    ],
+    [
+     9,
+     9,
+     "Genesis 9:11",
+     "The covenant with Noah that no flood would again destroy the earth, used here as a pledge of God's mercy."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 71:9",
+     "The Lord gives the latter day Saints the same assurance that no weapon formed against them will prosper."
+    ]
+   ]
   },
   "23": {
    "expect": [
@@ -410,7 +1049,33 @@
    ],
    "who": "Jesus Christ.",
    "to": "The multitude and Nephi.",
-   "where": "He commands them to search the words of Isaiah, then has Nephi bring the records and add Samuel the Lamanite's fulfilled prophecy."
+   "where": "He commands them to search the words of Isaiah, then has Nephi bring the records and add Samuel the Lamanite's fulfilled prophecy.",
+   "links": [
+    [
+     1,
+     1,
+     "Mormon 8:23",
+     "Moroni repeats the Savior's charge here, urging readers to search the prophecies of Isaiah."
+    ],
+    [
+     9,
+     11,
+     "Helaman 14:25",
+     "Samuel the Lamanite's prophecy that graves would open and many saints would appear to many."
+    ],
+    [
+     11,
+     11,
+     "Matthew 27:52-53",
+     "Matthew records the same event in Jerusalem: saints rose from their graves after Christ's resurrection."
+    ],
+    [
+     14,
+     14,
+     "Luke 24:27",
+     "On the road to Emmaus the risen Lord also expounded all the scriptures concerning Himself."
+    ]
+   ]
   },
   "24": {
    "expect": [
@@ -424,7 +1089,33 @@
    ],
    "who": "Jesus Christ, quoting Malachi.",
    "to": "The multitude.",
-   "where": "He gives them Malachi 3, which they did not have: the messenger, the refiner's fire, tithes and offerings."
+   "where": "He gives them Malachi 3, which they did not have: the messenger, the refiner's fire, tithes and offerings.",
+   "links": [
+    [
+     1,
+     18,
+     "Malachi 3:1-18",
+     "Jesus gives the Nephites this chapter of Malachi, written after Lehi left Jerusalem, nearly word for word."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 128:24",
+     "Joseph Smith ties the refiner's fire and the offering of the sons of Levi to temple work for the dead."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 64:23",
+     "The Lord calls our day a day of sacrifice and tithing, and links tithing to being spared at His coming."
+    ],
+    [
+     16,
+     16,
+     "Moses 6:5",
+     "From the days of Adam a book of remembrance was kept by those who called upon God."
+    ]
+   ]
   },
   "25": {
    "expect": [
@@ -438,7 +1129,33 @@
    ],
    "who": "Jesus Christ, quoting Malachi.",
    "to": "The multitude.",
-   "where": "He gives them Malachi 4: the Sun of Righteousness, and Elijah sent before the great day of the Lord."
+   "where": "He gives them Malachi 4: the Sun of Righteousness, and Elijah sent before the great day of the Lord.",
+   "links": [
+    [
+     1,
+     6,
+     "Malachi 4:1-6",
+     "The closing chapter of the Old Testament, which Jesus gave the Nephites along with Malachi 3."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 133:64",
+     "The Lord repeats the warning that the proud will be stubble in the day that burns as an oven."
+    ],
+    [
+     5,
+     6,
+     "Joseph Smith—History 1:38-39",
+     "Moroni quoted these verses to Joseph Smith with changes: Elijah would reveal the priesthood and plant the promises in children's hearts."
+    ],
+    [
+     5,
+     6,
+     "Doctrine and Covenants 110:13-16",
+     "Elijah came to the Kirtland Temple in 1836 and committed the keys to turn the hearts of fathers and children."
+    ]
+   ]
   },
   "26": {
    "expect": [
@@ -452,7 +1169,39 @@
    ],
    "who": "Mormon, describing what Jesus did.",
    "to": "The reader.",
-   "where": "Jesus expounds all things from the beginning. Mormon says he wrote less than a hundredth part, and that children spoke marvelous things."
+   "where": "Jesus expounds all things from the beginning. Mormon says he wrote less than a hundredth part, and that children spoke marvelous things.",
+   "links": [
+    [
+     3,
+     5,
+     "John 5:28-29",
+     "Jesus taught that all in the graves will come forth, the good to life and the evil to damnation."
+    ],
+    [
+     6,
+     8,
+     "John 21:25",
+     "John likewise says that the world could not hold the books if all Jesus did were written."
+    ],
+    [
+     9,
+     11,
+     "Ether 4:7",
+     "The greater things are promised once people exercise faith like the brother of Jared."
+    ],
+    [
+     18,
+     18,
+     "2 Corinthians 12:4",
+     "Paul also heard unspeakable words that it was not lawful for a man to utter."
+    ],
+    [
+     19,
+     19,
+     "Acts 4:32",
+     "The early Church in Jerusalem was of one heart and had all things common, like the Nephite church."
+    ]
+   ]
   },
   "27": {
    "expect": [
@@ -466,7 +1215,39 @@
    ],
    "who": "Jesus Christ.",
    "to": "The twelve disciples, while they are praying and fasting.",
-   "where": "He names His church, defines His gospel, and asks what manner of men they ought to be."
+   "where": "He names His church, defines His gospel, and asks what manner of men they ought to be.",
+   "links": [
+    [
+     3,
+     8,
+     "Doctrine and Covenants 115:4",
+     "The Lord names His latter day church after Jesus Christ, answering the same question the twelve asked."
+    ],
+    [
+     13,
+     15,
+     "John 12:32",
+     "Jesus taught that if He were lifted up He would draw all men to Him, the heart of the gospel defined here."
+    ],
+    [
+     19,
+     19,
+     "Moses 6:57",
+     "Enoch's record teaches that no unclean thing can dwell in God's presence, as this verse also says."
+    ],
+    [
+     27,
+     27,
+     "2 Peter 3:11",
+     "Peter asks what manner of persons we ought to be; here Jesus answers the same question: even as I am."
+    ],
+    [
+     33,
+     33,
+     "Matthew 7:13-14",
+     "The same teaching on the strait gate and narrow way, which Jesus repeats to the twelve as He leaves."
+    ]
+   ]
   },
   "28": {
    "expect": [
@@ -480,7 +1261,39 @@
    ],
    "who": "Jesus Christ, then Mormon.",
    "to": "The twelve.",
-   "where": "He grants each disciple's desire. Three ask to remain on the earth until He comes again."
+   "where": "He grants each disciple's desire. Three ask to remain on the earth until He comes again.",
+   "links": [
+    [
+     6,
+     7,
+     "Doctrine and Covenants 7:1-3",
+     "A revelation reveals that John the Beloved asked for power over death and was allowed to tarry until Christ comes."
+    ],
+    [
+     6,
+     6,
+     "John 21:22",
+     "Jesus' words to Peter that John might tarry until He comes, the desire the three Nephites share."
+    ],
+    [
+     8,
+     8,
+     "1 Corinthians 15:51-52",
+     "Paul teaches that some will be changed in a moment, in the twinkling of an eye, at the last trump."
+    ],
+    [
+     13,
+     15,
+     "2 Corinthians 12:2-4",
+     "Like the three, Paul was caught up and could not tell whether he was in the body or out of it."
+    ],
+    [
+     21,
+     22,
+     "Daniel 3:25-27",
+     "Daniel's friends walked unharmed in the furnace, as the three disciples did."
+    ]
+   ]
   },
   "29": {
    "expect": [
@@ -492,7 +1305,33 @@
    ],
    "who": "Mormon.",
    "to": "The Gentiles of the latter days.",
-   "where": "Mormon warns that when these words come forth, the Lord's covenant with Israel is being fulfilled."
+   "where": "Mormon warns that when these words come forth, the Lord's covenant with Israel is being fulfilled.",
+   "links": [
+    [
+     2,
+     2,
+     "2 Peter 3:3-4",
+     "Peter foresaw scoffers in the last days asking where the promise of the Lord's coming is."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 45:26",
+     "The Lord warns that in the last days people will say Christ delays His coming."
+    ],
+    [
+     6,
+     7,
+     "Mormon 9:7-9",
+     "Moroni answers those who say revelations, gifts and miracles are done away, because God does not change."
+    ],
+    [
+     8,
+     8,
+     "2 Nephi 29:4-5",
+     "Nephi rebukes the Gentiles who curse the Jews instead of thanking them for the Bible."
+    ]
+   ]
   },
   "30": {
    "expect": [
@@ -504,7 +1343,27 @@
    ],
    "who": "Mormon, at the command of Jesus Christ.",
    "to": "The Gentiles.",
-   "where": "A short call to the Gentiles to repent and come unto Christ."
+   "where": "A short call to the Gentiles to repent and come unto Christ.",
+   "links": [
+    [
+     2,
+     2,
+     "Acts 2:38",
+     "Peter's call at Pentecost holds the same order: repent, be baptized for remission of sins, receive the Holy Ghost."
+    ],
+    [
+     2,
+     2,
+     "2 Nephi 30:2",
+     "Nephi teaches that Gentiles who repent become the Lord's covenant people."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 16:13",
+     "Earlier Jesus promised that repentant Gentiles would be numbered among the house of Israel."
+    ]
+   ]
   }
  },
  "insights": {
@@ -3246,6 +4105,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }

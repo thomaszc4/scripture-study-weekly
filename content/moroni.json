@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Moroni",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The last book of the Book of Mormon: Moroni's final additions, including church ordinances, his father's sermon and letters, and his farewell promise.",
   "facts": [
@@ -83,6 +84,32 @@
     2,
     3,
     4
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Mormon 8:3",
+     "Moroni had already described himself as left alone to write after his people were destroyed."
+    ],
+    [
+     2,
+     3,
+     "Matthew 10:32-33",
+     "Moroni refuses to deny Christ even at the cost of his life, keeping the Savior's warning about denying Him."
+    ],
+    [
+     4,
+     4,
+     "Enos 1:13",
+     "Enos prayed that a record would be preserved for the Lamanites; Moroni writes with that same hope."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 3:18-20",
+     "The Lord confirms that these plates were kept so the Lamanites could learn of their fathers and of Christ."
+    ]
    ]
   },
   "2": {
@@ -97,6 +124,32 @@
     1,
     2,
     3
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "3 Nephi 18:36-37",
+     "This is the moment in 3 Nephi when Jesus touched the twelve and gave them power to give the Holy Ghost."
+    ],
+    [
+     3,
+     3,
+     "3 Nephi 19:13",
+     "The disciples themselves were filled with the Holy Ghost and with fire after their baptism."
+    ],
+    [
+     2,
+     2,
+     "Acts 8:17",
+     "In the Old World too, apostles gave the Holy Ghost by the laying on of hands."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 20:41",
+     "The restored Church confirms by the laying on of hands for the gift of the Holy Ghost, as these disciples did."
+    ]
    ]
   },
   "3": {
@@ -111,6 +164,26 @@
     2,
     3,
     4
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Doctrine and Covenants 20:60",
+     "Modern revelation repeats that ordinations come by the power of the Holy Ghost in the one who ordains."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 20:46",
+     "The duties of a priest in the restored Church match the call here to preach repentance."
+    ],
+    [
+     2,
+     3,
+     "Acts 6:6",
+     "The early apostles also prayed and laid their hands on those they set apart to serve."
+    ]
    ]
   },
   "4": {
@@ -125,6 +198,26 @@
     1,
     2,
     3
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 20:77",
+     "The same sacrament prayer on the bread was revealed again for the restored Church."
+    ],
+    [
+     3,
+     3,
+     "3 Nephi 18:7",
+     "The risen Lord taught the Nephites to eat the bread in remembrance of His body and to always remember Him."
+    ],
+    [
+     1,
+     3,
+     "Luke 22:19",
+     "At the Last Supper Jesus gave the bread as a remembrance of His body."
+    ]
    ]
   },
   "5": {
@@ -138,6 +231,32 @@
    "key": [
     1,
     2
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Doctrine and Covenants 20:79",
+     "The blessing on the wine was revealed again in nearly the same words for the restored Church."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 18:11",
+     "Jesus taught the Nephites to drink in remembrance of His shed blood so they would have His Spirit."
+    ],
+    [
+     1,
+     2,
+     "Matthew 26:27-28",
+     "Jesus gave the cup at the Last Supper as His blood shed for the remission of sins."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 27:2",
+     "The Lord later explained that what matters is remembering His body and blood, whatever is used."
+    ]
    ]
   },
   "6": {
@@ -157,6 +276,38 @@
     5,
     8,
     9
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Doctrine and Covenants 20:37",
+     "Modern revelation sets out the same requirements for baptism: a broken heart, true repentance and taking His name."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 9:20",
+     "The Lord asked for the sacrifice of a broken heart and a contrite spirit after the law of sacrifice ended."
+    ],
+    [
+     4,
+     4,
+     "Hebrews 12:2",
+     "Paul also calls Jesus the author and finisher of our faith."
+    ],
+    [
+     5,
+     6,
+     "3 Nephi 18:22",
+     "Jesus told the Nephite church to meet together often, as Moroni describes."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 46:2",
+     "Meetings in the restored Church are likewise to be conducted as the Holy Spirit directs."
+    ]
    ]
   },
   "7": {
@@ -176,6 +327,38 @@
     45,
     47,
     48
+   ],
+   "links": [
+    [
+     45,
+     46,
+     "1 Corinthians 13:4-8",
+     "Mormon's description of charity closely parallels Paul's, ending with the promise that charity never fails."
+    ],
+    [
+     48,
+     48,
+     "1 John 3:2-3",
+     "Mormon echoes John: when He appears we will be like Him, and this hope purifies us."
+    ],
+    [
+     5,
+     5,
+     "Matthew 7:20",
+     "Mormon cites the Savior's teaching that people are known by their fruits."
+    ],
+    [
+     11,
+     11,
+     "James 3:11-12",
+     "James uses the same image of a fountain that cannot give both sweet and bitter water."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 84:46",
+     "Modern revelation also teaches that the Spirit gives light to every person born into the world."
+    ]
    ]
   },
   "8": {
@@ -195,6 +378,38 @@
     16,
     25,
     26
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Matthew 9:12-13",
+     "The Lord's answer to Mormon repeats His saying that the whole need no physician and He came to call sinners."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 29:46-47",
+     "Modern revelation confirms that little children are redeemed from the foundation of the world."
+    ],
+    [
+     10,
+     11,
+     "Doctrine and Covenants 68:25-27",
+     "The Lord later set the age of accountability for baptism at eight and charged parents to teach their children."
+    ],
+    [
+     22,
+     22,
+     "2 Nephi 9:25-26",
+     "Jacob also taught that the Atonement covers those who are without the law."
+    ],
+    [
+     16,
+     17,
+     "1 John 4:18",
+     "Mormon borrows John's teaching that perfect love casts out fear."
+    ]
    ]
   },
   "9": {
@@ -213,6 +428,32 @@
     22,
     25,
     26
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Ether 15:19",
+     "Mormon fears for his people what already happened to the Jaredites when the Spirit ceased striving with them."
+    ],
+    [
+     23,
+     23,
+     "Ether 15:22",
+     "Mormon compares the Nephites to the Jaredites, who fought on in anger and thirst for revenge."
+    ],
+    [
+     20,
+     20,
+     "Ephesians 4:19",
+     "Paul also describes people who are past feeling and given over to wickedness."
+    ],
+    [
+     24,
+     24,
+     "Mormon 6:6",
+     "The sacred records Mormon wants to hand to Moroni are the ones he later kept from the Lamanites at Cumorah."
+    ]
    ]
   },
   "10": {
@@ -232,6 +473,38 @@
     32,
     33,
     34
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "James 1:5",
+     "Moroni's promise to those who ask God sincerely echoes James's invitation that led Joseph Smith to pray."
+    ],
+    [
+     8,
+     17,
+     "1 Corinthians 12:4-11",
+     "Moroni's list of spiritual gifts closely follows Paul's list in Corinthians."
+    ],
+    [
+     8,
+     17,
+     "Doctrine and Covenants 46:11-26",
+     "The Lord gave a similar list of gifts of the Spirit to the restored Church."
+    ],
+    [
+     27,
+     27,
+     "Isaiah 29:4",
+     "Moroni describes his words as a voice from the dust, as Isaiah foretold of a fallen people."
+    ],
+    [
+     31,
+     31,
+     "Isaiah 52:1-2",
+     "Moroni quotes Isaiah's call to awake, arise from the dust and put on beautiful garments, joined with Isaiah 54:2 on strengthening stakes."
+    ]
    ]
   }
  },
@@ -1010,6 +1283,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

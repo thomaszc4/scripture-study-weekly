@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Words of Mormon",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A short editorial bridge in which Mormon, writing centuries later, explains why he included the small plates and introduces King Benjamin.",
   "facts": [
@@ -60,6 +61,32 @@
     8,
     13,
     18
+   ],
+   "links": [
+    [
+     3,
+     7,
+     "1 Nephi 9:5",
+     "Nephi made the small plates for a wise purpose he did not know, and Mormon includes them for a wise purpose too."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 10:38-43",
+     "The Lord later revealed that the small plates would replace the lost manuscript, showing His wisdom greater than the devil's cunning."
+    ],
+    [
+     11,
+     11,
+     "Revelation 20:12",
+     "Mormon says people will be judged from what is written in these records, much as John saw the dead judged out of the books."
+    ],
+    [
+     13,
+     13,
+     "1 Nephi 4:9",
+     "The sword of Laban that Benjamin carries into battle was the one Nephi first took from Laban in Jerusalem."
+    ]
    ]
   }
  },
@@ -149,6 +176,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

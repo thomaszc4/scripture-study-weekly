@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Obadiah",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The shortest book in the Old Testament: Edom will fall for turning on its brother, and saviours will come up on Mount Zion.",
   "facts": [
@@ -71,7 +72,39 @@
    ],
    "who": "Obadiah, speaking for the Lord.",
    "to": "Edom, descended from Esau.",
-   "where": "After Edom stood by and joined in when Jerusalem fell. Edom will fall, and saviours shall come up on Mount Zion."
+   "where": "After Edom stood by and joined in when Jerusalem fell. Edom will fall, and saviours shall come up on Mount Zion.",
+   "links": [
+    [
+     10,
+     14,
+     "Psalms 137:7",
+     "The psalmist remembers how Edom cheered on the destruction of Jerusalem."
+    ],
+    [
+     1,
+     4,
+     "Jeremiah 49:14-16",
+     "Jeremiah gives a nearly matching oracle against Edom's pride in its high rocky home."
+    ],
+    [
+     10,
+     10,
+     "Genesis 27:41",
+     "The violence of Edom against Jacob goes back to Esau's anger against his brother over the blessing."
+    ],
+    [
+     15,
+     15,
+     "Alma 41:15",
+     "Alma teaches the same law of restoration: what we send out returns to us again."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 103:9-10",
+     "Modern revelation calls the Saints to be saviors of men, recalling the saviors on Mount Zion."
+    ]
+   ]
   }
  },
  "insights": {
@@ -250,6 +283,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }

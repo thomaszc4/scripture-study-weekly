@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Nahum",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A poem announcing the fall of Nineveh, the cruel Assyrian capital, and praising the Lord as a refuge for those who trust Him.",
   "facts": [
@@ -69,6 +70,38 @@
     3,
     7,
     15
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Mosiah 15:14-18",
+     "Abinadi explains the beautiful feet of those publishing peace as the prophets and, above all, the Lord himself."
+    ],
+    [
+     15,
+     15,
+     "Isaiah 52:7",
+     "Isaiah uses nearly the same words for the messenger on the mountains bringing good tidings."
+    ],
+    [
+     3,
+     3,
+     "Exodus 34:6-7",
+     "Nahum echoes the Lord's words to Moses: slow to anger, yet by no means clearing the guilty."
+    ],
+    [
+     7,
+     7,
+     "Alma 36:3",
+     "Alma testifies that those who trust in God will be supported in their trials."
+    ],
+    [
+     6,
+     6,
+     "3 Nephi 24:2",
+     "Malachi, quoted by the Savior, asks the same question of who can stand before the Lord."
+    ]
    ]
   },
   "2": {
@@ -82,6 +115,32 @@
    "key": [
     6,
     13
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Zephaniah 2:13-15",
+     "Zephaniah also foretells that Nineveh will become a desolation where flocks lie down."
+    ],
+    [
+     11,
+     12,
+     "2 Nephi 20:12-14",
+     "Isaiah, quoted by Nephi, describes the Assyrian king gathering the riches of nations as one gathers eggs."
+    ],
+    [
+     8,
+     8,
+     "Jonah 3:10",
+     "A century or more earlier Nineveh had repented at Jonah's preaching and been spared."
+    ],
+    [
+     13,
+     13,
+     "2 Kings 19:36-37",
+     "Sennacherib of Assyria returned to Nineveh after failing at Jerusalem and was slain there by his sons."
+    ]
    ]
   },
   "3": {
@@ -96,6 +155,32 @@
     1,
     8,
     19
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "1 Nephi 14:10-11",
+     "Nephi sees the great harlot ruling over nations, the same image Nahum uses for Nineveh."
+    ],
+    [
+     4,
+     4,
+     "Revelation 18:2-3",
+     "John describes Babylon the harlot who led the nations astray and fell."
+    ],
+    [
+     8,
+     10,
+     "Jeremiah 46:25",
+     "Jeremiah also names No, the Egyptian city of Thebes, as falling under the Lord's judgment."
+    ],
+    [
+     19,
+     19,
+     "Zephaniah 2:15",
+     "Zephaniah likewise pictures passers-by hissing and waving their hands at fallen Nineveh."
+    ]
    ]
   }
  },
@@ -254,6 +339,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }

@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "1 Nephi",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Nephi's own account of how the Lord led his family out of Jerusalem, across the wilderness and the sea, to a promised land.",
   "facts": [
@@ -76,6 +77,38 @@
     8,
     14,
     20
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Alma 36:22",
+     "Alma, recalling his own conversion, quotes Lehi's description of God on His throne among singing angels."
+    ],
+    [
+     6,
+     6,
+     "Joseph Smith—History 1:16",
+     "Like Lehi, Joseph Smith prayed and saw a pillar of light, the start of a prophet's calling."
+    ],
+    [
+     11,
+     13,
+     "Ezekiel 2:9-10",
+     "Ezekiel too was handed a book in vision, written full of mourning and woe."
+    ],
+    [
+     19,
+     20,
+     "2 Chronicles 36:15-16",
+     "Chronicles confirms that the people of Jerusalem mocked the messengers God sent them in these years."
+    ],
+    [
+     20,
+     20,
+     "Moroni 10:3",
+     "At the end of the record Moroni asks readers to remember how merciful the Lord has been, closing the theme Nephi opens."
+    ]
    ]
   },
   "2": {
@@ -90,6 +123,38 @@
     16,
     19,
     20
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "Abraham 2:3-4",
+     "Abraham also left his home and kindred at the Lord's command for a land God would show him."
+    ],
+    [
+     7,
+     7,
+     "Genesis 12:7-8",
+     "Abraham built altars to the Lord as he traveled, just as Lehi does at his first camp."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 5:15",
+     "King Benjamin uses the same words, steadfast and immovable, to describe faithful disciples."
+    ],
+    [
+     16,
+     16,
+     "1 Nephi 10:19",
+     "Nephi later teaches that those who diligently seek will have the mysteries of God unfolded to them."
+    ],
+    [
+     20,
+     20,
+     "Ether 2:10",
+     "The Jaredite record also calls the land choice above all others, a land for those who serve God."
+    ]
    ]
   },
   "3": {
@@ -104,6 +169,26 @@
     7,
     20,
     29
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "1 Nephi 17:3",
+     "Later in the journey Nephi sees his promise confirmed: God provides means for those who keep His commandments."
+    ],
+    [
+     19,
+     20,
+     "Mosiah 1:3-5",
+     "King Benjamin tells his sons that without the brass plates their fathers would have dwindled in unbelief."
+    ],
+    [
+     19,
+     19,
+     "Omni 1:17",
+     "The people of Zarahemla brought no records, and their language became corrupted, showing why the plates mattered."
+    ]
    ]
   },
   "4": {
@@ -118,6 +203,38 @@
     1,
     6,
     13
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Exodus 14:21-22",
+     "Nephi points his brothers to the parting of the Red Sea as proof the Lord can deliver them."
+    ],
+    [
+     6,
+     6,
+     "Hebrews 11:8",
+     "Abraham also went out by faith not knowing where he was going."
+    ],
+    [
+     18,
+     18,
+     "1 Samuel 17:51",
+     "David likewise took the giant's own sword from its sheath and cut off his head with it."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 17:1",
+     "The Three Witnesses were promised a view of the sword of Laban along with the plates."
+    ],
+    [
+     32,
+     37,
+     "2 Nephi 1:30-31",
+     "Lehi later blesses Zoram as a true friend to Nephi forever and promises blessings to his seed."
+    ]
    ]
   },
   "5": {
@@ -132,6 +249,38 @@
     8,
     17,
     21
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Genesis 45:5-7",
+     "Joseph told his brothers that God sent him to Egypt to preserve their family, the ancestor Lehi discovers here."
+    ],
+    [
+     14,
+     14,
+     "2 Nephi 3:4",
+     "Lehi tells his son Joseph that he descends from Joseph who was carried captive into Egypt."
+    ],
+    [
+     18,
+     19,
+     "Alma 37:4",
+     "Alma repeats the prophecy that the brass plates will go forth to every nation, kindred, tongue and people."
+    ],
+    [
+     11,
+     11,
+     "Moses 1:40-41",
+     "God told Moses to write His words and promised to restore them when people took many away from his book."
+    ],
+    [
+     21,
+     21,
+     "Mosiah 1:3-4",
+     "King Benjamin says Lehi could not have taught his children without the help of the brass plates."
+    ]
    ]
   },
   "6": {
@@ -144,6 +293,32 @@
    "key": [
     4,
     6
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Alma 10:3",
+     "Amulek's genealogy adds that Lehi descended from Manasseh, son of Joseph."
+    ],
+    [
+     3,
+     6,
+     "Jacob 1:2-4",
+     "Nephi passed the same rule to Jacob: write only the most precious things on these plates."
+    ],
+    [
+     4,
+     4,
+     "2 Nephi 25:23",
+     "Nephi later says the whole purpose of their writing is to persuade others to believe in Christ."
+    ],
+    [
+     4,
+     4,
+     "Exodus 3:6",
+     "God introduced Himself to Moses as the God of Abraham, Isaac and Jacob, the same title Nephi uses."
+    ]
    ]
   },
   "7": {
@@ -158,6 +333,32 @@
     12,
     17,
     21
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Genesis 24:3-4",
+     "Abraham also sent back to his own kindred to find a wife for his son, rather than marry among strangers."
+    ],
+    [
+     14,
+     14,
+     "Jeremiah 37:15",
+     "The book of Jeremiah tells how the princes beat Jeremiah and put him in prison, as Nephi mentions."
+    ],
+    [
+     17,
+     18,
+     "Alma 14:26-28",
+     "Alma and Amulek also prayed for strength according to their faith and broke the cords that bound them."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 64:9-10",
+     "The Lord requires us to forgive all people, as Nephi freely forgives his brothers."
+    ]
    ]
   },
   "8": {
@@ -173,6 +374,38 @@
     12,
     24,
     30
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Revelation 2:7",
+     "John also speaks of the tree of life in the paradise of God, promised to those who overcome."
+    ],
+    [
+     11,
+     12,
+     "Alma 32:41-42",
+     "Alma describes the fruit of a tree grown from the word as sweet above all sweetness and white above all whiteness."
+    ],
+    [
+     19,
+     24,
+     "1 Nephi 15:23-24",
+     "Nephi explains to his brothers that the rod of iron is the word of God."
+    ],
+    [
+     23,
+     23,
+     "1 Nephi 12:17",
+     "The angel tells Nephi the mists of darkness are the temptations of the devil."
+    ],
+    [
+     26,
+     27,
+     "1 Nephi 11:35-36",
+     "Nephi learns the great and spacious building is the pride of the world, and sees it fall."
+    ]
    ]
   },
   "9": {
@@ -185,6 +418,32 @@
    "key": [
     5,
     6
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "1 Nephi 19:3-4",
+     "Nephi later explains again why he kept two sets of plates, one for ministry and one for wars and kings."
+    ],
+    [
+     5,
+     5,
+     "Words of Mormon 1:3-7",
+     "Centuries later Mormon added these small plates to his record for a wise purpose he did not fully know."
+    ],
+    [
+     5,
+     6,
+     "Doctrine and Covenants 10:38-42",
+     "After the 116 pages were lost, the Lord had Joseph Smith translate the small plates in their place, revealing the wise purpose."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 38:2",
+     "The Lord declares that He knows all things, for all things are present before His eyes."
+    ]
    ]
   },
   "10": {
@@ -200,6 +459,38 @@
     11,
     17,
     19
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "2 Nephi 25:19",
+     "Nephi repeats that the Messiah will come six hundred years after Lehi left Jerusalem, and gives His name."
+    ],
+    [
+     7,
+     10,
+     "John 1:26-29",
+     "John's Gospel records the fulfillment, even naming Bethabara and the Lamb of God."
+    ],
+    [
+     12,
+     14,
+     "Jacob 5:3",
+     "Jacob later quotes Zenos's full allegory comparing Israel to a tame olive tree."
+    ],
+    [
+     18,
+     18,
+     "Hebrews 13:8",
+     "Hebrews also testifies that Jesus Christ is the same yesterday, today and forever."
+    ],
+    [
+     19,
+     19,
+     "Moroni 10:5",
+     "Moroni promises that by the power of the Holy Ghost we may know the truth of all things."
+    ]
    ]
   },
   "11": {
@@ -216,6 +507,38 @@
     22,
     25,
     33
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Moses 1:1",
+     "Moses also was caught up to an exceedingly high mountain when God showed him great things."
+    ],
+    [
+     13,
+     18,
+     "Luke 1:26-27",
+     "Luke tells how the angel Gabriel was sent to a virgin named Mary in the city of Nazareth."
+    ],
+    [
+     18,
+     20,
+     "Alma 7:10",
+     "Alma later prophesies that the Son of God will be born of Mary, a virgin overshadowed by the Holy Ghost."
+    ],
+    [
+     27,
+     27,
+     "Matthew 3:16-17",
+     "Matthew records the baptism Nephi saw, with the Spirit descending like a dove."
+    ],
+    [
+     25,
+     25,
+     "Jeremiah 2:13",
+     "Jeremiah calls the Lord the fountain of living waters, the same image Nephi uses for the love of God."
+    ]
    ]
   },
   "12": {
@@ -230,6 +553,38 @@
     6,
     17,
     18
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "3 Nephi 11:8",
+     "The fulfillment: the Nephites see a man in a white robe descend from heaven and stand among them."
+    ],
+    [
+     9,
+     9,
+     "Matthew 19:28",
+     "Jesus promised His apostles they would sit on twelve thrones judging the twelve tribes of Israel."
+    ],
+    [
+     9,
+     10,
+     "Mormon 3:18-19",
+     "Mormon confirms that the Nephites will be judged by their twelve, who in turn are judged by the twelve at Jerusalem."
+    ],
+    [
+     11,
+     12,
+     "4 Nephi 1:18",
+     "Fourth Nephi records the blessed generations after Christ's visit, with no contention in the land."
+    ],
+    [
+     18,
+     18,
+     "Luke 16:26",
+     "Jesus's parable also speaks of a great gulf fixed between the righteous and the wicked."
+    ]
    ]
   },
   "13": {
@@ -244,6 +599,38 @@
     26,
     37,
     40
+   ],
+   "links": [
+    [
+     5,
+     9,
+     "Revelation 17:4-6",
+     "John saw a woman in purple and scarlet, decked with gold and drunk with the blood of the saints, a close parallel."
+    ],
+    [
+     23,
+     29,
+     "2 Nephi 29:3-6",
+     "Nephi foresees Gentiles saying they have a Bible and need no more, forgetting it came from the Jews."
+    ],
+    [
+     26,
+     29,
+     "Articles of Faith 1:8",
+     "Latter-day Saints believe the Bible as far as it is translated correctly, recognizing that parts were lost."
+    ],
+    [
+     39,
+     40,
+     "Mormon 7:9",
+     "Mormon says the Book of Mormon was written so that those who believe the Bible will believe it also."
+    ],
+    [
+     40,
+     41,
+     "Ezekiel 37:16-17",
+     "Ezekiel's two sticks of Judah and Joseph joined into one picture the records Nephi sees supporting each other."
+    ]
    ]
   },
   "14": {
@@ -258,6 +645,38 @@
     7,
     14,
     25
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Isaiah 29:14",
+     "Isaiah also foretold a marvellous work and a wonder that would confound the wise."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 4:1",
+     "Early in the Restoration the Lord announced that a marvelous work was about to come forth."
+    ],
+    [
+     11,
+     11,
+     "Revelation 17:1",
+     "John also saw the great whore sitting upon many waters."
+    ],
+    [
+     19,
+     27,
+     "Revelation 1:1-2",
+     "John opens his book by saying he bore record of all things he saw, the apostle the angel names to Nephi."
+    ],
+    [
+     26,
+     26,
+     "Ether 4:16",
+     "Moroni says the revelations written by John will one day be unfolded before all people."
+    ]
    ]
   },
   "15": {
@@ -272,6 +691,38 @@
     8,
     11,
     24
+   ],
+   "links": [
+    [
+     8,
+     11,
+     "Doctrine and Covenants 9:7-8",
+     "The Lord told Oliver Cowdery that asking is not enough; we must study things out and then ask."
+    ],
+    [
+     16,
+     16,
+     "Romans 11:24",
+     "Paul also teaches that natural branches will be grafted back into their own olive tree."
+    ],
+    [
+     18,
+     18,
+     "Abraham 2:9-11",
+     "The covenant with Abraham promises that all families of the earth will be blessed through his seed and priesthood."
+    ],
+    [
+     24,
+     24,
+     "Ephesians 6:16",
+     "Paul also names the fiery darts of the wicked, which faith can quench."
+    ],
+    [
+     34,
+     34,
+     "3 Nephi 27:19",
+     "The risen Savior teaches that no unclean thing can enter His kingdom, only those washed in His blood."
+    ]
    ]
   },
   "16": {
@@ -287,6 +738,32 @@
     23,
     28,
     29
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Alma 37:38-40",
+     "Alma later names the brass ball the Liahona and explains that it worked according to the family's faith."
+    ],
+    [
+     28,
+     29,
+     "Alma 37:6-7",
+     "Alma echoes Nephi's lesson that the Lord brings about great things by small and simple means."
+    ],
+    [
+     10,
+     16,
+     "Doctrine and Covenants 17:1",
+     "The Three Witnesses were promised a view of the directors given to Lehi in the wilderness."
+    ],
+    [
+     18,
+     25,
+     "Exodus 16:2-4",
+     "Israel also murmured for food in the wilderness, and the Lord answered by providing bread from heaven."
+    ]
    ]
   },
   "17": {
@@ -301,6 +778,32 @@
     3,
     13,
     50
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Ether 2:16",
+     "The brother of Jared also built vessels after a pattern the Lord gave, to cross the great waters."
+    ],
+    [
+     23,
+     29,
+     "Exodus 14:21-22",
+     "The account Nephi reminds his brothers of: the Red Sea parted and Israel crossed on dry ground."
+    ],
+    [
+     41,
+     41,
+     "Numbers 21:6-9",
+     "The story of the fiery serpents and the brass serpent that Nephi uses to show the easy way of looking to God."
+    ],
+    [
+     45,
+     45,
+     "1 Kings 19:11-12",
+     "Elijah heard the Lord not in wind or fire but in a still small voice, the voice Laman and Lemuel could not feel."
+    ]
    ]
   },
   "18": {
@@ -315,6 +818,32 @@
     3,
     16,
     21
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Ether 2:16",
+     "Like Nephi, the brother of Jared built his vessels the way the Lord directed rather than by human skill alone."
+    ],
+    [
+     12,
+     13,
+     "Alma 37:41-42",
+     "Alma teaches that the compass stopped working when Lehi's family grew slothful and forgot to exercise faith."
+    ],
+    [
+     21,
+     21,
+     "Mark 4:37-39",
+     "Jesus calmed a storm on the sea of Galilee, as the tempest ceased after Nephi prayed."
+    ],
+    [
+     23,
+     23,
+     "Ether 6:12",
+     "The Jaredites likewise reached the promised land and humbled themselves before the Lord in thanks."
+    ]
    ]
   },
   "19": {
@@ -329,6 +858,32 @@
     9,
     10,
     23
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Isaiah 50:6",
+     "Isaiah's servant gives his back to the smiters and does not hide from spitting, as Nephi foresees of the Savior."
+    ],
+    [
+     9,
+     9,
+     "Matthew 27:26",
+     "Pilate had Jesus scourged before the crucifixion, fulfilling what Nephi wrote six centuries earlier."
+    ],
+    [
+     10,
+     12,
+     "3 Nephi 8:20-23",
+     "Zenos foretold three days of darkness for the isles of the sea, and 3 Nephi records it happening."
+    ],
+    [
+     12,
+     12,
+     "Matthew 27:51",
+     "At the Savior's death the earth quaked and the rocks were rent, as Zenos had said."
+    ]
    ]
   },
   "20": {
@@ -342,6 +897,32 @@
    "key": [
     10,
     18
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 48:1",
+     "Nephi reads Isaiah 48 to his brothers; compare the Bible text, which lacks the Book of Mormon's added phrase about baptism."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 110:4",
+     "In the Kirtland Temple the Savior again calls Himself the first and the last."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 133:14",
+     "Modern revelation repeats the call to go out of Babylon, now meaning spiritual wickedness."
+    ],
+    [
+     21,
+     21,
+     "Exodus 17:6",
+     "The event Isaiah recalls: Moses struck the rock at Horeb and water came out for Israel."
+    ]
    ]
   },
   "21": {
@@ -355,6 +936,32 @@
     6,
     15,
     16
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 49:1",
+     "Nephi reads Isaiah 49; the Book of Mormon opens it with added words to scattered Israel."
+    ],
+    [
+     6,
+     6,
+     "Luke 2:32",
+     "Simeon, holding the infant Jesus, called Him a light to the Gentiles, the servant's role in this verse."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 6:37",
+     "The Lord invites Oliver Cowdery to see the nail prints in His hands, a vivid echo of being graven on His palms."
+    ],
+    [
+     22,
+     23,
+     "1 Nephi 22:6-8",
+     "Nephi explains these verses as a mighty Gentile nation and a marvelous work that nourish scattered Israel."
+    ]
    ]
   },
   "22": {
@@ -369,6 +976,32 @@
     17,
     26,
     31
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Malachi 4:1",
+     "Nephi borrows Malachi's picture of the proud and wicked burning as stubble at the Lord's coming."
+    ],
+    [
+     20,
+     21,
+     "Acts 3:22-23",
+     "Peter also identifies the prophet like Moses as Jesus Christ, just as Nephi does."
+    ],
+    [
+     25,
+     25,
+     "John 10:16",
+     "Jesus speaks of gathering other sheep into one fold under one shepherd."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 45:55",
+     "Modern revelation also says Satan will be bound and have no place in people's hearts."
+    ]
    ]
   }
  },
@@ -1942,6 +2575,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

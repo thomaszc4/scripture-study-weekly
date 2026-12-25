@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Zephaniah",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The day of the Lord is near: judgment sweeps Judah and the nations, then a humble remnant sings, and God rejoices over them.",
   "facts": [
@@ -69,6 +70,38 @@
     12,
     14,
     15
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Joel 2:1-2",
+     "Joel describes the day of the Lord in the same words of trumpet, darkness and gloom."
+    ],
+    [
+     18,
+     18,
+     "Ezekiel 7:19",
+     "Ezekiel also warns that silver and gold cannot save in the day of the Lord's wrath."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 28:21",
+     "Those settled at ease who think God will do nothing resemble those lulled into carnal security."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 1:12-13",
+     "The Lord warns in modern revelation to prepare, for the Lord is near."
+    ],
+    [
+     5,
+     5,
+     "3 Nephi 13:24",
+     "Worshiping both the Lord and Malcham is the divided loyalty Jesus warns against."
+    ]
    ]
   },
   "2": {
@@ -83,6 +116,38 @@
     3,
     13,
     15
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "3 Nephi 12:5",
+     "The call to the meek to seek the Lord matches the Savior's blessing on the meek."
+    ],
+    [
+     13,
+     15,
+     "Nahum 3:7",
+     "Nahum also foretells Nineveh laid waste with none to mourn her."
+    ],
+    [
+     15,
+     15,
+     "Isaiah 47:8",
+     "Isaiah describes Babylon's pride in nearly the same words: I am, and there is none beside me."
+    ],
+    [
+     9,
+     9,
+     "Genesis 19:24-25",
+     "Moab and Ammon will become like Sodom and Gomorrah, the cities near their ancestor Lot's old home."
+    ],
+    [
+     11,
+     11,
+     "Malachi 1:11",
+     "Malachi also foresees the Lord's name honored among the nations in every place."
+    ]
    ]
   },
   "3": {
@@ -100,6 +165,38 @@
     14,
     17,
     20
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Genesis 11:9",
+     "The promise of a pure language looks back to the confusion of tongues at Babel."
+    ],
+    [
+     9,
+     9,
+     "Ether 1:34-35",
+     "The brother of Jared prayed that his family's language not be confounded, and the Lord spared it."
+    ],
+    [
+     14,
+     15,
+     "Doctrine and Covenants 84:98-100",
+     "The latter-day song of the redeemed rejoices that the Lord has brought again Zion."
+    ],
+    [
+     14,
+     17,
+     "Zechariah 2:10",
+     "Zechariah also calls the daughter of Zion to sing because the Lord will dwell in her midst."
+    ],
+    [
+     19,
+     19,
+     "Micah 4:6-7",
+     "Micah uses the same promise to gather the lame and the outcast."
+    ]
    ]
   }
  },
@@ -202,6 +299,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }

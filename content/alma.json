@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Alma",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The longest book in the Book of Mormon: Alma the Younger's ministry of preaching and doctrine, followed by the long wars of Captain Moroni and the faith of Helaman's young warriors.",
   "facts": [
@@ -140,6 +141,38 @@
     16,
     26,
     30
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Micah 3:11",
+     "Micah condemned priests who taught for hire, the practice Nehor brings among the Nephites."
+    ],
+    [
+     4,
+     4,
+     "2 Nephi 28:7-8",
+     "Nephi foresaw teachers who would say all will be well with little sin, much like Nehor's promise that all will be saved."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 26:29",
+     "Nephi defines priestcraft as preaching for gain and praise, the very sin Alma names in Nehor."
+    ],
+    [
+     26,
+     26,
+     "Mosiah 18:24",
+     "The priests laboring for their own support follows the pattern Alma's father set at the waters of Mormon."
+    ],
+    [
+     27,
+     30,
+     "Acts 4:34-35",
+     "The early Christian Saints also shared so that none among them lacked."
+    ]
    ]
   },
   "2": {
@@ -159,6 +192,32 @@
     28,
     30,
     31
+   ],
+   "links": [
+    [
+     2,
+     7,
+     "Mosiah 29:26-27",
+     "King Mosiah taught that the voice of the people should decide, and here it rejects Amlici."
+    ],
+    [
+     11,
+     11,
+     "Mosiah 5:10",
+     "Benjamin taught that those who do not take Christ's name are called by some other name, as the Amlicites take Amlici's."
+    ],
+    [
+     29,
+     31,
+     "1 Samuel 17:45",
+     "Like David facing Goliath, Alma meets Amlici face to face, trusting the Lord's strength."
+    ],
+    [
+     9,
+     10,
+     "Alma 3:4",
+     "The next chapter shows the Amlicites marking themselves to set themselves apart from the Nephites."
+    ]
    ]
   },
   "3": {
@@ -178,6 +237,32 @@
     19,
     26,
     27
+   ],
+   "links": [
+    [
+     14,
+     17,
+     "2 Nephi 5:21-23",
+     "Nephi records the cursing and the mark on those who mixed with the Lamanites, the words Mormon cites here."
+    ],
+    [
+     19,
+     19,
+     "Helaman 14:30",
+     "Samuel the Lamanite also teaches that whoever perishes perishes unto himself, because God gave us agency."
+    ],
+    [
+     26,
+     27,
+     "Romans 6:16",
+     "Paul teaches that we are the servants of whomever we choose to obey."
+    ],
+    [
+     27,
+     27,
+     "Mosiah 2:32-33",
+     "Benjamin warned that those who obey the evil spirit receive their wages from him."
+    ]
    ]
   },
   "4": {
@@ -197,6 +282,38 @@
     13,
     14,
     19
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "Jacob 2:13",
+     "Jacob also warned Nephites lifted up in pride because of their riches and costly apparel."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 38:39",
+     "The Lord warns the modern Saints to beware of pride lest they become like the Nephites of old."
+    ],
+    [
+     10,
+     10,
+     "Romans 2:24",
+     "Paul notes that God's name is blasphemed because of those who claim His law, much as the church's sins became a stumbling block."
+    ],
+    [
+     13,
+     14,
+     "Mosiah 4:26",
+     "The humble retained a remission of their sins by caring for the poor, as Benjamin taught."
+    ],
+    [
+     19,
+     19,
+     "Alma 31:5",
+     "Alma later trusts the word of God as more powerful than the sword, the reason he leaves the judgment seat here."
+    ]
    ]
   },
   "5": {
@@ -216,6 +333,32 @@
     28,
     33,
     46
+   ],
+   "links": [
+    [
+     12,
+     14,
+     "Mosiah 5:2",
+     "Alma asks whether his hearers have felt the mighty change of heart that King Benjamin's people described after his sermon."
+    ],
+    [
+     37,
+     41,
+     "John 10:14-16",
+     "Alma's picture of the good shepherd calling his sheep by name matches the Savior's own teaching that he knows his sheep and they hear his voice."
+    ],
+    [
+     52,
+     52,
+     "Matthew 3:10",
+     "Alma repeats the warning John the Baptist gave, that the ax already rests at the root of every tree that bears no good fruit."
+    ],
+    [
+     57,
+     57,
+     "Isaiah 52:11",
+     "The call to come out from the wicked and touch nothing unclean echoes Isaiah's command to the Lord's people to depart and be clean."
+    ]
    ]
   },
   "6": {
@@ -232,6 +375,32 @@
     3,
     5,
     6
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Moroni 3:1-4",
+     "Alma ordains priests and elders by the laying on of hands, the same pattern Moroni later records for ordaining priests and teachers."
+    ],
+    [
+     3,
+     3,
+     "Moroni 6:7",
+     "Both passages describe names being blotted out when members refuse to repent, so the church stays a community of the righteous."
+    ],
+    [
+     6,
+     6,
+     "Moroni 6:5",
+     "The command to gather often in fasting and prayer for others is the same practice Moroni says the later Nephite church kept."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 88:76",
+     "Modern revelation gives the Saints the same standing command to continue in prayer and fasting."
+    ]
    ]
   },
   "7": {
@@ -251,6 +420,32 @@
     14,
     23,
     24
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Luke 1:34-35",
+     "Alma foretells what Luke records: Mary, a virgin, overshadowed by the power of the Most High, bearing the Son of God."
+    ],
+    [
+     11,
+     11,
+     "Isaiah 53:4",
+     "Alma cites a prophecy that the Messiah would bear the pains and sicknesses of his people, the theme of Isaiah's suffering servant."
+    ],
+    [
+     12,
+     12,
+     "Hebrews 2:18",
+     "Both teach that because Christ suffered in the flesh, he knows how to succor those who are tested and weak."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 3:2",
+     "Alma's words that God does not walk in crooked paths and that his course is one eternal round reappear almost exactly in this revelation."
+    ]
    ]
   },
   "8": {
@@ -270,6 +465,32 @@
     16,
     20,
     31
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Enos 1:2-4",
+     "Alma's wrestling with God in mighty prayer for a hard city recalls Enos, who wrestled in mighty prayer all day and into the night."
+    ],
+    [
+     14,
+     16,
+     "Mosiah 27:11",
+     "The angel who comforts Alma says he is the same one who first came to him, the angel who stopped Alma and the sons of Mosiah years before."
+    ],
+    [
+     19,
+     22,
+     "1 Kings 17:10-16",
+     "A hungry prophet asks a stranger for food and the household that feeds him is blessed, much as Elijah was fed by the widow of Zarephath."
+    ],
+    [
+     26,
+     26,
+     "Matthew 25:35",
+     "Amulek is blessed for feeding a hungry servant of God and taking him in, the very kindness the Savior names in his parable of the sheep and goats."
+    ]
    ]
   },
   "9": {
@@ -289,6 +510,32 @@
     23,
     26,
     28
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "2 Nephi 1:20",
+     "Alma reminds Ammonihah of the promise given to Lehi: keep the commandments and prosper, or be cut off from the Lord's presence."
+    ],
+    [
+     15,
+     15,
+     "Matthew 11:22-24",
+     "Like the Savior speaking of Tyre, Sidon and Sodom, Alma says the judgment will be more bearable for those with less light than for his hearers."
+    ],
+    [
+     19,
+     23,
+     "Doctrine and Covenants 82:3",
+     "Alma's point that a people given so much light face greater judgment if they rebel is stated plainly in this modern revelation."
+    ],
+    [
+     26,
+     26,
+     "John 1:14",
+     "Alma describes the coming Son's glory as that of the Only Begotten of the Father, full of grace and truth, as John later testified."
+    ]
    ]
   },
   "10": {
@@ -308,6 +555,38 @@
     22,
     23,
     27
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Daniel 5:5",
+     "Amulek's ancestor Aminadi read writing on the temple wall written by God's finger, a scene that calls to mind the writing on Belshazzar's wall."
+    ],
+    [
+     3,
+     3,
+     "Genesis 41:50-52",
+     "Amulek traces his line to Manasseh, the son born to Joseph in Egypt, making him, like Lehi, a descendant of Joseph."
+    ],
+    [
+     12,
+     12,
+     "Deuteronomy 19:15",
+     "The people are startled because now two witnesses testify, the standard the law of Moses required to establish a matter."
+    ],
+    [
+     19,
+     19,
+     "Mosiah 29:27",
+     "Amulek quotes King Mosiah's warning that when the voice of the people chooses iniquity, the judgments of God follow."
+    ],
+    [
+     22,
+     23,
+     "Genesis 18:32",
+     "Amulek says the city is spared for the prayers of the righteous in it, as the Lord agreed to spare Sodom for the sake of ten righteous."
+    ]
    ]
   },
   "11": {
@@ -327,6 +606,38 @@
     43,
     44,
     45
+   ],
+   "links": [
+    [
+     24,
+     24,
+     "1 Timothy 6:10",
+     "Amulek tells Zeezrom he loves money more than God, the same love of money Paul calls the root of all evil."
+    ],
+    [
+     37,
+     37,
+     "Revelation 21:27",
+     "Amulek's reason Christ cannot save people in their sins, that nothing unclean can enter heaven, is the same truth John saw about the holy city."
+    ],
+    [
+     38,
+     39,
+     "Mosiah 15:2-4",
+     "Amulek's answer that the Son is the very Eternal Father of heaven and earth follows Abinadi's teaching of how Christ is both Father and Son."
+    ],
+    [
+     42,
+     45,
+     "1 Corinthians 15:42-44",
+     "Amulek and Paul both describe the mortal body raised from corruption to an incorruptible, immortal state."
+    ],
+    [
+     44,
+     44,
+     "Revelation 20:12-13",
+     "Everyone raised will stand before the judgment, as John saw the dead, small and great, judged by their works."
+    ]
    ]
   },
   "12": {
@@ -346,6 +657,38 @@
     24,
     32,
     34
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "2 Nephi 28:30",
+     "Alma's teaching that the open heart receives more of the word while the hard heart loses even what it has matches Nephi's line upon line."
+    ],
+    [
+     21,
+     23,
+     "Genesis 3:24",
+     "Antionah asks about the cherubim and flaming sword placed to guard the tree of life, and Alma explains why it was guarded."
+    ],
+    [
+     24,
+     24,
+     "2 Nephi 2:21",
+     "Alma and Lehi both teach that God lengthened mortal life into a probation, a time to repent and prepare to meet him."
+    ],
+    [
+     31,
+     31,
+     "Moses 4:28",
+     "Alma's phrase that Adam and Eve became as gods, knowing good and evil, echoes the Lord's own words after the Fall."
+    ],
+    [
+     33,
+     37,
+     "Psalms 95:8-11",
+     "Alma builds his warning on this psalm: harden not your hearts, or the Lord swears in his wrath you will not enter his rest."
+    ]
    ]
   },
   "13": {
@@ -365,6 +708,38 @@
     18,
     27,
     29
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Abraham 3:22-23",
+     "Alma teaches that priesthood holders were called and prepared before the world was, and Abraham saw noble spirits chosen before birth."
+    ],
+    [
+     7,
+     9,
+     "Hebrews 7:1-3",
+     "Both Alma and Hebrews describe the high priesthood after the order of the Son as without beginning of days or end of years."
+    ],
+    [
+     14,
+     18,
+     "Genesis 14:18-20",
+     "Alma retells the brief Genesis account of Melchizedek, king of Salem, to whom Abraham paid tithes."
+    ],
+    [
+     14,
+     19,
+     "Doctrine and Covenants 107:2-4",
+     "Modern revelation explains why the higher priesthood bears Melchizedek's name, matching Alma's praise of him as greatest of high priests."
+    ],
+    [
+     28,
+     28,
+     "1 Corinthians 10:13",
+     "Alma's plea to watch and pray so they are not tempted beyond what they can bear shares Paul's promise of a way to escape."
+    ]
    ]
   },
   "14": {
@@ -384,6 +759,26 @@
     13,
     26,
     28
+   ],
+   "links": [
+    [
+     8,
+     11,
+     "Revelation 6:9-11",
+     "Alma sees the burned believers received by the Lord in glory, and John saw the souls of those slain for their testimony given white robes."
+    ],
+    [
+     17,
+     24,
+     "Matthew 26:67-68",
+     "The judges strike, spit on and taunt the bound prophets much as the Savior was struck and mocked to prophesy at his trial."
+    ],
+    [
+     26,
+     28,
+     "Acts 16:25-26",
+     "As with Paul and Silas, the prisoners cry to God, the earth shakes, and their bands are loosed so they walk out unhurt."
+    ]
    ]
   },
   "15": {
@@ -403,6 +798,32 @@
     11,
     16,
     18
+   ],
+   "links": [
+    [
+     6,
+     10,
+     "Matthew 9:28-29",
+     "Alma first asks Zeezrom whether he believes, then heals him according to his faith, as Jesus did with the blind men."
+    ],
+    [
+     11,
+     11,
+     "Acts 3:6-8",
+     "Zeezrom leaps to his feet and walks, as the lame man did when Peter healed him in the name of Jesus Christ."
+    ],
+    [
+     6,
+     11,
+     "Doctrine and Covenants 42:48",
+     "Modern revelation repeats what Zeezrom's healing shows: those with faith in Christ to be healed, and not appointed to die, shall be healed."
+    ],
+    [
+     16,
+     16,
+     "Matthew 19:29",
+     "Amulek gives up wealth, friends and kindred for the word, the kind of sacrifice the Savior promised to reward a hundredfold."
+    ]
    ]
   },
   "16": {
@@ -422,6 +843,32 @@
     16,
     17,
     20
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "1 Samuel 23:2",
+     "The chief captain asks the prophet to learn the Lord's will before battle, as David inquired of the Lord before going to rescue Keilah."
+    ],
+    [
+     9,
+     10,
+     "Alma 9:4",
+     "The people of Ammonihah mocked the idea that their great city could fall in one day, and in one day it was left desolate."
+    ],
+    [
+     17,
+     17,
+     "John 15:1-5",
+     "Alma's image of believers grafted as branches into the true vine draws on the Savior's teaching that he is the true vine."
+    ],
+    [
+     20,
+     20,
+     "3 Nephi 11:8-10",
+     "The Nephites were taught the risen Christ would appear to them, and centuries later he descended and stood among them at Bountiful."
+    ]
    ]
   },
   "17": {
@@ -441,6 +888,38 @@
     11,
     25,
     29
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Doctrine and Covenants 11:21-22",
+     "The sons of Mosiah taught with power because they first searched the scriptures and fasted, the pattern the Lord gave Hyrum Smith: obtain the word first."
+    ],
+    [
+     11,
+     11,
+     "1 Timothy 4:12",
+     "The Lord asks the missionaries to be patient so they can show good examples, much as Paul urged Timothy to be an example to believers."
+    ],
+    [
+     25,
+     25,
+     "Matthew 20:26-27",
+     "Ammon turns down a royal marriage and asks to be a servant, living the Savior's teaching that the greatest is the servant of all."
+    ],
+    [
+     35,
+     36,
+     "1 Samuel 17:49",
+     "Like the young David with his sling, Ammon faces a band of enemies with stones, trusting the Lord's promise to protect him."
+    ],
+    [
+     35,
+     35,
+     "Mosiah 28:7",
+     "The Lord had promised King Mosiah that he would deliver his sons from the Lamanites, and that promise is why Ammon cannot be slain."
+    ]
    ]
   },
   "18": {
@@ -460,6 +939,38 @@
     35,
     39,
     41
+   ],
+   "links": [
+    [
+     22,
+     22,
+     "Matthew 10:16",
+     "Ammon is described as wise yet harmless, the balance the Savior asked of disciples sent among those who might harm them."
+    ],
+    [
+     32,
+     32,
+     "Doctrine and Covenants 6:16",
+     "Ammon teaches that God knows the thoughts and intents of the heart, which the Lord also told Oliver Cowdery in a revelation."
+    ],
+    [
+     34,
+     34,
+     "Moses 2:27",
+     "Ammon tells Lamoni man was created in the image of God, the truth recorded in the creation account revealed to Moses."
+    ],
+    [
+     36,
+     39,
+     "Alma 22:12-14",
+     "Ammon and his brother Aaron both teach a Lamanite king by starting with the Creation and the Fall and then explaining the plan of redemption."
+    ],
+    [
+     41,
+     43,
+     "Mosiah 27:18-19",
+     "Lamoni falls as if dead under the power of God, much as Alma the Younger fell helpless at his own conversion."
+    ]
    ]
   },
   "19": {
@@ -479,6 +990,38 @@
     16,
     29,
     36
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Mark 5:39",
+     "Ammon tells the queen her husband is not dead but sleeps, words the Savior used before raising the daughter of Jairus."
+    ],
+    [
+     10,
+     10,
+     "Matthew 8:10",
+     "Ammon praises the queen's faith as unmatched among the Nephites, as Jesus marveled at a Roman centurion's faith beyond any in Israel."
+    ],
+    [
+     13,
+     13,
+     "Job 19:25-26",
+     "Lamoni wakes testifying he has seen his Redeemer, echoing Job's certainty that his Redeemer lives and that he would see God."
+    ],
+    [
+     23,
+     23,
+     "Mosiah 28:7",
+     "Ammon cannot be slain at the waters of Sebus or here because the Lord promised Mosiah he would deliver his sons."
+    ],
+    [
+     36,
+     36,
+     "Acts 10:34-35",
+     "Mormon's lesson that the Lord's arm reaches all who repent matches Peter's discovery that God accepts people of every nation."
+    ]
    ]
   },
   "20": {
@@ -498,6 +1041,26 @@
     24,
     26,
     29
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Genesis 4:10",
+     "Ammon warns that a slain innocent son's blood would cry to God from the ground, the image the Lord used when Cain killed Abel."
+    ],
+    [
+     23,
+     23,
+     "Esther 5:3",
+     "The frightened king offers Ammon up to half his kingdom, the same royal offer the Persian king made to Esther."
+    ],
+    [
+     29,
+     29,
+     "Matthew 25:36",
+     "Ammon finds his brothers naked and worn from their bonds in prison, the very need the Savior counts as visiting him."
+    ]
    ]
   },
   "21": {
@@ -517,6 +1080,26 @@
     21,
     22,
     23
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Acts 17:2-3",
+     "Aaron opens the scriptures to show that Christ must come, suffer and rise, the same way Paul reasoned in the synagogue at Thessalonica."
+    ],
+    [
+     16,
+     16,
+     "1 Nephi 4:6",
+     "The missionaries go wherever the Spirit leads them, as Nephi went forward led by the Spirit without knowing beforehand what to do."
+    ],
+    [
+     22,
+     22,
+     "Articles of Faith 1:11",
+     "Lamoni grants his people freedom to worship as they desire, the same privilege of conscience the Articles of Faith claim for all people."
+    ]
    ]
   },
   "22": {
@@ -536,6 +1119,32 @@
     16,
     18,
     23
+   ],
+   "links": [
+    [
+     12,
+     14,
+     "Alma 18:36-39",
+     "Aaron teaches Lamoni's father just as Ammon taught Lamoni: starting with the Creation and Fall and ending with Christ's redemption."
+    ],
+    [
+     14,
+     14,
+     "1 Corinthians 15:54-55",
+     "Aaron teaches that through Christ the grave has no victory and death loses its sting, words Paul uses for the resurrection."
+    ],
+    [
+     15,
+     15,
+     "Mark 10:17",
+     "The king asks what he must do to have eternal life, the same question a young man asked the Savior."
+    ],
+    [
+     18,
+     18,
+     "John 17:3",
+     "The king offers to give away all his sins to know God, and the Savior taught that eternal life is to know the true God."
+    ]
    ]
   },
   "23": {
@@ -555,6 +1164,26 @@
     7,
     17,
     18
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Helaman 15:7-9",
+     "Mormon says these converts never fell away, and decades later Samuel the Lamanite still points to their firm faith and buried weapons."
+    ],
+    [
+     16,
+     17,
+     "Mosiah 5:8",
+     "The converts seek a new name to mark their new life, recalling King Benjamin's people, who took upon themselves the name of Christ."
+    ],
+    [
+     4,
+     6,
+     "Doctrine and Covenants 18:15-16",
+     "Thousands of Lamanites converted through these missionaries show the great joy the Lord promises to those who bring many souls to him."
+    ]
    ]
   },
   "24": {
@@ -576,6 +1205,32 @@
     19,
     27,
     30
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Isaiah 1:18",
+     "The king rejoices that God has taken away their stains, the cleansing Isaiah promised to sins red as scarlet."
+    ],
+    [
+     17,
+     18,
+     "Isaiah 2:4",
+     "The people bury their swords and promise never to use them again, a small fulfillment of Isaiah's vision of nations learning war no more."
+    ],
+    [
+     22,
+     22,
+     "Revelation 14:13",
+     "Mormon says the slain believers are blessed and have gone to dwell with God, as John heard that those who die in the Lord are blessed."
+    ],
+    [
+     30,
+     30,
+     "Hebrews 6:4-6",
+     "Mormon's warning that those once enlightened who then fall away become worse than before matches the warning in Hebrews."
+    ]
    ]
   },
   "25": {
@@ -595,6 +1250,26 @@
     15,
     16,
     17
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "Mosiah 17:15-18",
+     "The hunting and burning of Amulon's descendants fulfills what Abinadi prophesied to the priests of Noah as he died by fire."
+    ],
+    [
+     15,
+     16,
+     "Galatians 3:24",
+     "The converts keep the law of Moses as a guide pointing to Christ, the role Paul gives the law as a schoolmaster leading to him."
+    ],
+    [
+     15,
+     16,
+     "2 Nephi 25:24-25",
+     "Like Nephi's people, the converts keep the law of Moses while trusting Christ, not the law, for salvation."
+    ]
    ]
   },
   "26": {
@@ -614,6 +1289,32 @@
     22,
     27,
     37
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 4:4",
+     "Ammon's picture of a ripe field and missionaries thrusting in the sickle with their might is the image the Lord used for the latter-day work."
+    ],
+    [
+     6,
+     7,
+     "Helaman 5:12",
+     "Ammon says converts gathered by the Lord will not be beaten down by the storm, the promise Helaman gave to those built on Christ."
+    ],
+    [
+     12,
+     12,
+     "Philippians 4:13",
+     "Ammon admits he is weak but says in God's strength he can do all things, the same confidence Paul expressed through Christ."
+    ],
+    [
+     37,
+     37,
+     "2 Nephi 29:7-8",
+     "Ammon's closing joy that God is mindful of every people in every land echoes the Lord's words that he remembers all nations."
+    ]
    ]
   },
   "27": {
@@ -633,6 +1334,32 @@
     22,
     27,
     28
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Mosiah 2:13",
+     "Ammon tells the king slavery is forbidden among the Nephites, a law King Benjamin and King Mosiah had kept."
+    ],
+    [
+     16,
+     19,
+     "Alma 17:1-2",
+     "This joyful meeting of Ammon and Alma on the road is the same reunion told from Alma's side at the start of the Lamanite mission."
+    ],
+    [
+     28,
+     29,
+     "1 Corinthians 15:54",
+     "The people of Ammon did not fear death because their hope in Christ swallowed it up, the victory Paul described."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 98:16",
+     "Their abhorrence of shedding blood reflects the counsel the Lord later gave the Saints to renounce war and proclaim peace."
+    ]
    ]
   },
   "28": {
@@ -652,6 +1379,26 @@
     12,
     13,
     14
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "1 Thessalonians 4:13-14",
+     "Many mourn their dead yet rejoice in sure hope, as Paul told the Saints not to sorrow as those who have no hope."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 42:45-46",
+     "Mormon's mix of mourning and hope fits the Lord's counsel to weep for the dead while knowing death is sweet to those who die in him."
+    ],
+    [
+     14,
+     14,
+     "Jacob 5:71",
+     "Mormon's call to labor diligently in the Lord's vineyards draws on Zenos's allegory, where servants labor with their might in the last season."
+    ]
    ]
   },
   "29": {
@@ -672,6 +1419,32 @@
     9,
     10,
     14
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Revelation 14:6",
+     "Alma wishes he were an angel crying repentance to every soul, and John saw an angel carrying the everlasting gospel to every nation."
+    ],
+    [
+     4,
+     5,
+     "Doctrine and Covenants 137:9",
+     "Alma knows God grants to people according to their desires, and the Lord told Joseph Smith he judges all by the desires of their hearts."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 90:11",
+     "Alma rejoices that the Lord teaches every nation in its own tongue, and modern revelation promises the gospel to all in their own language."
+    ],
+    [
+     11,
+     12,
+     "Exodus 14:30",
+     "Alma keeps remembering how God freed his fathers from bondage, the same God who saved Israel from the Egyptians at the sea."
+    ]
    ]
   },
   "30": {
@@ -693,6 +1466,38 @@
     44,
     53,
     60
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Joshua 24:15",
+     "The Nephite law protects belief because scripture invites people to choose this day whom they will serve, Joshua's words to Israel."
+    ],
+    [
+     12,
+     12,
+     "1 John 2:22",
+     "Mormon calls Korihor an Anti-Christ because he denies the Christ, the very mark John gave for an antichrist."
+    ],
+    [
+     43,
+     44,
+     "Jacob 7:13-15",
+     "Like Sherem before him, Korihor demands a sign after denying Christ, and is struck by the power of God."
+    ],
+    [
+     44,
+     44,
+     "Moses 6:63",
+     "Alma's answer that all things, even the earth and the planets, point to God matches the Lord's teaching that all things are made to bear record of him."
+    ],
+    [
+     49,
+     50,
+     "Acts 13:8-11",
+     "As Paul struck Elymas blind for perverting the ways of the Lord, Alma pronounces a curse and Korihor is struck dumb."
+    ]
    ]
   },
   "31": {
@@ -713,6 +1518,38 @@
     31,
     35,
     38
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Hebrews 4:12",
+     "Alma chooses to try the virtue of the word because it moves hearts more than the sword, and Hebrews calls the word sharper than any two-edged sword."
+    ],
+    [
+     10,
+     10,
+     "3 Nephi 18:15",
+     "The Zoramites stopped praying daily to avoid temptation, the very practice the risen Savior later commanded the Nephites to keep."
+    ],
+    [
+     15,
+     18,
+     "Luke 18:10-12",
+     "The proud Rameumptom prayer thanking God for being chosen above others mirrors the Pharisee who thanked God he was not like other men."
+    ],
+    [
+     27,
+     27,
+     "Isaiah 29:13",
+     "Alma grieves that the Zoramites cry to God with their mouths while their hearts are full of pride, the problem Isaiah named."
+    ],
+    [
+     37,
+     38,
+     "Matthew 6:25",
+     "The missionaries go out taking no thought for what they will eat, drink or wear, as the Savior taught in the Sermon on the Mount."
+    ]
    ]
   },
   "32": {
@@ -734,6 +1571,38 @@
     37,
     41,
     42
+   ],
+   "links": [
+    [
+     21,
+     21,
+     "Hebrews 11:1",
+     "Alma's teaching that faith hopes for things not seen which are true parallels the definition of faith in Hebrews."
+    ],
+    [
+     21,
+     21,
+     "Ether 12:6",
+     "Moroni, like Alma, teaches that faith concerns things hoped for and not seen, and adds that the witness comes after the trial of faith."
+    ],
+    [
+     28,
+     28,
+     "Luke 8:11",
+     "Alma compares the word to a seed, the same comparison the Savior explained in his parable of the sower."
+    ],
+    [
+     37,
+     39,
+     "Matthew 13:5-6",
+     "The neglected tree withers in the sun because it has no root, just as the seed on stony ground did in the parable of the sower."
+    ],
+    [
+     41,
+     42,
+     "1 Nephi 8:10-12",
+     "The fruit Alma promises, sweet above all and white above all, is the fruit of the tree of life that Lehi tasted in his dream."
+    ]
    ]
   },
   "33": {
@@ -754,6 +1623,32 @@
     21,
     22,
     23
+   ],
+   "links": [
+    [
+     4,
+     8,
+     "Matthew 6:6",
+     "Zenos tells of praying in his closet to be heard by God and not by men, the same private prayer the Savior taught."
+    ],
+    [
+     15,
+     17,
+     "1 Nephi 19:10",
+     "Alma cites Zenock as a witness of the Son of God, and Nephi also names Zenock among prophets who foretold Christ being lifted up."
+    ],
+    [
+     19,
+     20,
+     "Numbers 21:8-9",
+     "Alma retells how Moses raised a serpent on a pole so that bitten Israelites who looked would live."
+    ],
+    [
+     19,
+     22,
+     "John 3:14-15",
+     "Alma reads the brass serpent as a type of Christ, the same meaning the Savior gave it when speaking with Nicodemus."
+    ]
    ]
   },
   "34": {
@@ -775,6 +1670,38 @@
     27,
     28,
     32
+   ],
+   "links": [
+    [
+     10,
+     14,
+     "Hebrews 9:26-28",
+     "Amulek's great and last sacrifice that ends the law's sacrifices is the once for all offering of Christ described in Hebrews."
+    ],
+    [
+     15,
+     16,
+     "Alma 42:15",
+     "Amulek's teaching that mercy can satisfy justice through the atonement is expanded by Alma in his counsel to Corianton."
+    ],
+    [
+     19,
+     27,
+     "1 Thessalonians 5:17",
+     "Amulek's call to cry to God in fields, houses and secret places and keep hearts drawn out in prayer matches Paul's word to pray without ceasing."
+    ],
+    [
+     31,
+     31,
+     "2 Corinthians 6:2",
+     "Amulek, like Paul, insists that now is the time and the day of salvation."
+    ],
+    [
+     37,
+     37,
+     "Philippians 2:12",
+     "Amulek asks his hearers to work out their salvation with fear before God, the same phrase Paul used to the Philippians."
+    ]
    ]
   },
   "35": {
@@ -794,6 +1721,32 @@
     10,
     15,
     16
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "Acts 9:1",
+     "The Zoramite ruler breathes out threatenings against the believers, the same phrase used of Saul before his conversion."
+    ],
+    [
+     9,
+     9,
+     "Matthew 25:35-36",
+     "The people of Ammon take in, feed and clothe the cast out Zoramite poor, living the Savior's parable of serving the least."
+    ],
+    [
+     13,
+     13,
+     "Alma 27:23",
+     "The Nephites had promised to place their armies in Jershon to protect the people of Ammon, and now Jershon becomes the battle line."
+    ],
+    [
+     16,
+     16,
+     "Genesis 49:1",
+     "Alma gathers his sons to give each a separate charge, much as Jacob gathered his sons near the end of his life."
+    ]
    ]
   },
   "36": {
@@ -815,6 +1768,38 @@
     20,
     21,
     24
+   ],
+   "links": [
+    [
+     6,
+     11,
+     "Mosiah 27:10-17",
+     "Alma retells to Helaman the angel's visit that Mormon first recorded in Mosiah, now from the inside of his own experience."
+    ],
+    [
+     6,
+     10,
+     "Acts 9:3-9",
+     "Like Saul on the road to Damascus, Alma is stopped while fighting the church, falls to the earth and is helpless for three days."
+    ],
+    [
+     18,
+     18,
+     "Acts 8:23",
+     "Alma says he was in the gall of bitterness, Peter's phrase for a soul bound in sin."
+    ],
+    [
+     16,
+     21,
+     "Doctrine and Covenants 19:15-17",
+     "Alma's exquisite and bitter pains for sin describe what the Lord warns of in this revelation, and Christ suffered so the penitent need not."
+    ],
+    [
+     22,
+     22,
+     "1 Nephi 1:8",
+     "Alma sees God on his throne surrounded by numberless angels, nearly the same words used for Lehi's first vision."
+    ]
    ]
   },
   "37": {
@@ -836,6 +1821,38 @@
     37,
     44,
     46
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Doctrine and Covenants 64:33",
+     "Alma's lesson that great things come by small and simple means is echoed in the Lord's word that out of small things comes what is great."
+    ],
+    [
+     21,
+     24,
+     "Mosiah 8:13",
+     "The interpreters Alma passes on to Helaman are the seer's instruments Ammon described to King Limhi for translating ancient records."
+    ],
+    [
+     34,
+     34,
+     "Matthew 11:29",
+     "Alma's counsel to be meek and lowly in heart to find rest for the soul repeats the Savior's own invitation."
+    ],
+    [
+     36,
+     37,
+     "Proverbs 3:5-6",
+     "Alma's charge to counsel with the Lord in all things so he will direct you matches the proverb about trusting him to direct your paths."
+    ],
+    [
+     38,
+     41,
+     "1 Nephi 16:28-29",
+     "Nephi's own account of the Liahona shows the pointers worked by faith and diligence, the lesson Alma draws for Helaman."
+    ]
    ]
   },
   "38": {
@@ -855,6 +1872,32 @@
     9,
     12,
     14
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "2 Corinthians 11:25",
+     "Shiblon was bound and stoned for the word yet stayed patient, trials Paul also lists among his own sufferings for the gospel."
+    ],
+    [
+     7,
+     8,
+     "Alma 36:16-20",
+     "Alma briefly retells to Shiblon the three days of anguish and the joy of crying to Christ that he described fully to Helaman."
+    ],
+    [
+     9,
+     9,
+     "Acts 4:12",
+     "Alma's witness that there is no other way to be saved except through Christ is the same truth Peter declared to the Jewish council."
+    ],
+    [
+     13,
+     14,
+     "Luke 18:13",
+     "Instead of the Zoramites' boastful prayer, Alma teaches the humble plea for mercy that the publican offered in the Savior's parable."
+    ]
    ]
   },
   "39": {
@@ -874,6 +1917,38 @@
     11,
     13,
     17
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Matthew 12:31-32",
+     "Alma's teaching that denying the Holy Ghost after receiving it cannot be forgiven rests on the Savior's own warning."
+    ],
+    [
+     9,
+     9,
+     "Matthew 5:28",
+     "Alma tells Corianton to stop following the lusts of his eyes, the inward sin the Savior addressed in the Sermon on the Mount."
+    ],
+    [
+     5,
+     5,
+     "1 Corinthians 6:18",
+     "Alma's grave view of sexual sin agrees with Paul's call to flee fornication as a sin against one's own body."
+    ],
+    [
+     14,
+     14,
+     "1 Timothy 6:7",
+     "Alma's reminder that you cannot take riches with you echoes Paul's words that we carry nothing out of this world."
+    ],
+    [
+     17,
+     19,
+     "Moses 5:58-59",
+     "Alma answers why Christ is announced so long beforehand, and Moses records that angels declared the gospel to Adam from the beginning."
+    ]
    ]
   },
   "40": {
@@ -893,6 +1968,32 @@
     14,
     21,
     23
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Doctrine and Covenants 138:12-16",
+     "Alma's paradise, where righteous spirits rest until the resurrection, is the world of joyful spirits Joseph F. Smith saw awaiting the Savior."
+    ],
+    [
+     14,
+     14,
+     "Hebrews 10:27",
+     "Alma's phrase for the wicked spirits' dread, a fearful looking for fiery indignation, comes almost word for word from Hebrews."
+    ],
+    [
+     16,
+     20,
+     "Matthew 27:52-53",
+     "Alma's opinion that the righteous rose at Christ's resurrection fits Matthew's report that many saints arose after he did."
+    ],
+    [
+     23,
+     23,
+     "Ezekiel 37:7-8",
+     "Alma's promise that every limb and joint will be restored to the body recalls Ezekiel's vision of bones joined and covered again with flesh."
+    ]
    ]
   },
   "41": {
@@ -913,6 +2014,38 @@
     11,
     14,
     15
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Doctrine and Covenants 137:9",
+     "Alma teaches that people are restored according to their works and the desires of their hearts, the same standard the Lord gave Joseph Smith."
+    ],
+    [
+     10,
+     10,
+     "Helaman 13:38",
+     "Alma's lesson that wickedness never was happiness is echoed by Samuel the Lamanite, who warns of seeking happiness in iniquity."
+    ],
+    [
+     11,
+     11,
+     "Acts 8:23",
+     "Alma describes the carnal state as the gall of bitterness and bonds of iniquity, the very words Peter spoke to Simon the sorcerer."
+    ],
+    [
+     14,
+     14,
+     "Micah 6:8",
+     "Alma's charge to be merciful, deal justly and do good continually echoes Micah's summary of what the Lord requires."
+    ],
+    [
+     15,
+     15,
+     "Galatians 6:7-8",
+     "What you send out returns to you, Alma says, a principle Paul expressed as reaping what you sow."
+    ]
    ]
   },
   "42": {
@@ -934,6 +2067,32 @@
     25,
     29,
     31
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Moses 4:31",
+     "Alma explains why the Lord placed cherubim and a flaming sword to guard the tree of life after the Fall, as Moses records."
+    ],
+    [
+     10,
+     10,
+     "Moses 5:13",
+     "Alma's description of fallen people as carnal, sensual and devilish repeats the words used in Moses for Adam's descendants who followed Satan."
+    ],
+    [
+     17,
+     21,
+     "2 Nephi 2:13",
+     "Alma's chain of reasoning about law, sin and punishment follows Lehi's teaching that without law there is no sin and no righteousness."
+    ],
+    [
+     27,
+     27,
+     "Revelation 22:17",
+     "Alma's invitation that whoever will may come and drink the waters of life freely matches the closing invitation of Revelation."
+    ]
    ]
   },
   "43": {
@@ -954,6 +2113,32 @@
     45,
     47,
     50
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "John 4:23-24",
+     "The Nephites fight to protect those who worship God in spirit and in truth, the true worship the Savior described to the Samaritan woman."
+    ],
+    [
+     23,
+     24,
+     "2 Kings 6:9-10",
+     "Moroni sends to the prophet Alma, who learns from the Lord where the enemy will march, much as Elisha warned Israel's king of Syrian movements."
+    ],
+    [
+     45,
+     47,
+     "Nehemiah 4:14",
+     "The Nephites fight for their families, homes and freedom, the same cause Nehemiah urged on Jerusalem's builders."
+    ],
+    [
+     46,
+     46,
+     "Doctrine and Covenants 98:33-36",
+     "The Nephites fight only in defense, under rules from the Lord, and this revelation sets out the law he gave his ancient people about when war is justified."
+    ]
    ]
   },
   "44": {
@@ -973,6 +2158,26 @@
     9,
     20,
     24
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Alma 43:45",
+     "Moroni tells Zerahemnah the Nephites do not fight for power, echoing Mormon's note that they fought not for monarchy but for homes and liberty."
+    ],
+    [
+     3,
+     4,
+     "Deuteronomy 28:7",
+     "Moroni's claim that God preserves his people while they stay faithful reflects the covenant promise that enemies will flee before an obedient Israel."
+    ],
+    [
+     12,
+     15,
+     "1 Samuel 17:51",
+     "When their leader falls, many enemy soldiers lose heart and give up the fight, as the Philistines fled when they saw Goliath was dead."
+    ]
    ]
   },
   "45": {
@@ -992,6 +2197,32 @@
     16,
     19,
     24
+   ],
+   "links": [
+    [
+     10,
+     14,
+     "Mormon 8:2-3",
+     "Alma's secret prophecy that the Nephites would dwindle and be destroyed about four hundred years after Christ came true, as Moroni records."
+    ],
+    [
+     16,
+     16,
+     "Ether 2:9-10",
+     "Alma's curse on any nation that ripens in iniquity in this land is the same decree the Lord gave the Jaredites about the promised land."
+    ],
+    [
+     18,
+     19,
+     "Deuteronomy 34:5-6",
+     "Mormon compares Alma's unknown end to Moses, whom the Lord buried where no one knows his grave."
+    ],
+    [
+     19,
+     19,
+     "2 Kings 2:11",
+     "The belief that Alma was taken up by the Spirit calls to mind Elijah, who was taken into heaven without dying in the usual way."
+    ]
    ]
   },
   "46": {
@@ -1013,6 +2244,32 @@
     21,
     24,
     39
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Helaman 12:2",
+     "Mormon's sad note about how quickly people forget the Lord returns in Helaman, where prosperity leads people to forget God."
+    ],
+    [
+     15,
+     15,
+     "Acts 11:26",
+     "Believers in the Americas are called Christians for their faith in the coming Christ, as disciples were first called Christians at Antioch."
+    ],
+    [
+     23,
+     23,
+     "Genesis 37:31-33",
+     "Moroni recalls Joseph's coat torn by his brothers, the coat Jacob recognized when they brought it to him stained with blood."
+    ],
+    [
+     24,
+     24,
+     "2 Nephi 3:5",
+     "The preserved remnant of Joseph's coat stands for a preserved branch of Joseph's seed, the promise Lehi taught from Joseph's own prophecy."
+    ]
    ]
   },
   "47": {
@@ -1033,6 +2290,26 @@
     30,
     35,
     36
+   ],
+   "links": [
+    [
+     18,
+     30,
+     "2 Nephi 28:21-22",
+     "Nephi warned that the devil leads people carefully down to hell, a step at a time; Amalickiah gains a throne the same patient way, by flattery and slow poison."
+    ],
+    [
+     26,
+     30,
+     "2 Samuel 15:6",
+     "Absalom stole the hearts of Israel by deceit; Amalickiah likewise wins the hearts of the Lamanites through a staged murder and false grief."
+    ],
+    [
+     36,
+     36,
+     "Alma 24:30",
+     "Mormon's earlier lesson explains this one: people once enlightened who fall away become more hardened than those who never knew."
+    ]
    ]
   },
   "48": {
@@ -1053,6 +2330,32 @@
     16,
     17,
     23
+   ],
+   "links": [
+    [
+     7,
+     10,
+     "Nehemiah 4:14",
+     "Nehemiah told his builders to fight for their brethren, wives, children and houses; Moroni prepares his people to defend the very same things."
+    ],
+    [
+     14,
+     16,
+     "Doctrine and Covenants 98:33-36",
+     "The Lord's law of war for His ancient people, given again to the Saints: fight only in defense and as the Lord directs, the same faith Moroni held."
+    ],
+    [
+     15,
+     15,
+     "2 Nephi 1:20",
+     "The promise Moroni's people trusted, to prosper in the land as they keep the commandments, goes back to Lehi's blessing to his family."
+    ],
+    [
+     17,
+     17,
+     "1 Nephi 22:26",
+     "Nephi foresaw a day when Satan has no power because people dwell in righteousness; Mormon says men like Moroni would shake the powers of hell."
+    ]
    ]
   },
   "49": {
@@ -1073,6 +2376,26 @@
     27,
     28,
     30
+   ],
+   "links": [
+    [
+     2,
+     8,
+     "Nehemiah 4:9",
+     "Nehemiah's builders both prayed and set a watch; Moroni's people pair faith with earthworks and ditches in the same practical way."
+    ],
+    [
+     8,
+     11,
+     "Doctrine and Covenants 38:30",
+     "The Lord told the Saints that if they are prepared they shall not fear; Moroni's prepared cities leave the attackers the ones afraid."
+    ],
+    [
+     27,
+     28,
+     "Proverbs 21:31",
+     "The horse is made ready for battle, but safety is of the Lord; the Nephites prepared carefully and still thanked God for the deliverance."
+    ]
    ]
   },
   "50": {
@@ -1094,6 +2417,32 @@
     22,
     23,
     39
+   ],
+   "links": [
+    [
+     19,
+     22,
+     "2 Nephi 1:20",
+     "Mormon quotes this promise to Lehi and its warning, then shows both halves coming true in Nephite history."
+    ],
+    [
+     19,
+     20,
+     "1 Nephi 2:20-21",
+     "The Lord first gave the prosper or be cut off promise to the young Nephi, long before Mormon traced its fulfillment here."
+    ],
+    [
+     23,
+     23,
+     "4 Nephi 1:16",
+     "Mormon calls Moroni's day the happiest since Nephi; after Christ's visit he says there could not be a happier people at all."
+    ],
+    [
+     37,
+     40,
+     "Deuteronomy 16:18-20",
+     "Moses charged Israel's judges to judge justly and take no bribe; Nephihah and Pahoran take oaths to that same standard."
+    ]
    ]
   },
   "51": {
@@ -1114,6 +2463,32 @@
     21,
     27,
     34
+   ],
+   "links": [
+    [
+     5,
+     8,
+     "1 Samuel 8:5-7",
+     "Israel asked for a king like the nations and so rejected the Lord's rule; the king-men seek a king to overturn the free government."
+    ],
+    [
+     7,
+     7,
+     "Mosiah 29:26-27",
+     "King Mosiah set up rule by the voice of the people; here that voice settles the dispute in favor of the freemen."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 134:1-2",
+     "Latter-day scripture teaches that just governments protect conscience, property and life, the rights the freemen covenant to keep."
+    ],
+    [
+     33,
+     34,
+     "Judges 3:20-22",
+     "Ehud ended an oppressing king with a hidden blade; Teancum slips into Amalickiah's tent by night and ends the invader's life the same way."
+    ]
    ]
   },
   "52": {
@@ -1134,6 +2509,26 @@
     19,
     21,
     37
+   ],
+   "links": [
+    [
+     21,
+     26,
+     "Judges 20:36-38",
+     "At Gibeah Israel gave ground to draw the enemy out while men in hiding took the city; Moroni uses the same ruse to win back Mulek."
+    ],
+    [
+     37,
+     38,
+     "Deuteronomy 20:10-12",
+     "The law of Moses told Israel to offer peace before pressing a fight; Moroni stops the slaughter the moment the enemy will lay down arms."
+    ],
+    [
+     37,
+     37,
+     "Doctrine and Covenants 98:16",
+     "The Lord's call to renounce war and proclaim peace is mirrored in Moroni's offer to spare all who surrender."
+    ]
    ]
   },
   "53": {
@@ -1154,6 +2549,32 @@
     17,
     20,
     21
+   ],
+   "links": [
+    [
+     11,
+     15,
+     "Alma 24:17-18",
+     "The oath Helaman would not let the Ammonites break was made when they buried their swords as a witness to God and men."
+    ],
+    [
+     14,
+     15,
+     "Numbers 30:2",
+     "Under the law a vow to the Lord must not be broken; Helaman guards the Ammonite fathers from breaking theirs."
+    ],
+    [
+     20,
+     21,
+     "Titus 2:6-7",
+     "Paul asks young men to be sober minded and a pattern of good works; the stripling warriors are called men of truth and soberness."
+    ],
+    [
+     16,
+     21,
+     "1 Timothy 4:12",
+     "Paul told young Timothy to be an example of the believers; these young sons of the Ammonites become just such an example."
+    ]
    ]
   },
   "54": {
@@ -1174,6 +2595,26 @@
     17,
     21,
     23
+   ],
+   "links": [
+    [
+     16,
+     18,
+     "Mosiah 10:12-17",
+     "Zeniff explains the old Lamanite grievance that Nephi took the right to rule; Ammoron repeats it to justify his war."
+    ],
+    [
+     23,
+     23,
+     "1 Nephi 4:31-35",
+     "Ammoron says Zoram was pressed out of Jerusalem; Nephi's account shows Zoram was spared, offered freedom, and took an oath to stay with Lehi's family."
+    ],
+    [
+     21,
+     22,
+     "Psalms 14:1",
+     "The fool says in his heart there is no God; Ammoron openly says he knows no such being."
+    ]
    ]
   },
   "55": {
@@ -1194,6 +2635,26 @@
     24,
     28,
     31
+   ],
+   "links": [
+    [
+     13,
+     14,
+     "Proverbs 20:1",
+     "Wine is a mocker, and whoever is led astray by it is not wise; the Lamanite guards drink freely and lose the city of Gid."
+    ],
+    [
+     18,
+     19,
+     "2 Samuel 13:28",
+     "Absalom struck down Amnon when he was merry with wine; Moroni has the same chance against drunken guards and refuses to take it."
+    ],
+    [
+     30,
+     32,
+     "Matthew 10:16",
+     "Jesus asked His disciples to be wise as serpents and harmless as doves; the Nephites test every cup of wine on a prisoner first."
+    ]
    ]
   },
   "56": {
@@ -1214,6 +2675,32 @@
     47,
     48,
     56
+   ],
+   "links": [
+    [
+     47,
+     48,
+     "2 Timothy 1:5",
+     "Paul traced Timothy's faith to his mother and grandmother; the stripling warriors credit their mothers with teaching them not to doubt."
+    ],
+    [
+     47,
+     47,
+     "Doctrine and Covenants 68:25",
+     "Parents in Zion are charged to teach their children faith in Christ, the kind of teaching these mothers gave their sons."
+    ],
+    [
+     46,
+     46,
+     "Romans 8:31",
+     "If God be for us, who can be against us; the young men say God is with them and will not let them fall."
+    ],
+    [
+     10,
+     11,
+     "Revelation 14:13",
+     "Blessed are the dead who die in the Lord; Helaman takes comfort that the fallen died in God's cause and are happy."
+    ]
    ]
   },
   "57": {
@@ -1234,6 +2721,32 @@
     26,
     27,
     36
+   ],
+   "links": [
+    [
+     21,
+     21,
+     "Matthew 21:21",
+     "Jesus promised great things to those who have faith and doubt not; the young soldiers obey exactly, and it is done according to their faith."
+    ],
+    [
+     25,
+     27,
+     "Mormon 9:21",
+     "Moroni teaches that whoever believes in Christ, doubting nothing, will receive; the warriors are preserved because they did not doubt."
+    ],
+    [
+     9,
+     9,
+     "Nehemiah 4:21-23",
+     "Nehemiah's men never put off their clothes and kept guard night and day; Helaman's army sleeps upon their swords around Cumeni."
+    ],
+    [
+     36,
+     36,
+     "Alma 40:12",
+     "Alma taught that the righteous dead enter paradise, a state of rest; Helaman trusts the slain have entered the rest of their God."
+    ]
    ]
   },
   "58": {
@@ -1255,6 +2768,32 @@
     37,
     40,
     41
+   ],
+   "links": [
+    [
+     10,
+     11,
+     "Doctrine and Covenants 6:22-23",
+     "The Lord asked Oliver Cowdery whether He had not spoken peace to his mind; Helaman's army receives that same peace in answer to prayer."
+    ],
+    [
+     10,
+     11,
+     "Philippians 4:6-7",
+     "Paul promised the peace of God to those who bring their requests to Him in prayer, as the hungry army does here."
+    ],
+    [
+     16,
+     24,
+     "Joshua 8:5-8",
+     "At Ai, Israel drew the defenders out with a feigned retreat while men in hiding took the city; Gid and Teomner seize Manti the same way."
+    ],
+    [
+     40,
+     40,
+     "Galatians 5:1",
+     "Paul urged the Saints to stand fast in the liberty with which Christ made them free; Helaman uses almost the same words of his young soldiers."
+    ]
    ]
   },
   "59": {
@@ -1274,6 +2813,26 @@
     11,
     12,
     13
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Joshua 7:11-12",
+     "Israel could not stand before its enemies while sin was in the camp; Moroni fears the Nephites will fall for the same reason."
+    ],
+    [
+     9,
+     12,
+     "Mosiah 7:29",
+     "The Lord said He would not succor His people in the day of their transgression, the very fear that troubles Moroni's captains."
+    ],
+    [
+     11,
+     11,
+     "Helaman 4:24-25",
+     "A generation later Mormon shows Moroni's fear coming true, as wickedness leaves the Nephites weak and without the Lord's protection."
+    ]
    ]
   },
   "60": {
@@ -1294,6 +2853,32 @@
     23,
     28,
     36
+   ],
+   "links": [
+    [
+     23,
+     24,
+     "Matthew 23:25-26",
+     "Jesus told the Pharisees to cleanse the inside of the cup first; Moroni applies the same image to the head of the government."
+    ],
+    [
+     12,
+     13,
+     "Alma 14:10-11",
+     "At Ammonihah Alma taught that the Lord receives the slain righteous in glory and lets the wicked act so judgment is just, the same lesson Moroni gives."
+    ],
+    [
+     21,
+     22,
+     "Doctrine and Covenants 58:26-28",
+     "The Lord says people should be anxiously engaged of their own free will; Moroni warns that faith does not excuse sitting idle."
+    ],
+    [
+     36,
+     36,
+     "Doctrine and Covenants 121:39",
+     "Joseph Smith observed that almost all who get a little authority misuse it; Moroni insists he seeks not power but to pull it down."
+    ]
    ]
   },
   "61": {
@@ -1315,6 +2900,32 @@
     14,
     19,
     21
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Proverbs 15:1",
+     "A soft answer turns away wrath; Pahoran answers Moroni's harsh letter without anger and praises the greatness of his heart."
+    ],
+    [
+     9,
+     9,
+     "Galatians 5:1",
+     "Pahoran echoes Paul's call to stand fast in the liberty wherewith God has made His people free."
+    ],
+    [
+     15,
+     15,
+     "2 Corinthians 3:17",
+     "Where the Spirit of the Lord is, there is liberty; Pahoran calls the Spirit of God the spirit of freedom."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 98:5-6",
+     "The Lord justifies His Saints in upholding constitutional law that protects freedom, the cause Pahoran asks Moroni to defend."
+    ]
    ]
   },
   "62": {
@@ -1336,6 +2947,32 @@
     41,
     49,
     51
+   ],
+   "links": [
+    [
+     40,
+     40,
+     "Genesis 18:32",
+     "The Lord told Abraham He would spare Sodom for ten righteous; here the Nephites are spared for the sake and prayers of the righteous."
+    ],
+    [
+     41,
+     41,
+     "Hebrews 12:11",
+     "Chastening yields the fruit of righteousness to those exercised by it; long war softens some Nephites and hardens others."
+    ],
+    [
+     48,
+     51,
+     "Deuteronomy 8:10-14",
+     "Moses warned Israel not to forget the Lord once their flocks and silver multiplied; this time the Nephites stay humble in prosperity."
+    ],
+    [
+     48,
+     49,
+     "Helaman 12:1-2",
+     "Mormon later notes that prosperity is usually when people forget God, which makes the humility shown here all the more rare."
+    ]
    ]
   },
   "63": {
@@ -1356,6 +2993,26 @@
     10,
     12,
     17
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Alma 37:1-4",
+     "Alma charged Helaman to keep the sacred records and hand them down; Shiblon and then the younger Helaman continue that trust."
+    ],
+    [
+     12,
+     13,
+     "Alma 37:27-29",
+     "The parts held back from the people were the secret oaths Alma told Helaman never to make known."
+    ],
+    [
+     4,
+     9,
+     "Helaman 3:3-5",
+     "The movement into the land northward that begins here grows into a large migration in Helaman's day."
+    ]
    ]
   }
  },
@@ -5034,6 +6691,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

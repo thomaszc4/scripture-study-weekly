@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Mormon",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Mormon's own account of the last years of the Nephite nation, finished by his son Moroni after the final battle at Cumorah.",
   "facts": [
@@ -81,6 +82,38 @@
     15,
     16,
     18
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "Mormon 2:17-18",
+     "Mormon later obeys Ammaron's charge, taking the plates of Nephi from the hill and writing a full account."
+    ],
+    [
+     13,
+     14,
+     "Moroni 10:24",
+     "Moroni explains that the gifts and power of God are taken away only because of unbelief."
+    ],
+    [
+     15,
+     15,
+     "Joseph Smith—History 1:7",
+     "Like Mormon at fifteen, Joseph Smith was in his fifteenth year when he sought the Lord."
+    ],
+    [
+     16,
+     17,
+     "Amos 8:11-12",
+     "Amos foretold a famine of hearing the word of the Lord, like the silence placed on Mormon's preaching."
+    ],
+    [
+     18,
+     18,
+     "Helaman 13:18-20",
+     "Samuel the Lamanite prophesied that treasures hidden in the earth would be lost because of the curse on the land."
+    ]
    ]
   },
   "2": {
@@ -100,6 +133,32 @@
     15,
     19,
     26
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Helaman 13:31-36",
+     "The fulfillment of Samuel's prophecy that riches would become slippery and the people would lament."
+    ],
+    [
+     13,
+     13,
+     "2 Corinthians 7:10",
+     "Paul contrasts godly sorrow, which leads to repentance, with the sorrow of the world, which leads to death."
+    ],
+    [
+     14,
+     14,
+     "3 Nephi 9:20",
+     "The Lord had asked for broken hearts and contrite spirits, the very thing these Nephites would not offer."
+    ],
+    [
+     15,
+     15,
+     "Helaman 13:38",
+     "Samuel warned that the days of probation could pass and destruction be made sure."
+    ]
    ]
   },
   "3": {
@@ -119,6 +178,38 @@
     15,
     20,
     22
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "3 Nephi 12:34-37",
+     "The Savior had forbidden swearing by heaven or by God's throne, the oaths these Nephites now make."
+    ],
+    [
+     14,
+     15,
+     "Romans 12:19",
+     "Paul quotes the same word of the Lord: vengeance belongs to God, and He will repay."
+    ],
+    [
+     18,
+     18,
+     "Matthew 19:28",
+     "Jesus promised His twelve apostles they would sit on thrones judging the twelve tribes of Israel."
+    ],
+    [
+     18,
+     19,
+     "1 Nephi 12:9-10",
+     "Nephi saw that the twelve in Jerusalem would judge the twelve chosen in the Americas, who would judge his seed."
+    ],
+    [
+     20,
+     22,
+     "2 Corinthians 5:10",
+     "Paul also teaches that all must stand before the judgment seat of Christ."
+    ]
    ]
   },
   "4": {
@@ -137,6 +228,26 @@
     12,
     18,
     23
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 63:33",
+     "The Lord declares that in the last days too the wicked will slay the wicked."
+    ],
+    [
+     14,
+     15,
+     "Moroni 9:9-10",
+     "Mormon's later letter describes the same cruelty on the Nephite side, at Moriantum."
+    ],
+    [
+     23,
+     23,
+     "Mormon 1:2-4",
+     "Mormon now carries out the charge Ammaron gave him as a boy about the records in the hill."
+    ]
    ]
   },
   "5": {
@@ -156,6 +267,38 @@
     15,
     17,
     18
+   ],
+   "links": [
+    [
+     14,
+     15,
+     "2 Nephi 26:12",
+     "Nephi also taught that the record must convince both Jew and Gentile that Jesus is the Christ."
+    ],
+    [
+     16,
+     16,
+     "Ephesians 2:12",
+     "Paul describes people without Christ and without God in the world, the same words Mormon uses."
+    ],
+    [
+     18,
+     18,
+     "Ephesians 4:14",
+     "Paul likens unstable people to those tossed about by every wind, as Mormon pictures a ship without sail or anchor."
+    ],
+    [
+     21,
+     21,
+     "Enos 1:13-16",
+     "Enos prayed that the records would be preserved and brought to the Lamanites, one of the prayers the Lord remembers."
+    ],
+    [
+     24,
+     24,
+     "3 Nephi 20:15-16",
+     "Jesus foretold that if the Gentiles would not repent, the remnant of Jacob would be among them as a lion."
+    ]
    ]
   },
   "6": {
@@ -175,6 +318,32 @@
     17,
     21,
     22
+   ],
+   "links": [
+    [
+     4,
+     6,
+     "Ether 15:11",
+     "The Jaredites fought their last battle by this same hill, which they called Ramah."
+    ],
+    [
+     16,
+     19,
+     "2 Samuel 1:19",
+     "David's lament over Saul and Jonathan, how are the mighty fallen, carries the same grief."
+    ],
+    [
+     17,
+     17,
+     "Alma 5:33",
+     "Alma also pictures the Lord with arms of mercy stretched out, inviting all to repent."
+    ],
+    [
+     21,
+     21,
+     "1 Corinthians 15:53-54",
+     "Paul teaches that the mortal will put on immortality and the corruptible incorruption."
+    ]
    ]
   },
   "7": {
@@ -193,6 +362,32 @@
     7,
     9,
     10
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Alma 24:17-18",
+     "The converted Lamanites once buried their weapons, a covenant never again to shed blood."
+    ],
+    [
+     5,
+     7,
+     "Alma 11:43-44",
+     "Amulek describes the resurrection of all, both wicked and righteous, to stand before God."
+    ],
+    [
+     8,
+     9,
+     "Ezekiel 37:16-17",
+     "Ezekiel's two sticks of Judah and Joseph joined as one, like the Bible and this record supporting each other."
+    ],
+    [
+     9,
+     9,
+     "2 Nephi 3:12",
+     "Joseph of Egypt foresaw the writings of Judah and of Joseph growing together to confound false doctrine."
+    ]
    ]
   },
   "8": {
@@ -212,6 +407,38 @@
     26,
     35,
     37
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Joseph Smith—History 1:46",
+     "Moroni later warned Joseph Smith that he must seek the plates only to glorify God, not to get rich."
+    ],
+    [
+     20,
+     20,
+     "Deuteronomy 32:35",
+     "The Lord's word in the Song of Moses that vengeance and recompense belong to Him."
+    ],
+    [
+     26,
+     26,
+     "Isaiah 29:4",
+     "Isaiah foresaw a voice speaking low out of the ground and the dust, like this record coming out of the earth."
+    ],
+    [
+     29,
+     30,
+     "Joseph Smith—Matthew 1:28-29",
+     "The Savior also foretold wars, rumors of wars and earthquakes in divers places before His coming."
+    ],
+    [
+     37,
+     40,
+     "James 1:27",
+     "James defines pure religion as caring for widows and orphans, the very people Moroni sees neglected."
+    ]
    ]
   },
   "9": {
@@ -231,6 +458,38 @@
     21,
     27,
     31
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Doctrine and Covenants 20:12",
+     "A modern revelation bears the same witness that God is the same yesterday, today and forever."
+    ],
+    [
+     12,
+     13,
+     "2 Nephi 2:25-26",
+     "Lehi taught that Adam fell that men might be, and that the Messiah redeems them from the fall."
+    ],
+    [
+     22,
+     24,
+     "Mark 16:15-18",
+     "Mark records nearly the same commission and list of signs given to the apostles in Galilee."
+    ],
+    [
+     27,
+     28,
+     "James 1:5-6",
+     "James also teaches asking God in faith, nothing wavering, the counsel that opened this dispensation."
+    ],
+    [
+     29,
+     29,
+     "3 Nephi 18:28-29",
+     "Jesus commanded His disciples not to let anyone partake of the sacrament unworthily."
+    ]
    ]
   }
  },
@@ -745,6 +1004,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

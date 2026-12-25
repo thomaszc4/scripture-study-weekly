@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Ether",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Moroni's abridgment of the record of the Jaredites, a people led from the great tower to the promised land, who rose under faithful kings and fell through secret combinations, with Moroni's own teachings on faith, hope, charity and weakness woven in.",
   "facts": [
@@ -94,6 +95,32 @@
     35,
     38,
     43
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Mosiah 8:9",
+     "The twenty four gold plates found by Limhi's people, from which this book is taken."
+    ],
+    [
+     33,
+     33,
+     "Genesis 11:6-9",
+     "The Bible's account of the tower of Babel, when the Lord confounded the language and scattered the people."
+    ],
+    [
+     33,
+     33,
+     "Mosiah 28:17",
+     "King Mosiah translated this record and found it reached back to the great tower."
+    ],
+    [
+     41,
+     43,
+     "Genesis 12:1-2",
+     "Like Abram, the brother of Jared is promised a land and that his seed will become a great nation."
+    ]
    ]
   },
   "2": {
@@ -114,6 +141,38 @@
     15,
     23,
     25
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Exodus 13:21",
+     "As with Israel in the wilderness, the Lord goes before His people in a cloud and directs their way."
+    ],
+    [
+     7,
+     12,
+     "2 Nephi 1:7",
+     "Lehi received the same decree: this land is one of liberty for those who serve God."
+    ],
+    [
+     14,
+     15,
+     "Doctrine and Covenants 95:1",
+     "The Lord explains that He chastens those He loves, as He did the brother of Jared for not praying."
+    ],
+    [
+     16,
+     17,
+     "Genesis 6:14-16",
+     "Noah also built a vessel by the Lord's own design to carry his family through the deep."
+    ],
+    [
+     23,
+     25,
+     "Doctrine and Covenants 9:7-8",
+     "The Lord asks the brother of Jared to propose a solution, as He later taught Oliver Cowdery to study it out first."
+    ]
    ]
   },
   "3": {
@@ -135,6 +194,38 @@
     16,
     19,
     25
+   ],
+   "links": [
+    [
+     15,
+     16,
+     "Genesis 1:26-27",
+     "Man was created in God's image; here the Lord shows that the spirit body also bears that likeness."
+    ],
+    [
+     14,
+     14,
+     "Mosiah 15:2-4",
+     "Abinadi explains how Christ is both the Father and the Son, as the Lord declares in this verse."
+    ],
+    [
+     23,
+     24,
+     "Doctrine and Covenants 17:1",
+     "The Three Witnesses were promised a view of the Urim and Thummim given to the brother of Jared on the mount."
+    ],
+    [
+     25,
+     26,
+     "Moses 1:27-28",
+     "Moses also beheld the earth and every soul upon it, discerning them by the Spirit of God."
+    ],
+    [
+     21,
+     27,
+     "2 Nephi 27:7-11",
+     "Isaiah and Nephi spoke of a sealed book holding a revelation from the beginning to the end, kept until the Lord's time."
+    ]
    ]
   },
   "4": {
@@ -155,6 +246,38 @@
     15,
     17,
     18
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "2 Nephi 27:21-22",
+     "The sealed things are not to be touched until the Lord brings them forth in His own due time."
+    ],
+    [
+     12,
+     12,
+     "Moroni 7:13",
+     "Mormon also teaches that whatever invites us to do good and love God comes from God."
+    ],
+    [
+     15,
+     15,
+     "2 Corinthians 3:14-16",
+     "Paul describes a veil over the heart that is taken away when one turns to the Lord."
+    ],
+    [
+     16,
+     16,
+     "1 Nephi 14:24-27",
+     "Nephi was told that John the apostle would write the things he saw, the revelations to be unfolded."
+    ],
+    [
+     18,
+     18,
+     "Mark 16:16",
+     "The same promise: whoever believes and is baptized will be saved."
+    ]
    ]
   },
   "5": {
@@ -172,6 +295,26 @@
     3,
     4,
     6
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "2 Nephi 27:12-14",
+     "Nephi foretold that three witnesses would see the book by the power of God."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 17:1-3",
+     "The Lord promised Oliver Cowdery, David Whitmer and Martin Harris a view of the plates by faith."
+    ],
+    [
+     4,
+     4,
+     "2 Corinthians 13:1",
+     "Paul cites the law that every word is established in the mouth of two or three witnesses."
+    ]
    ]
   },
   "6": {
@@ -193,6 +336,32 @@
     23,
     27,
     30
+   ],
+   "links": [
+    [
+     5,
+     10,
+     "Psalms 107:23-30",
+     "The psalm of those who go down to the sea: storms rise, they cry to the Lord, and He brings them to their haven."
+    ],
+    [
+     12,
+     12,
+     "1 Nephi 18:23",
+     "Lehi's family also arrived after many days at sea and called the land the promised land."
+    ],
+    [
+     22,
+     23,
+     "1 Samuel 8:5-7",
+     "Israel asked Samuel for a king like the nations, and the request displeased the prophet."
+    ],
+    [
+     23,
+     23,
+     "Mosiah 29:16-18",
+     "King Mosiah warns of the iniquity one wicked king can cause, confirming the brother of Jared's fear."
+    ]
    ]
   },
   "7": {
@@ -211,6 +380,26 @@
     23,
     25,
     27
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Ether 6:23",
+     "The brother of Jared's warning that a king would lead into captivity begins to come true here."
+    ],
+    [
+     23,
+     24,
+     "2 Chronicles 36:16",
+     "Judah too mocked the messengers of God and misused His prophets."
+    ],
+    [
+     25,
+     26,
+     "Jonah 3:4-10",
+     "Like Nineveh, these people repented at the prophets' warning and the Lord spared them."
+    ]
    ]
   },
   "8": {
@@ -232,6 +421,32 @@
     23,
     24,
     26
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "Matthew 14:6-11",
+     "A daughter's dance before Herod likewise ended in a demand for a man's head."
+    ],
+    [
+     15,
+     16,
+     "Moses 5:29-31",
+     "The oaths Akish revives began with Cain, who swore secrecy with Satan to murder and get gain."
+    ],
+    [
+     15,
+     18,
+     "Helaman 6:26-30",
+     "Helaman traces the Gadianton oaths to the same source, Satan, who handed them down from Cain."
+    ],
+    [
+     22,
+     24,
+     "Doctrine and Covenants 38:28-29",
+     "The Lord warns the latter day Saints of enemies in secret chambers and of dangers in their own land."
+    ]
    ]
   },
   "9": {
@@ -253,6 +468,38 @@
     26,
     29,
     35
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Matthew 2:13",
+     "Joseph was likewise warned in a dream to take his family and flee."
+    ],
+    [
+     22,
+     22,
+     "Malachi 4:2",
+     "Malachi foretold that the Sun of righteousness would rise with healing; the Book of Mormon reads Son."
+    ],
+    [
+     29,
+     29,
+     "Jeremiah 38:6",
+     "Jeremiah was let down into a dungeon full of mire, as these prophets were cast into pits."
+    ],
+    [
+     31,
+     31,
+     "Numbers 21:6",
+     "Fiery serpents were also sent among Israel when the people turned from the Lord."
+    ],
+    [
+     35,
+     35,
+     "1 Kings 18:41-45",
+     "In Elijah's day too the Lord sent rain to end a famine once the people turned back to Him."
+    ]
    ]
   },
   "10": {
@@ -273,6 +520,32 @@
     20,
     28,
     33
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Mosiah 11:3-6",
+     "King Noah, like Riplakish, kept wives and concubines and supported them with heavy taxes."
+    ],
+    [
+     5,
+     8,
+     "1 Kings 12:4",
+     "The heavy yoke of Solomon's taxes also led the people to rebel after his reign."
+    ],
+    [
+     20,
+     20,
+     "Alma 22:32",
+     "Alma's account describes the small neck of land between the land northward and the land southward."
+    ],
+    [
+     28,
+     28,
+     "Ether 2:10",
+     "The decree given to the brother of Jared: this land is choice above all others for those who serve God."
+    ]
    ]
   },
   "11": {
@@ -294,6 +567,32 @@
     21,
     22,
     23
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "1 Kings 18:4",
+     "Obadiah sheltered the Lord's prophets from Jezebel, as Com protected the prophets here."
+    ],
+    [
+     5,
+     5,
+     "Matthew 23:34-35",
+     "Jesus lamented the long history of prophets being killed by those they were sent to."
+    ],
+    [
+     20,
+     21,
+     "Ether 13:20-21",
+     "Ether prophesies that Coriantumr will live to see another people receive the land."
+    ],
+    [
+     21,
+     21,
+     "Omni 1:20-22",
+     "The prophecy was fulfilled when the people of Zarahemla found Coriantumr, the last of these people."
+    ]
    ]
   },
   "12": {
@@ -315,6 +614,38 @@
     28,
     34,
     41
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Hebrews 11:1",
+     "Moroni and Paul both define faith as trust in things hoped for that are not yet seen."
+    ],
+    [
+     4,
+     4,
+     "Hebrews 6:19",
+     "Hope as a sure and steady anchor of the soul appears in both passages."
+    ],
+    [
+     20,
+     21,
+     "Ether 3:6-9",
+     "Moroni looks back to the night the brother of Jared saw the finger of the Lord because of his great faith."
+    ],
+    [
+     26,
+     27,
+     "2 Corinthians 12:9",
+     "The Lord tells both Paul and Moroni that His grace is sufficient and turns weakness into strength."
+    ],
+    [
+     32,
+     34,
+     "John 14:2",
+     "Moroni recalls the Savior's promise of a place prepared in the many mansions of the Father."
+    ]
    ]
   },
   "13": {
@@ -336,6 +667,38 @@
     20,
     21,
     22
+   ],
+   "links": [
+    [
+     3,
+     10,
+     "Revelation 21:2",
+     "Ether and John both see a New Jerusalem coming down out of heaven."
+    ],
+    [
+     9,
+     9,
+     "Revelation 21:1",
+     "Both prophets speak of a new heaven and a new earth after the old has passed away."
+    ],
+    [
+     6,
+     8,
+     "3 Nephi 21:23-24",
+     "The risen Lord tells the Nephites that a remnant of Jacob will build the New Jerusalem on this land."
+    ],
+    [
+     12,
+     12,
+     "Matthew 19:30",
+     "Ether's prophecy fulfills the saying that the first shall be last and the last first."
+    ],
+    [
+     21,
+     21,
+     "Omni 1:21",
+     "The prophecy that Coriantumr would live to see another people in the land is fulfilled when the people of Zarahemla find him."
+    ]
    ]
   },
   "14": {
@@ -356,6 +719,32 @@
     21,
     24,
     25
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Helaman 13:34",
+     "Samuel the Lamanite foretells the same curse on the Nephites: tools and swords vanish from where they were laid."
+    ],
+    [
+     1,
+     2,
+     "Mormon 2:10",
+     "In the Nephites' last days no one could keep what was his own, echoing the Jaredite curse."
+    ],
+    [
+     8,
+     10,
+     "Ether 8:22",
+     "Moroni's warning that nations upholding secret combinations will be destroyed comes true as these murders unfold."
+    ],
+    [
+     24,
+     24,
+     "Ether 13:21",
+     "Ether had foretold that Coriantumr would not fall by the sword, which explains why he survives every battle."
+    ]
    ]
   },
   "15": {
@@ -377,6 +766,38 @@
     30,
     33,
     34
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Mormon 6:6",
+     "The hill Ramah where the Jaredites gathered is the same hill where Mormon later hid the sacred records."
+    ],
+    [
+     19,
+     19,
+     "Genesis 6:3",
+     "The Lord warned in Noah's day that His Spirit would not always strive with man; here it has ceased."
+    ],
+    [
+     19,
+     19,
+     "Moroni 9:4",
+     "Mormon fears the same thing for the Nephites, that the Spirit has stopped striving with them."
+    ],
+    [
+     32,
+     33,
+     "Mosiah 8:9",
+     "Ether's hidden record is the set of twenty four gold plates later found by Limhi's people."
+    ],
+    [
+     34,
+     34,
+     "3 Nephi 28:7-8",
+     "Ether's openness to being translated recalls the three Nephite disciples who would not taste of death."
+    ]
    ]
   }
  },
@@ -1278,6 +1699,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-19"
+ }
 }

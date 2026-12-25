@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Malachi",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The last voice of the Old Testament: the Lord says \"I have loved you,\" answers His people's doubts, and promises Elijah's return.",
   "facts": [
@@ -71,6 +72,32 @@
     6,
     8,
     11
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Romans 9:10-13",
+     "Paul quotes this verse about Jacob and Esau to show God's purposes in choosing a covenant people."
+    ],
+    [
+     8,
+     8,
+     "Leviticus 22:20-22",
+     "The law forbade offering blind, lame or blemished animals, the very offerings the priests were bringing."
+    ],
+    [
+     10,
+     11,
+     "3 Nephi 9:19-20",
+     "The risen Lord ends blood sacrifice and asks instead for a broken heart and contrite spirit, a pure offering."
+    ],
+    [
+     11,
+     11,
+     "Psalms 113:3",
+     "A psalm also praises the Lord's name from the rising of the sun to its going down."
+    ]
    ]
   },
   "2": {
@@ -86,6 +113,38 @@
     10,
     14,
     17
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Doctrine and Covenants 84:33-34",
+     "Modern revelation promises those who magnify their priesthood callings that they become the sons of Moses and of Aaron."
+    ],
+    [
+     7,
+     7,
+     "Leviticus 10:11",
+     "From the start the priests were charged to teach Israel all the statutes of the Lord."
+    ],
+    [
+     10,
+     10,
+     "Acts 17:28-29",
+     "Paul also reasons from our being God's offspring to how we ought to live."
+    ],
+    [
+     14,
+     16,
+     "Jacob 2:35",
+     "Jacob rebukes Nephite men for breaking the hearts of their tender wives, the same treachery Malachi condemns."
+    ],
+    [
+     14,
+     16,
+     "Matthew 19:4-6",
+     "Jesus teaches that husband and wife become one flesh and that no one should put them asunder."
+    ]
    ]
   },
   "3": {
@@ -106,6 +165,38 @@
     10,
     16,
     17
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "3 Nephi 24:1",
+     "The risen Savior gave this chapter to the Nephites and had them write it, since they did not have Malachi's words."
+    ],
+    [
+     1,
+     1,
+     "Matthew 11:10",
+     "Jesus identifies John the Baptist as the messenger sent to prepare His way."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 128:24",
+     "Joseph Smith quotes these verses and urges the Saints to offer a book of the records of their dead in the temple."
+    ],
+    [
+     8,
+     10,
+     "Doctrine and Covenants 64:23",
+     "The Lord calls the present a day of sacrifice and tithing, promising that the tithed will not be burned at His coming."
+    ],
+    [
+     16,
+     16,
+     "Moses 6:5",
+     "Adam's family kept a book of remembrance written by inspiration, an early example of this record."
+    ]
    ]
   },
   "4": {
@@ -122,6 +213,38 @@
     2,
     5,
     6
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Doctrine and Covenants 110:13-15",
+     "Elijah came to the Kirtland Temple in 1836, saying the time Malachi spoke of had fully come."
+    ],
+    [
+     5,
+     6,
+     "Joseph Smith—History 1:38-39",
+     "Moroni quoted these verses to Joseph Smith with different wording about priesthood and promises to the fathers."
+    ],
+    [
+     1,
+     1,
+     "1 Nephi 22:15",
+     "Nephi quotes the prophet that the proud and wicked will be as stubble on the day of burning."
+    ],
+    [
+     2,
+     2,
+     "2 Nephi 25:13",
+     "Nephi says the Messiah will rise from the dead with healing in His wings."
+    ],
+    [
+     0,
+     0,
+     "3 Nephi 25:5-6",
+     "The Savior gave this chapter to the Nephites as well, so the promise of Elijah appears in both records."
+    ]
    ]
   }
  },
@@ -560,6 +683,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }

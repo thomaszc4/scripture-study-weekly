@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Haggai",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Back from exile, the people have built their own homes but left the temple in ruins. Haggai calls them to build, and they do.",
   "facts": [
@@ -64,6 +65,32 @@
     5,
     8,
     14
+   ],
+   "links": [
+    [
+     2,
+     8,
+     "Doctrine and Covenants 95:1-3",
+     "The Lord rebuked the early Saints for delaying the Kirtland Temple, as he rebuked Judah for neglecting his house."
+    ],
+    [
+     12,
+     14,
+     "Ezra 5:1-2",
+     "Ezra records that Haggai's preaching moved Zerubbabel and Jeshua to begin rebuilding the temple."
+    ],
+    [
+     4,
+     4,
+     "2 Samuel 7:2",
+     "David also felt it wrong to live in a cedar house while the ark dwelt in curtains."
+    ],
+    [
+     9,
+     11,
+     "3 Nephi 24:10-11",
+     "Malachi, quoted by the Savior, ties blessings on crops and harvests to honoring the Lord's house."
+    ]
    ]
   },
   "2": {
@@ -81,6 +108,38 @@
     9,
     19,
     23
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Ezra 3:12",
+     "The older men who remembered Solomon's temple wept when the new foundation was laid."
+    ],
+    [
+     6,
+     7,
+     "Hebrews 12:26-27",
+     "Hebrews quotes the promise to shake heaven and earth so that what cannot be shaken will remain."
+    ],
+    [
+     21,
+     22,
+     "Doctrine and Covenants 84:118",
+     "The Lord promises in modern times to rend kingdoms and shake the earth and the heavens."
+    ],
+    [
+     7,
+     9,
+     "Doctrine and Covenants 109:12",
+     "At the Kirtland Temple dedication the Prophet prayed that the Lord's glory would rest upon his house."
+    ],
+    [
+     23,
+     23,
+     "Matthew 1:12",
+     "Zerubbabel, chosen as the Lord's signet, appears in the line of Jesus Christ."
+    ]
    ]
   }
  },
@@ -251,6 +310,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-05"
+ }
 }

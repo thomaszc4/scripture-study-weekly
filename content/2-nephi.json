@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "2 Nephi",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Lehi's last blessings, Nephi's psalm and break from his brothers, and Nephi's plain teachings of Christ through Isaiah and his own prophecy.",
   "facts": [
@@ -79,6 +80,32 @@
     7,
     15,
     23
+   ],
+   "links": [
+    [
+     5,
+     9,
+     "Ether 2:9-10",
+     "Moroni gives the same decree: this choice land is blessed for those who serve God and lost to those who do not."
+    ],
+    [
+     14,
+     14,
+     "Isaiah 52:1-2",
+     "Lehi's plea to awake and arise from the dust draws on Isaiah's call to Zion to shake off the dust."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 6:20",
+     "The Lord promises Oliver Cowdery to encircle him in the arms of His love, Lehi's own phrase."
+    ],
+    [
+     20,
+     20,
+     "Deuteronomy 28:1-2",
+     "Moses also tied blessings in the land to obedience, the promise Lehi repeats to his sons."
+    ]
    ]
   },
   "2": {
@@ -94,6 +121,38 @@
     11,
     25,
     27
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Hebrews 13:8",
+     "Paul likewise says Christ is the same yesterday, today and forever."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 29:39",
+     "Modern revelation adds that without the bitter people could not know the sweet or be agents."
+    ],
+    [
+     17,
+     18,
+     "Moses 4:1-4",
+     "The Pearl of Great Price tells how Satan rebelled in the premortal council and was cast down."
+    ],
+    [
+     22,
+     25,
+     "Moses 5:10-11",
+     "Adam and Eve themselves rejoice that their transgression opened the way to joy, children and redemption."
+    ],
+    [
+     26,
+     27,
+     "Helaman 14:30-31",
+     "Samuel the Lamanite also teaches that God has made people free to act and to choose life or death."
+    ]
    ]
   },
   "3": {
@@ -108,6 +167,38 @@
     7,
     12,
     15
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Genesis 50:24-25",
+     "The Bible preserves Joseph's dying promise that God would visit his people, the setting for his larger prophecy."
+    ],
+    [
+     12,
+     12,
+     "Ezekiel 37:16-17",
+     "Ezekiel's two sticks of Judah and Joseph joined in one hand picture the records growing together."
+    ],
+    [
+     15,
+     15,
+     "Joseph Smith—History 1:3-4",
+     "Joseph Smith's own history shows he bore his father's name, Joseph, as the prophecy foretold."
+    ],
+    [
+     17,
+     18,
+     "Exodus 4:10-16",
+     "Moses was slow of speech and the Lord gave him Aaron as a spokesman, as Joseph of Egypt described."
+    ],
+    [
+     19,
+     20,
+     "Isaiah 29:4",
+     "Isaiah also speaks of a people whose voice whispers out of the dust."
+    ]
    ]
   },
   "4": {
@@ -127,6 +218,38 @@
     19,
     28,
     34
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Proverbs 22:6",
+     "Lehi echoes the proverb that a child trained in the right way will not depart from it."
+    ],
+    [
+     17,
+     17,
+     "Romans 7:24",
+     "Paul uses the same cry, O wretched man, as he wrestles with sin and the flesh."
+    ],
+    [
+     32,
+     32,
+     "Psalms 51:17",
+     "David also offers the Lord a broken and contrite heart."
+    ],
+    [
+     34,
+     34,
+     "Jeremiah 17:5",
+     "Jeremiah pronounces a curse on those who trust in man and make flesh their arm."
+    ],
+    [
+     35,
+     35,
+     "James 1:5",
+     "James promises that God gives liberally to those who ask, the verse that later moved Joseph Smith."
+    ]
    ]
   },
   "5": {
@@ -146,6 +269,38 @@
     20,
     27,
     30
+   ],
+   "links": [
+    [
+     12,
+     12,
+     "Mosiah 1:16",
+     "King Benjamin later passes down the plates, the sword of Laban and the ball that Nephi carried."
+    ],
+    [
+     16,
+     16,
+     "1 Kings 6:1-2",
+     "The account of Solomon's temple, the pattern Nephi followed for his own."
+    ],
+    [
+     18,
+     18,
+     "1 Samuel 8:5-7",
+     "Like Nephi, Samuel was reluctant when the people asked for a king."
+    ],
+    [
+     26,
+     26,
+     "Jacob 1:18",
+     "Jacob confirms that he and Joseph were consecrated priests and teachers by Nephi."
+    ],
+    [
+     30,
+     31,
+     "1 Nephi 9:3-5",
+     "Nephi explains why he kept two sets of plates, one for the ministry and one for the history."
+    ]
    ]
   },
   "6": {
@@ -165,6 +320,32 @@
     11,
     14,
     18
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Isaiah 49:22-23",
+     "Jacob reads these verses from Isaiah, the same ones Nephi read in 1 Nephi 21."
+    ],
+    [
+     16,
+     18,
+     "Isaiah 49:24-26",
+     "Jacob finishes with the closing verses of Isaiah 49 on delivering the captives."
+    ],
+    [
+     9,
+     9,
+     "Matthew 27:26",
+     "Jacob foresees the Holy One scourged and crucified, which Matthew records."
+    ],
+    [
+     14,
+     14,
+     "Isaiah 11:11",
+     "Isaiah's promise that the Lord will set His hand the second time to recover His people."
+    ]
    ]
   },
   "7": {
@@ -184,6 +365,26 @@
     6,
     7,
     10
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 50:1",
+     "Jacob reads Isaiah 50, a song of the Lord's faithful servant."
+    ],
+    [
+     6,
+     6,
+     "Matthew 26:67",
+     "At His trial Jesus was spit upon and struck, as the servant here foresees."
+    ],
+    [
+     6,
+     6,
+     "1 Nephi 19:9",
+     "Nephi also foretold that the world would smite and spit upon the God of Israel and He would bear it."
+    ]
    ]
   },
   "8": {
@@ -204,6 +405,38 @@
     12,
     24,
     25
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 51:1",
+     "Jacob continues with Isaiah 51, calling Israel to look to Abraham and Sarah."
+    ],
+    [
+     24,
+     25,
+     "Isaiah 52:1-2",
+     "The chapter ends with the opening verses of Isaiah 52."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 113:7-8",
+     "Joseph Smith explains that Zion putting on her strength means taking up priesthood authority."
+    ],
+    [
+     25,
+     25,
+     "Doctrine and Covenants 113:9-10",
+     "Loosing the bands of her neck is explained as scattered Israel returning to the Lord and receiving revelation."
+    ],
+    [
+     24,
+     25,
+     "Moroni 10:31",
+     "Moroni closes the whole Book of Mormon with this same call to awake and arise from the dust."
+    ]
    ]
   },
   "9": {
@@ -225,6 +458,38 @@
     39,
     41,
     51
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Alma 34:10-12",
+     "Amulek also teaches that nothing short of an infinite atonement could save mankind."
+    ],
+    [
+     7,
+     7,
+     "1 Corinthians 15:53-54",
+     "Paul uses the same image of the corruptible putting on incorruption in the resurrection."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 19:16-18",
+     "The Savior describes in His own words the suffering Jacob foresaw."
+    ],
+    [
+     41,
+     41,
+     "Matthew 7:13-14",
+     "Jesus also teaches that the gate is strait and the way narrow that leads to life."
+    ],
+    [
+     50,
+     51,
+     "Isaiah 55:1-2",
+     "Jacob quotes Isaiah's invitation to come, buy and eat without money and without price."
+    ]
    ]
   },
   "10": {
@@ -245,6 +510,38 @@
     20,
     23,
     24
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Mosiah 3:8",
+     "An angel tells King Benjamin the Savior's full name, Jesus Christ, and His mother's name."
+    ],
+    [
+     4,
+     4,
+     "Matthew 11:21",
+     "Jesus says Tyre and Sidon would have repented had they seen His mighty works, Jacob's very point."
+    ],
+    [
+     9,
+     9,
+     "Isaiah 49:23",
+     "Jacob draws the nursing fathers and mothers from Isaiah's promise."
+    ],
+    [
+     11,
+     12,
+     "Ether 2:12",
+     "Moroni likewise says this land will be free from bondage if its people serve Jesus Christ."
+    ],
+    [
+     23,
+     23,
+     "2 Nephi 2:27",
+     "Lehi's teaching that people are free to choose liberty and eternal life or captivity and death."
+    ]
    ]
   },
   "11": {
@@ -264,6 +561,32 @@
     5,
     7,
     8
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "2 Corinthians 13:1",
+     "Paul cites the law that every word is established by two or three witnesses."
+    ],
+    [
+     3,
+     3,
+     "Ether 5:4",
+     "Moroni says the coming record will also be established by three witnesses."
+    ],
+    [
+     4,
+     4,
+     "Galatians 3:24",
+     "Paul calls the law of Moses a schoolmaster to bring people to Christ."
+    ],
+    [
+     4,
+     4,
+     "Moses 6:63",
+     "The Lord tells Adam that all things are made to bear record of Him."
+    ]
    ]
   },
   "12": {
@@ -283,6 +606,32 @@
     5,
     11,
     17
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 2:1",
+     "Nephi begins copying Isaiah 2 to 14; compare the Bible text, including the added mention of ships of the sea in verse 16."
+    ],
+    [
+     2,
+     3,
+     "Micah 4:1-2",
+     "Micah, Isaiah's contemporary, gives nearly the same prophecy of the mountain of the Lord's house."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 133:12-13",
+     "Modern revelation speaks of the gathering to Zion and to the mountains of the Lord's house."
+    ],
+    [
+     19,
+     21,
+     "Revelation 6:15-16",
+     "John also sees the proud hiding in the rocks from the face of the Lord at His coming."
+    ]
    ]
   },
   "13": {
@@ -302,6 +651,26 @@
     14,
     15,
     16
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 3:1",
+     "Nephi copies Isaiah 3, the Lord's judgment on Judah's leaders and proud daughters."
+    ],
+    [
+     10,
+     11,
+     "Alma 41:3-5",
+     "Alma teaches that the righteous and the wicked are each restored according to their works."
+    ],
+    [
+     14,
+     15,
+     "Amos 8:4",
+     "Amos likewise condemns those who crush the needy and make the poor fail."
+    ]
    ]
   },
   "14": {
@@ -320,6 +689,32 @@
     4,
     5,
     6
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 4:1",
+     "Nephi copies Isaiah 4, a short chapter of cleansing and protection for Zion."
+    ],
+    [
+     2,
+     2,
+     "Jeremiah 23:5",
+     "Jeremiah also speaks of a righteous Branch raised up to reign."
+    ],
+    [
+     5,
+     5,
+     "Exodus 13:21-22",
+     "The cloud by day and fire by night recall how the Lord led Israel out of Egypt."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 115:6",
+     "The Lord says the stakes of Zion will be a refuge from the storm."
+    ]
    ]
   },
   "15": {
@@ -339,6 +734,32 @@
     20,
     25,
     26
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 5:1",
+     "Nephi copies Isaiah 5, the song of the vineyard."
+    ],
+    [
+     1,
+     7,
+     "Matthew 21:33-41",
+     "Jesus tells His own parable of a vineyard whose keepers reject the owner."
+    ],
+    [
+     4,
+     4,
+     "Jacob 5:41",
+     "In Zenos's allegory the Lord of the vineyard asks the same question, what more could He have done."
+    ],
+    [
+     20,
+     20,
+     "Moroni 7:14",
+     "Mormon warns against judging evil to be of God or good to be of the devil."
+    ]
    ]
   },
   "16": {
@@ -358,6 +779,32 @@
     7,
     8,
     13
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 6:1",
+     "Nephi copies Isaiah 6, Isaiah's vision of the Lord and his call."
+    ],
+    [
+     3,
+     3,
+     "Revelation 4:8",
+     "John also hears heavenly beings cry holy, holy, holy before God's throne."
+    ],
+    [
+     8,
+     8,
+     "Abraham 3:27",
+     "In the premortal council the Son answers the Father with the same words, here am I, send me."
+    ],
+    [
+     9,
+     10,
+     "Matthew 13:14-15",
+     "Jesus quotes these verses to explain why some hear His parables without understanding."
+    ]
    ]
   },
   "17": {
@@ -376,6 +823,32 @@
     9,
     11,
     14
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 7:1",
+     "Nephi copies Isaiah 7, Isaiah's message to King Ahaz."
+    ],
+    [
+     1,
+     1,
+     "2 Kings 16:5",
+     "The history behind the chapter: Rezin and Pekah besieged Ahaz in Jerusalem."
+    ],
+    [
+     14,
+     14,
+     "Matthew 1:22-23",
+     "Matthew sees the virgin's son called Immanuel fulfilled in the birth of Jesus."
+    ],
+    [
+     14,
+     14,
+     "1 Nephi 11:18-20",
+     "Nephi saw in vision the virgin who would be the mother of the Son of God."
+    ]
    ]
   },
   "18": {
@@ -395,6 +868,32 @@
     14,
     16,
     20
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 8:1",
+     "Nephi copies Isaiah 8, with its warning against trusting the Assyrian flood."
+    ],
+    [
+     14,
+     14,
+     "1 Peter 2:7-8",
+     "Peter applies the stone of stumbling and rock of offense to Christ."
+    ],
+    [
+     14,
+     15,
+     "Jacob 4:15",
+     "Jacob also foresees the Jews stumbling and rejecting the stone that could be their foundation."
+    ],
+    [
+     19,
+     19,
+     "Leviticus 19:31",
+     "The law of Moses forbade seeking those with familiar spirits."
+    ]
    ]
   },
   "19": {
@@ -414,6 +913,32 @@
     12,
     13,
     16
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 9:1",
+     "Nephi copies Isaiah 9, including the promise of the child born to rule."
+    ],
+    [
+     1,
+     2,
+     "Matthew 4:13-16",
+     "Matthew sees the great light in Zebulun and Naphtali fulfilled in Jesus's ministry in Galilee."
+    ],
+    [
+     6,
+     6,
+     "Mosiah 3:8",
+     "King Benjamin also gives the Savior's titles, calling Him the Father of heaven and earth."
+    ],
+    [
+     7,
+     7,
+     "Luke 1:32-33",
+     "Gabriel tells Mary her son will have David's throne and a kingdom without end."
+    ]
    ]
   },
   "20": {
@@ -434,6 +959,26 @@
     21,
     24,
     27
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 10:1",
+     "Nephi copies Isaiah 10, on proud Assyria as a tool in the Lord's hand."
+    ],
+    [
+     24,
+     27,
+     "2 Kings 19:32-35",
+     "The history shows the Assyrian army struck down before it could take Jerusalem."
+    ],
+    [
+     20,
+     22,
+     "Romans 9:27",
+     "Paul quotes Isaiah's promise that a remnant of Israel will be saved."
+    ]
    ]
   },
   "21": {
@@ -455,6 +1000,38 @@
     10,
     11,
     12
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 11:1",
+     "Nephi copies Isaiah 11, the stem of Jesse and the peaceful kingdom."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 113:1-4",
+     "Joseph Smith explains that the stem of Jesse is Christ and names who the rod is."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 113:5-6",
+     "The root of Jesse is explained as a latter-day servant holding priesthood keys for the gathering."
+    ],
+    [
+     6,
+     9,
+     "Doctrine and Covenants 101:26",
+     "Modern revelation also promises that the enmity of man and beast will cease."
+    ],
+    [
+     0,
+     0,
+     "Joseph Smith—History 1:40",
+     "Moroni quoted this chapter to Joseph Smith and said it was about to be fulfilled."
+    ]
    ]
   },
   "22": {
@@ -473,6 +1050,26 @@
     3,
     4,
     6
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 12:1",
+     "Nephi copies Isaiah 12, a short hymn of praise."
+    ],
+    [
+     2,
+     2,
+     "Exodus 15:2",
+     "Moses's song at the Red Sea also calls the Lord his strength, song and salvation."
+    ],
+    [
+     3,
+     3,
+     "John 4:14",
+     "Jesus offers living water springing up to everlasting life."
+    ]
    ]
   },
   "23": {
@@ -493,6 +1090,32 @@
     12,
     19,
     22
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 13:1",
+     "Nephi copies Isaiah 13, the burden or judgment on Babylon."
+    ],
+    [
+     10,
+     10,
+     "Joseph Smith—Matthew 1:33",
+     "Jesus uses the same signs of a darkened sun and moon for the last days."
+    ],
+    [
+     19,
+     19,
+     "Genesis 19:24-25",
+     "The account of Sodom and Gomorrah's overthrow, the comparison Isaiah uses for Babylon."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 1:16",
+     "Modern revelation also foretells the fall of Babylon the great."
+    ]
    ]
   },
   "24": {
@@ -514,6 +1137,32 @@
     15,
     27,
     32
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 14:1",
+     "Nephi copies Isaiah 14, ending his long quotation of Isaiah."
+    ],
+    [
+     12,
+     15,
+     "Doctrine and Covenants 76:25-27",
+     "Joseph Smith and Sidney Rigdon saw Lucifer, a son of the morning, fallen from God's presence."
+    ],
+    [
+     12,
+     14,
+     "Moses 4:1-4",
+     "The Pearl of Great Price explains how Satan sought God's own power and was cast down."
+    ],
+    [
+     12,
+     12,
+     "Luke 10:18",
+     "Jesus says He saw Satan fall like lightning from heaven."
+    ]
    ]
   },
   "25": {
@@ -534,6 +1183,38 @@
     23,
     26,
     29
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Malachi 4:2",
+     "Nephi uses Malachi's image of the Son of Righteousness rising with healing in His wings."
+    ],
+    [
+     19,
+     19,
+     "3 Nephi 1:1",
+     "Six hundred years after Lehi left Jerusalem arrives just as Nephi said the Messiah would come."
+    ],
+    [
+     20,
+     20,
+     "Numbers 21:8-9",
+     "The brass serpent on the pole that healed Israel, which Nephi recalls."
+    ],
+    [
+     20,
+     20,
+     "Acts 4:12",
+     "Peter also testifies there is no other name under heaven by which we must be saved."
+    ],
+    [
+     23,
+     23,
+     "Ephesians 2:8-9",
+     "Paul likewise teaches that we are saved by grace through faith."
+    ]
    ]
   },
   "26": {
@@ -555,6 +1236,38 @@
     29,
     30,
     33
+   ],
+   "links": [
+    [
+     3,
+     6,
+     "3 Nephi 8:5-7",
+     "The storm, thunder and lightning at the Savior's death came just as Nephi foretold."
+    ],
+    [
+     9,
+     9,
+     "3 Nephi 11:8-10",
+     "The risen Christ descends and appears to the people, fulfilling Nephi's prophecy."
+    ],
+    [
+     16,
+     16,
+     "Isaiah 29:4",
+     "Nephi draws on Isaiah's voice speaking low out of the dust."
+    ],
+    [
+     30,
+     30,
+     "Moroni 7:47",
+     "Mormon defines charity as the pure love of Christ, the love Nephi says all must have."
+    ],
+    [
+     33,
+     33,
+     "Acts 10:34-35",
+     "Peter learns that God is no respecter of persons and accepts the righteous in every nation."
+    ]
    ]
   },
   "27": {
@@ -576,6 +1289,38 @@
     23,
     26,
     35
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Isaiah 29:1",
+     "Nephi weaves Isaiah 29 into a fuller prophecy of a sealed book coming forth."
+    ],
+    [
+     15,
+     20,
+     "Joseph Smith—History 1:63-65",
+     "Martin Harris took the characters to Professor Anthon, who could not read a sealed book."
+    ],
+    [
+     12,
+     14,
+     "Doctrine and Covenants 17:1-3",
+     "The Three Witnesses were promised a view of the plates so they could testify."
+    ],
+    [
+     7,
+     11,
+     "Ether 4:4-7",
+     "Moroni sealed up the brother of Jared's vision until people exercise faith like his."
+    ],
+    [
+     25,
+     25,
+     "Matthew 15:8-9",
+     "Jesus quotes this verse about honoring God with the lips while the heart is far away."
+    ]
    ]
   },
   "28": {
@@ -597,6 +1342,38 @@
     27,
     30,
     32
+   ],
+   "links": [
+    [
+     7,
+     8,
+     "1 Corinthians 15:32",
+     "Paul quotes the same careless saying, eat and drink, for tomorrow we die."
+    ],
+    [
+     24,
+     24,
+     "Amos 6:1",
+     "Amos also pronounces a woe on those at ease in Zion."
+    ],
+    [
+     30,
+     30,
+     "Isaiah 28:10",
+     "Isaiah describes the Lord teaching line upon line, precept upon precept."
+    ],
+    [
+     30,
+     30,
+     "Doctrine and Covenants 98:12",
+     "The Lord promises the faithful line upon line and precept upon precept."
+    ],
+    [
+     12,
+     14,
+     "Mormon 8:32-33",
+     "Moroni also sees churches built up to get gain in the day this record comes forth."
+    ]
    ]
   },
   "29": {
@@ -617,6 +1394,32 @@
     9,
     10,
     14
+   ],
+   "links": [
+    [
+     3,
+     10,
+     "Articles of Faith 1:9",
+     "Latter-day Saints believe God has revealed, does reveal and will yet reveal many great things."
+    ],
+    [
+     8,
+     8,
+     "Ezekiel 37:16-17",
+     "Ezekiel's joined sticks picture the record of Judah and the record of Joseph as one witness."
+    ],
+    [
+     3,
+     6,
+     "1 Nephi 13:38-40",
+     "Nephi saw that later records would establish the truth of the Bible, not replace it."
+    ],
+    [
+     12,
+     12,
+     "3 Nephi 16:1-3",
+     "Jesus tells the Nephites He has other sheep He must visit, who would also keep records."
+    ]
    ]
   },
   "30": {
@@ -636,6 +1439,32 @@
     8,
     15,
     18
+   ],
+   "links": [
+    [
+     9,
+     15,
+     "Isaiah 11:4-9",
+     "Nephi again quotes Isaiah 11 on the peaceful reign of the Messiah."
+    ],
+    [
+     12,
+     15,
+     "Doctrine and Covenants 101:26",
+     "Modern revelation also promises that all enmity will cease in that day."
+    ],
+    [
+     17,
+     17,
+     "Luke 12:2-3",
+     "Jesus teaches that nothing covered will stay hidden."
+    ],
+    [
+     16,
+     18,
+     "Doctrine and Covenants 101:32-34",
+     "When the Lord comes He will reveal all things, hidden and precious."
+    ]
    ]
   },
   "31": {
@@ -656,6 +1485,38 @@
     19,
     20,
     21
+   ],
+   "links": [
+    [
+     4,
+     8,
+     "Matthew 3:13-17",
+     "Matthew records Jesus's baptism by John to fulfill all righteousness and the Spirit descending."
+    ],
+    [
+     17,
+     21,
+     "3 Nephi 11:32-35",
+     "The risen Savior declares the same doctrine of Christ to the Nephites."
+    ],
+    [
+     9,
+     9,
+     "Matthew 7:13-14",
+     "Jesus teaches about the strait gate and the narrow way."
+    ],
+    [
+     21,
+     21,
+     "Mosiah 3:17",
+     "King Benjamin also says salvation comes only through the name of Christ."
+    ],
+    [
+     11,
+     12,
+     "Moses 6:52",
+     "Adam is taught to believe, repent, be baptized in the Son's name and receive the Holy Ghost."
+    ]
    ]
   },
   "32": {
@@ -674,6 +1535,38 @@
     7,
     8,
     9
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Jeremiah 15:16",
+     "Jeremiah found God's words and ate them, and they became his joy."
+    ],
+    [
+     4,
+     4,
+     "Matthew 7:7-8",
+     "Jesus promises that those who ask, seek and knock will receive."
+    ],
+    [
+     5,
+     5,
+     "John 14:26",
+     "Jesus says the Holy Ghost will teach all things."
+    ],
+    [
+     9,
+     9,
+     "Luke 18:1",
+     "Jesus tells a parable so people will always pray and not faint."
+    ],
+    [
+     5,
+     5,
+     "Moroni 10:5",
+     "Moroni testifies that by the Holy Ghost one may know the truth of all things."
+    ]
    ]
   },
   "33": {
@@ -694,6 +1587,32 @@
     10,
     11,
     13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 50:21-22",
+     "When the Spirit is with both preacher and hearer, both are edified."
+    ],
+    [
+     4,
+     4,
+     "Ether 12:23-27",
+     "Moroni also worries about weakness in writing, and the Lord promises to make weak things strong."
+    ],
+    [
+     11,
+     11,
+     "Moroni 10:27",
+     "Moroni likewise says readers will meet him at the bar of God and know he wrote truly."
+    ],
+    [
+     13,
+     13,
+     "Isaiah 29:4",
+     "Nephi speaks as a voice from the dust, Isaiah's image for this record."
+    ]
    ]
   }
  },
@@ -3023,6 +3942,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-19"
+ }
 }

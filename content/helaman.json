@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Helaman",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "Fifty years of Nephite history before Christ's birth: secret combinations seize power, Lamanites convert in great numbers, and prophets like Nephi and Samuel the Lamanite call a proud people to repent.",
   "facts": [
@@ -92,6 +93,26 @@
     18,
     30,
     33
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Moses 5:29-30",
+     "The oath of secrecy Kishkumen's band swears after a murder follows the pattern Satan first gave to Cain."
+    ],
+    [
+     11,
+     12,
+     "Ether 8:22-24",
+     "Moroni warns that any nation which upholds secret combinations to get power will be destroyed; this is where such a band begins among the Nephites."
+    ],
+    [
+     5,
+     5,
+     "Mosiah 29:26-27",
+     "Pahoran is chosen by the voice of the people, the system King Mosiah set up and its warning for when that voice turns to evil."
+    ]
    ]
   },
   "2": {
@@ -109,6 +130,26 @@
     8,
     9,
     13
+   ],
+   "links": [
+    [
+     4,
+     8,
+     "Moses 5:31",
+     "Cain called himself master of a great secret, that he might murder and get gain; Gadianton's band has the same aim of murder, robbery and power."
+    ],
+    [
+     13,
+     14,
+     "Ether 8:21",
+     "Moroni confirms Mormon's warning: secret combinations destroyed the Jaredites and later the people of Nephi as well."
+    ],
+    [
+     4,
+     5,
+     "Helaman 6:26-27",
+     "Mormon later explains that these secret oaths came to Gadianton from the same being who plotted with Cain."
+    ]
    ]
   },
   "3": {
@@ -127,6 +168,32 @@
     27,
     29,
     35
+   ],
+   "links": [
+    [
+     29,
+     29,
+     "Hebrews 4:12",
+     "Mormon, like the writer of Hebrews, calls the word of God quick and powerful, able to cut through every snare."
+    ],
+    [
+     30,
+     30,
+     "Matthew 8:11",
+     "Jesus spoke of many coming to sit down with Abraham, Isaac and Jacob in the kingdom, the same promise Mormon holds out."
+    ],
+    [
+     29,
+     29,
+     "1 Nephi 15:28-29",
+     "The everlasting gulf the man of Christ is carried across is the awful gulf of Lehi's dream, which separates the wicked from the tree of life."
+    ],
+    [
+     35,
+     35,
+     "Mosiah 3:19",
+     "The humble are sanctified by yielding their hearts to God, much as King Benjamin taught that we put off the natural man by yielding to the Spirit."
+    ]
    ]
   },
   "4": {
@@ -145,6 +212,32 @@
     15,
     24,
     26
+   ],
+   "links": [
+    [
+     24,
+     24,
+     "Mosiah 2:36-37",
+     "King Benjamin taught that the Spirit does not dwell in unholy temples, the very words Mormon uses to explain Nephite weakness."
+    ],
+    [
+     24,
+     24,
+     "1 Corinthians 3:16-17",
+     "Paul calls each believer a temple of God in which His Spirit dwells, which explains why sin drives the Spirit away."
+    ],
+    [
+     13,
+     13,
+     "Jeremiah 17:5",
+     "Cursed is the one who trusts in man and makes flesh his arm; boasting in their own strength, the Nephites are left to it."
+    ],
+    [
+     12,
+     12,
+     "Isaiah 58:6-7",
+     "Isaiah's true fast feeds the hungry and clothes the naked; the Nephites lose their lands for withholding food and clothing from the poor."
+    ]
    ]
   },
   "5": {
@@ -165,6 +258,38 @@
     41,
     47,
     50
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Mosiah 3:17",
+     "Helaman points his sons to King Benjamin's words that there is no other name or way of salvation but through Christ."
+    ],
+    [
+     10,
+     11,
+     "Alma 11:34-37",
+     "Helaman quotes Amulek's teaching that Christ will redeem people from their sins, not in their sins."
+    ],
+    [
+     12,
+     12,
+     "Matthew 7:24-25",
+     "Jesus likened the wise to a man who built on a rock that stood through wind and flood; Helaman tells his sons to build on Christ the same way."
+    ],
+    [
+     30,
+     30,
+     "1 Kings 19:11-12",
+     "Elijah found the Lord not in wind, earthquake or fire but in a still small voice; the prisoners hear a voice of perfect mildness."
+    ],
+    [
+     44,
+     44,
+     "1 Peter 1:8",
+     "Peter describes believers rejoicing with joy unspeakable and full of glory, the same words used for those encircled by fire."
+    ]
    ]
   },
   "6": {
@@ -185,6 +310,38 @@
     30,
     36,
     37
+   ],
+   "links": [
+    [
+     26,
+     27,
+     "Moses 5:29-31",
+     "The Pearl of Great Price tells how Satan plotted with Cain, the origin Mormon gives for Gadianton's secret oaths."
+    ],
+    [
+     28,
+     28,
+     "Genesis 11:4",
+     "The tower meant to reach heaven, which Mormon also traces to Satan's influence, is the tower of Babel."
+    ],
+    [
+     17,
+     17,
+     "1 Timothy 6:9-10",
+     "Paul warned that those who will be rich fall into a snare; the Nephites set their hearts on riches and turn to secret murder for gain."
+    ],
+    [
+     10,
+     10,
+     "Jeremiah 52:10",
+     "The Bible says the king of Babylon slew Zedekiah's sons; the Book of Mormon adds that one son, Mulek, was brought to this land."
+    ],
+    [
+     22,
+     22,
+     "Ether 8:15-16",
+     "The Jaredites also had oaths handed down from Cain to help those seeking power to murder and plunder, the same as Gadianton's signs."
+    ]
    ]
   },
   "7": {
@@ -205,6 +362,32 @@
     21,
     24,
     29
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Ezekiel 33:11",
+     "Nephi's cry, turn ye, why will ye die, echoes the Lord's plea through Ezekiel that the wicked turn and live."
+    ],
+    [
+     18,
+     18,
+     "John 10:14",
+     "Nephi says the people will not hear the voice of the good shepherd, the title Jesus gives Himself in John."
+    ],
+    [
+     23,
+     24,
+     "Doctrine and Covenants 82:3",
+     "Of those to whom much is given much is required; Nephi says the Lamanites will fare better because they did not sin against great knowledge."
+    ],
+    [
+     29,
+     29,
+     "Alma 5:45-46",
+     "Like Alma before him, Nephi testifies that he knows these things because the Lord has made them known to him."
+    ]
    ]
   },
   "8": {
@@ -225,6 +408,38 @@
     19,
     22,
     27
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Exodus 14:21-22",
+     "Nephi reminds his hearers of the Red Sea, which Moses parted by God's power so Israel crossed on dry ground."
+    ],
+    [
+     14,
+     15,
+     "Numbers 21:8-9",
+     "The brass serpent Moses raised on a pole, which the bitten looked upon and lived, is Nephi's symbol of looking to the Son of God."
+    ],
+    [
+     14,
+     15,
+     "John 3:14-15",
+     "Jesus Himself used the lifted serpent as a type of His own lifting up, the same meaning Nephi draws from it."
+    ],
+    [
+     17,
+     17,
+     "John 8:56",
+     "Jesus said Abraham rejoiced to see His day; Nephi says Abraham saw Christ's coming and was glad."
+    ],
+    [
+     21,
+     21,
+     "2 Kings 25:7",
+     "The Bible records that Zedekiah's sons were slain; Nephi notes that Mulek survived and his descendants live among the Nephites."
+    ]
    ]
   },
   "9": {
@@ -246,6 +461,26 @@
     36,
     37,
     41
+   ],
+   "links": [
+    [
+     2,
+     5,
+     "Deuteronomy 18:21-22",
+     "Moses taught that a true prophet is known when his word comes to pass; the five test Nephi's word about the judge and find it true."
+    ],
+    [
+     21,
+     21,
+     "Acts 7:51",
+     "Stephen called his accusers stiffnecked and uncircumcised in heart; Nephi uses the same words for the judges who accuse him."
+    ],
+    [
+     41,
+     41,
+     "Acts 14:11",
+     "When Paul healed a lame man, the crowd at Lystra called him a god; some here call Nephi a god because he knew their thoughts."
+    ]
    ]
   },
   "10": {
@@ -265,6 +500,32 @@
     7,
     12,
     16
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Matthew 16:19",
+     "Jesus gave Peter power that what he bound on earth would be bound in heaven, the same sealing power given to Nephi here."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 132:46",
+     "The Lord gave Joseph Smith the same power to seal on earth and in heaven that Nephi receives."
+    ],
+    [
+     6,
+     6,
+     "1 Kings 17:1",
+     "Elijah shut the heavens so no rain fell but by his word; Nephi is given power to smite the land with famine."
+    ],
+    [
+     5,
+     5,
+     "1 John 5:14",
+     "John taught that God hears whatever we ask according to His will; Nephi is trusted because he will not ask contrary to it."
+    ]
    ]
   },
   "11": {
@@ -286,6 +547,32 @@
     17,
     23,
     37
+   ],
+   "links": [
+    [
+     4,
+     17,
+     "James 5:17-18",
+     "James recalls Elijah praying that it not rain, then praying again for rain; Nephi asks for famine and later prays the rain back."
+    ],
+    [
+     17,
+     17,
+     "1 Kings 18:41-45",
+     "After Elijah prayed on Carmel the heavens filled with clouds and great rain, just as rain returns at Nephi's prayer."
+    ],
+    [
+     14,
+     16,
+     "Jeremiah 18:7-8",
+     "The Lord said that if a nation turns from evil He will turn from the judgment He spoke; Nephi pleads on that promise."
+    ],
+    [
+     34,
+     37,
+     "Judges 2:18-19",
+     "Israel turned to God in distress and fell away when relief came; the Nephites repeat that cycle within a few years."
+    ]
    ]
   },
   "12": {
@@ -306,6 +593,38 @@
     7,
     23,
     24
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Deuteronomy 32:15",
+     "Jeshurun grew fat and kicked and forgot the God who made him; Mormon sees prosperity lead the Nephites to forget God the same way."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 101:8",
+     "The Lord said His Saints esteemed His counsel lightly in peace but felt after Him in trouble, the pattern Mormon describes here."
+    ],
+    [
+     7,
+     7,
+     "Mosiah 2:25",
+     "King Benjamin also said people cannot claim even to be as much as the dust of the earth."
+    ],
+    [
+     14,
+     15,
+     "Joshua 10:12-13",
+     "Mormon's words on the day being lengthened recall Joshua's day when the sun stood still over Gibeon."
+    ],
+    [
+     26,
+     26,
+     "John 5:28-29",
+     "Mormon quotes the words that those who have done good rise to life and those who have done evil to damnation, as Jesus taught."
+    ]
    ]
   },
   "13": {
@@ -326,6 +645,38 @@
     22,
     27,
     38
+   ],
+   "links": [
+    [
+     25,
+     26,
+     "Matthew 23:29-31",
+     "Jesus rebuked those who said they would not have killed the prophets as their fathers did; Samuel gives the Nephites the same rebuke."
+    ],
+    [
+     27,
+     28,
+     "Isaiah 30:9-10",
+     "Isaiah's people told the prophets to speak smooth things; the Nephites welcome any man who says all is well."
+    ],
+    [
+     38,
+     38,
+     "Alma 41:10",
+     "Samuel's teaching that happiness cannot be found in iniquity matches Alma's word that wickedness never was happiness."
+    ],
+    [
+     5,
+     9,
+     "Mormon 8:6",
+     "Moroni writes that four hundred years have passed since Christ's coming, the time Samuel set for the Nephites' destruction."
+    ],
+    [
+     13,
+     14,
+     "Genesis 18:26",
+     "The Lord would have spared Sodom for fifty righteous; Zarahemla is spared for the sake of the righteous within it."
+    ]
    ]
   },
   "14": {
@@ -347,6 +698,38 @@
     20,
     30,
     31
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "3 Nephi 1:15-19",
+     "Samuel's sign of a night without darkness is fulfilled the night before the Savior's birth."
+    ],
+    [
+     5,
+     5,
+     "Matthew 2:2",
+     "Wise men in the East also saw the new star that marked Christ's birth."
+    ],
+    [
+     20,
+     23,
+     "3 Nephi 8:19-23",
+     "The signs of Christ's death, three days of darkness and the rocks broken up, come to pass exactly as Samuel said."
+    ],
+    [
+     21,
+     25,
+     "Matthew 27:51-53",
+     "At the Savior's death in Jerusalem the earth quaked, rocks were rent, and graves opened as saints appeared to many."
+    ],
+    [
+     30,
+     31,
+     "Deuteronomy 30:19",
+     "Moses set life and death before Israel and asked them to choose life; Samuel says God has made the Nephites free to choose."
+    ]
    ]
   },
   "15": {
@@ -367,6 +750,38 @@
     13,
     16,
     17
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Matthew 23:38",
+     "Jesus told Jerusalem its house was left desolate; Samuel gives the Nephites the same warning."
+    ],
+    [
+     2,
+     2,
+     "Matthew 24:19",
+     "Jesus foretold woe for those with child in days of flight, the very sorrow Samuel foresees for Nephite mothers."
+    ],
+    [
+     3,
+     3,
+     "Hebrews 12:6",
+     "Whom the Lord loves He chastens; Samuel says the Lord chastened the Nephites because He loved them."
+    ],
+    [
+     9,
+     9,
+     "Alma 24:17-18",
+     "Converted Lamanites who bury their weapons and will not lift a sword follow the pattern of the Anti-Nephi-Lehies in Alma 24."
+    ],
+    [
+     11,
+     13,
+     "Doctrine and Covenants 3:18-20",
+     "The Lord told Joseph Smith the plates were kept so the Lamanites might come to know their fathers and their Redeemer, as Samuel foretold."
+    ]
    ]
   },
   "16": {
@@ -388,6 +803,38 @@
     18,
     20,
     22
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Luke 4:29-30",
+     "A Nazareth mob tried to cast Jesus down, yet He passed through their midst; Samuel too cannot be harmed until his work is done."
+    ],
+    [
+     6,
+     6,
+     "John 10:20",
+     "Jesus' critics said He had a devil; Samuel's critics say the same of him when their stones and arrows miss."
+    ],
+    [
+     14,
+     14,
+     "Luke 2:10",
+     "Angels declare glad tidings of great joy to wise men in this land, the same message angels gave the shepherds."
+    ],
+    [
+     18,
+     19,
+     "John 10:16",
+     "The people mock the idea that Christ would show Himself here, but Jesus spoke of other sheep who would hear His voice."
+    ],
+    [
+     18,
+     20,
+     "3 Nephi 11:8-10",
+     "The doubt that Christ would ever appear in this land is answered when the risen Lord descends at Bountiful."
+    ]
    ]
   }
  },
@@ -1093,6 +1540,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-19"
+ }
 }

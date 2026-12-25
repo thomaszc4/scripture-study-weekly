@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Jarom",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "A short record by Enos's son Jarom, covering about sixty years of Nephite growth, prosperity, war and prophetic warning.",
   "facts": [
@@ -59,6 +60,32 @@
     9,
     11,
     12
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "1 Nephi 2:20",
+     "Jarom sees fulfilled the first promise the Lord gave Nephi: keep the commandments and prosper in the land."
+    ],
+    [
+     9,
+     9,
+     "Leviticus 26:3-4",
+     "Moses taught Israel the same covenant pattern, with obedience bringing a fruitful land."
+    ],
+    [
+     11,
+     11,
+     "2 Nephi 25:24-25",
+     "Nephi explains why his people kept the law of Moses while looking forward to Christ, the same teaching Jarom describes."
+    ],
+    [
+     11,
+     11,
+     "Galatians 3:24",
+     "Paul calls the law a schoolmaster to bring people to Christ, the purpose the Nephite teachers stressed."
+    ]
    ]
   }
  },
@@ -109,6 +136,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-12"
+ }
 }
