@@ -1,0 +1,541 @@
+{
+ "schema": 1,
+ "book": "Ezra",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of the Jews' return from Babylon: the temple rebuilt under Zerubbabel, then Ezra the scribe bringing the law home and calling the people back to their covenant.",
+  "facts": [
+   [
+    "Written by",
+    "Traditionally Ezra the priest and scribe, who speaks in the first person in chapters 7 to 9"
+   ],
+   [
+    "Covers",
+    "About 538 to 457 BC, from Cyrus's decree to Ezra's reforms"
+   ],
+   [
+    "Where",
+    "Babylon, Persia, and Jerusalem and Judah"
+   ],
+   [
+    "Length",
+    "10 chapters"
+   ]
+  ],
+  "setting": "In 539 BC Cyrus of Persia conquered Babylon and allowed the peoples Babylon had exiled to go home. Ezra opens with his decree and follows a first wave of Jews back to a ruined Jerusalem under Zerubbabel, a descendant of David, and Jeshua the high priest. They rebuild the altar and lay the temple's foundation, but local opposition stalls the work for years until the prophets Haggai and Zechariah stir them, and the temple is finished about 515 BC. Nearly sixty years later Ezra, a priest descended from Aaron and an expert in the law of Moses, leads a second group from Babylon with the backing of Artaxerxes. In Hebrew tradition Ezra and Nehemiah were one book. Parts of Ezra, mostly official letters, are written in Aramaic, the government language of the Persian empire (4:8 to 6:18 and 7:12 to 26).",
+  "themes": [
+   "The Lord moves the hearts of kings to fulfill His word (1:1; 6:22; 7:27).",
+   "The temple as the center of restored covenant life, built with joy and tears (3:11 to 13; 6:16).",
+   "Prophets keep the work going when opposition stops it (5:1 to 2; 6:14).",
+   "The good hand of God upon those who seek Him (7:9; 8:22).",
+   "Preparing the heart to seek, do and teach the law (7:10).",
+   "Confession, covenant and painful reform to keep a small people holy (9:6; 10:3)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "The return under Zerubbabel",
+    "Cyrus's decree, the temple vessels returned, and the list of returning families."
+   ],
+   [
+    3,
+    6,
+    "The temple rebuilt",
+    "Altar and foundation, years of opposition, the prophets' encouragement, and the temple dedicated about 515 BC."
+   ],
+   [
+    7,
+    8,
+    "Ezra's journey",
+    "Artaxerxes commissions Ezra, who fasts for protection and brings a second group and the temple offerings to Jerusalem."
+   ],
+   [
+    9,
+    10,
+    "Ezra's reform",
+    "Ezra's prayer of confession over marriages outside the covenant, and the people's covenant to separate."
+   ]
+  ],
+  "expect": [
+   "A gap of about sixty years between chapters 6 and 7, with the events of Esther falling in between.",
+   "Long lists of names, which show a real community rebuilding family by family (2; 8; 10).",
+   "Letters copied from Persian archives, giving the outside government's point of view (4:11 to 22; 5:7 to 17; 6:3 to 12).",
+   "An ending that is hard to read, as families are broken up to protect the covenant people's identity (10:44)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, traditionally Ezra, quotes the decree of Cyrus king of Persia.",
+   "to": "The Jewish exiles in Babylon, their neighbors, and Sheshbazzar the prince of Judah.",
+   "where": "Babylon, 538 BC, the first year of Cyrus's rule over Babylon. The Lord stirs Cyrus to issue a written decree allowing the Jews to return and rebuild the temple in Jerusalem, and urging their neighbors to help with silver, gold, goods and animals. Family heads of Judah and Benjamin, priests and Levites, all whose spirit God has stirred, prepare to go. Cyrus returns over five thousand gold and silver vessels Nebuchadnezzar had taken from the temple. Seventy years of exile end, as Jeremiah foretold, and a new chapter of Israel's history begins.",
+   "expect": [
+    "The decree is presented as the fulfillment of Jeremiah's word (verse 1).",
+    "The Lord stirs the spirit of a foreign king and of His own people alike (verses 1 and 5).",
+    "Freewill offerings and gifts from neighbors, echoing Israel's exodus from Egypt (verses 4 to 6).",
+    "The temple vessels counted and handed back, a sign of continuity with Solomon's temple (verses 7 to 11)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    11
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Chronicles 36:22-23",
+     "Chronicles ends with this same decree, so Ezra picks up the story exactly where it left off."
+    ],
+    [
+     1,
+     1,
+     "Jeremiah 29:10",
+     "Jeremiah promised that after seventy years in Babylon the Lord would bring His people back."
+    ],
+    [
+     1,
+     2,
+     "Isaiah 45:1",
+     "Isaiah called Cyrus the Lord's anointed, whose right hand He would hold."
+    ],
+    [
+     1,
+     1,
+     "1 Nephi 13:12",
+     "Nephi saw the Spirit of God work on a man among the Gentiles to fulfill the Lord's purposes for Israel."
+    ],
+    [
+     7,
+     7,
+     "Daniel 5:2-3",
+     "Belshazzar had profaned these same temple vessels at his feast before Babylon fell."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator records the official list of returning exiles.",
+   "to": "The families, priests, Levites, singers, gatekeepers and temple servants who came back with Zerubbabel.",
+   "where": "From Babylon to Jerusalem and the towns of Judah, about 538 to 537 BC. The chapter lists the families who returned under Zerubbabel and Jeshua, sorted by clan and hometown, then priests, Levites, singers, gatekeepers, temple servants and the descendants of Solomon's servants. Some could not prove their family line, and certain priests were kept from priestly service until a priest with the Urim and Thummim could decide. The total is about 42,360 plus servants. Many leaders give freely for rebuilding. The list shows a real people tied by name to the covenant and the land.",
+   "expect": [
+    "Zerubbabel and Jeshua lead, a governor from David's line and a high priest together (verse 2).",
+    "Families named by hometown, showing the exiles remembered where they belonged (verses 21 to 35).",
+    "Priests without a verified genealogy set aside until a priest with Urim and Thummim arises (verses 61 to 63).",
+    "Offerings given after their ability (verses 68 to 69)."
+   ],
+   "key": [
+    1,
+    2,
+    36,
+    62,
+    63,
+    64,
+    68,
+    69
+   ],
+   "links": [
+    [
+     1,
+     64,
+     "Nehemiah 7:6-7",
+     "Nehemiah copies this same register of returning exiles, with small differences in names and numbers."
+    ],
+    [
+     61,
+     62,
+     "Doctrine and Covenants 85:11-12",
+     "The Lord cites these exact verses of Ezra to teach that those whose names are not found in the book of the law receive no inheritance."
+    ],
+    [
+     63,
+     63,
+     "Exodus 28:30",
+     "The Urim and Thummim were placed in the high priest's breastplate to seek the Lord's judgment."
+    ],
+    [
+     63,
+     63,
+     "Joseph Smith—History 1:35",
+     "Moroni told Joseph Smith of the Urim and Thummim, the instrument whose use made seers in ancient times."
+    ],
+    [
+     68,
+     69,
+     "Mosiah 18:27",
+     "Alma asked his people to give according to what they had, more from those with more."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator describes the work of Jeshua the priest and Zerubbabel the governor.",
+   "to": "The returned exiles, priests and Levites gathered at Jerusalem.",
+   "where": "Jerusalem, about 537 to 536 BC. In the seventh month the people gather as one and rebuild the altar on its old foundation, offering daily sacrifices and keeping the feast of tabernacles even before the temple is begun. They hire masons and carpenters and bring cedar from Lebanon as in Solomon's day. In the second year the foundation of the temple is laid with trumpets, cymbals and singing. The young shout for joy while older men who had seen Solomon's temple weep aloud, and the two sounds blend so no one can tell them apart.",
+   "expect": [
+    "Worship restored at the altar before any building rises (verses 2 to 6).",
+    "Cedar from Lebanon by way of Tyre and Sidon, recalling the first temple (verse 7).",
+    "The song that the Lord is good and His mercy endures forever (verse 11).",
+    "Joy and weeping mixed together at the new foundation (verses 12 to 13)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    10,
+    11,
+    12,
+    13
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Leviticus 23:34",
+     "The feast of tabernacles in the seventh month was commanded in the law of Moses."
+    ],
+    [
+     11,
+     11,
+     "Psalms 136:1",
+     "The people sang the refrain of Psalm 136, that the Lord is good and His mercy endures forever."
+    ],
+    [
+     12,
+     12,
+     "Haggai 2:3",
+     "Haggai spoke to those who remembered the first temple and thought the new one seemed as nothing."
+    ],
+    [
+     10,
+     13,
+     "Doctrine and Covenants 110:6",
+     "At the Kirtland Temple the Lord invited His people to rejoice in the house they had built with their might."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator recounts opposition to the rebuilding and quotes letters exchanged with Persian kings.",
+   "to": "Zerubbabel, Jeshua and the returned Jews, their opponents in the land, and the kings of Persia.",
+   "where": "Jerusalem and Samaria, from about 536 BC under Cyrus to the reign of Darius, with a look ahead to later kings. Neighbors who worship the Lord alongside other gods offer to help build, and when refused they discourage the builders and hire counselors against them. The narrator then groups together later opposition under Ahasuerus and Artaxerxes, including a letter accusing Jerusalem of rebellion that led Artaxerxes to stop work on the city walls. The chapter closes by noting that temple work stopped until the second year of Darius, about 520 BC.",
+   "expect": [
+    "An offer to help that the leaders refuse because it would mix true and false worship (verses 2 to 3).",
+    "Opponents who hire counselors to frustrate the work (verses 4 to 5).",
+    "A section that jumps ahead to later kings, grouped by theme rather than date, and written in Aramaic from verse 8 (verses 6 to 23).",
+    "The work stops, a low point before prophets stir the people again (verse 24)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    12,
+    21,
+    24
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Doctrine and Covenants 3:1",
+     "The Lord declares that His works, designs and purposes cannot be frustrated, whatever opponents plan."
+    ],
+    [
+     4,
+     5,
+     "Nehemiah 4:7-8",
+     "Later, Sanballat and his allies likewise conspired to stop the building of Jerusalem's walls."
+    ],
+    [
+     24,
+     24,
+     "Haggai 1:2-4",
+     "During the delay, Haggai rebuked the people for living in finished houses while the Lord's house lay waste."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator describes the prophets' influence and quotes a letter from Tatnai, a Persian governor.",
+   "to": "Zerubbabel, Jeshua and the Jewish elders, Tatnai and his officials, and King Darius.",
+   "where": "Jerusalem, about 520 BC, the second year of Darius. After years of stalled work, the prophets Haggai and Zechariah stir the people, and Zerubbabel and Jeshua start building again with the prophets helping them. Tatnai, governor of the province west of the Euphrates, asks who authorized the work and takes down the leaders' names, but does not stop them while he writes to Darius. The elders answer that they serve the God of heaven, that their fathers' sins brought the exile, and that Cyrus decreed the temple be rebuilt. Tatnai asks Darius to search the royal archives.",
+   "expect": [
+    "The prophets Haggai and Zechariah working right alongside the builders (verses 1 to 2).",
+    "The eye of their God was upon the elders, so the work did not stop (verse 5).",
+    "The elders' humble summary of their history, owning their fathers' sins (verses 11 to 12).",
+    "An appeal to the record of Cyrus's decree (verses 13 to 17)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    11,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Haggai 1:14",
+     "Haggai records how the Lord stirred up the spirit of Zerubbabel, Joshua and the people to work on His house."
+    ],
+    [
+     2,
+     2,
+     "Zechariah 4:9",
+     "Zechariah promised that Zerubbabel's hands, which laid the foundation, would also finish the temple."
+    ],
+    [
+     5,
+     5,
+     "Psalms 33:18",
+     "The psalmist says the eye of the Lord is on those who fear Him and hope in His mercy."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 64:33-34",
+     "The Lord tells His Saints not to be weary in well doing, for out of small things comes a great work."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator quotes the decree of Darius and describes the temple's completion and dedication.",
+   "to": "Tatnai and the Persian officials, and the Jewish elders, priests, Levites and returned exiles.",
+   "where": "Babylon, Ecbatana in Media, and Jerusalem, about 520 to 515 BC. A search of Persian archives finds Cyrus's original decree at Ecbatana, and Darius orders the officials not only to leave the work alone but to pay for it from royal taxes and supply animals for sacrifice. Encouraged by Haggai and Zechariah, the elders finish the temple in Darius's sixth year, about 515 BC. They dedicate it with joy, offering twelve goats for the twelve tribes, organize the priests and Levites, and keep the Passover, joined by those who separated themselves from the impurity of the land.",
+   "expect": [
+    "A lost decree found in a distant archive at just the right time (verses 1 to 3).",
+    "The opponents end up funding the temple (verse 8).",
+    "They prospered through the prophesying of Haggai and Zechariah (verse 14).",
+    "Twelve goats for all Israel's tribes, and a joyful Passover, with Darius oddly called king of Assyria (verses 17 and 22)."
+   ],
+   "key": [
+    3,
+    7,
+    8,
+    14,
+    15,
+    16,
+    21,
+    22
+   ],
+   "links": [
+    [
+     14,
+     15,
+     "Haggai 2:9",
+     "Haggai promised that the glory of this latter house would be greater than the former."
+    ],
+    [
+     16,
+     17,
+     "Doctrine and Covenants 109:4-5",
+     "At the Kirtland Temple dedication the Saints asked the Lord to accept a house built through tribulation and sacrifice."
+    ],
+    [
+     19,
+     22,
+     "Exodus 12:14",
+     "The Passover was to be kept as a memorial forever, and the returned exiles kept it again in the new temple."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator introduces Ezra and quotes the letter of King Artaxerxes; Ezra speaks in the first person at the end.",
+   "to": "Ezra the priest and scribe, the exiles who return with him, and the Persian treasurers west of the Euphrates.",
+   "where": "Babylon to Jerusalem, traditionally 458 BC, the seventh year of Artaxerxes, almost sixty years after the temple was finished. Ezra, a priest descended from Aaron and a skilled scribe in the law of Moses, leads a new group home on a four-month journey. Artaxerxes sends him with silver, gold, temple vessels, tax exemptions for temple workers, and authority to appoint judges and teach the law. Ezra praises the Lord for putting this in the king's heart. The chapter introduces the teacher whose work will reshape Jewish life around the scriptures.",
+   "expect": [
+    "Ezra's priestly line traced back to Aaron (verses 1 to 5).",
+    "The good hand of his God upon him, a phrase repeated through these chapters (verses 6, 9 and 28).",
+    "Ezra prepared his heart to seek the law, to do it and to teach it, in that order (verse 10).",
+    "Ezra's own voice begins, blessing God for moving the king's heart (verses 27 to 28)."
+   ],
+   "key": [
+    6,
+    9,
+    10,
+    11,
+    23,
+    25,
+    27,
+    28
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Doctrine and Covenants 11:21",
+     "The Lord counsels first to obtain His word, and then to declare it with power, the pattern Ezra followed."
+    ],
+    [
+     10,
+     10,
+     "Alma 17:2-3",
+     "The sons of Mosiah searched the scriptures, prayed and fasted, and so taught with power and authority."
+    ],
+    [
+     27,
+     27,
+     "Proverbs 21:1",
+     "The king's heart is in the Lord's hand, and He turns it wherever He wills."
+    ],
+    [
+     6,
+     10,
+     "Nehemiah 8:1-2",
+     "Years later Ezra the scribe read the law to all the people gathered in Jerusalem."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Ezra speaks in the first person about his journey from Babylon to Jerusalem.",
+   "to": "The family heads and Levites who travel with Ezra, the priests entrusted with the offerings, and the leaders in Jerusalem.",
+   "where": "The Ahava canal near Babylon, the long road west, and Jerusalem, about 458 BC. Ezra lists the families who join him, then finds no Levites among them and sends for some, who come with temple servants. Having told the king that God's hand protects those who seek Him, Ezra is ashamed to ask for a military escort, so the group fasts and prays for a safe journey. He weighs out the great offering of silver, gold and vessels to twelve priests and reminds them that both they and the vessels are holy. After about four months they arrive safely, weigh everything again at the temple, and offer sacrifices for all Israel.",
+   "expect": [
+    "A search for Levites to serve in the temple, brought by the good hand of our God (verses 15 to 18).",
+    "A fast to seek a right way for the people, their little ones and their goods (verses 21 to 23).",
+    "Ezra's faith that God's hand is on those who seek Him, so he asks for no soldiers (verse 22).",
+    "You are holy to the Lord, and so are the vessels (verse 28)."
+   ],
+   "key": [
+    15,
+    18,
+    21,
+    22,
+    23,
+    28,
+    31,
+    35
+   ],
+   "links": [
+    [
+     21,
+     23,
+     "Alma 17:9",
+     "The sons of Mosiah also fasted and prayed much on their long journey, seeking the Lord's Spirit to go with them."
+    ],
+    [
+     22,
+     22,
+     "Psalms 20:7",
+     "Some trust in chariots and horses, but the faithful remember the name of the Lord."
+    ],
+    [
+     28,
+     30,
+     "Isaiah 52:11",
+     "Isaiah called those who carry the Lord's vessels out of Babylon to be clean."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 133:5",
+     "The Lord repeats in this dispensation the call to go out of Babylon and be clean as bearers of His vessels."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Ezra speaks in the first person and offers a long prayer of confession.",
+   "to": "The Lord, in the hearing of the people who tremble at His word.",
+   "where": "Jerusalem, about 458 BC, a few months after Ezra arrives. Leaders report that many returned exiles, including priests, Levites and officials, have married women from surrounding peoples whose worship the law forbade. Ezra tears his clothes, pulls out his hair and sits stunned until the evening sacrifice. Then he kneels and prays, not blaming others but speaking as one of the guilty. He recalls Israel's long history of sin, praises God for leaving a remnant and giving them a little reviving under Persia, and confesses they cannot stand before Him. The prayer is a model of humble, honest confession.",
+   "expect": [
+    "Concern that the holy seed has mixed with peoples who follow other gods (verses 1 to 2).",
+    "Ezra prays in the first person plural, including himself in the people's guilt (verses 6 to 7).",
+    "A nail in His holy place and a little reviving in their bondage, small mercies gratefully named (verses 8 to 9).",
+    "Punished less than our iniquities deserve (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    13,
+    15
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Deuteronomy 7:3-4",
+     "The law warned against marrying into nations that would turn Israel's children away to serve other gods."
+    ],
+    [
+     2,
+     2,
+     "Moses 8:13-15",
+     "In Noah's day the daughters of his sons married outside the covenant, and the Lord grieved that they would not hearken."
+    ],
+    [
+     6,
+     7,
+     "Daniel 9:5-7",
+     "Daniel also prayed in the plural, confessing the nation's sins and declaring that righteousness belongs to God."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 22:23",
+     "Isaiah also uses the image of a nail fastened in a sure place for something secure."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator describes Ezra and the people; Shechaniah proposes a covenant.",
+   "to": "Ezra, the returned exiles of Judah and Benjamin, and the priests, Levites and others who had married foreign wives.",
+   "where": "The temple courts in Jerusalem, about 458 to 457 BC, in the cold rains of the ninth month. As Ezra weeps and prays, a great crowd gathers and weeps with him. Shechaniah confesses for the people and proposes a covenant to send away the foreign wives and their children. Ezra fasts and mourns, and an assembly is called on pain of losing property. Standing in the rain, the people agree, and over three months local leaders examine each case. The book ends with a list of over a hundred men, including priests, who made this painful separation, showing how seriously the small community took its covenant identity.",
+   "expect": [
+    "Yet now there is hope in Israel concerning this thing, hope coming through confession (verse 2).",
+    "Be of good courage and do it, Shechaniah's support for Ezra (verse 4).",
+    "A whole assembly trembling in the rain and answering As thou hast said, so must we do (verses 9 to 12).",
+    "Priests' families listed first, showing that leaders were held to the standard (verses 18 to 19)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    44
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "2 Corinthians 7:10",
+     "Paul taught that godly sorrow works repentance to salvation, like the people's weeping here."
+    ],
+    [
+     10,
+     14,
+     "Nehemiah 13:23-27",
+     "A generation later Nehemiah faced the same problem again and pointed to Solomon's example."
+    ],
+    [
+     3,
+     3,
+     "1 Corinthians 7:12-14",
+     "Paul, writing to Christians in a different setting, counseled believers not to leave a spouse who was willing to stay."
+    ],
+    [
+     11,
+     12,
+     "Mosiah 26:29",
+     "The Lord told Alma that those who confess and repent in sincerity of heart are to be forgiven."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

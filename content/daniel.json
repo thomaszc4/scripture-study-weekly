@@ -1,0 +1,671 @@
+{
+ "schema": 1,
+ "book": "Daniel",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Stories of faithful Jewish exiles at the courts of Babylon and Persia, and visions of earthly kingdoms rising and falling until God gives an everlasting kingdom to His saints.",
+  "facts": [
+   [
+    "Main figure",
+    "Daniel, also called Belteshazzar, a young noble of Judah taken to Babylon (1:6 to 7)"
+   ],
+   [
+    "Covers",
+    "About 605 to 536 BC, from Jehoiakim's third year to Cyrus's third year (1:1; 10:1)"
+   ],
+   [
+    "Where",
+    "Babylon and Susa, under Babylonian, Median and Persian kings"
+   ],
+   [
+    "Languages",
+    "Hebrew, with 2:4 to 7:28 in Aramaic"
+   ],
+   [
+    "Length",
+    "12 chapters"
+   ]
+  ],
+  "setting": "Daniel was taken to Babylon as a youth about 605 BC, years before Jerusalem's final fall, and served at court through Nebuchadnezzar, Belshazzar, the fall of Babylon in 539 BC, and the early Persian kings Darius the Mede and Cyrus. The first half of the book tells how he and his friends stayed loyal to God in a foreign empire. The second half records his visions of four kingdoms, a ruler who would defile the temple, and the final triumph of God's kingdom. The Hebrew Bible places Daniel among the Writings, while Jesus called him Daniel the prophet. Tradition holds that Daniel recorded these things in the sixth century BC; many modern scholars instead date the book's final form to about 165 BC, when Antiochus IV persecuted the Jews. Latter-day Saint scripture draws on Daniel for the stone cut out without hands and for Adam as the Ancient of Days.",
+  "themes": [
+   "The Most High rules in the kingdom of men and gives it to whom He will (4:17; 2:21).",
+   "Faithfulness whatever the cost, with or without deliverance (3:17 to 18; 6:10).",
+   "God reveals secrets to those who seek Him in prayer (2:18 to 22; 9:3 and 21 to 23).",
+   "The stone cut out without hands becomes a kingdom that fills the earth (2:44 to 45).",
+   "The Ancient of Days and one like the Son of Man give the kingdom to the saints (7:13 to 14 and 27).",
+   "Resurrection and glory for the wise and faithful (12:2 to 3)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Captives who stay true",
+    "Daniel and his friends refuse the king's food and are blessed with wisdom."
+   ],
+   [
+    2,
+    6,
+    "God's power over kings",
+    "Dreams interpreted, the fiery furnace, a king humbled, the writing on the wall and the lions' den."
+   ],
+   [
+    7,
+    8,
+    "Beasts, horns and the Son of Man",
+    "Visions of four kingdoms, a persecuting horn and God's everlasting kingdom."
+   ],
+   [
+    9,
+    9,
+    "Prayer and the seventy weeks",
+    "Daniel's confession for Israel and Gabriel's prophecy of the Messiah."
+   ],
+   [
+    10,
+    12,
+    "The final vision",
+    "A heavenly messenger, the wars of kings, and resurrection at the time of the end."
+   ]
+  ],
+  "expect": [
+   "Two different kinds of writing: six court stories, then six chapters of symbolic visions.",
+   "Symbols that the angels explain in the text, such as the ram and goat named as Media, Persia and Greece (8:20 to 21).",
+   "Daniel himself often left troubled or without full understanding (7:28; 8:27; 12:8).",
+   "Phrases Jesus and later scripture reuse: the Son of Man, the abomination of desolation, and the Ancient of Days."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "A narrator telling the story of Daniel and his three friends.",
+   "to": "Young Jewish captives trained for service at Nebuchadnezzar's court.",
+   "where": "About 605 BC, in the third year of King Jehoiakim, Nebuchadnezzar of Babylon came against Jerusalem, carried off some temple vessels and took promising young men of noble families to be trained for three years in Chaldean language and learning. Daniel and his friends Hananiah, Mishael and Azariah are given Babylonian names. Daniel resolves not to defile himself with the king's food and wine and asks for a ten-day test of vegetables and water. God blesses the four with health, learning and wisdom, and Daniel with understanding of visions and dreams.",
+   "expect": [
+    "New Babylonian names given to the four young men (verse 7).",
+    "Daniel purposing in his heart not to defile himself (verse 8).",
+    "The ten-day test, and their healthier faces at the end (verses 12 to 15).",
+    "God giving knowledge, skill and wisdom, found ten times better than the king's wise men (verses 17 and 20)."
+   ],
+   "key": [
+    2,
+    7,
+    8,
+    12,
+    15,
+    17,
+    20
+   ],
+   "links": [
+    [
+     8,
+     17,
+     "Doctrine and Covenants 89:18-21",
+     "The Word of Wisdom promises health, wisdom and hidden treasures of knowledge to those who obey, as Daniel and his friends received."
+    ],
+    [
+     1,
+     2,
+     "2 Kings 24:1",
+     "Kings records Jehoiakim becoming Nebuchadnezzar's servant in these years."
+    ],
+    [
+     2,
+     2,
+     "Daniel 5:2-3",
+     "The temple vessels taken here reappear when Belshazzar drinks from them at his feast."
+    ],
+    [
+     21,
+     21,
+     "Ezra 1:1-2",
+     "In the first year of Cyrus, the year Daniel's service reaches, the exiles were allowed to return and rebuild the temple."
+    ]
+   ]
+  },
+  "2": {
+   "who": "A narrator, with Daniel interpreting for the God of heaven.",
+   "to": "King Nebuchadnezzar and the wise men of Babylon.",
+   "where": "In Nebuchadnezzar's second year, about 603 BC, the king has a troubling dream and demands that his wise men tell him both the dream and its meaning, or die. When they cannot, Daniel asks for time, and he and his friends pray. God reveals the secret in a night vision. Daniel describes a great image of gold, silver, bronze, iron and clay, struck by a stone cut out without hands that becomes a mountain filling the earth. The metals are kingdoms; the stone is the kingdom God will set up that will never be destroyed. From verse 4 the book shifts into Aramaic.",
+   "expect": [
+    "Daniel and his friends seeking mercies from the God of heaven together (verses 17 to 19).",
+    "Daniel's hymn of praise to God who reveals deep and secret things (verses 20 to 23).",
+    "Daniel giving the credit to God, not his own wisdom (verses 28 and 30).",
+    "The stone cut out without hands that fills the whole earth (verses 34 to 35 and 44 to 45)."
+   ],
+   "key": [
+    18,
+    20,
+    22,
+    28,
+    34,
+    35,
+    44,
+    45
+   ],
+   "links": [
+    [
+     34,
+     45,
+     "Doctrine and Covenants 65:2",
+     "The Lord identifies the stone cut out of the mountain without hands with the gospel and kingdom rolling forth in the latter days."
+    ],
+    [
+     44,
+     44,
+     "Doctrine and Covenants 65:6",
+     "The prayer of that revelation asks that the kingdom of God go forth so the kingdom of heaven may come."
+    ],
+    [
+     28,
+     28,
+     "Amos 3:7",
+     "God reveals His secrets to His prophets, as He revealed the king's secret to Daniel."
+    ],
+    [
+     34,
+     35,
+     "Matthew 21:44",
+     "Jesus speaks of a stone that grinds to powder whomever it falls upon."
+    ]
+   ]
+  },
+  "3": {
+   "who": "A narrator, with the voices of Nebuchadnezzar and the three young Jews.",
+   "to": "Shadrach, Meshach and Abed-nego, and the officials of Babylon.",
+   "where": "Nebuchadnezzar sets up a golden image sixty cubits high on the plain of Dura and orders every official to bow when the music sounds, on pain of the fiery furnace. Chaldeans accuse Daniel's three friends of refusing. Given one last chance, they answer that their God can deliver them, but even if He does not, they will not worship the image. The furnace is heated seven times hotter, yet the king sees four men walking unhurt in the fire. The three come out without even the smell of smoke, and the king blesses their God.",
+   "expect": [
+    "The command to bow to the image at the sound of the music (verses 4 to 6).",
+    "Faith that God is able, and loyalty even if He does not deliver (verses 17 to 18).",
+    "A fourth figure in the fire, whom the king likens to a son of God (verse 25).",
+    "Not a hair singed nor the smell of fire on them (verse 27)."
+   ],
+   "key": [
+    6,
+    12,
+    16,
+    17,
+    18,
+    25,
+    27,
+    28
+   ],
+   "links": [
+    [
+     23,
+     27,
+     "3 Nephi 28:21-22",
+     "The three Nephite disciples were cast into a furnace three times and received no harm."
+    ],
+    [
+     25,
+     27,
+     "Isaiah 43:2",
+     "The Lord promised that when His people walk through fire they will not be burned."
+    ],
+    [
+     17,
+     18,
+     "Job 13:15",
+     "Job's trust in God even if he should die matches the three's resolve, but if not."
+    ],
+    [
+     27,
+     28,
+     "Hebrews 11:33-34",
+     "Hebrews counts among the faithful those who quenched the violence of fire."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Nebuchadnezzar himself, in a decree sent to all peoples.",
+   "to": "All nations and languages; it tells of Daniel's counsel to the king.",
+   "where": "This chapter is the king's own testimony. Nebuchadnezzar dreams of a great tree reaching to heaven and feeding all creatures, which a holy watcher orders cut down, leaving only a banded stump. Daniel, troubled, explains that the tree is the king, who will be driven from people to live like a beast for seven times until he learns that the Most High rules. He urges repentance and mercy to the poor. A year later the king boasts over great Babylon and the judgment falls at once. When his reason returns, he praises the King of heaven.",
+   "expect": [
+    "The holy watcher's decree, so that the living may know the Most High rules (verses 13 to 17).",
+    "Daniel's counsel to break off sins by righteousness and mercy to the poor (verse 27).",
+    "The proud boast and the voice from heaven in the same moment (verses 30 to 31).",
+    "The king's humbled praise of God, who can abase the proud (verses 34 to 37)."
+   ],
+   "key": [
+    3,
+    17,
+    25,
+    27,
+    30,
+    34,
+    35,
+    37
+   ],
+   "links": [
+    [
+     10,
+     22,
+     "Ezekiel 31:3-10",
+     "Ezekiel used a towering cedar, cut down for pride, to picture Assyria and warn Pharaoh."
+    ],
+    [
+     27,
+     27,
+     "Mosiah 4:26",
+     "King Benjamin teaches that imparting to the poor is part of retaining a remission of sins."
+    ],
+    [
+     30,
+     37,
+     "Matthew 23:12",
+     "Jesus teaches that whoever exalts himself shall be abased, as the king learned."
+    ],
+    [
+     35,
+     35,
+     "Doctrine and Covenants 3:1-3",
+     "The works and purposes of God cannot be frustrated, the lesson the humbled king confesses."
+    ]
+   ]
+  },
+  "5": {
+   "who": "A narrator, with Daniel reading the writing on the wall.",
+   "to": "King Belshazzar of Babylon and his court.",
+   "where": "On the night Babylon fell to the Medes and Persians, about 539 BC, Belshazzar hosts a great feast and drinks with his nobles from the gold and silver vessels taken from the temple in Jerusalem, praising idols. A hand appears and writes on the palace wall. The terrified king's wise men cannot read it, but the queen remembers Daniel, now an old man. Daniel declines the rewards, reminds the king how God humbled Nebuchadnezzar, and reads the words as numbered, weighed and divided. That night Belshazzar is slain. Historically Belshazzar ruled as regent for his father Nabonidus; father in this chapter means royal predecessor.",
+   "expect": [
+    "Sacred temple vessels used in a drunken feast for idols (verses 2 to 4).",
+    "Daniel refusing the gifts but reading the writing anyway (verse 17).",
+    "Belshazzar knew Nebuchadnezzar's lesson but did not humble his heart (verse 22).",
+    "Weighed in the balances and found wanting (verse 27)."
+   ],
+   "key": [
+    2,
+    5,
+    12,
+    17,
+    22,
+    23,
+    27,
+    30
+   ],
+   "links": [
+    [
+     4,
+     23,
+     "Psalms 115:4-7",
+     "Idols of silver and gold have eyes and ears but cannot see, hear or know, the gods Belshazzar praised."
+    ],
+    [
+     23,
+     30,
+     "Doctrine and Covenants 1:16",
+     "Modern revelation describes people worshipping idols of their own making that will perish in Babylon the great, which shall fall."
+    ],
+    [
+     28,
+     31,
+     "Jeremiah 51:11",
+     "Jeremiah foretold that the Lord would stir up the kings of the Medes against Babylon."
+    ],
+    [
+     27,
+     27,
+     "Job 31:6",
+     "Job asks to be weighed in an even balance so God may know his integrity."
+    ],
+    [
+     30,
+     31,
+     "Isaiah 21:9",
+     "Isaiah's watchman cries that Babylon is fallen and its idols broken."
+    ]
+   ]
+  },
+  "6": {
+   "who": "A narrator, with the voices of Darius and Daniel.",
+   "to": "Daniel, the officials of the empire, and King Darius the Mede.",
+   "where": "Under the new rule after Babylon's fall, about 539 BC, Darius sets Daniel over the empire's administrators. Jealous officials find no fault in him except his devotion to God, so they persuade the king to sign an unchangeable law forbidding prayer to anyone but the king for thirty days. Daniel goes home and prays toward Jerusalem three times a day as he always had. Trapped by his own decree, Darius casts him to the lions but spends the night fasting. In the morning Daniel is unharmed, for God's angel shut the lions' mouths. Darius is not otherwise known from history, and scholars debate his identity.",
+   "expect": [
+    "Enemies who can find no fault except concerning the law of his God (verses 4 to 5).",
+    "Daniel praying with windows open toward Jerusalem three times a day, as before (verse 10).",
+    "The king laboring until sundown and fasting all night (verses 14 and 18).",
+    "The angel shutting the lions' mouths because Daniel believed (verses 22 to 23)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    10,
+    16,
+    20,
+    22,
+    26
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Alma 34:21",
+     "Amulek counsels praying in your homes morning, midday and evening, as Daniel did."
+    ],
+    [
+     10,
+     10,
+     "1 Kings 8:48",
+     "Solomon asked God to hear captives who pray toward their land, the city and the temple."
+    ],
+    [
+     22,
+     23,
+     "Hebrews 11:33",
+     "Hebrews honors those who through faith stopped the mouths of lions."
+    ],
+    [
+     16,
+     23,
+     "3 Nephi 28:22",
+     "The three Nephite disciples were twice cast into a den of wild beasts and received no harm."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Daniel, telling his own dream in the first person.",
+   "to": "Readers of the vision; it concerns the kingdoms of the world and the saints of the Most High.",
+   "where": "Dated to the first year of Belshazzar, about 553 BC, this vision begins the second half of the book. Four beasts rise from a stormy sea: a winged lion, a bear, a four-headed leopard, and a terrible fourth beast with iron teeth and ten horns, from which a boastful little horn arises to war against the saints. Then thrones are set, the Ancient of Days sits in judgment, and one like the Son of Man comes with the clouds to receive an everlasting kingdom, which is given to the saints. It parallels the four metals of chapter 2.",
+   "expect": [
+    "Four beasts from the sea, interpreted as four kings or kingdoms (verses 3 to 7 and 17).",
+    "The Ancient of Days on a fiery throne, with books opened for judgment (verses 9 to 10), whom modern revelation identifies as Adam.",
+    "One like the Son of Man coming with the clouds to receive dominion (verses 13 to 14).",
+    "The saints of the Most High receiving the kingdom forever (verses 18, 22 and 27)."
+   ],
+   "key": [
+    3,
+    9,
+    10,
+    13,
+    14,
+    18,
+    22,
+    27
+   ],
+   "links": [
+    [
+     9,
+     14,
+     "Doctrine and Covenants 116:1",
+     "Adam-ondi-Ahman is named as the place where Adam, the Ancient of Days, shall sit, as spoken of by Daniel."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 27:11",
+     "The Lord identifies Michael, or Adam, as the Ancient of Days."
+    ],
+    [
+     13,
+     14,
+     "Matthew 26:64",
+     "Before the high priest, Jesus claims this vision for Himself: the Son of Man coming in the clouds of heaven."
+    ],
+    [
+     3,
+     8,
+     "Revelation 13:1-2",
+     "John's beast from the sea combines the lion, bear and leopard of Daniel's vision and has ten horns."
+    ],
+    [
+     10,
+     10,
+     "Revelation 20:12",
+     "John too sees the dead judged as the books are opened."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Daniel, telling his vision, with the angel Gabriel interpreting.",
+   "to": "Daniel himself; the vision concerns Persia, Greece and a coming persecutor.",
+   "where": "In Belshazzar's third year, about 551 BC, Daniel sees himself at Susa. A two-horned ram, explained as Media and Persia, charges in every direction until a swift goat from the west, the king of Greece, shatters it. The goat's great horn, its first king (Alexander the Great), breaks and four horns replace it. From one grows a little horn that exalts itself, stops the daily sacrifice and desecrates the sanctuary for a set time. Most readers see Antiochus IV, who defiled the temple in 167 BC. The book returns from Aramaic to Hebrew here.",
+   "expect": [
+    "The ram and the goat named outright as Media and Persia and Greece (verses 20 to 21).",
+    "The little horn taking away the daily sacrifice and casting down the sanctuary (verses 11 to 12).",
+    "A set time of 2,300 evenings and mornings until the sanctuary is cleansed (verse 14).",
+    "Gabriel sent to make Daniel understand, and Daniel left sick and astonished (verses 16 and 27)."
+   ],
+   "key": [
+    3,
+    5,
+    8,
+    11,
+    14,
+    16,
+    21,
+    25
+   ],
+   "links": [
+    [
+     16,
+     17,
+     "Luke 1:19",
+     "Gabriel, who explains Daniel's visions, later announces John the Baptist's birth, saying he stands in God's presence."
+    ],
+    [
+     11,
+     13,
+     "Joseph Smith—Matthew 1:12",
+     "Jesus applies the abomination of desolation spoken of by Daniel to the coming destruction of Jerusalem."
+    ],
+    [
+     25,
+     25,
+     "Daniel 2:34",
+     "The persecutor is broken without hand, like the image struck by the stone cut out without hands."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Daniel, praying, and then the angel Gabriel answering.",
+   "to": "The Lord in prayer; Gabriel's message concerns Daniel's people and Jerusalem.",
+   "where": "In the first year of Darius, about 538 BC, Daniel reads in Jeremiah that Jerusalem's desolation would last seventy years and realizes the time is nearly up. He turns to fasting and a heartfelt prayer that confesses Israel's sins as his own, appeals to God's mercy and not Israel's righteousness, and pleads for the city and sanctuary. While he is still praying, Gabriel arrives with the prophecy of seventy weeks: a set span leading to the coming of an anointed one, the cutting off of the Messiah, and the destruction of the city and sanctuary. Its exact counting is much debated.",
+   "expect": [
+    "Daniel learning from the scriptures, Jeremiah's seventy years (verse 2).",
+    "A model prayer of confession using we, not they (verses 4 to 19).",
+    "Gabriel arriving while Daniel is still speaking, because he is greatly beloved (verses 21 to 23).",
+    "Seventy weeks, and the Messiah cut off, but not for himself (verses 24 to 26)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    9,
+    18,
+    19,
+    23,
+    26
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Jeremiah 29:10",
+     "Jeremiah promised that after seventy years at Babylon the Lord would bring His people back."
+    ],
+    [
+     4,
+     6,
+     "Nehemiah 1:4-6",
+     "Nehemiah offers a similar fasting prayer of confession for Israel, with nearly the same opening words."
+    ],
+    [
+     26,
+     26,
+     "Mosiah 14:8",
+     "Abinadi quotes Isaiah on the Messiah cut off out of the land of the living for the people's transgressions."
+    ],
+    [
+     24,
+     26,
+     "2 Nephi 25:19",
+     "Nephi's prophets also gave a timetable: the Messiah would come six hundred years after Lehi left Jerusalem."
+    ],
+    [
+     27,
+     27,
+     "Matthew 24:15",
+     "Jesus points to the abomination of desolation spoken of by Daniel as a sign to flee."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Daniel, narrating his final vision, and a heavenly messenger clothed in linen.",
+   "to": "Daniel, greatly beloved; the message concerns his people in the latter days.",
+   "where": "In the third year of Cyrus, about 536 BC, after many exiles had returned to Judah, Daniel mourns and fasts for three weeks. Beside the Tigris River he sees a glorious man in linen, with a face like lightning and a voice like a multitude. His companions flee, and Daniel falls without strength until a hand touches and strengthens him. The messenger explains that he was delayed twenty-one days by the prince of Persia until Michael came to help. This chapter introduces the long prophecy of chapters 11 and 12 and gives a glimpse of unseen spiritual conflict behind earthly kingdoms.",
+   "expect": [
+    "Three weeks of mourning and partial fasting (verses 2 to 3).",
+    "A glorious figure in linen whose description echoes visions of the Lord in later scripture (verses 5 to 6).",
+    "Daniel's prayers heard from the first day, though the answer was delayed (verses 12 to 13).",
+    "Repeated touches that restore Daniel's strength and speech (verses 10, 16 and 18 to 19)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    11,
+    12,
+    13,
+    19,
+    21
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Revelation 1:13-15",
+     "John sees the risen Lord with a golden girdle, eyes like fire, feet like brass and a voice like many waters."
+    ],
+    [
+     8,
+     10,
+     "Moses 1:9-10",
+     "After his vision Moses also fell to the earth and was many hours regaining his natural strength."
+    ],
+    [
+     13,
+     21,
+     "Doctrine and Covenants 107:54",
+     "Modern revelation identifies Michael, the prince and archangel, as Adam."
+    ],
+    [
+     7,
+     7,
+     "Acts 9:7",
+     "Saul's companions on the Damascus road likewise did not see what he saw."
+    ],
+    [
+     13,
+     13,
+     "Revelation 12:7",
+     "Michael leads the hosts of heaven in war against the dragon."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The heavenly messenger of chapter 10, speaking to Daniel.",
+   "to": "Daniel; the prophecy concerns the kings of Persia, Greece, the north and the south.",
+   "where": "This is the most detailed prophecy in the Bible. It runs from later Persian kings to a mighty king, widely understood as Alexander the Great, whose kingdom splits four ways. Most of the chapter follows wars between the king of the south (the Ptolemies of Egypt) and the king of the north (the Seleucids of Syria), with Judea caught between. From verse 21 a contemptible king, usually identified as Antiochus IV, attacks the holy covenant, stops the daily sacrifice and sets up the abomination of desolation, about 167 BC. Faithful people who know their God stand firm, some at the cost of their lives. The closing verses may look beyond him to the time of the end.",
+   "expect": [
+    "Kings of the north and south whose wars and marriage alliances fail (verses 5 to 20).",
+    "A vile person who takes the kingdom by flatteries (verse 21).",
+    "The daily sacrifice taken away and the abomination that makes desolate set up (verse 31).",
+    "Those who know their God are strong, and the wise instruct many and are purified (verses 32 to 35)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    21,
+    28,
+    31,
+    32,
+    35
+   ],
+   "links": [
+    [
+     31,
+     31,
+     "Matthew 24:15",
+     "Jesus refers to the abomination of desolation spoken of by Daniel standing in the holy place."
+    ],
+    [
+     36,
+     37,
+     "2 Thessalonians 2:3-4",
+     "Paul describes a man of sin who exalts himself above all that is called God."
+    ],
+    [
+     32,
+     33,
+     "Alma 17:2-3",
+     "The sons of Mosiah waxed strong in knowledge of the truth and taught with power, like the wise who instruct many."
+    ],
+    [
+     35,
+     35,
+     "Alma 13:11-12",
+     "Alma describes the faithful made pure and their garments washed white, as Daniel's tried saints are made white."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The heavenly messenger, with two others by the river, speaking to Daniel.",
+   "to": "Daniel, and through him the faithful at the time of the end.",
+   "where": "The book closes looking to the end of time. Michael, the great prince who protects Daniel's people, will arise in a time of trouble unlike any before, and those written in the book will be delivered. Many who sleep in the dust will awake, some to everlasting life and some to shame, the clearest statement of resurrection in the Old Testament. The wise will shine like the stars. Daniel is told to seal the book until the end, and is given puzzling numbers of days. He does not understand, but he is promised rest and his lot at the end of days.",
+   "expect": [
+    "Michael standing up in a time of unequaled trouble (verse 1).",
+    "Sleepers in the dust awaking to everlasting life or contempt (verse 2).",
+    "The wise shining as the firmament, and those who turn many to righteousness as the stars (verse 3).",
+    "The book sealed until the time of the end, with Daniel promised his lot (verses 4, 9 and 13)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    13
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Doctrine and Covenants 29:26",
+     "Michael the archangel will sound his trump and all the dead shall awake from their graves."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 76:17",
+     "Those who have done good come forth in the resurrection of the just, those who have done evil in that of the unjust."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 76:70-71",
+     "The glories of the resurrection are compared to the sun, moon and stars of the firmament."
+    ],
+    [
+     4,
+     9,
+     "2 Nephi 27:7-8",
+     "Nephi foresaw a sealed book whose revelations would be kept until the proper time."
+    ],
+    [
+     10,
+     10,
+     "Revelation 7:14",
+     "Those who came out of great tribulation have made their robes white in the blood of the Lamb."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

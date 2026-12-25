@@ -1,0 +1,1600 @@
+{
+ "schema": 1,
+ "book": "Proverbs",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Israel's book of wisdom: short, memorable sayings and fatherly speeches that teach how to live well in the fear of the Lord.",
+  "facts": [
+   [
+    "Written by",
+    "Mainly Solomon (1:1; 10:1; 25:1), with words of the wise, Agur and Lemuel"
+   ],
+   [
+    "Gathered",
+    "Over centuries, from Solomon about 950 BC to Hezekiah's scribes about 700 BC (25:1) and likely later"
+   ],
+   [
+    "Where",
+    "Jerusalem and the royal court of Israel and Judah"
+   ],
+   [
+    "Length",
+    "31 chapters"
+   ]
+  ],
+  "setting": "Proverbs belongs to the wisdom books of the Old Testament, with Job and Ecclesiastes. The Bible remembers Solomon, who reigned about 970 to 930 BC, as the wisest of kings and the author of thousands of proverbs, and his name heads the book. Yet the book itself shows it grew over time: the men of King Hezekiah copied out a further collection about 700 BC, and it includes the words of the wise, of Agur and of King Lemuel's mother. One section closely resembles an Egyptian teaching text, showing that Israel's sages knew the wider wisdom of their world. What sets Proverbs apart is its foundation: all true wisdom starts with the fear of the Lord. Its sayings were likely used to train young men at court and in the home, and they speak to everyday life: work, money, speech, friendship, marriage, anger and honesty.",
+  "themes": [
+   "The fear of the Lord is the beginning of knowledge and wisdom (1:7; 9:10).",
+   "Wisdom pictured as a woman who calls in the streets and was with God at the Creation (1:20; 8:22 to 31).",
+   "Trust in the Lord rather than your own understanding (3:5 to 6; 16:9).",
+   "The power of words for good or ill: death and life are in the power of the tongue (15:1; 18:21).",
+   "Diligence over laziness, and generosity to the poor as service to God (6:6; 19:17).",
+   "Faithfulness in marriage and the honored woman of strength (5:18; 31:10 to 31)."
+  ],
+  "structure": [
+   [
+    1,
+    9,
+    "A father's teaching and Lady Wisdom",
+    "Long speeches urging a son to choose wisdom over folly and sexual sin, with Wisdom and Folly each inviting him in."
+   ],
+   [
+    10,
+    22,
+    "The proverbs of Solomon",
+    "Hundreds of short two-line sayings from 10:1 to 22:16, then the words of the wise begin at 22:17."
+   ],
+   [
+    23,
+    24,
+    "The words of the wise",
+    "Longer counsel to a student on wealth, drink and parents, plus a short appendix of further sayings of the wise."
+   ],
+   [
+    25,
+    29,
+    "Solomon's proverbs copied by Hezekiah's men",
+    "A second Solomon collection full of vivid comparisons, on kings, fools, friends and repentance."
+   ],
+   [
+    30,
+    30,
+    "The words of Agur",
+    "A humble sage's questions about God, a prayer for daily bread, and numbered sayings from nature."
+   ],
+   [
+    31,
+    31,
+    "Lemuel's mother and the woman of strength",
+    "A mother's counsel to a king and the alphabetic poem of the virtuous woman."
+   ]
+  ],
+  "expect": [
+   "Most verses in chapters 10 to 29 stand alone, so read slowly and ponder one or two sayings at a time rather than looking for a story.",
+   "Proverbs state what usually happens in God's moral order, not promises without exception; Job and Ecclesiastes balance them.",
+   "Many sayings are quoted or echoed in the New Testament, the Book of Mormon and the Doctrine and Covenants."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Solomon, son of David and king of Israel, named as the source of the proverbs, speaking as a father; Wisdom herself also speaks.",
+   "to": "A son, the young and the simple, and anyone willing to learn.",
+   "where": "Proverbs opens with a title and a statement of purpose: these sayings teach wisdom, justice and good judgment to the inexperienced. Solomon reigned about 970 to 930 BC, though the book was likely gathered over several centuries. The motto of the whole book comes in verse 7: the fear of the Lord is where knowledge begins. A father then warns his son against joining a violent gang that lures others into ambush but really traps itself. Finally Wisdom, pictured as a woman, cries out in the city streets and warns those who refuse her that a day of calamity will come.",
+   "expect": [
+    "The book's purpose, stated in a string of learning words, in verses 2 to 6.",
+    "The motto of Proverbs: the fear of the Lord is the beginning of knowledge, verse 7.",
+    "A father's warning against greedy companions who lie in wait for blood, in verses 10 to 19.",
+    "Wisdom calling in the streets and offering to pour out her spirit, then warning of what refusal brings, verses 20 to 33."
+   ],
+   "key": [
+    1,
+    5,
+    7,
+    8,
+    10,
+    23,
+    33
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Psalms 111:10",
+     "The psalmist states the same foundation: the fear of the Lord is the beginning of wisdom."
+    ],
+    [
+     7,
+     7,
+     "2 Nephi 9:28-29",
+     "Jacob warns that learning without heeding God's counsel is foolishness, but learning is good when joined to His counsel."
+    ],
+    [
+     8,
+     9,
+     "Alma 56:47-48",
+     "Helaman's young warriors trusted God because their mothers taught them, a living example of not forsaking a mother's law."
+    ],
+    [
+     24,
+     28,
+     "Doctrine and Covenants 101:7",
+     "The Lord says those slow to hearken to Him find Him slow to answer in their day of trouble, the same warning Wisdom gives."
+    ]
+   ]
+  },
+  "2": {
+   "who": "A father, the teacher-voice of Proverbs 1 to 9, traditionally Solomon.",
+   "to": "His son, being taught how to seek wisdom and what it will protect him from.",
+   "where": "This chapter is built like one long if-then sentence. If the son receives these words, listens, cries out for understanding and searches for it like hidden silver, then he will understand the fear of the Lord and find the knowledge of God, because the Lord is the true giver of wisdom. That wisdom will then guard him from two dangers: the man who speaks twisted things and walks in darkness, and the strange woman who flatters, forsakes her husband and forgets her covenant with God. The chapter ends with the upright remaining in the land and the wicked uprooted.",
+   "expect": [
+    "Four conditions in verses 1 to 4, each a deeper level of effort, from receiving to digging for treasure.",
+    "The promise that the Lord gives wisdom from His own mouth, verse 6.",
+    "Two dangers wisdom protects against: the evil man (verses 12 to 15) and the adulterous woman who forgets her covenant (verses 16 to 19).",
+    "The contrast of the upright dwelling in the land and the wicked rooted out, verses 21 and 22."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    11,
+    17,
+    21
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "James 1:5",
+     "James promises that God gives wisdom liberally to anyone who asks, echoing the teaching that the Lord gives wisdom."
+    ],
+    [
+     3,
+     6,
+     "Joseph Smith—History 1:11-12",
+     "Joseph Smith cried out for wisdom from God after reading James, and found the knowledge of God this chapter promises."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 89:19",
+     "The Word of Wisdom promises the obedient wisdom and hidden treasures of knowledge."
+    ],
+    [
+     4,
+     4,
+     "Matthew 13:44",
+     "Jesus compares the kingdom to treasure hid in a field, worth everything a person has, like wisdom sought as hidden treasure."
+    ]
+   ]
+  },
+  "3": {
+   "who": "A father teaching his son, traditionally Solomon.",
+   "to": "His son, and every reader learning to trust God and treat neighbors rightly.",
+   "where": "This beloved chapter gathers some of the best-known counsel in the Bible. The father urges his son to keep mercy and truth written on his heart, to trust the Lord fully instead of his own understanding, to honor God with the firstfruits of his increase, and to accept the Lord's correction as the discipline of a loving father. Then he praises wisdom as worth more than silver, gold and rubies, a tree of life by which God founded the earth. The chapter closes with practical rules for neighborliness: pay what is owed promptly, do not plot harm, and do not envy the violent.",
+   "expect": [
+    "Trust in the Lord with all thine heart, the best-known lines of Proverbs, in verses 5 and 6.",
+    "The Lord's correction as a sign of His love, verses 11 and 12, later quoted in Hebrews.",
+    "Wisdom called a tree of life, in verse 18, a symbol readers of Lehi's dream will recognize.",
+    "Neighborly counsel against putting off a debt until tomorrow, in verses 27 to 31."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    9,
+    11,
+    12,
+    18,
+    34
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Alma 37:37",
+     "Alma tells Helaman to counsel with the Lord in all his doings so the Lord will direct him for good."
+    ],
+    [
+     11,
+     12,
+     "Hebrews 12:5-6",
+     "Hebrews quotes these verses to show that God's chastening proves He treats us as His children."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 95:1",
+     "The Lord tells the Saints that He chastens those He loves to prepare a way for their deliverance."
+    ],
+    [
+     18,
+     18,
+     "1 Nephi 8:10-12",
+     "Lehi sees a tree whose fruit fills the soul with joy, the tree of life that Nephi learns means the love of God."
+    ],
+    [
+     34,
+     34,
+     "James 4:6",
+     "James quotes this verse: God resists the proud but gives grace to the humble."
+    ]
+   ]
+  },
+  "4": {
+   "who": "A father who passes on what his own father taught him, traditionally Solomon recalling David.",
+   "to": "His children, urged to get wisdom and keep to the right path.",
+   "where": "The father speaks across three generations: he remembers being a tender, beloved son when his own father taught him to keep wisdom and live, and now he hands that teaching on. The chapter is full of path language. Wisdom is the principal thing, worth everything one has. The path of the wicked is dark and leads to stumbling, while the path of the just grows brighter like dawn turning into full day. The father closes by urging his son to guard his heart above all, keep his speech honest, look straight ahead and not swerve to the right or the left.",
+   "expect": [
+    "Teaching handed down from grandfather to father to son, in verses 3 and 4.",
+    "Wisdom is the principal thing, therefore get wisdom, verse 7.",
+    "The just path shining more and more unto the perfect day, verse 18, set against the darkness of the wicked in verse 19.",
+    "Keep thy heart with all diligence, verse 23, followed by counsel on mouth, eyes and feet in verses 24 to 27."
+   ],
+   "key": [
+    4,
+    7,
+    13,
+    18,
+    23,
+    26,
+    27
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Doctrine and Covenants 50:24",
+     "The Lord teaches that light received and kept grows brighter and brighter until the perfect day."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 88:118",
+     "The Saints are told to seek wisdom diligently, by study and also by faith."
+    ],
+    [
+     23,
+     23,
+     "Matthew 15:18-19",
+     "Jesus teaches that evil thoughts and acts come from the heart, why the heart must be guarded."
+    ],
+    [
+     27,
+     27,
+     "Deuteronomy 5:32",
+     "Moses tells Israel not to turn aside to the right hand or the left from God's commands."
+    ]
+   ]
+  },
+  "5": {
+   "who": "A father, the teacher-voice of Proverbs 1 to 9, traditionally Solomon.",
+   "to": "His son, and all his children, warned about adultery and urged to love his own wife.",
+   "where": "This chapter turns to sexual morality. The father warns that the adulterous woman's words drip sweet like honey, but the end is bitter as wormwood and leads down to death. Giving in would waste a man's honor, years and wealth on strangers, and he would end his life groaning that he hated instruction. In place of that, the father paints faithful marriage in warm, poetic images of drinking from one's own well and rejoicing in the wife of one's youth. He reminds his son that the Lord sees every path, and that sin becomes cords that bind the sinner himself.",
+   "expect": [
+    "Sweet words that end bitter as wormwood, in verses 3 and 4.",
+    "A man's regret at the end of a wasted life, said in his own voice, in verses 11 to 14.",
+    "Faithful marriage pictured as one's own cistern and well, and joy in the wife of thy youth, verses 15 to 19.",
+    "The Lord watches all our ways, and sins become cords that hold the sinner, verses 21 and 22."
+   ],
+   "key": [
+    3,
+    4,
+    8,
+    12,
+    15,
+    18,
+    21,
+    22
+   ],
+   "links": [
+    [
+     18,
+     19,
+     "Doctrine and Covenants 42:22",
+     "The Lord commands a husband to love his wife with all his heart and cleave to her and none else."
+    ],
+    [
+     3,
+     8,
+     "Jacob 2:28",
+     "Jacob teaches that the Lord delights in chastity and that whoredoms are an abomination to Him."
+    ],
+    [
+     22,
+     22,
+     "2 Nephi 26:22",
+     "Nephi describes the devil leading people by a flaxen cord until he binds them with strong cords, like the cords of sin here."
+    ],
+    [
+     21,
+     21,
+     "Hebrews 4:13",
+     "All things are open to the eyes of God, as the Lord ponders every path a man takes."
+    ]
+   ]
+  },
+  "6": {
+   "who": "A father, the teacher-voice of Proverbs 1 to 9, traditionally Solomon.",
+   "to": "His son, warned about rash pledges, laziness, troublemakers and adultery.",
+   "where": "This chapter gathers several short lessons. The son should get free quickly from a rash pledge to cover a neighbor's debt. He should learn from the ant, which works hard with no overseer, because poverty creeps up on the sleeper. He should know the worthless man who winks, signals and sows discord, and the seven things the Lord hates. Then the father returns to adultery: his teaching is a lamp to guard his son, because playing with another man's wife is like carrying fire in one's lap, and no payment can buy off a wronged husband's fury.",
+   "expect": [
+    "Go to the ant, thou sluggard, and the little slumber that brings poverty, verses 6 to 11.",
+    "Six things the Lord hates, yea seven, in verses 16 to 19, a list worth memorizing.",
+    "The commandment as a lamp and the law as light, verse 23.",
+    "Can a man take fire in his bosom and not be burned, verses 27 and 28."
+   ],
+   "key": [
+    6,
+    10,
+    11,
+    16,
+    17,
+    19,
+    23,
+    27
+   ],
+   "links": [
+    [
+     6,
+     11,
+     "Doctrine and Covenants 88:124",
+     "The Lord tells the Saints to cease to be idle and not to sleep longer than needful."
+    ],
+    [
+     19,
+     19,
+     "3 Nephi 11:29",
+     "Jesus teaches that the spirit of contention is of the devil, who stirs up hearts to contend, like the one who sows discord."
+    ],
+    [
+     23,
+     23,
+     "Psalms 119:105",
+     "The psalmist calls God's word a lamp to his feet and a light to his path."
+    ],
+    [
+     25,
+     25,
+     "3 Nephi 12:28",
+     "Jesus teaches the Nephites that lusting in the heart is already adultery, the same warning as verse 25."
+    ]
+   ]
+  },
+  "7": {
+   "who": "A father, traditionally Solomon, telling what he saw from his window.",
+   "to": "His son and all young people, warned through the story of a foolish young man.",
+   "where": "After urging his son to treasure his teaching like the apple of his eye and to call Wisdom his sister, the father tells a short story. At dusk he watches a young man with no sense wander toward the corner where a married woman waits. Dressed to seduce, she flatters him, mentions her peace offerings to sound pious, describes her perfumed bed, and assures him her husband is away. He follows her like an ox to the slaughter, not knowing it will cost him his life. The father concludes that her house is the road to death.",
+   "expect": [
+    "Keeping commandments as the apple of thine eye and writing them on the heart, verses 2 and 3.",
+    "The young man drifting near her corner as darkness falls, verses 7 to 9, showing how temptation starts with where we wander.",
+    "Religious talk used to cover sin, in verse 14, and smooth words that win him over, verse 21.",
+    "An ox to the slaughter and a bird to the snare, in verses 22 and 23."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    8,
+    9,
+    21,
+    22,
+    25
+   ],
+   "links": [
+    [
+     10,
+     27,
+     "Alma 39:3-4",
+     "Alma rebukes his son Corianton for leaving his mission to go after the harlot Isabel, who led away many hearts."
+    ],
+    [
+     2,
+     2,
+     "Deuteronomy 32:10",
+     "Moses says the Lord kept Israel as the apple of His eye, the same tender image used for keeping the law."
+    ],
+    [
+     3,
+     3,
+     "Jeremiah 31:33",
+     "The Lord promises a new covenant in which He writes His law on His people's hearts."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Wisdom herself, pictured as a woman calling to all people.",
+   "to": "All mankind, especially the simple and foolish who need understanding.",
+   "where": "This is the grandest speech in Proverbs. Wisdom stands at the city gates and on the heights and calls to everyone. She says her words are true and plain, more precious than silver, gold or rubies, and that kings reign and judges rule justly through her. Then she reveals her origin: the Lord possessed her at the beginning, before the mountains, seas or heavens were made, and she was beside Him as He created, His daily delight, rejoicing in the world and with mankind. Christians have long read this passage alongside John 1 and the premortal Christ. She ends with a blessing: whoever finds her finds life.",
+   "expect": [
+    "Wisdom's plain, true speech, more valuable than rubies, in verses 6 to 11.",
+    "The fear of the Lord defined as hating evil, pride and arrogance, verse 13.",
+    "Those that seek me early shall find me, verse 17.",
+    "Wisdom present with God before and during the Creation, verses 22 to 31, and the promise of life in verse 35."
+   ],
+   "key": [
+    1,
+    11,
+    13,
+    17,
+    22,
+    23,
+    30,
+    35
+   ],
+   "links": [
+    [
+     22,
+     30,
+     "John 1:1-3",
+     "John describes the Word who was with God in the beginning and through whom all things were made, a passage often read with this one."
+    ],
+    [
+     22,
+     23,
+     "Doctrine and Covenants 93:21",
+     "The Savior declares He was in the beginning with the Father, which helps Latter-day Saints read Wisdom's words about premortal existence."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 88:63",
+     "The Lord promises that those who seek Him diligently will find Him."
+    ],
+    [
+     35,
+     35,
+     "John 17:3",
+     "Jesus teaches that eternal life is to know God and the Christ He sent, as finding Wisdom means finding life."
+    ]
+   ]
+  },
+  "9": {
+   "who": "A narrator presenting two women: Wisdom and Folly, each inviting guests.",
+   "to": "The simple passersby who must choose whose invitation to accept.",
+   "where": "This chapter closes the long opening section of Proverbs with a contrast of two invitations. Wisdom has built her house with seven pillars, prepared meat and mixed wine, and sent her maidens to call the simple to her feast and to life. Folly sits at her door, loud and ignorant, and calls the same passersby with the same words, offering the thrill of stolen water and secret bread. Her guests do not know they are among the dead. Between the two scenes sit sayings on how scorners and wise people respond to correction, and the book's motto restated.",
+   "expect": [
+    "Wisdom's house, feast and invitation to the simple, verses 1 to 6.",
+    "How a scorner hates correction but a wise man loves it and grows wiser, verses 7 to 9.",
+    "The motto again: the fear of the Lord is the beginning of wisdom, verse 10.",
+    "Folly's matching invitation and the lie that stolen waters are sweet, verses 13 to 18."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    8,
+    9,
+    10,
+    17,
+    18
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "2 Nephi 9:50-51",
+     "Jacob invites all to come without money and feast on what never perishes, like Wisdom's open banquet."
+    ],
+    [
+     3,
+     5,
+     "Matthew 22:2-4",
+     "In Jesus' parable, a king sends servants to call guests to a prepared feast, as Wisdom sends her maidens."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 121:43",
+     "The Lord teaches reproving when prompted by the Spirit and then showing increased love, how wise correction is received."
+    ],
+    [
+     17,
+     18,
+     "Alma 41:10",
+     "Alma teaches that wickedness never was happiness, exposing Folly's claim that stolen waters are sweet."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Solomon, named in verse 1 as the source of this new collection of sayings.",
+   "to": "Any reader, especially the young, weighing the way of the righteous against the way of the wicked.",
+   "where": "Verse 1 opens the largest section of the book, the proverbs of Solomon, which runs to 22:16 and gathers about 375 short sayings, a number that likely matches the letters in Solomon's name. Unlike the long speeches of chapters 1 to 9, each verse here usually stands alone, two lines that contrast a righteous and a wicked person, often joined by but. This chapter returns again and again to speech: the mouths, lips and tongues of the righteous give life, while foolish chatter brings ruin. It also sets diligence against laziness and the lasting foundation of the just against the passing storm of the wicked.",
+   "expect": [
+    "Two-line sayings that turn on the word but, comparing opposite kinds of people, starting in verse 1.",
+    "Many sayings about the mouth and lips, such as verses 11, 19, 20 and 31.",
+    "Love covereth all sins, verse 12, later echoed by Peter.",
+    "The righteous as an everlasting foundation when the whirlwind passes, verse 25."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    12,
+    19,
+    22,
+    25,
+    27
+   ],
+   "links": [
+    [
+     12,
+     12,
+     "1 Peter 4:8",
+     "Peter teaches that fervent charity covers a multitude of sins, drawing on this verse."
+    ],
+    [
+     25,
+     25,
+     "Helaman 5:12",
+     "Helaman tells his sons that the devil's whirlwind cannot drag down those built on the rock of the Redeemer."
+    ],
+    [
+     19,
+     19,
+     "Mosiah 4:30",
+     "King Benjamin warns that we must watch our thoughts, words and deeds, as the wise restrain their lips."
+    ],
+    [
+     22,
+     22,
+     "Jacob 2:18-19",
+     "Jacob teaches to seek the kingdom of God before riches, and then to use wealth to bless others."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Solomon, in the collection of his sayings that runs from 10:1 to 22:16.",
+   "to": "Any reader, especially those in business, community life and neighborly dealings.",
+   "where": "This chapter continues Solomon's two-line sayings. Many of them deal with honesty and fairness in daily life: false scales in the marketplace, gossip that betrays secrets, rash pledges for strangers, and hoarding grain to drive up prices. Others show how the righteous bless a whole city, while the wicked tear it down with their mouths. A strong thread runs through on generosity: the one who scatters freely still grows richer, and whoever waters others is watered too. The chapter closes with the righteous as a tree of life and the wise as those who win souls.",
+   "expect": [
+    "God's delight in a just weight and hatred of a false balance, verse 1.",
+    "When pride cometh, then cometh shame, verse 2.",
+    "The generous soul made fat and the one who waters being watered, verses 24 and 25.",
+    "He that winneth souls is wise, verse 30."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    13,
+    14,
+    24,
+    25,
+    30
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Leviticus 19:35-36",
+     "The law of Moses requires just balances and honest weights, the standard this proverb celebrates."
+    ],
+    [
+     24,
+     25,
+     "Mosiah 4:21",
+     "King Benjamin teaches that because God gives us all we have, we ought to share our substance with one another."
+    ],
+    [
+     30,
+     30,
+     "Doctrine and Covenants 18:15-16",
+     "The Lord promises great joy to those who bring even one soul to Him."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 38:39",
+     "The Lord promises the riches of eternity but warns the Saints to beware of pride in earthly wealth."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader learning the value of correction, honest speech and hard work.",
+   "where": "Solomon's sayings continue in short contrasts between the righteous and the wicked, the wise and the foolish, the diligent and the lazy. This chapter opens with a blunt line that whoever loves knowledge loves correction. It honors the virtuous wife as her husband's crown, notes that a righteous man cares even for his animals, and says the fool always thinks his own way is right. Speech is again central: true lips last forever, lying lips are an abomination to the Lord, rash words pierce like a sword, and a kind word lifts an anxious heart.",
+   "expect": [
+    "Loving instruction means loving reproof, verse 1.",
+    "A virtuous woman as a crown to her husband, verse 4, a theme Proverbs 31 develops.",
+    "The fool who is right in his own eyes against the wise who listen to counsel, verse 15.",
+    "Truthful lips last forever but lies only for a moment, verses 19 and 22, and a good word gladdens the heart, verse 25."
+   ],
+   "key": [
+    1,
+    4,
+    10,
+    15,
+    18,
+    19,
+    22,
+    25
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Doctrine and Covenants 49:21",
+     "The Lord pronounces woe on those who waste animal life without need, sharing this concern for creatures."
+    ],
+    [
+     15,
+     15,
+     "Isaiah 5:21",
+     "Isaiah pronounces woe on those who are wise in their own eyes."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 42:21",
+     "The Lord commands, Thou shalt not lie, a law the Church received in 1831."
+    ],
+    [
+     25,
+     25,
+     "Doctrine and Covenants 108:7",
+     "The Lord asks the Saints to strengthen one another in all their conversation."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, with special attention to sons learning from fathers and to the choice of companions.",
+   "where": "These sayings continue the contrast between wisdom and folly. The chapter begins and ends with family: a wise son hears his father's instruction, a good man leaves an inheritance to his grandchildren, and a loving parent corrects a child early. In between, it warns that pride breeds contention, that easy money dwindles while patient labor grows, and that some who look rich are poor while some who look poor are rich. It gives the well-known line that hope deferred makes the heart sick, but a desire fulfilled is a tree of life, and it notes that we become like the people we walk with.",
+   "expect": [
+    "He that keepeth his mouth keepeth his life, verse 3.",
+    "Only by pride cometh contention, verse 10.",
+    "Hope deferred and a desire fulfilled as a tree of life, verse 12.",
+    "Walking with the wise makes one wise, verse 20, and the care of children in verses 22 and 24."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    10,
+    12,
+    20,
+    22,
+    24
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "3 Nephi 11:29",
+     "Jesus teaches that contention is of the devil, the father of contention, and is not of Him."
+    ],
+    [
+     7,
+     7,
+     "2 Corinthians 6:10",
+     "Paul describes apostles as poor yet making many rich, having nothing yet possessing all things."
+    ],
+    [
+     20,
+     20,
+     "1 Corinthians 15:33",
+     "Paul warns that evil companionship corrupts good habits."
+    ],
+    [
+     24,
+     24,
+     "Mosiah 4:14-15",
+     "King Benjamin teaches parents not to let children quarrel or break God's laws, but to teach them to love and serve."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, including households, neighbors and nations.",
+   "where": "Solomon's sayings here range from the home to the whole nation. A wise woman builds her house while folly tears it down; the simple believe every word while the prudent watch their steps. The chapter warns that a path can seem right and still end in death, and that laughter can hide a grieving heart. It praises the patient and the calm over the quick-tempered, and it ties how we treat the poor to how we treat God, since oppressing them insults their Maker. It ends by lifting the lens to a whole people: righteousness raises a nation, while sin is a disgrace to any people.",
+   "expect": [
+    "There is a way which seemeth right unto a man, verse 12, repeated word for word in 16:25.",
+    "The simple believe everything, while the prudent consider their steps, verse 15.",
+    "Mercy to the poor as honor to their Maker, verses 21 and 31.",
+    "Righteousness exalteth a nation, verse 34."
+   ],
+   "key": [
+    1,
+    12,
+    15,
+    26,
+    29,
+    31,
+    32,
+    34
+   ],
+   "links": [
+    [
+     12,
+     12,
+     "2 Nephi 28:21",
+     "Nephi warns that the devil lulls people into feeling all is well and leads them carefully down to hell, a path that seems right."
+    ],
+    [
+     31,
+     31,
+     "Mosiah 2:17",
+     "King Benjamin teaches that serving our fellow beings is serving God, as caring for the poor honors their Maker."
+    ],
+    [
+     34,
+     34,
+     "Ether 2:12",
+     "Moroni records that the nation possessing the promised land will be free if it serves the God of the land, who is Jesus Christ."
+    ],
+    [
+     29,
+     29,
+     "James 1:19",
+     "James counsels being swift to hear, slow to speak and slow to wrath."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, particularly in how they speak, pray and live at home.",
+   "where": "This chapter of Solomon's sayings is rich in counsel on speech and the heart. It opens with the famous line that a gentle answer turns away anger, and says a healing tongue is a tree of life. It reminds the reader that the Lord's eyes see everywhere and even the depths of the grave lie open before Him, so how much more the human heart. Several better-than sayings teach contentment: a little with the fear of the Lord is better than great wealth with trouble, and a simple meal with love is better than a feast with hatred. It ends by saying that humility comes before honor.",
+   "expect": [
+    "A soft answer turneth away wrath, verse 1.",
+    "The eyes of the Lord in every place, verse 3, and hearts open before Him, verse 11.",
+    "The Lord delights in the prayer of the upright, verse 8, and hears the righteous, verse 29.",
+    "A dinner of herbs where love is, verse 17, and humility before honor, verse 33."
+   ],
+   "key": [
+    1,
+    3,
+    8,
+    13,
+    16,
+    17,
+    23,
+    33
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 121:41",
+     "The Lord teaches that influence is kept only by persuasion, gentleness, meekness and love unfeigned."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 59:15",
+     "The Lord asks the Saints to keep His commandments with cheerful hearts and countenances."
+    ],
+    [
+     17,
+     17,
+     "4 Nephi 1:15-16",
+     "After Christ's visit the people had no contention because the love of God dwelt in their hearts, and none could be happier."
+    ],
+    [
+     33,
+     33,
+     "Doctrine and Covenants 112:10",
+     "The Lord promises the humble that He will lead them by the hand and answer their prayers."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader learning how human plans relate to God's direction; several sayings speak of kings.",
+   "where": "This chapter sits near the middle of the book and gathers sayings about God's sovereign hand in human affairs. We make our plans, but the Lord directs our steps; we think our ways are clean, but the Lord weighs the spirit; we cast lots, but the outcome is His. A cluster of sayings in the middle describes the ideal king, whose throne rests on righteousness and who loves honest speech. The chapter also holds some of the most quoted lines in Proverbs: pride goes before destruction, and the one who rules his own spirit is greater than one who captures a city.",
+   "expect": [
+    "Commit thy works unto the Lord, verse 3, and the Lord directs our steps, verse 9.",
+    "Sayings about the righteous king, in verses 10 to 15.",
+    "Pride goeth before destruction, verse 18.",
+    "Ruling one's own spirit is greater than taking a city, verse 32, and the lot whose outcome is the Lord's, verse 33."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    9,
+    18,
+    25,
+    32,
+    33
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "2 Nephi 32:9",
+     "Nephi teaches to pray before any work so the Father will consecrate it for the welfare of our souls."
+    ],
+    [
+     9,
+     9,
+     "1 Nephi 4:6",
+     "Nephi went into Jerusalem led by the Spirit, not knowing beforehand what he would do."
+    ],
+    [
+     18,
+     18,
+     "Moroni 8:27",
+     "Mormon writes that the pride of the Nephites had proven their destruction unless they repented."
+    ],
+    [
+     32,
+     32,
+     "Alma 38:12",
+     "Alma counsels his son Shiblon to bridle all his passions so he may be filled with love."
+    ],
+    [
+     2,
+     2,
+     "1 Samuel 16:7",
+     "The Lord tells Samuel that man looks on the outside but the Lord looks on the heart."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, especially in family life, friendship and quarrels.",
+   "where": "Solomon's sayings in this chapter focus on peace in homes and friendships. A dry crust eaten in quiet is better than a feast full of strife; starting a quarrel is like breaching a dam, so it is best to stop before it begins. True friendship covers offenses and stays loyal in hard times, while gossip separates close friends. The chapter compares God's testing of hearts to the refining of silver and gold. It ends with sayings on the power of few words: the one with knowledge holds back speech, and even a fool seems wise when silent.",
+   "expect": [
+    "The Lord tries hearts as a furnace refines gold, verse 3.",
+    "Covering an offense seeks love, but repeating it splits friends, verse 9.",
+    "A friend loveth at all times, and a brother is born for adversity, verse 17.",
+    "A merry heart doeth good like a medicine, verse 22, and the value of few words in verses 27 and 28."
+   ],
+   "key": [
+    1,
+    3,
+    9,
+    14,
+    17,
+    22,
+    27,
+    28
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 101:4-5",
+     "The Lord says His Saints must be chastened and tried, even as Abraham, to be sanctified."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 64:9-10",
+     "The Lord commands us to forgive all men, the spirit behind covering a transgression."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 121:9",
+     "In Liberty Jail the Lord comforts Joseph Smith that his friends stand by him."
+    ],
+    [
+     15,
+     15,
+     "2 Nephi 15:20",
+     "Isaiah, quoted by Nephi, pronounces woe on those who call evil good and good evil."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, especially in how they speak, listen and keep friends.",
+   "where": "This chapter of Solomon's sayings has much to say about words and relationships. A fool loves to air his own opinions, answers before he listens, and is trapped by his own lips; gossip goes down like tasty morsels into the inner self. The chapter sets two refuges side by side: the name of the Lord is a strong tower for the righteous, while the rich man only imagines his wealth is a high wall. It notes how hard it is to win back an offended brother, says plainly that death and life are in the power of the tongue, honors the finding of a good wife, and closes with a friend who sticks closer than a brother.",
+   "expect": [
+    "The name of the Lord as a strong tower, verse 10, against wealth as an imagined wall, verse 11.",
+    "Answering before hearing is folly, verse 13, and every story sounds right until the other side is heard, verse 17.",
+    "An offended brother is harder to win than a strong city, verse 19.",
+    "Death and life are in the power of the tongue, verse 21, and a friend closer than a brother, verse 24."
+   ],
+   "key": [
+    10,
+    12,
+    13,
+    17,
+    19,
+    21,
+    22,
+    24
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Mosiah 3:17",
+     "King Benjamin teaches there is no other name than Christ's through which salvation comes, the true refuge in the Lord's name."
+    ],
+    [
+     19,
+     19,
+     "3 Nephi 12:23-24",
+     "Jesus teaches the Nephites to go first and be reconciled to an offended brother before coming to Him."
+    ],
+    [
+     21,
+     21,
+     "James 3:5-6",
+     "James describes the tongue as a small fire that can set a whole course of life ablaze."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 49:15",
+     "The Lord declares that marriage is ordained of God, so finding a wife is a gift of His favor."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, especially concerning the poor, anger, family and God's purposes.",
+   "where": "These sayings of Solomon return often to the poor. Wealth draws many friends while the poor are left alone, yet a poor man with integrity is better than a lying fool, and kindness to the poor is a loan to the Lord Himself, who will repay it. The chapter also praises patience: wise people hold back anger and count it glory to overlook an offense. Family life appears in sayings about a foolish son, a quarrelsome wife, and a prudent wife as a gift from the Lord. Over all human scheming stands a reminder that the counsel of the Lord is what will stand.",
+   "expect": [
+    "Wise discretion that delays anger and passes over a transgression, verse 11.",
+    "A prudent wife is from the Lord, verse 14.",
+    "Giving to the poor as lending to the Lord, verse 17.",
+    "Many plans in a man's heart, but the Lord's counsel stands, verse 21."
+   ],
+   "key": [
+    1,
+    11,
+    14,
+    17,
+    20,
+    21,
+    23
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Matthew 25:40",
+     "Jesus teaches that what we do for the least of His brethren we do for Him."
+    ],
+    [
+     17,
+     17,
+     "Mosiah 4:16-18",
+     "King Benjamin warns against turning away a beggar by judging that he brought his misery on himself."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 3:1-3",
+     "The Lord tells Joseph Smith that God's purposes cannot be frustrated; only the work of men fails."
+    ],
+    [
+     11,
+     11,
+     "3 Nephi 13:14",
+     "Jesus promises that if we forgive others their trespasses, our Father will forgive us."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, including kings, traders and young people.",
+   "where": "This chapter of Solomon's sayings begins with a sharp warning that wine mocks and strong drink rages, so whoever is led astray by them is unwise. It goes on to ask who can honestly claim a clean heart, and it condemns crooked weights and the buyer who runs down goods only to boast later of the bargain. Several sayings concern the king, whose throne rests on mercy and truth. The chapter counsels against taking revenge and urges waiting on the Lord. One of its most memorable lines says that the spirit of man is the lamp of the Lord, searching the inner parts.",
+   "expect": [
+    "Wine is a mocker, strong drink is raging, verse 1.",
+    "Who can say, I have made my heart clean, verse 9.",
+    "Say not, I will recompense evil, but wait on the Lord, verse 22.",
+    "The spirit of man is the candle of the Lord, verse 27."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    9,
+    11,
+    22,
+    24,
+    27
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 89:5-7",
+     "The Word of Wisdom teaches that wine and strong drink are not good for the body."
+    ],
+    [
+     9,
+     9,
+     "1 John 1:8",
+     "John teaches that anyone who claims to have no sin deceives himself."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 64:11",
+     "The Lord counsels us to let God judge between us and others rather than seek revenge."
+    ],
+    [
+     27,
+     27,
+     "Moroni 7:16",
+     "Mormon teaches that the Spirit of Christ is given to every person to know good from evil, a light within like the Lord's lamp."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Solomon, in the collection of his sayings.",
+   "to": "Any reader, from kings to households, learning that the Lord weighs hearts.",
+   "where": "Solomon's sayings here open with the Lord's power over rulers: He turns a king's heart wherever He wishes, as a farmer directs water channels. People think their own ways are right, but God weighs the heart, and doing justice pleases Him more than sacrifice. The chapter warns against getting rich by lies, loving pleasure, and ignoring the cry of the poor, and it humorously says a corner of the roof is better than a wide house shared with a quarrelsome spouse. It ends by saying no wisdom or plan can succeed against the Lord, and though horses are readied for battle, victory belongs to Him.",
+   "expect": [
+    "The king's heart in the Lord's hand like streams of water, verse 1.",
+    "Justice and judgment more acceptable than sacrifice, verse 3.",
+    "Stopping one's ears to the cry of the poor, verse 13.",
+    "No counsel against the Lord, and safety is of the Lord, verses 30 and 31."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    13,
+    21,
+    23,
+    30,
+    31
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Ezra 1:1",
+     "The Lord stirs the heart of Cyrus king of Persia to let the Jews return, an example of a king's heart in His hand."
+    ],
+    [
+     3,
+     3,
+     "Micah 6:8",
+     "Micah sums up what the Lord requires: to do justly, love mercy and walk humbly with God."
+    ],
+    [
+     13,
+     13,
+     "Mosiah 4:16-18",
+     "King Benjamin teaches never to let the beggar's plea go unheard, warning those who do to repent."
+    ],
+    [
+     31,
+     31,
+     "Psalms 33:17",
+     "The psalmist says a horse is a vain thing for safety, since deliverance comes from the Lord."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Solomon's collection ends at 22:16; from 22:17 a teacher introduces the words of the wise.",
+   "to": "Any reader, and from 22:17 a student addressed directly as you.",
+   "where": "The first half of this chapter finishes Solomon's long collection with well-known sayings: a good name is worth more than riches, rich and poor share one Maker, and a child trained in the right way will keep to it when old. At 22:17 a new section begins, the words of the wise, which runs to 24:22. Its teacher speaks to a student in a warmer, longer style and says he has written thirty sayings so the student can trust the Lord and answer truthfully. Scholars note that this section closely resembles an Egyptian teaching text, the Instruction of Amenemope, suggesting Israel's sages drew on wider wisdom.",
+   "expect": [
+    "A good name rather than great riches, verse 1, and rich and poor made by the same Lord, verse 2.",
+    "Train up a child in the way he should go, verse 6.",
+    "The borrower is servant to the lender, verse 7, and warnings against cosigning debts, verses 26 and 27.",
+    "A new section beginning at verse 17, with its purpose that thy trust may be in the Lord, verse 19."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    7,
+    9,
+    17,
+    19,
+    29
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Doctrine and Covenants 68:28",
+     "The Lord commands parents to teach their children to pray and to walk uprightly before Him."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 19:35",
+     "The Lord tells Martin Harris to pay his debt to the printer and release himself from bondage."
+    ],
+    [
+     2,
+     2,
+     "2 Nephi 26:33",
+     "Nephi teaches that all are alike unto God and He invites all to come unto Him."
+    ],
+    [
+     29,
+     29,
+     "Genesis 41:46",
+     "Joseph, faithful and diligent in his work, came to stand before Pharaoh king of Egypt."
+    ],
+    [
+     1,
+     1,
+     "Ecclesiastes 7:1",
+     "The Preacher also says a good name is better than precious ointment."
+    ]
+   ]
+  },
+  "23": {
+   "who": "A wise teacher speaking as a father, within the words of the wise (22:17 to 24:22).",
+   "to": "My son, a young man learning to handle food, wealth, family and drink wisely.",
+   "where": "The words of the wise continue with practical counsel for a young man rising in society. At a ruler's table he should curb his appetite; he should not wear himself out chasing wealth, which can sprout wings and fly away like an eagle; and he should beware a stingy host whose heart is not with him. The teacher warns against moving old boundary stones to steal the fatherless's fields, because their Redeemer is mighty. He urges the son to bring joy to his parents, to give his heart to wisdom, and closes with a vivid, almost comic portrait of the drunkard, who wakes bruised and dizzy and wants another drink.",
+   "expect": [
+    "Riches that make themselves wings and fly away, verses 4 and 5.",
+    "As he thinketh in his heart, so is he, verse 7.",
+    "Buy the truth, and sell it not, verse 23, and the plea, My son, give me thine heart, verse 26.",
+    "The drunkard's woes, from red eyes to a serpent's bite, in verses 29 to 35."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    11,
+    17,
+    23,
+    26,
+    32
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "3 Nephi 13:19-21",
+     "Jesus teaches the Nephites to lay up treasures in heaven, not on earth where they can be lost."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 64:34",
+     "The Lord says He requires the heart and a willing mind."
+    ],
+    [
+     29,
+     32,
+     "2 Nephi 15:11",
+     "Isaiah, quoted by Nephi, pronounces woe on those who rise early to pursue strong drink until wine inflames them."
+    ],
+    [
+     23,
+     23,
+     "Matthew 13:45-46",
+     "A merchant sells everything to buy one pearl of great price, as the wise buy truth and never sell it."
+    ],
+    [
+     22,
+     22,
+     "Exodus 20:12",
+     "The commandment to honor father and mother stands behind the call not to despise an aging mother."
+    ]
+   ]
+  },
+  "24": {
+   "who": "A wise teacher; verses 1 to 22 close the words of the wise, and verses 23 to 34 add more sayings of the wise.",
+   "to": "My son, a student learning not to envy evil and to act with courage, fairness and diligence.",
+   "where": "This chapter completes the words of the wise and then adds a short appendix that begins, These things also belong to the wise. The teacher warns against envying the wicked, since their lamp will go out, and praises wisdom as what builds and fills a house. He calls for courage in rescuing people being led to death, reminding the reader that God weighs the heart and knows if we pretend ignorance. He forbids gloating over a fallen enemy or repaying evil in kind. The chapter ends with a story: walking past a lazy man's field, overgrown with thorns and with its wall fallen, the teacher draws a lesson about poverty that slips in while we sleep.",
+   "expect": [
+    "Fainting in the day of adversity shows small strength, verse 10.",
+    "God weighs the heart and renders to everyone by their works, verse 12.",
+    "A just man falleth seven times, and riseth up again, verse 16.",
+    "Do not gloat or take revenge, verses 17, 18 and 29, and the overgrown field of the sluggard, verses 30 to 34."
+   ],
+   "key": [
+    3,
+    10,
+    12,
+    16,
+    17,
+    23,
+    29,
+    32
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "Moroni 6:8",
+     "Moroni records that as often as the people repented and sought forgiveness with real intent, they were forgiven."
+    ],
+    [
+     12,
+     12,
+     "Alma 41:3",
+     "Alma teaches that God's justice requires all to be judged by their works and the desires of their hearts."
+    ],
+    [
+     17,
+     18,
+     "3 Nephi 12:44",
+     "Jesus commands the Nephites to love their enemies and pray for those who mistreat them."
+    ],
+    [
+     29,
+     29,
+     "3 Nephi 12:39",
+     "Jesus teaches not to repay evil but to turn the other cheek."
+    ],
+    [
+     30,
+     34,
+     "Doctrine and Covenants 42:42",
+     "The Lord commands, Thou shalt not be idle, for the idle shall not eat the laborer's bread."
+    ]
+   ]
+  },
+  "25": {
+   "who": "Solomon, in a second collection that the men of King Hezekiah of Judah copied out.",
+   "to": "Any reader, with several sayings aimed at those who serve in a king's court.",
+   "where": "Verse 1 opens a new collection, running through chapter 29: more proverbs of Solomon copied by scribes of Hezekiah, who reigned about 715 to 686 BC, more than two centuries after Solomon. This shows the book being gathered and edited over time. Many of these sayings use vivid comparisons rather than simple contrasts: a fitting word is like golden apples set in silver, good news from far away is like cold water to the thirsty, and a man without self-control is like a city with broken walls. There is counsel on court manners, settling disputes privately, and even feeding a hungry enemy.",
+   "expect": [
+    "Hezekiah's scribes preserving Solomon's sayings, verse 1.",
+    "Do not push forward to the place of honor, but wait to be invited higher, verses 6 and 7.",
+    "A word fitly spoken like apples of gold in pictures of silver, verse 11.",
+    "Feeding a hungry enemy heaps coals of fire on his head, verses 21 and 22, quoted by Paul."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    7,
+    11,
+    21,
+    22,
+    28
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Luke 14:8-11",
+     "Jesus teaches guests to take the lowest seat so the host may invite them higher, building on this proverb."
+    ],
+    [
+     21,
+     22,
+     "Romans 12:20",
+     "Paul quotes these verses to teach overcoming evil with good."
+    ],
+    [
+     25,
+     25,
+     "Mosiah 15:14-16",
+     "Abinadi praises the beautiful feet of those who bring good tidings and publish peace."
+    ],
+    [
+     4,
+     4,
+     "3 Nephi 24:3",
+     "Jesus quotes Malachi's refiner who purifies silver and gold, as dross is taken from the silver here."
+    ],
+    [
+     28,
+     28,
+     "Proverbs 16:32",
+     "An earlier saying praises the one who rules his spirit above one who takes a city, the reverse image of this verse."
+    ]
+   ]
+  },
+  "26": {
+   "who": "Solomon, in the collection copied by Hezekiah's men.",
+   "to": "Any reader, learning to recognize the fool, the sluggard and the troublemaker.",
+   "where": "This chapter of the Hezekiah collection gives three sharp portraits. The first, in verses 1 to 12, is the fool: honor fits him like snow in summer, he repeats his folly as a dog returns to its vomit, and yet a man wise in his own eyes is in even worse shape. The second, in verses 13 to 16, is the sluggard, who invents a lion in the street and turns on his bed like a door on its hinges. The third, in verses 17 to 28, is the meddler, gossip and liar, whose smooth words hide hatred and whose traps fall back on himself.",
+   "expect": [
+    "Two sayings side by side that seem to conflict, about answering a fool, in verses 4 and 5, each true in its own situation.",
+    "The dog returning to its vomit, verse 11, and the man wise in his own conceit, verse 12.",
+    "Without wood the fire goes out, and without a gossip strife ends, verse 20.",
+    "Whoso diggeth a pit shall fall therein, verse 27."
+   ],
+   "key": [
+    4,
+    5,
+    11,
+    12,
+    20,
+    22,
+    27,
+    28
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "2 Peter 2:22",
+     "Peter quotes this proverb of the dog returning to its vomit to describe those who go back to sin."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 82:7",
+     "The Lord warns that former sins return to the soul who sins again."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 15:21",
+     "Isaiah, quoted by Nephi, pronounces woe on those wise in their own eyes."
+    ],
+    [
+     20,
+     22,
+     "Doctrine and Covenants 20:54",
+     "Teachers in the Church are to see there is no backbiting or evil speaking among members."
+    ],
+    [
+     27,
+     27,
+     "1 Nephi 14:3",
+     "The angel tells Nephi that the great pit dug to destroy others will be filled by those who dug it."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Solomon, in the collection copied by Hezekiah's men.",
+   "to": "Any reader, especially concerning friendship, humility and wise care of one's resources.",
+   "where": "This chapter of the Hezekiah collection is full of counsel about friendship and character. It warns against boasting about tomorrow and against praising oneself. It values honest friends whose wounds are faithful over flattering enemies, and a near neighbor over a distant brother. Iron sharpening iron pictures how friends improve one another, and a face reflected in water pictures how the heart reveals a person. The chapter ends with a small poem urging a herdsman to know the condition of his flocks, since riches do not last forever but faithful care of what one has provides for the household.",
+   "expect": [
+    "Boast not thyself of to morrow, verse 1.",
+    "Faithful are the wounds of a friend, verse 6.",
+    "Iron sharpeneth iron, verse 17, and the heart reflected like a face in water, verse 19.",
+    "The closing poem on knowing the state of thy flocks, verses 23 to 27."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    10,
+    12,
+    17,
+    19,
+    23
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Alma 34:32-33",
+     "Amulek warns not to put off repentance, since this life is the time to prepare to meet God."
+    ],
+    [
+     1,
+     1,
+     "James 4:13-14",
+     "James warns those who plan tomorrow's business that life is a vapor and no one knows what tomorrow holds."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 13:1-2",
+     "Jesus teaches not to sound a trumpet over our good deeds to win the praise of men."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 88:122",
+     "The Lord directs the Saints to teach so that all may be edified of all, each sharpening the others."
+    ],
+    [
+     23,
+     23,
+     "John 10:14",
+     "Jesus, the Good Shepherd, knows His sheep and is known of them."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Solomon, in the collection copied by Hezekiah's men.",
+   "to": "Any reader, especially rulers and those tempted by quick wealth.",
+   "where": "This chapter of the Hezekiah collection weighs righteousness against wickedness in public life. It opens with the guilty fleeing when no one chases them while the righteous stand bold as a lion. Many sayings concern rulers: a wicked ruler over the poor is like a roaring lion, and a land with many quarreling leaders is a land in trouble. Others warn against getting rich fast, by interest, injustice or greed, and praise the honest poor. At the center stands one of the clearest Old Testament statements on repentance: hiding sins brings no success, but confessing and forsaking them brings mercy.",
+   "expect": [
+    "The wicked flee when no man pursueth, but the righteous are bold as a lion, verse 1.",
+    "Turning away from the law makes even prayer an abomination, verse 9.",
+    "Confessing and forsaking sins to receive mercy, verse 13.",
+    "Warnings about hasting to be rich, verses 20 and 22, and the promise to those who give to the poor, verse 27."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    9,
+    13,
+    20,
+    25,
+    27
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord teaches that a person who repents will confess and forsake their sins, and He will remember them no more."
+    ],
+    [
+     5,
+     5,
+     "Moroni 10:5",
+     "Moroni promises that by the power of the Holy Ghost we may know the truth of all things."
+    ],
+    [
+     9,
+     9,
+     "Alma 34:28",
+     "Amulek teaches that prayer is vain for those who turn away the needy, ignoring God's law."
+    ],
+    [
+     20,
+     22,
+     "1 Timothy 6:9-10",
+     "Paul warns that those who will be rich fall into temptation, since the love of money is the root of all evil."
+    ]
+   ]
+  },
+  "29": {
+   "who": "Solomon, in the collection copied by Hezekiah's men, which ends with this chapter.",
+   "to": "Any reader, especially rulers, parents and those who must choose whom to fear.",
+   "where": "The Hezekiah collection closes with sayings about leadership, discipline and trust. When the righteous rule the people rejoice, but when the wicked rule they groan; a king who judges the poor faithfully will have a lasting throne. Parents are urged to correct their children, which brings rest and delight. The chapter holds the famous line that where there is no vision the people perish, meaning revelation or prophetic guidance, set beside the happiness of keeping God's law. It warns that fearing people is a trap, while trust in the Lord brings safety, and that true judgment comes from the Lord, not from currying favor with rulers.",
+   "expect": [
+    "A person often reproved who stiffens the neck will be broken suddenly, verse 1.",
+    "The people rejoice when the righteous are in authority, verse 2.",
+    "Where there is no vision, the people perish, verse 18.",
+    "The fear of man bringeth a snare, but trust in the Lord brings safety, verse 25."
+   ],
+   "key": [
+    1,
+    2,
+    11,
+    14,
+    18,
+    23,
+    25,
+    26
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Mosiah 8:16-17",
+     "Ammon explains that a seer reveals hidden things that could not otherwise be known, the kind of vision a people needs."
+    ],
+    [
+     18,
+     18,
+     "Amos 8:11-12",
+     "Amos foretells a famine of hearing the words of the Lord, when people search and cannot find them."
+    ],
+    [
+     25,
+     25,
+     "Doctrine and Covenants 3:6-7",
+     "The Lord rebukes Joseph Smith for fearing man more than God after the lost manuscript pages."
+    ],
+    [
+     2,
+     2,
+     "Mosiah 29:13",
+     "King Mosiah teaches that if kings could always be just men, a kingdom would be a blessing to the people."
+    ],
+    [
+     23,
+     23,
+     "Matthew 23:12",
+     "Jesus teaches that whoever exalts himself will be abased and the humble exalted."
+    ]
+   ]
+  },
+  "30": {
+   "who": "Agur son of Jakeh, an otherwise unknown sage, possibly from outside Israel.",
+   "to": "Ithiel and Ucal, likely his pupils or companions, and any humble seeker.",
+   "where": "This chapter is a separate collection, the words of Agur. He begins with deep humility, confessing he has not mastered wisdom or knowledge of the Holy One, and asks who has gone up to heaven and come down, gathered the wind, and set the ends of the earth, and what is His name and His son's name. He trusts that every word of God is pure. He then offers a striking prayer for neither poverty nor riches, only daily bread. The rest of the chapter uses numbered sayings, three things and four, observing wonders of nature and society, from the eagle's flight to small but wise creatures like ants and locusts.",
+   "expect": [
+    "Agur's humble confession and his questions about God and His Son, verses 2 to 4.",
+    "Every word of God is pure, and the warning not to add to His words, verses 5 and 6.",
+    "The prayer for neither poverty nor riches, verses 7 to 9.",
+    "Numbered sayings, three things, yea four, beginning at verse 15, including four small but wise creatures in verses 24 to 28."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    18,
+    24
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "John 3:13",
+     "Jesus says no one has ascended to heaven except the Son of Man who came down from heaven, answering Agur's question."
+    ],
+    [
+     4,
+     4,
+     "Mosiah 3:8",
+     "An angel tells King Benjamin the Son's name: Jesus Christ, the Son of God, Creator of all things."
+    ],
+    [
+     5,
+     5,
+     "Psalms 12:6",
+     "The psalmist calls the Lord's words pure, like silver refined seven times."
+    ],
+    [
+     6,
+     6,
+     "Deuteronomy 4:2",
+     "Moses warns Israel not to add to or take from God's commandments, the same caution Agur gives."
+    ],
+    [
+     8,
+     8,
+     "Matthew 6:11",
+     "Jesus teaches His disciples to ask for daily bread, the same contented prayer as Agur's."
+    ]
+   ]
+  },
+  "31": {
+   "who": "King Lemuel, otherwise unknown, recording what his mother taught him; then an alphabetic poem by an unnamed sage.",
+   "to": "Lemuel as a young king, and in verses 10 to 31 every reader who honors a woman of strength.",
+   "where": "Proverbs ends with two pieces. First, Lemuel's mother teaches her son how to rule: not to spend his strength on women or let wine cloud his judgment, but to speak up for those who cannot speak and defend the poor. Then comes the famous poem of the virtuous woman, an acrostic in Hebrew in which each of its 22 verses begins with the next letter of the alphabet. The Hebrew phrase means a woman of valor or strength. She works, trades, plants, cares for her household and the poor, speaks with wisdom and kindness, and above all fears the Lord. The book that began with Lady Wisdom ends with wisdom lived out in a real home.",
+   "expect": [
+    "A mother's counsel to a king, verses 1 to 9, ending with a charge to plead the cause of the poor and needy.",
+    "Who can find a virtuous woman, verse 10, the opening of an alphabetic poem.",
+    "Her generosity to the poor, verse 20, and the law of kindness on her tongue, verse 26.",
+    "Favor is deceitful and beauty is vain, but a woman who fears the Lord shall be praised, verse 30."
+   ],
+   "key": [
+    1,
+    8,
+    9,
+    10,
+    20,
+    26,
+    28,
+    30
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Ruth 3:11",
+     "Boaz tells Ruth that the whole city knows she is a virtuous woman, a real-life example of this poem."
+    ],
+    [
+     8,
+     9,
+     "Isaiah 1:17",
+     "Isaiah calls Israel to seek justice, relieve the oppressed and plead for the fatherless and widow."
+    ],
+    [
+     30,
+     30,
+     "1 Peter 3:3-4",
+     "Peter teaches that true adorning is a meek and quiet spirit, precious in God's sight, rather than outward beauty."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 25:5",
+     "The Lord calls Emma Smith to comfort her husband with consoling words in the spirit of meekness."
+    ],
+    [
+     20,
+     20,
+     "Mosiah 4:26",
+     "King Benjamin asks the Saints to feed the hungry and relieve the needy, as this woman reaches her hands to the poor."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

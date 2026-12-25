@@ -1,0 +1,478 @@
+{
+ "schema": 1,
+ "book": "Esther",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A Jewish orphan becomes queen of Persia and, at the risk of her life, saves her people from a decree of destruction, the origin of the feast of Purim.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; tradition names Mordecai or the men of the Great Synagogue"
+   ],
+   [
+    "Covers",
+    "About 483 to 473 BC, under Ahasuerus, likely Xerxes I (1:3; 3:7)"
+   ],
+   [
+    "Where",
+    "Shushan (Susa), the Persian royal city"
+   ],
+   [
+    "Length",
+    "10 chapters"
+   ]
+  ],
+  "setting": "Many Jews stayed in the Persian Empire after Cyrus let exiles return to Judah. Esther is set among them at the court of Ahasuerus, most likely Xerxes I, who ruled from India to Ethiopia, between the first return under Zerubbabel and Ezra's mission. When Queen Vashti is deposed, the young Jewish orphan Hadassah, raised by her cousin Mordecai, is chosen queen and keeps her people hidden. Haman the Agagite, angry that Mordecai will not bow to him, wins a royal decree to destroy every Jew in the empire on one day. Esther fasts, risks death by going to the king unbidden, exposes Haman, and gains a second decree letting the Jews defend themselves. The book never names God, yet His hand is felt in every timely turn, and it explains the yearly feast of Purim.",
+  "themes": [
+   "Providence behind the scenes: God is never named, yet timing and reversals show His hand (4:14; 6:1 to 3).",
+   "Courage at personal cost: if I perish, I perish (4:16).",
+   "Fasting together before a great trial (4:3; 4:16).",
+   "Pride brings a fall: Haman is honored, then humbled and hanged on his own gallows (5:11 to 13; 7:10).",
+   "Sorrow turned to joy, remembered every year at Purim (9:22; 9:28)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "A new queen",
+    "Vashti is deposed, Esther is chosen queen, and Mordecai uncovers a plot against the king."
+   ],
+   [
+    3,
+    4,
+    "The decree of death",
+    "Haman wins a decree to destroy the Jews, and Mordecai urges Esther to act."
+   ],
+   [
+    5,
+    7,
+    "Banquets and reversal",
+    "Esther invites the king and Haman to two banquets, Mordecai is honored, and Haman is hanged."
+   ],
+   [
+    8,
+    10,
+    "Deliverance and Purim",
+    "A new decree lets the Jews defend themselves, and Purim is set as a yearly feast."
+   ]
+  ],
+  "expect": [
+   "God, prayer and the temple are never mentioned directly, but fasting and timing point to Him.",
+   "Many feasts and banquets; the story turns on them.",
+   "Reversals everywhere: the man who planned to be honored honors his enemy, and the gallows he built is used for him."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, telling of King Ahasuerus and Queen Vashti.",
+   "to": "The Persian court; the chapter is about the fall of Queen Vashti.",
+   "where": "In his third year, about 483 BC, Ahasuerus, likely Xerxes I, shows off his wealth to his princes for 180 days and then holds a seven-day feast in the palace gardens at Shushan. On the last day, merry with wine, he orders Queen Vashti to come and display her beauty. She refuses. Fearing that wives across the empire will follow her lead, his counselor Memucan advises a decree that cannot be changed: Vashti will never again come before the king, and her place will go to another. This opens the way for Esther.",
+   "expect": [
+    "The size and splendor of the empire, from India to Ethiopia, 127 provinces (verses 1 and 6 to 7).",
+    "Vashti's refusal and the king's anger (verse 12).",
+    "A law of the Persians and Medes that cannot be changed (verse 19), which will matter later.",
+    "Letters sent to every people in its own language (verse 22)."
+   ],
+   "key": [
+    1,
+    3,
+    11,
+    12,
+    19,
+    22
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Daniel 6:8",
+     "Daniel's enemies used the same rule, a law of the Medes and Persians that could not be altered."
+    ],
+    [
+     3,
+     8,
+     "Daniel 5:1-4",
+     "Another royal drinking feast, Belshazzar's, shows the pride of a great empire before its fall."
+    ],
+    [
+     1,
+     1,
+     "Ezra 4:6",
+     "Ezra mentions an accusation against the Jews written early in the reign of this same Ahasuerus."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, introducing Mordecai and Esther.",
+   "to": "Esther and Mordecai, Jews living in Shushan.",
+   "where": "After his anger cools, the king's servants propose a search for young women, from whom he will choose a new queen. Mordecai, a Benjamite whose family had been carried away from Jerusalem, has raised his orphaned cousin Hadassah, called Esther. She is taken into the palace, wins the favor of Hegai and of everyone who sees her, and keeps her Jewish identity secret as Mordecai told her. In the king's seventh year, about 479 BC, she is crowned queen. Mordecai, sitting in the king's gate, uncovers a plot against the king, and the deed is written in the royal chronicles.",
+   "expect": [
+    "Mordecai's family line through Kish, a Benjamite like King Saul (verse 5).",
+    "Esther obtains favor with Hegai and with all who see her (verses 9 and 15).",
+    "Esther keeps her people secret on Mordecai's counsel (verses 10 and 20).",
+    "A good deed recorded but not rewarded, a seed planted for later (verses 21 to 23)."
+   ],
+   "key": [
+    5,
+    7,
+    10,
+    15,
+    17,
+    22,
+    23
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "1 Samuel 9:1-2",
+     "Mordecai descends from Kish the Benjamite, the father of King Saul."
+    ],
+    [
+     9,
+     17,
+     "Genesis 39:21",
+     "Like Joseph in a foreign land, Esther finds favor in the eyes of those in charge of her."
+    ],
+    [
+     9,
+     9,
+     "Daniel 1:9",
+     "Daniel, another Jew in a foreign court, was also brought into favor with the official over him."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, telling of Haman's plot.",
+   "to": "Haman, Mordecai, and all the Jews of the Persian Empire.",
+   "where": "The king promotes Haman the Agagite above all his princes and orders everyone to bow to him. Mordecai, a Jew, will not. Furious, Haman decides to destroy not just Mordecai but all his people. In about 474 BC he casts Pur, the lot, to pick a day, and it falls nearly a year away. He tells the king that a scattered people with different laws does not obey him, offers a huge sum of silver, and receives the king's signet ring. Letters go out to kill every Jew on the thirteenth of Adar. The king and Haman sit down to drink while the city is confused.",
+   "expect": [
+    "Mordecai refuses to bow, and tells them he is a Jew (verses 2 and 4).",
+    "Haman, an Agagite, recalls the old enmity between Israel and Agag's people (verses 1 and 10).",
+    "The lot, Pur, that gives Purim its name (verse 7).",
+    "The king and Haman drink while Shushan is perplexed (verse 15)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    13,
+    15
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Samuel 15:8-9",
+     "Haman is called an Agagite, recalling Agag, the Amalekite king whom Saul spared against the Lord's command."
+    ],
+    [
+     2,
+     5,
+     "Daniel 3:12",
+     "Shadrach, Meshach and Abed-nego were likewise reported for refusing to bow as a king commanded."
+    ],
+    [
+     8,
+     9,
+     "3 Nephi 29:8",
+     "The Lord warns against spurning or making game of the Jews, for He remembers His covenant with them."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, recording messages between Esther and Mordecai.",
+   "to": "Queen Esther, urged to plead for her people.",
+   "where": "When the decree is published, Mordecai tears his clothes and cries out in sackcloth, and Jews in every province mourn and fast. Through the servant Hatach, Mordecai sends Esther a copy of the decree and asks her to plead with the king. She answers that anyone who enters the inner court unbidden faces death unless the king holds out his golden sceptre, and she has not been called for thirty days. Mordecai replies that she will not escape, that help may come from elsewhere, and that she may have come to the kingdom for such a time as this. Esther asks all the Jews to fast three days for her.",
+   "expect": [
+    "Mourning, fasting and sackcloth across the empire (verses 1 to 3).",
+    "The law of the inner court and the golden sceptre (verse 11).",
+    "Who knoweth whether thou art come to the kingdom for such a time as this? (verse 14).",
+    "If I perish, I perish (verse 16)."
+   ],
+   "key": [
+    1,
+    3,
+    11,
+    13,
+    14,
+    16
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Abraham 3:22-23",
+     "Latter-day Saints often read Mordecai's words alongside Abraham's teaching that noble souls were chosen before they were born."
+    ],
+    [
+     16,
+     16,
+     "Mosiah 27:22-23",
+     "The priests fasted and prayed together for two days for Alma the Younger, and the Lord answered."
+    ],
+    [
+     16,
+     16,
+     "Daniel 3:17-18",
+     "The three Hebrews said God could deliver them, but if not, they still would not bow, the same resolve as Esther's."
+    ],
+    [
+     1,
+     3,
+     "Jonah 3:5-6",
+     "Nineveh too met a coming destruction with fasting, sackcloth and ashes."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator, telling of Esther's approach and Haman's pride.",
+   "to": "King Ahasuerus and Haman.",
+   "where": "On the third day of the fast, Esther puts on her royal robes and stands in the inner court. The king holds out the golden sceptre and offers her up to half his kingdom. Instead of asking at once, she invites the king and Haman to a banquet, and there invites them to a second banquet the next day. Haman leaves overjoyed, but the sight of Mordecai, who will not rise for him, spoils it all. At home he boasts of his wealth and honors, then admits none of it satisfies him. His wife and friends urge him to build a gallows fifty cubits high for Mordecai.",
+   "expect": [
+    "Esther finds favor and the king holds out the sceptre (verse 2).",
+    "A patient plan of two banquets instead of a rushed request (verses 4 and 8).",
+    "Haman's boast, then all this availeth me nothing (verses 11 to 13).",
+    "A gallows fifty cubits high (verse 14)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    8,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Proverbs 21:1",
+     "The king's heart is in the Lord's hand, turned wherever He wills, as Ahasuerus's heart is turned toward Esther."
+    ],
+    [
+     11,
+     13,
+     "Jacob 2:13",
+     "Jacob warned of those lifted up in pride over riches who persecute brethren they think beneath them."
+    ],
+    [
+     9,
+     14,
+     "Proverbs 16:18",
+     "Pride goes before destruction and a haughty spirit before a fall, the path Haman is now on."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator.",
+   "to": "King Ahasuerus, Haman and Mordecai.",
+   "where": "That night the king cannot sleep and has the royal chronicles read to him. He hears how Mordecai saved his life and learns that nothing was done to reward him. Just then Haman arrives early to ask for Mordecai's hanging. Asked what should be done for the man the king delights to honor, Haman, sure it is himself, describes royal robes, the king's horse and a public proclamation. The king tells him to do all of it for Mordecai the Jew. Haman goes home in shame, and his own wife and advisers predict his fall just as he is hurried away to Esther's banquet.",
+   "expect": [
+    "A sleepless night and a book read at exactly the right moment (verses 1 to 3).",
+    "Haman's assumption that the honor must be for him (verse 6).",
+    "Haman leading Mordecai through the city, proclaiming his honor (verse 11).",
+    "Haman's wife foresees his fall before the seed of the Jews (verse 13)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    10,
+    11,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Daniel 6:18",
+     "Darius also could not sleep on a night that turned out to deliver God's servant."
+    ],
+    [
+     6,
+     11,
+     "Luke 14:11",
+     "Whoever exalts himself will be humbled and the humble exalted, the reversal played out here."
+    ],
+    [
+     1,
+     3,
+     "Esther 2:21-23",
+     "The deed read to the king is Mordecai's report of the plot, written in the chronicles years before."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator, with Queen Esther speaking at last.",
+   "to": "King Ahasuerus and Haman, at Esther's second banquet.",
+   "where": "At the second banquet the king again asks Esther her request. Now she reveals everything: she asks for her own life and her people's, for they have been sold to be destroyed. When the king demands who would dare do this, she names wicked Haman. The king storms into the garden. Haman throws himself on Esther's couch to beg for his life, and the returning king sees it as an assault on the queen. A servant mentions the gallows Haman built for Mordecai, and Haman is hanged on it.",
+   "expect": [
+    "Esther pleads for her life and her people, finally showing who she is (verses 3 to 4).",
+    "The adversary and enemy is this wicked Haman (verse 6).",
+    "Haman's plea at Esther's couch makes things worse (verse 8).",
+    "Haman hanged on the gallows he prepared for Mordecai (verse 10)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    10
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "1 Nephi 14:3",
+     "Nephi saw that the great pit dug for the destruction of others would be filled by those who dug it."
+    ],
+    [
+     10,
+     10,
+     "Psalms 7:15-16",
+     "The one who digs a pit falls into it, and his mischief returns on his own head."
+    ],
+    [
+     9,
+     10,
+     "1 Nephi 22:14",
+     "Nephi taught that those who fight Israel fall into the pit they dug to snare the Lord's people."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, with Esther and Mordecai.",
+   "to": "King Ahasuerus, and through his new decree all the Jews in the empire.",
+   "where": "Haman is dead, but his decree still stands, since a law sealed with the king's ring cannot be revoked. Esther receives Haman's house and Mordecai the king's ring. Weeping at the king's feet, Esther asks him to undo the plot. The king lets Mordecai write a second decree in his name allowing the Jews everywhere to gather and defend their lives on the very day set for their destruction. Swift riders carry it across the empire. Mordecai goes out in royal robes, and Jews in every city have light, gladness and feasting, while many others join them.",
+   "expect": [
+    "Mordecai receives the ring that had been Haman's (verse 2).",
+    "How can I endure to see the destruction of my kindred? (verse 6).",
+    "An unchangeable law answered by a second law, not a repeal (verses 8 and 11).",
+    "The Jews had light, gladness, joy and honor (verse 16)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    8,
+    11,
+    16,
+    17
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Daniel 6:15",
+     "The same Persian principle that a king's sealed decree may not be changed."
+    ],
+    [
+     11,
+     11,
+     "Alma 43:45-47",
+     "The Nephites fought not for power but to defend their families, lives and faith, as the Jews were allowed to stand for their lives."
+    ],
+    [
+     17,
+     17,
+     "Isaiah 56:6",
+     "Isaiah foresaw strangers joining themselves to the Lord and holding to His covenant."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, with letters from Mordecai and Esther.",
+   "to": "The Jews of every province, and their enemies.",
+   "where": "On the thirteenth of Adar, the day their enemies hoped to destroy them, the Jews gather and defend themselves, and officials help them for fear of Mordecai. In Shushan they also fight on the fourteenth, and Haman's ten sons are hanged. Three times the text notes that they did not take the plunder. Afterward they rest and feast. Mordecai, then Esther with him, write letters setting the fourteenth and fifteenth of Adar as yearly days of Purim, with feasting, gifts to one another and gifts to the poor, to be remembered in every generation.",
+   "expect": [
+    "The day was turned to the contrary (verse 1).",
+    "They laid not their hand on the spoil, said three times (verses 10, 15 and 16).",
+    "Sorrow to joy and mourning to a good day, with gifts to the poor (verse 22).",
+    "The name Purim from Pur, the lot (verses 24 and 26)."
+   ],
+   "key": [
+    1,
+    10,
+    16,
+    22,
+    26,
+    28,
+    32
+   ],
+   "links": [
+    [
+     10,
+     16,
+     "1 Samuel 15:19",
+     "Saul sinned by taking spoil from Agag's people; here the Jews, facing an Agagite, refuse the spoil."
+    ],
+    [
+     22,
+     22,
+     "Psalms 30:11",
+     "The Lord turns mourning into dancing and replaces sackcloth with gladness."
+    ],
+    [
+     22,
+     22,
+     "Mosiah 4:26",
+     "King Benjamin taught his people to impart their substance to the poor, as Purim includes gifts to the poor."
+    ],
+    [
+     27,
+     28,
+     "Exodus 12:14",
+     "Like Passover, Purim was set as a memorial to keep in every generation."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator.",
+   "to": "King Ahasuerus and Mordecai.",
+   "where": "This short closing chapter notes the king's tribute over land and islands and points the reader to the chronicles of the kings of Media and Persia for the rest of his deeds and Mordecai's rise. Mordecai the Jew is now second only to the king, great among the Jews and well loved by them. He uses his power to seek the good of his people and speak peace to all his descendants. The story that began with royal pride and a threatened people ends with a righteous man in authority.",
+   "expect": [
+    "The book points to royal chronicles, much as Kings and Chronicles do (verse 2).",
+    "Mordecai second to the king, like Joseph in Egypt (verse 3).",
+    "Power used to seek his people's welfare and speak peace (verse 3)."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Genesis 41:40",
+     "Joseph was set over Pharaoh's house, second only to the throne, as Mordecai is next to the king."
+    ],
+    [
+     3,
+     3,
+     "Proverbs 29:2",
+     "When the righteous are in authority, the people rejoice."
+    ],
+    [
+     3,
+     3,
+     "Mosiah 29:13",
+     "Mosiah taught that just rulers who keep God's laws are a blessing to a people."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

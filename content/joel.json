@@ -1,0 +1,220 @@
+{
+ "schema": 1,
+ "book": "Joel",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A locust plague becomes a call to wholehearted repentance and a window onto the day of the Lord, when God pours out His Spirit on all flesh.",
+  "facts": [
+   [
+    "Prophet",
+    "Joel son of Pethuel (1:1)"
+   ],
+   [
+    "Spoken to",
+    "Judah and Jerusalem, with its priests and elders"
+   ],
+   [
+    "When",
+    "Uncertain; proposed dates range from about 800 BC to about 400 BC"
+   ],
+   [
+    "Length",
+    "3 chapters"
+   ]
+  ],
+  "setting": "Joel names no king, so his date is debated. Some place him early in Judah's monarchy, and many others after the return from exile, when the temple stood but there was no king. What is clear is the crisis: a devastating locust plague, followed by drought and fire, that stripped Judah's fields and halted the temple offerings. Joel reads the disaster as a preview of the day of the Lord and calls everyone, from elders to infants, to fast and turn to God with their whole heart. The Lord answers with restored harvests and a greater promise: His Spirit poured out on all people. Peter quoted Joel at Pentecost, and the angel Moroni quoted Joel 2:28 to 32 to Joseph Smith in 1823, saying it was soon to be fulfilled.",
+  "themes": [
+   "The day of the Lord, great and terrible (1:15; 2:11, 31).",
+   "Repentance of the heart, not outward show (2:12 to 13).",
+   "God restores what was lost (2:25).",
+   "The Spirit poured out on all flesh (2:28 to 29).",
+   "Judgment of the nations and refuge in Zion (3:2, 16)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The locust plague",
+    "A disaster without precedent and a call to fast and cry to the Lord."
+   ],
+   [
+    2,
+    2,
+    "Return, and the Spirit poured out",
+    "An invading army, a plea to rend the heart, restored harvests and the outpouring of the Spirit."
+   ],
+   [
+    3,
+    3,
+    "The nations judged, Zion blessed",
+    "All nations gathered for judgment while the Lord dwells in Zion."
+   ]
+  ],
+  "expect": [
+   "Locusts described like an army, and an army described like locusts.",
+   "Phrases shared with other prophets, such as the Lord roaring from Zion (3:16; Amos 1:2).",
+   "The last-days promise in 2:28 to 32, which Latter-day Saints connect with the Restoration."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Joel son of Pethuel, a prophet in Judah.",
+   "to": "The elders, the people, the farmers and the priests of Judah.",
+   "where": "Joel's date is uncertain; scholars place him anywhere from about 800 BC to after the exile, about 400 BC. He begins with a catastrophe without precedent: wave after wave of locusts has stripped vines, fig trees and fields, and drought and fire follow. Even the grain and drink offerings at the temple have stopped. Joel calls drunkards, farmers and priests to mourn, then commands a holy fast and a solemn assembly. He sees in the plague a warning of the day of the Lord, the great time of judgment coming on the earth.",
+   "expect": [
+    "A story to tell children and grandchildren (verse 3).",
+    "Four waves of insects, each eating what the last left (verse 4).",
+    "Sanctify a fast, call a solemn assembly (verse 14).",
+    "The plague as a signal that the day of the Lord is at hand (verse 15)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    9,
+    13,
+    14,
+    15,
+    19
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Isaiah 13:6",
+     "Isaiah uses nearly the same words: the day of the Lord is at hand, coming as destruction from the Almighty."
+    ],
+    [
+     4,
+     4,
+     "Exodus 10:14-15",
+     "The locust plague on Egypt, which stripped every green thing, is the great earlier example of such a disaster."
+    ],
+    [
+     3,
+     3,
+     "Exodus 10:2",
+     "Israel was told to recount the plagues of Egypt to their children and grandchildren, as Joel asks here."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 88:70",
+     "In this dispensation the Lord also commanded His servants to call a solemn assembly."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Joel, speaking for the Lord.",
+   "to": "The people of Zion and Judah, their priests, and in the end all flesh.",
+   "where": "A trumpet sounds in Zion as an army, pictured as locusts and as warriors, sweeps over the land and darkens the sun and moon. Yet the Lord pleads: turn to Him with all your heart, rend your heart and not your garments, for He is gracious and merciful. When people and priests gather to fast and weep, He promises to drive off the northern army and restore the years the locusts ate. Then He will pour out His Spirit on all flesh before the great and terrible day. Peter quoted this at Pentecost, and Moroni told Joseph Smith in 1823 it was soon to be fulfilled.",
+   "expect": [
+    "Rend your heart, and not your garments (verse 13).",
+    "Everyone gathered, from elders to nursing infants and newlyweds (verse 16).",
+    "I will restore the years the locust has eaten (verse 25).",
+    "The Spirit poured out on sons, daughters, old and young, servants and handmaids (verses 28 to 29)."
+   ],
+   "key": [
+    1,
+    11,
+    12,
+    13,
+    25,
+    28,
+    31,
+    32
+   ],
+   "links": [
+    [
+     28,
+     32,
+     "Acts 2:16-21",
+     "On the day of Pentecost Peter declares that this prophecy of Joel is being fulfilled."
+    ],
+    [
+     28,
+     32,
+     "Joseph Smith—History 1:41",
+     "Moroni quoted these verses to Joseph Smith and said they were not yet fulfilled but soon would be."
+    ],
+    [
+     31,
+     31,
+     "Doctrine and Covenants 45:42",
+     "The Lord repeats the sign: before His day the sun will be darkened and the moon turned to blood."
+    ],
+    [
+     13,
+     13,
+     "Jonah 4:2",
+     "Jonah describes God with the same words: gracious, merciful, slow to anger and of great kindness."
+    ],
+    [
+     32,
+     32,
+     "Romans 10:13",
+     "Paul quotes this promise that whoever calls on the name of the Lord will be saved."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Joel, speaking for the Lord.",
+   "to": "The nations that scattered Israel, including Tyre, Sidon and Philistia, and the people of Judah and Jerusalem.",
+   "where": "When the Lord restores the fortunes of Judah and Jerusalem, He will gather all nations to the valley of Jehoshaphat, whose name means the Lord judges. He condemns those who scattered His people, sold children for wine, and looted His treasures. In a reversal of Isaiah and Micah, the nations are told to beat plowshares into swords and come to battle in the valley of decision, where the harvest of wickedness is ripe. The Lord roars from Zion, but He is the hope of His people. The book ends with mountains dripping wine, a fountain flowing from the temple, and the Lord dwelling in Zion.",
+   "expect": [
+    "The valley of Jehoshaphat and the valley of decision, places of the Lord's judgment (verses 2, 12 and 14).",
+    "Plowshares into swords (verse 10), the reverse of the peace promised elsewhere.",
+    "Put in the sickle, for the harvest is ripe (verse 13), language the Doctrine and Covenants uses for missionary work.",
+    "A fountain from the house of the Lord (verse 18), like the river Ezekiel saw flowing from the temple."
+   ],
+   "key": [
+    2,
+    10,
+    13,
+    14,
+    16,
+    17,
+    18,
+    21
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "2 Nephi 12:4",
+     "Isaiah's promise, quoted by Nephi, turns swords into plowshares; Joel reverses it to summon the nations to judgment."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 4:4",
+     "The Lord uses the same image of a ripe field and a thrust sickle for the latter-day work of salvation."
+    ],
+    [
+     13,
+     13,
+     "Revelation 14:15",
+     "John sees an angel call for the sickle because the harvest of the earth is ripe."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 133:21",
+     "The Lord will utter His voice out of Zion and speak from Jerusalem, as Joel foretold."
+    ],
+    [
+     18,
+     18,
+     "Ezekiel 47:1",
+     "Ezekiel also sees waters flowing out from the temple to heal the land."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

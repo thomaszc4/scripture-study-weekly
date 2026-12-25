@@ -1,0 +1,742 @@
+{
+ "schema": 1,
+ "book": "Hosea",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A prophet's broken marriage becomes a parable of the Lord's faithful, pursuing love for unfaithful Israel, ending with an invitation to return and be healed.",
+  "facts": [
+   [
+    "Prophet",
+    "Hosea son of Beeri (1:1)"
+   ],
+   [
+    "Spoken to",
+    "The northern kingdom of Israel, often called Ephraim, with words for Judah"
+   ],
+   [
+    "When",
+    "About 755 to 725 BC, from Jeroboam II to near Samaria's fall (1:1)"
+   ],
+   [
+    "Length",
+    "14 chapters"
+   ]
+  ],
+  "setting": "Hosea is the only writing prophet known to come from the northern kingdom itself. He began under Jeroboam II, when Israel was rich and confident, and kept preaching through the chaos that followed: kings assassinated one after another, alliances swinging between Egypt and Assyria, and worship mixed with Baal and the golden calves at Bethel and Dan. Assyria took tribute, then territory, and finally destroyed Samaria in about 722 BC and carried the people away. Hosea's message is built on the covenant as a marriage. Israel has been unfaithful, but the Lord, like a husband who buys back his wife or a parent who will not give up a child, keeps seeking her. Amos, his contemporary, stressed justice; Hosea stresses covenant love, which the Hebrew calls hesed.",
+  "themes": [
+   "Covenant as marriage: the Lord betroths Israel in righteousness and faithfulness (2:19 to 20).",
+   "Knowledge of God: people perish for lack of it (4:6; 6:6).",
+   "Mercy rather than empty sacrifice (6:6), a verse Jesus quoted.",
+   "God's parental love that will not let go (11:1 to 9).",
+   "Redemption from death and the grave (13:14).",
+   "Return and healing (14:1 to 4)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "Hosea's marriage, a living parable",
+    "Gomer, the children's sign names, and a wife bought back."
+   ],
+   [
+    4,
+    10,
+    "The Lord's case against Israel",
+    "Sermons on idolatry, false priests, political plots and coming exile."
+   ],
+   [
+    11,
+    14,
+    "Love that will not let go",
+    "God as parent, Jacob's example, and a final call to return and be healed."
+   ]
+  ],
+  "expect": [
+   "Rapid shifts between harsh judgment and tender promise, sometimes within a few verses.",
+   "Ephraim, Samaria and Jacob used as other names for the northern kingdom.",
+   "Place names tied to false worship, such as Bethel (mockingly called Beth-aven), Gilgal and Gibeah.",
+   "Lines quoted in the New Testament, such as Matthew 2:15, Matthew 9:13, Romans 9:25 to 26 and 1 Corinthians 15:55."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator introduces Hosea, and the Lord speaks to him about his marriage and children.",
+   "to": "Hosea, his wife Gomer and their three children, whose names carry messages to the northern kingdom of Israel.",
+   "where": "Hosea preaches in the northern kingdom of Israel, likely beginning about 755 BC near the end of Jeroboam II's prosperous reign. The Lord tells him to marry Gomer, a woman whose unfaithfulness will mirror Israel's turning from the Lord. Their children receive sign names: Jezreel, recalling the bloodshed of Jehu's dynasty, Lo-ruhamah, meaning not pitied, and Lo-ammi, meaning not my people. Yet the chapter ends with hope that Israel will again be called children of the living God, setting the pattern of judgment followed by mercy that runs through the whole book.",
+   "expect": [
+    "The prophet's family life becomes a living sermon, with Israel's broken covenant pictured as a broken marriage (verse 2).",
+    "Each child's name is a warning: Jezreel, Lo-ruhamah and Lo-ammi (verses 4, 6 and 9).",
+    "Judah is promised deliverance not by bow or sword but by the Lord Himself (verse 7).",
+    "The sudden reversal from not my people to sons of the living God (verse 10), which Paul applies to Gentile converts."
+   ],
+   "key": [
+    2,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Romans 9:26",
+     "Paul quotes this promise to show that people once called not God's people can become children of the living God."
+    ],
+    [
+     6,
+     10,
+     "1 Peter 2:10",
+     "Peter echoes the names Lo-ammi and Lo-ruhamah: those once not a people and without mercy have now obtained mercy."
+    ],
+    [
+     4,
+     4,
+     "2 Kings 10:11",
+     "The blood of Jezreel refers to Jehu's slaughter of Ahab's house at Jezreel, the founding act of the dynasty Hosea warns."
+    ],
+    [
+     11,
+     11,
+     "Ezekiel 37:22",
+     "Ezekiel also foresees Judah and Israel reunited as one nation under one head."
+    ],
+    [
+     10,
+     10,
+     "Genesis 22:17",
+     "The promise of descendants like the sand of the sea renews the covenant God made with Abraham."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Lord, speaking as a wronged husband through Hosea.",
+   "to": "Israel, pictured as an unfaithful wife, and her children, the people of the land.",
+   "where": "Still in the northern kingdom in the eighth century BC, the marriage image widens into a courtroom plea. Israel has credited Baal, the Canaanite storm and fertility god, for her grain, wine and oil, not knowing the Lord gave them. So He will strip away the harvests and feasts she misused. Then the tone turns tender: He will lead her into the wilderness, speak to her heart, and make the valley of Achor a door of hope. The chapter closes with a new betrothal in righteousness, faithfulness and mercy, and the children's names reversed to mercy and my people.",
+   "expect": [
+    "Israel's blindness: she did not know who really gave her corn, wine and oil (verse 8).",
+    "The Lord hedges her way with thorns so that she will come back to her first husband (verses 6 to 7).",
+    "A door of hope in the valley of Achor, once a place of trouble (verse 15).",
+    "A threefold betrothal: in righteousness and judgment, in lovingkindness and mercies, and in faithfulness (verses 19 to 20)."
+   ],
+   "key": [
+    7,
+    8,
+    14,
+    15,
+    16,
+    19,
+    20,
+    23
+   ],
+   "links": [
+    [
+     23,
+     23,
+     "Romans 9:25",
+     "Paul quotes this verse: those who were not God's people He now calls His people and His beloved."
+    ],
+    [
+     16,
+     20,
+     "3 Nephi 22:5-6",
+     "The Savior quotes Isaiah to the Nephites with the same picture: the Lord is the husband who calls back a forsaken wife."
+    ],
+    [
+     15,
+     15,
+     "Joshua 7:24-26",
+     "The valley of Achor, named for the trouble brought by Achan's sin, becomes in Hosea a door of hope."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 101:26",
+     "The promised covenant of peace with beasts and the end of war matches the latter-day promise that all enmity will cease."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Hosea, telling in his own voice what the Lord asked of him.",
+   "to": "A woman Hosea is told to love again despite her adultery, most likely Gomer, and through her, the children of Israel.",
+   "where": "In this short chapter, likely from the middle of the eighth century BC, the Lord tells Hosea to love an adulterous woman again, just as the Lord still loves Israel while she turns to other gods. Hosea buys her back for silver and barley and asks her to wait many days in faithfulness. The act foretells Israel living many days without king, sacrifice or idols, which came true in the Assyrian exile and the long scattering that followed. Afterward, in the latter days, Israel will return and seek the Lord and David their king.",
+   "expect": [
+    "Love that goes first: Hosea is told to love as the Lord loves (verse 1).",
+    "The price paid to bring her home, a picture of redemption (verse 2).",
+    "A long season without king or temple worship (verse 4), followed by a latter-day return (verse 5)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Jeremiah 30:9",
+     "Jeremiah also promises that restored Israel will serve the Lord and David their king, a title many read as pointing to the Messiah."
+    ],
+    [
+     5,
+     5,
+     "Ezekiel 34:23-24",
+     "Ezekiel speaks of one shepherd, the Lord's servant David, ruling gathered Israel."
+    ],
+    [
+     5,
+     5,
+     "1 Nephi 15:14-16",
+     "Nephi foresees scattered Israel in the latter days coming to know their Redeemer and being grafted back in."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Lord, through Hosea, bringing a formal charge.",
+   "to": "The people of the northern kingdom and especially their priests.",
+   "where": "Here the book turns from Hosea's family to a series of sermons to Israel, likely in the troubled decades before Samaria fell to Assyria in about 722 BC. The Lord brings a legal controversy: there is no truth, mercy or knowledge of God in the land, only cursing, lying, killing, stealing and adultery. The priests carry much of the blame, for they rejected knowledge and fed on the people's sins. Worship at hilltop shrines has turned into idolatry and immorality. Judah is warned not to follow Ephraim, who is joined to idols.",
+   "expect": [
+    "Three missing virtues: truth, mercy and knowledge of God (verse 1).",
+    "My people are destroyed for lack of knowledge (verse 6), knowledge here meaning a covenant relationship, not only facts.",
+    "Like people, like priest (verse 9): leaders and followers share the same fate.",
+    "Ephraim, the leading northern tribe, often stands for the whole kingdom (verse 17)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    9,
+    12,
+    16,
+    17
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Doctrine and Covenants 131:6",
+     "Modern revelation states the same principle plainly: no one can be saved in ignorance of the things of God."
+    ],
+    [
+     1,
+     1,
+     "Micah 6:2",
+     "Micah uses the same courtroom picture of the Lord's controversy with His people."
+    ],
+    [
+     9,
+     9,
+     "Isaiah 24:2",
+     "Isaiah's like people, like priest list shows judgment falling on every rank alike."
+    ],
+    [
+     15,
+     15,
+     "Amos 5:5",
+     "Amos, preaching to the same kingdom, likewise warns people away from Gilgal and Bethel."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Lord, speaking through Hosea.",
+   "to": "The priests, the house of Israel and the royal house, then Judah as well.",
+   "where": "Speaking likely around 733 BC, when Israel and Judah fought each other and Assyria pressed in on both, the Lord summons priests and kings to judgment. They have been a snare at Mizpah and a net on Tabor, places of false worship. Pride keeps them from turning back, so when they come with flocks to sacrifice they will not find Him. Alarms sound in Benjamin's towns. Both kingdoms seek help from Assyria instead of the Lord, who will tear like a lion and then withdraw until they seek His face.",
+   "expect": [
+    "A spirit of whoredoms keeps them from even wanting to turn to God (verse 4).",
+    "They bring flocks to seek the Lord but cannot find Him, because He has withdrawn (verse 6).",
+    "Running to Assyria and king Jareb for a cure that cannot heal (verse 13).",
+    "The Lord waits until in their affliction they seek Him early (verse 15)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    13,
+    14,
+    15
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Helaman 12:3",
+     "Mormon draws the same lesson: without affliction, people often will not remember the Lord."
+    ],
+    [
+     13,
+     13,
+     "2 Kings 15:19-20",
+     "King Menahem paid Assyria heavy tribute for support, the kind of help Hosea says cannot heal."
+    ],
+    [
+     10,
+     10,
+     "Deuteronomy 19:14",
+     "Moving a boundary stone was forbidden by the law; Judah's princes are compared to those who do it."
+    ],
+    [
+     15,
+     15,
+     "Hosea 6:1",
+     "The very next verse gives the words of return the Lord is waiting to hear."
+    ]
+   ]
+  },
+  "6": {
+   "who": "First the people, urging one another to return, then the Lord answering through Hosea.",
+   "to": "Ephraim and Judah, and the priests of Israel.",
+   "where": "The chapter opens with what sounds like repentance: let us return to the Lord, who has torn and will heal. But the Lord sees that their goodness is as fleeting as morning mist. What He wants is steadfast love and knowledge of God, not sacrifices alone. Like men, or like Adam, they have broken the covenant, and even bands of priests commit murder along the road. Spoken likely in the same troubled years before 722 BC, this chapter gives one of the Old Testament's clearest statements of what God values, later quoted twice by Jesus.",
+   "expect": [
+    "Revival after two days and rising on the third day (verse 2), words many Christians have read as an echo of the Resurrection.",
+    "Goodness like a morning cloud and early dew that vanishes (verse 4).",
+    "Mercy, not sacrifice, and the knowledge of God more than burnt offerings (verse 6).",
+    "They like men transgressed the covenant (verse 7); the Hebrew can also be read like Adam."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Matthew 9:13",
+     "Jesus tells the Pharisees to go and learn what this verse means when they object to Him eating with sinners."
+    ],
+    [
+     6,
+     6,
+     "3 Nephi 9:19-20",
+     "The risen Lord ends animal sacrifice and asks instead for a broken heart and contrite spirit, the inward offering Hosea pleads for."
+    ],
+    [
+     6,
+     6,
+     "1 Samuel 15:22",
+     "Samuel taught Saul the same truth: obedience matters more than sacrifice."
+    ],
+    [
+     2,
+     2,
+     "1 Corinthians 15:4",
+     "Paul says Christ rose the third day according to the scriptures; many readers hear this verse among them."
+    ],
+    [
+     3,
+     3,
+     "James 5:7",
+     "The early and latter rain becomes, in James, a picture of patient waiting for the Lord's coming."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Lord, speaking through Hosea.",
+   "to": "Ephraim and Samaria, especially the scheming princes and kings of the northern kingdom.",
+   "where": "In Israel's final decades, roughly 750 to 722 BC, several kings were murdered by those who seized their thrones. The Lord pictures the plotters as a baker's oven, smoldering all night and flaring up to consume their rulers, while no one calls on Him. Ephraim has mixed itself with the nations and is like a half baked cake, losing strength without noticing, with gray hair appearing unseen. Like a senseless dove it flutters between Egypt and Assyria. The Lord longs to heal and redeem them, but they wail on their beds without truly crying to Him.",
+   "expect": [
+    "The oven image of hot plotting that devours judges and kings (verses 4 to 7).",
+    "Ephraim is a cake not turned (verse 8), burned on one side and raw on the other.",
+    "Gray hairs he does not notice (verse 9), a decline so slow it is missed.",
+    "A silly dove flying to Egypt and to Assyria instead of to the Lord (verse 11)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "2 Kings 17:4",
+     "King Hoshea secretly turned to Egypt while bound to Assyria, the very wavering Hosea describes."
+    ],
+    [
+     14,
+     14,
+     "Mormon 2:13-14",
+     "Mormon saw the same kind of grief: sorrow without coming to the Lord with a broken heart."
+    ],
+    [
+     9,
+     9,
+     "Judges 16:20",
+     "Like Samson, who did not know the Lord had left him, Ephraim loses strength without realizing it."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Lord, speaking through Hosea.",
+   "to": "Israel and its capital, Samaria, with a warning to Judah.",
+   "where": "A trumpet sounds because an enemy is swooping like an eagle on the Lord's house, likely Assyria in the 730s or 720s BC. Israel claims to know God but has set up kings He did not choose and worships a calf made by a craftsman. Sowing the wind, they will reap the whirlwind. Israel has hired lovers among the nations, multiplied altars that only add to sin, and treated God's written law as something foreign. Forgetting their Maker, Israel builds palaces and Judah builds fortified cities, but fire will consume them.",
+   "expect": [
+    "Kings made without the Lord's approval (verse 4).",
+    "The calf of Samaria is not God; it will be broken in pieces (verses 5 to 6).",
+    "Sow the wind, reap the whirlwind (verse 7), a law of the harvest King Limhi's people also knew.",
+    "The great things of God's law counted as a strange thing (verse 12)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    11,
+    12,
+    14
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Mosiah 7:30-31",
+     "Limhi quotes a prophecy that those who sow filthiness will reap the whirlwind and the east wind, close to Hosea's image."
+    ],
+    [
+     7,
+     7,
+     "Galatians 6:7",
+     "Paul states the same law of the harvest: what a person sows, that they will reap."
+    ],
+    [
+     4,
+     6,
+     "1 Kings 12:28-29",
+     "Jeroboam set up the golden calves at Bethel and Dan, the idol worship Hosea condemns."
+    ],
+    [
+     14,
+     14,
+     "Amos 2:5",
+     "Amos uses the same warning of fire sent to devour the palaces."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Hosea, speaking for the Lord and sometimes praying in his own voice.",
+   "to": "Israel, called Ephraim, perhaps gathered at a harvest festival.",
+   "where": "Hosea may be speaking at a harvest feast, telling Israel not to rejoice like other nations, for they have been unfaithful on every threshing floor. Exile is coming: some will flee to Egypt and others eat unclean food in Assyria, and the feasts will cease. The people call the prophet a fool. The Lord recalls finding Israel like grapes in the wilderness, but they went to Baal-peor and repeated the sins of Gibeah. Hosea's prayer for a barren womb is grim, and the chapter ends with Israel as wanderers among the nations, as happened after 722 BC.",
+   "expect": [
+    "Exile foretold: back to Egypt in spirit and unclean food in Assyria (verse 3).",
+    "The prophet called a fool and the spiritual man mad (verse 7).",
+    "God's tender memory of first finding Israel, like grapes in a desert (verse 10).",
+    "Wanderers among the nations (verse 17), the scattering of the northern tribes."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    9,
+    10,
+    15,
+    17
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Numbers 25:3",
+     "At Baal-peor Israel first joined itself to a foreign god, the shame Hosea recalls."
+    ],
+    [
+     9,
+     9,
+     "Judges 19:22",
+     "The days of Gibeah recall the outrage done there, a byword for deep corruption."
+    ],
+    [
+     17,
+     17,
+     "1 Nephi 22:3-4",
+     "Nephi teaches that Israel will be scattered among all nations and that most of the tribes are already led away."
+    ],
+    [
+     17,
+     17,
+     "Deuteronomy 28:64",
+     "Moses warned long before that disobedience would scatter Israel among all peoples."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Hosea, speaking for the Lord.",
+   "to": "Israel, Samaria and its king, and the priests of the calf at Bethel.",
+   "where": "Israel is a luxuriant vine whose wealth only multiplied altars and images. Their heart is divided, their oaths are false, and judgment springs up like poisonous weeds. The calf of Beth-aven, Hosea's mocking name for Bethel, will be carried to Assyria as tribute, and Samaria's king will vanish like foam on water. Spoken likely in the last years before about 722 BC, the chapter pleads with Israel to sow righteousness and break up fallow ground, because they have plowed wickedness and trusted in their warriors instead of the Lord.",
+   "expect": [
+    "A divided heart (verse 2), the root of the nation's trouble.",
+    "People begging mountains to cover them and hills to fall on them (verse 8).",
+    "Sow in righteousness, reap in mercy, break up your fallow ground (verse 12).",
+    "Trusting in their own way and their mighty men (verse 13)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    12,
+    13
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Alma 12:14",
+     "Alma describes the wicked at judgment wishing the rocks and mountains would fall on them to hide them from God."
+    ],
+    [
+     8,
+     8,
+     "Luke 23:30",
+     "On the way to the cross Jesus echoes these words to the women of Jerusalem."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 6:33",
+     "The Lord repeats the law of the harvest: sow good and reap good."
+    ],
+    [
+     5,
+     5,
+     "1 Kings 12:28-29",
+     "The calf at Bethel goes back to Jeroboam's golden calves."
+    ],
+    [
+     13,
+     13,
+     "2 Nephi 4:34",
+     "Nephi vows never to trust in the arm of flesh, the opposite of Israel trusting its warriors."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Lord, speaking as a loving parent through Hosea.",
+   "to": "Israel, called Ephraim, His son.",
+   "where": "This is one of the tenderest chapters in the Old Testament. The Lord remembers loving Israel as a child, calling His son out of Egypt, teaching him to walk, holding him by the arms, and drawing him with cords of love. Yet the more He called, the more Israel ran after Baal, so Assyria will rule over them. Then the Lord's heart turns within Him: He cannot give Ephraim up like the destroyed cities Admah and Zeboim, for He is God and not man. The chapter ends with His children coming home trembling like birds from Egypt and Assyria.",
+   "expect": [
+    "Out of Egypt have I called my son (verse 1), which Matthew applies to the child Jesus.",
+    "A father teaching a child to walk and stooping to feed him (verses 3 to 4).",
+    "God's anguished question, how shall I give thee up (verse 8).",
+    "His mercy grounded in His nature: I am God, and not man (verse 9)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Matthew 2:15",
+     "Matthew sees this verse fulfilled when the child Jesus returns from Egypt."
+    ],
+    [
+     1,
+     1,
+     "Exodus 4:22",
+     "At the Exodus the Lord first called Israel His son, His firstborn."
+    ],
+    [
+     8,
+     8,
+     "Deuteronomy 29:23",
+     "Admah and Zeboim were overthrown with Sodom and Gomorrah; the Lord will not do that to Ephraim."
+    ],
+    [
+     8,
+     9,
+     "Moses 7:28-29",
+     "Enoch sees the God of heaven weep over His children, the same divine heartache Hosea describes."
+    ],
+    [
+     4,
+     4,
+     "3 Nephi 27:14",
+     "The Savior says He was lifted up on the cross to draw all people to Him, the fullest form of God's drawing love."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Lord, speaking through Hosea.",
+   "to": "Ephraim and Judah, both descended from Jacob.",
+   "where": "Ephraim chases the east wind, making treaties with Assyria while sending oil to Egypt. To call the nation back, Hosea retells the story of its ancestor Jacob: he grasped his brother's heel in the womb, wrestled with the angel and prevailed with tears, and met God at Bethel. As Jacob turned to God, so his descendants should keep mercy and justice and wait on the Lord. Instead Ephraim boasts of wealth gained with false scales. The Lord reminds them He has spoken through prophets and visions, and by a prophet brought Israel out of Egypt.",
+   "expect": [
+    "Jacob's life as a mirror for the nation that bears his name (verses 3 to 4 and 12).",
+    "The call to keep mercy and judgment and wait on God continually (verse 6).",
+    "A merchant with deceitful balances who thinks wealth proves innocence (verses 7 to 8).",
+    "God speaks through prophets, visions and similitudes (verse 10), and by a prophet led Israel from Egypt (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    13
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Genesis 25:26",
+     "Jacob was born holding Esau's heel, which gave him his name."
+    ],
+    [
+     4,
+     4,
+     "Genesis 32:24-30",
+     "Jacob wrestled until daybreak, prevailed, received the name Israel and saw God face to face."
+    ],
+    [
+     12,
+     12,
+     "Genesis 29:18-20",
+     "Jacob served seven years for Rachel, the service Hosea recalls."
+    ],
+    [
+     10,
+     10,
+     "Moses 6:63",
+     "All things are made to bear record of Christ, which is why God teaches through likenesses and similitudes."
+    ],
+    [
+     13,
+     13,
+     "1 Nephi 17:24",
+     "Nephi reminds his brothers that Israel came out of bondage because the Lord commanded Moses to lead them."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Lord, speaking through Hosea.",
+   "to": "Ephraim, the northern kingdom, and its capital Samaria.",
+   "where": "Once Ephraim was honored among the tribes, but through Baal worship it died spiritually, and now people even kiss calf idols. So they will vanish like morning mist, chaff and smoke. The Lord recalls caring for them in the wilderness, but full and proud, they forgot Him, and He will now meet them like a lion, a leopard and a bereaved bear. Israel has destroyed itself, yet help is found only in Him. Amid this sentence comes a burst of hope: He will ransom them from the grave and redeem them from death. The chapter ends with Samaria's fall, which came in about 722 BC.",
+   "expect": [
+    "No savior besides the Lord (verse 4).",
+    "Fullness leading to pride and forgetting God (verse 6), a cycle Book of Mormon readers will know well.",
+    "Israel destroyed itself, but in God is its help (verse 9).",
+    "O death, I will be thy plagues (verse 14), a promise of victory over the grave."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    9,
+    11,
+    14,
+    16
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Mosiah 16:7-8",
+     "Abinadi testifies that because Christ rose, the grave has no victory and death's sting is swallowed up in Him."
+    ],
+    [
+     14,
+     14,
+     "1 Corinthians 15:55",
+     "Paul echoes this verse in his great chapter on the Resurrection."
+    ],
+    [
+     4,
+     4,
+     "Mosiah 3:17",
+     "King Benjamin teaches that salvation comes only through the name of Christ, the only Savior."
+    ],
+    [
+     10,
+     11,
+     "1 Samuel 8:7",
+     "When Israel first demanded a king, the Lord said they had rejected Him as their king."
+    ],
+    [
+     9,
+     9,
+     "Helaman 14:30",
+     "Samuel the Lamanite teaches that whoever perishes does so to themselves, for they are free to choose."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Hosea, inviting Israel to return, then the Lord answering with promises.",
+   "to": "Israel, called Ephraim.",
+   "where": "The book ends with an invitation. Hosea gives Israel the very words to bring back to the Lord: ask Him to take away iniquity and receive them graciously, and offer the praise of their lips. They are to confess that Assyria cannot save them, horses cannot carry them, and idols are not gods. The Lord answers that He will heal their backsliding and love them freely. Israel will be like a lily, the trees of Lebanon, an olive tree and a green fir tree. A closing proverb tells the wise to understand: the Lord's ways are right, and the just walk in them.",
+   "expect": [
+    "Take with you words (verse 2): repentance begins with honest speech to God.",
+    "Turning away from Assyria, horses and idols (verse 3).",
+    "I will heal their backsliding, I will love them freely (verse 4).",
+    "Images of growth and fragrance: dew, lily, olive tree and fir (verses 5 to 8)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "3 Nephi 9:13",
+     "The voice of Christ in darkness invites the survivors to return and repent so that He may heal them."
+    ],
+    [
+     4,
+     4,
+     "Jeremiah 3:22",
+     "Jeremiah records the same promise to heal backsliding children who return."
+    ],
+    [
+     2,
+     2,
+     "Hebrews 13:15",
+     "The calves of our lips become, in Hebrews, the sacrifice of praise, the fruit of our lips."
+    ],
+    [
+     6,
+     6,
+     "Jacob 5:3",
+     "Zenos likens the house of Israel to a tame olive tree, the same symbol of Israel's renewed beauty."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 3:2",
+     "God's paths are straight and He does not vary, which is why the just can walk in His ways."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "schema": 1,
+ "book": "Lamentations",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Five poems of grief over Jerusalem's fall to Babylon, honest about sin and suffering, holding to hope in the Lord's unfailing mercies.",
+  "facts": [
+   [
+    "Written by",
+    "Not named; traditionally Jeremiah, likely an eyewitness of the fall"
+   ],
+   [
+    "Covers",
+    "The fall of Jerusalem about 587 to 586 BC and the years just after"
+   ],
+   [
+    "Where",
+    "Jerusalem and the ruined land of Judah"
+   ],
+   [
+    "Length",
+    "5 chapters"
+   ]
+  ],
+  "setting": "In 587 or 586 BC the Babylonian army broke into Jerusalem after a long siege, burned the temple and carried much of the people away. Lamentations mourns that disaster. Jewish and Christian tradition credits Jeremiah, who saw the fall, though the book itself names no author. Four of the five poems are acrostics in Hebrew, each verse or group of verses starting with the next letter of the alphabet, as if to express grief from A to Z; chapter 3 triples the pattern. The poems describe famine, slaughter, a city sitting like a widow and a people who know their sins brought this on them. The book is still read by Jews on the fast of the ninth of Av, which mourns the temple's destruction. At its very center stands a confession of hope that the Lord's compassions are new every morning.",
+  "themes": [
+   "Jerusalem pictured as a lonely widow with no one to comfort her (1:1 to 2; 1:16 to 17).",
+   "Honest confession that the suffering came from the people's own sin (1:18; 5:16).",
+   "The Lord acting like an enemy in His anger, yet still the one to whom the people cry (2:5; 2:19).",
+   "Hope in the Lord's mercies, new every morning, and in waiting quietly for Him (3:22 to 26).",
+   "The Lord does not cast off forever or afflict willingly (3:31 to 33).",
+   "A closing plea to be turned back to the Lord and renewed as in days of old (5:21)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The city as a weeping widow",
+    "Jerusalem sits alone and mourns, with no one to comfort her."
+   ],
+   [
+    2,
+    2,
+    "The Lord's anger on Zion",
+    "The destruction is described as the Lord's own work against His city."
+   ],
+   [
+    3,
+    3,
+    "One man's suffering and hope",
+    "A sufferer moves from darkness to trust in the Lord's faithful mercies."
+   ],
+   [
+    4,
+    4,
+    "The horrors of the siege",
+    "Famine and the fall of priests, prophets and king are recalled."
+   ],
+   [
+    5,
+    5,
+    "A community prayer",
+    "The people ask the Lord to remember them and turn them back to Him."
+   ]
+  ],
+  "expect": [
+   "Most verses start a new step of the Hebrew alphabet, which explains the tight, ordered feel of each poem.",
+   "The book does not hide from hard questions; it lets grief and complaint stand alongside faith.",
+   "The brightest words of hope sit in the very middle of the book (3:21 to 33)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "A narrator, then Jerusalem herself speaking in the first person.",
+   "to": "Passersby, the nations and the Lord.",
+   "where": "Jerusalem, just after its destruction by Babylon in 587 or 586 BC. The poem opens with a cry of how: the city once full of people sits alone like a widow. Her friends have betrayed her, her people are in exile, and foreigners have entered the sanctuary. In the second half Zion speaks for herself, asking whether any sorrow is like hers and confessing that the Lord is righteous because she rebelled. The repeated line that she has no one to comfort her runs through the whole chapter.",
+   "expect": [
+    "The city likened to a widow who was once a princess among nations (verse 1).",
+    "The refrain that none comforts her (verses 2, 9, 16, 17 and 21).",
+    "Zion asks all who pass by whether any sorrow is like her sorrow (verse 12).",
+    "Zion confesses that the Lord is righteous and she has rebelled (verse 18)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    12,
+    16,
+    18
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Mormon 6:16-20",
+     "Mormon mourns the fallen Nephites with the same aching cry over a people who once were fair and are now gone."
+    ],
+    [
+     16,
+     16,
+     "Jeremiah 9:1",
+     "Jeremiah wished his eyes were a fountain of tears for the slain of his people, as Zion weeps here."
+    ],
+    [
+     10,
+     10,
+     "Psalms 79:1",
+     "A psalm grieves the same horror: the nations have entered God's inheritance and defiled the holy temple."
+    ],
+    [
+     18,
+     18,
+     "Daniel 9:7",
+     "In exile Daniel likewise confesses that righteousness belongs to the Lord and shame to Judah."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The poet, who also weeps in the first person, with Zion's cry at the end.",
+   "to": "About the Lord's anger on Jerusalem, then to the daughter of Zion and to the Lord.",
+   "where": "This second acrostic looks straight at the hardest truth: the destruction of Jerusalem was the Lord's own doing. He acted like an enemy, swallowing up palaces, rejecting His altar, and letting feasts, kings, priests and prophets fall. The poet's heart breaks at the sight of children fainting from hunger in the streets. False prophets had promised peace instead of exposing sin. Still the poem ends by urging Zion to pour out her heart like water before the Lord, the only one who can help.",
+   "expect": [
+    "The Lord is pictured as an enemy who has bent His bow against His people (verses 4 to 5).",
+    "The law is gone and the prophets find no vision (verse 9).",
+    "False prophets did not uncover iniquity, so captivity came (verse 14).",
+    "Pour out your heart like water before the Lord (verse 19)."
+   ],
+   "key": [
+    1,
+    5,
+    9,
+    14,
+    15,
+    17,
+    19
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Leviticus 26:31-33",
+     "The Lord had warned long before that covenant breaking would bring waste cities, empty sanctuaries and scattering."
+    ],
+    [
+     14,
+     14,
+     "Jeremiah 23:16",
+     "Jeremiah warned against prophets who spoke visions of their own hearts instead of the Lord's word."
+    ],
+    [
+     15,
+     15,
+     "Psalms 48:2",
+     "Mocking passersby quote Zion's old praise as the joy of the whole earth, words from this psalm."
+    ],
+    [
+     9,
+     9,
+     "Ezekiel 7:26",
+     "Ezekiel foretold that in the disaster people would seek a vision from the prophet and find none."
+    ],
+    [
+     20,
+     20,
+     "Deuteronomy 28:53",
+     "The awful famine of the siege fulfills the covenant curse Moses described in Deuteronomy."
+    ]
+   ]
+  },
+  "3": {
+   "who": "A single sufferer, a man who has seen affliction, speaking for the people.",
+   "to": "The people of Judah, and then the Lord in prayer.",
+   "where": "The central and longest poem triples the acrostic, with three verses for each Hebrew letter. A man who has known the rod of God's wrath describes being walled in, hunted and left in darkness. Then, in the very middle of the book, he turns: he remembers the Lord's mercies and finds hope. The Lord does not cast off forever or afflict willingly, so the people should search their ways and turn back. The poem closes with memories of being cast into a pit and of the Lord drawing near to say, Fear not.",
+   "expect": [
+    "Bitter images of being hedged in, shot with arrows and fed wormwood (verses 7 to 15).",
+    "The great turn to hope: the Lord's compassions are new every morning (verses 21 to 23).",
+    "It is good to hope and wait quietly for the Lord (verses 25 to 26).",
+    "The Lord does not afflict willingly, so let us search our ways and turn to Him (verses 31 to 33 and 40)."
+   ],
+   "key": [
+    1,
+    21,
+    22,
+    23,
+    24,
+    26,
+    33,
+    40
+   ],
+   "links": [
+    [
+     31,
+     33,
+     "Doctrine and Covenants 121:7-8",
+     "The Lord told Joseph Smith in Liberty Jail that his afflictions would be but a small moment."
+    ],
+    [
+     53,
+     55,
+     "Jeremiah 38:6",
+     "The sufferer's cry from the pit recalls Jeremiah sinking in the mire of a cistern."
+    ],
+    [
+     30,
+     30,
+     "Isaiah 50:6",
+     "Giving the cheek to the smiter matches the suffering Servant, fulfilled in Jesus Christ."
+    ],
+    [
+     15,
+     19,
+     "Jeremiah 9:15",
+     "Wormwood and gall are the very judgment the Lord had warned Jeremiah's people they would taste."
+    ],
+    [
+     40,
+     40,
+     "2 Corinthians 13:5",
+     "Paul likewise urges believers to examine and test themselves."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The poet, then the people speaking as we.",
+   "to": "About the fallen people of Zion, with a closing word to Zion and to Edom.",
+   "where": "The fourth acrostic compares Jerusalem before and after the siege. Gold has grown dim and the precious sons of Zion are treated like clay pots. Children beg for bread, nobles once dressed in scarlet lie on ash heaps, and mothers are driven to unthinkable acts. The poet blames the sins of prophets and priests who shed innocent blood. Hope in Egypt's help failed, and even the king, the Lord's anointed, was caught. The poem ends with a turn: Zion's punishment is complete, while Edom's is coming.",
+   "expect": [
+    "How the gold has grown dim (verse 1).",
+    "Starving children whose tongues cleave to their mouths (verse 4).",
+    "The sins of the prophets and priests named as a cause (verse 13).",
+    "The Lord's anointed, the king, captured in their pits (verse 20)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    11,
+    13,
+    20,
+    22
+   ],
+   "links": [
+    [
+     20,
+     20,
+     "Jeremiah 39:5-7",
+     "The anointed king is Zedekiah, caught near Jericho, blinded and taken to Babylon."
+    ],
+    [
+     21,
+     22,
+     "Obadiah 1:10-12",
+     "Obadiah condemns Edom for rejoicing on the day Jerusalem fell."
+    ],
+    [
+     10,
+     10,
+     "2 Kings 6:28-29",
+     "An earlier siege of Samaria brought the same horror of mothers eating their children."
+    ],
+    [
+     2,
+     2,
+     "Jeremiah 18:6",
+     "Jeremiah had seen Israel as clay in the potter's hand; now Zion's sons are treated as cheap clay pots."
+    ],
+    [
+     6,
+     6,
+     "Genesis 19:24-25",
+     "Zion's punishment is compared to Sodom's sudden overthrow."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The people of Judah, speaking together as we.",
+   "to": "The Lord, in a prayer for mercy.",
+   "where": "The last poem is a community prayer, still twenty two lines like the Hebrew alphabet but no longer an acrostic. The survivors in the ruined land ask the Lord to remember them. Their homes belong to strangers, they buy their own water, servants rule them and the young are forced to labor. They confess, woe to us for we have sinned. Then they look up: the Lord reigns forever. The book closes with a plea to be turned back to Him, ending in an honest question about whether He has utterly rejected them.",
+   "expect": [
+    "Remember, O Lord, what has come upon us (verse 1).",
+    "Our fathers sinned and we bear their iniquities (verse 7).",
+    "The crown has fallen; woe to us, for we have sinned (verse 16).",
+    "A closing plea to be turned back to the Lord and renewed as in days of old (verse 21)."
+   ],
+   "key": [
+    1,
+    7,
+    16,
+    19,
+    21,
+    22
+   ],
+   "links": [
+    [
+     19,
+     22,
+     "Doctrine and Covenants 101:9",
+     "To afflicted Saints the Lord promised He would not utterly cast them off and in wrath would remember mercy."
+    ],
+    [
+     21,
+     21,
+     "Jeremiah 31:18",
+     "Ephraim prays nearly the same words: turn me, and I shall be turned."
+    ],
+    [
+     7,
+     7,
+     "Ezekiel 18:2-4",
+     "Ezekiel answers the complaint about bearing the fathers' sins: each soul answers for its own."
+    ],
+    [
+     18,
+     18,
+     "Micah 3:12",
+     "Micah had foretold Zion plowed like a field and the temple mount overgrown."
+    ],
+    [
+     19,
+     19,
+     "Psalms 102:12",
+     "Like this psalm, the people anchor their hope in the Lord who endures forever."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

@@ -1,0 +1,1995 @@
+{
+ "schema": 1,
+ "book": "Job",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A righteous man loses everything, argues with friends who say he must have sinned, pleads to meet God, and is answered out of the whirlwind.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; Jewish tradition names Moses, and many scholars date the writing between about 700 and 400 BC"
+   ],
+   [
+    "Setting",
+    "The land of Uz, likely near Edom or northern Arabia, in an age like the patriarchs' (1:1)"
+   ],
+   [
+    "Form",
+    "A prose frame (1 to 2; 42:7 to 17) around long poetic speeches"
+   ],
+   [
+    "Length",
+    "42 chapters"
+   ]
+  ],
+  "setting": "Job is a wealthy, God-fearing man of Uz who lives in a world like the patriarchs', where a father offers sacrifice for his family. No date, king or temple is named, and the book's author and age are unknown. It opens in heaven, where the Lord points to Job's integrity and Satan claims Job serves God only for what he gets. Job loses his wealth, his ten children and his health, but not his faith. Three friends, Eliphaz, Bildad and Zophar, come to comfort him and then argue in three rounds that suffering always means sin. Job insists he is innocent, longs for a mediator, and cries out for God to answer him. A younger man, Elihu, speaks next, and then the Lord answers from a whirlwind, not with an explanation but with the wonders of creation. Job is humbled, the friends are rebuked, and Job is restored. The Lord Himself pointed Joseph Smith in Liberty Jail to Job's example (Doctrine and Covenants 121:10).",
+  "themes": [
+   "Why the righteous suffer, and whether people serve God for nought (1:9 to 11).",
+   "Faith that holds without answers: though he slay me, yet will I trust in him (13:15).",
+   "The failure of tidy theology: the friends say suffering proves sin, and the Lord says they spoke wrongly (4:7 to 8; 42:7).",
+   "Longing for a mediator and a witness in heaven (9:33; 16:19 to 21).",
+   "Hope of resurrection and a living Redeemer (14:14; 19:25 to 27).",
+   "God's wisdom beyond human reach, shown in His creation (28:28; 38:4)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Job tested",
+    "In heaven Satan challenges Job's faith; Job loses all and still blesses God."
+   ],
+   [
+    3,
+    3,
+    "Job's lament",
+    "Job curses the day he was born."
+   ],
+   [
+    4,
+    14,
+    "First round of speeches",
+    "Eliphaz, Bildad and Zophar each speak, and Job answers each."
+   ],
+   [
+    15,
+    21,
+    "Second round of speeches",
+    "The friends grow harsher, and Job declares that his Redeemer lives."
+   ],
+   [
+    22,
+    27,
+    "Third round of speeches",
+    "A shorter round in which the friends run out of words."
+   ],
+   [
+    28,
+    28,
+    "Where wisdom is found",
+    "A poem on wisdom, hidden from mankind and known to God."
+   ],
+   [
+    29,
+    31,
+    "Job's final defense",
+    "Job remembers his former life, mourns his present one and swears his innocence."
+   ],
+   [
+    32,
+    37,
+    "Elihu speaks",
+    "A younger man rebukes both Job and the friends."
+   ],
+   [
+    38,
+    41,
+    "The Lord answers",
+    "From the whirlwind the Lord asks Job about creation and its creatures."
+   ],
+   [
+    42,
+    42,
+    "Job restored",
+    "Job repents in dust and ashes, prays for his friends and is blessed twice over."
+   ]
+  ],
+  "expect": [
+   "The reader knows from chapters 1 and 2 what Job and his friends never learn: why the trial began.",
+   "Long poetic speeches in parallel lines; the friends often say true things that do not fit Job's case.",
+   "Job's words swing between despair and some of the Old Testament's brightest flashes of hope.",
+   "The book never explains suffering; it ends with Job meeting God."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, telling Job's story and a scene in heaven.",
+   "to": "Job of Uz, his family, and the council before the Lord.",
+   "where": "Job of Uz is perfect and upright, rich in flocks and household, and so careful that he offers sacrifices in case his children sinned in their hearts. In a heavenly council Satan says Job fears God only because God protects and blesses him. The Lord lets Satan touch all Job has, but not Job himself. In a single day messengers report raiders, fire from heaven, and a great wind that kills all ten of his children. Job tears his robe, falls to the ground and worships. He blesses the name of the Lord and does not charge God with wrong.",
+   "expect": [
+    "Job's character, stated by the narrator and then by the Lord (verses 1 and 8).",
+    "The question of the whole book: does Job fear God for nought? (verse 9).",
+    "Four messengers, each arriving while the last is still speaking (verses 14 to 19).",
+    "The Lord gave, and the Lord hath taken away (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    9,
+    12,
+    21,
+    22
+   ],
+   "links": [
+    [
+     6,
+     12,
+     "Revelation 12:10",
+     "John saw the accuser of the brethren, who accused them before God day and night, cast down."
+    ],
+    [
+     20,
+     22,
+     "James 5:11",
+     "James holds up the patience of Job and shows that the Lord is full of tender mercy."
+    ],
+    [
+     13,
+     22,
+     "Doctrine and Covenants 121:7-8",
+     "The Lord told Joseph Smith that afflictions would be a small moment, and if endured well would lead to exaltation."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, with Job, his wife and the coming of his friends.",
+   "to": "Job, now stricken in body.",
+   "where": "A second heavenly council repeats the first. The Lord notes that Job still holds fast his integrity, and Satan answers that a man will give anything for his own life. Permitted to touch Job but spare his life, Satan strikes him with sores from head to foot. Job sits in the ashes scraping himself with broken pottery. His wife urges him to curse God and die, but he asks whether we should accept good from God and not trouble. Three friends, Eliphaz, Bildad and Zophar, come to comfort him and sit with him in silence for seven days.",
+   "expect": [
+    "Job still holds fast his integrity (verses 3 and 9).",
+    "Skin for skin: Satan's second accusation (verses 4 to 5).",
+    "Shall we receive good and not evil? (verse 10).",
+    "Friends who first comfort with silence and tears (verses 11 to 13)."
+   ],
+   "key": [
+    3,
+    6,
+    7,
+    9,
+    10,
+    13
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "2 Nephi 2:11",
+     "Lehi taught that there must be opposition in all things, good and bad, joy and misery."
+    ],
+    [
+     11,
+     13,
+     "Mosiah 18:8-9",
+     "The baptismal covenant includes mourning with those who mourn and comforting those who need comfort, as the friends first did."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 124:15",
+     "The Lord loved Hyrum Smith for the integrity of his heart, the same quality the Lord praises in Job."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Job.",
+   "to": "No one in particular; a lament spoken aloud before his friends.",
+   "where": "After seven days of silence, Job breaks out in poetry. He curses the day of his birth and the night he was conceived, wishing they had been wiped from the calendar. He asks why he did not die at birth, and pictures the grave as a place of rest where the weary, the prisoners and the servants are finally free. He wonders why light is given to the miserable who long for death. He ends by saying that the very thing he feared has come upon him, and he has no rest. Job does not curse God, but he holds nothing back.",
+   "expect": [
+    "Job curses his birthday, not God (verses 1 to 3).",
+    "The grave pictured as rest, where the wicked cease from troubling (verses 17 to 19).",
+    "Why is light given to him that is in misery? (verses 20 to 23).",
+    "The thing which I greatly feared is come upon me (verse 25)."
+   ],
+   "key": [
+    1,
+    3,
+    11,
+    17,
+    20,
+    23,
+    25
+   ],
+   "links": [
+    [
+     3,
+     10,
+     "Jeremiah 20:14",
+     "Jeremiah, in his own anguish, also cursed the day he was born."
+    ],
+    [
+     17,
+     19,
+     "Alma 40:12",
+     "Alma taught that the righteous enter paradise, a state of rest from all their troubles, care and sorrow."
+    ],
+    [
+     20,
+     22,
+     "1 Kings 19:4",
+     "Elijah, worn down and alone, also asked the Lord to take away his life."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Eliphaz the Temanite, the first friend to speak.",
+   "to": "Job.",
+   "where": "Eliphaz begins gently. Job has strengthened weak hands and feeble knees, but now that trouble has come to him, he faints. Then he lays down the friends' main idea: the innocent do not perish, and those who sow wickedness reap it. He tells of a frightening night vision in which a spirit asked whether a mortal can be more just than God, since even angels are charged with folly. The hint is clear: Job must have done something to deserve this. The rest of the book will test that easy answer.",
+   "expect": [
+    "Praise for Job's past help to the weak (verses 3 to 4).",
+    "Who ever perished, being innocent? The core of the friends' argument (verses 7 to 8).",
+    "Eliphaz's eerie vision in the night (verses 12 to 16).",
+    "Can a mortal be more just than God? (verse 17)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    8,
+    13,
+    17
+   ],
+   "links": [
+    [
+     7,
+     8,
+     "John 9:2-3",
+     "Jesus rejected the idea that a man's blindness proved his or his parents' sin, the same reasoning Eliphaz uses."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 81:5",
+     "The Lord calls His servants to lift up hands that hang down and strengthen feeble knees, as Job once did."
+    ],
+    [
+     17,
+     19,
+     "Job 15:14-16",
+     "Eliphaz returns to the same thought later, that no mortal can be clean before God."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Eliphaz the Temanite.",
+   "to": "Job.",
+   "where": "Eliphaz continues. Anger kills the fool, and trouble is as natural to man as sparks flying upward. If he were Job, he would take his case to God, who does great and unsearchable things, lifts the lowly and catches the crafty in their own schemes. He calls Job happy to be corrected by the Almighty, for God wounds and then heals. If Job accepts this, he will be safe from famine and war, at peace even with stones and wild beasts, and will die in ripe old age. Much of what he says is true, but he applies it wrongly to Job.",
+   "expect": [
+    "Man is born unto trouble, as the sparks fly upward (verse 7).",
+    "Seek unto God and commit your cause to Him (verse 8).",
+    "God takes the wise in their own craftiness, a line Paul later quotes (verse 13).",
+    "Happy is the man whom God correcteth (verses 17 to 18)."
+   ],
+   "key": [
+    7,
+    8,
+    9,
+    13,
+    17,
+    18,
+    26
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "1 Corinthians 3:19",
+     "Paul quotes Eliphaz's line that God takes the wise in their own craftiness."
+    ],
+    [
+     17,
+     18,
+     "Hebrews 12:5-6",
+     "The Lord chastens those He loves, so His correction should not be despised."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 95:1",
+     "The Lord tells the Saints that He chastens those He loves to prepare a way for their deliverance."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Job.",
+   "to": "Eliphaz and the other friends.",
+   "where": "Job answers that if his grief could be weighed, it would outweigh the sand of the sea, which is why his words have been wild. He feels God's arrows in him and wishes God would just end his life, since he has not denied the words of the Holy One. Then he turns on his friends. Like desert streams that dry up when travelers need them most, they have failed him. He asked them for nothing but loyalty. He invites them to show him where he has gone wrong, and to look him in the face.",
+   "expect": [
+    "Grief heavier than the sand of the sea (verses 2 to 3).",
+    "Job's comfort that he has not concealed the words of the Holy One (verse 10).",
+    "Kindness owed to the afflicted from a friend (verse 14).",
+    "Friends like a dried-up stream (verses 15 to 20)."
+   ],
+   "key": [
+    2,
+    4,
+    10,
+    14,
+    15,
+    24,
+    25
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Mosiah 18:8-9",
+     "Those who come into Christ's fold covenant to bear burdens and comfort those who need comfort, what Job asked of his friends."
+    ],
+    [
+     15,
+     20,
+     "Jeremiah 15:18",
+     "Jeremiah also felt let down, comparing it to waters that fail."
+    ],
+    [
+     2,
+     4,
+     "Doctrine and Covenants 122:7",
+     "The Lord told Joseph that even when all the elements combine against him, these things would give him experience."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Job.",
+   "to": "His friends at first, then God directly.",
+   "where": "Job compares human life to the hard service of a hired worker longing for evening. His nights are restless, his skin broken, his days faster than a weaver's shuttle. He sees no hope that one who goes down to the grave will come back. So he will speak out in the bitterness of his soul. Turning to God, he asks why God watches him like a sea monster and frightens him with dreams. He echoes a psalm's question, What is man?, but bitterly, asking why God pays such close attention to him and will not just pardon and let him be.",
+   "expect": [
+    "Days swifter than a weaver's shuttle (verse 6).",
+    "Job's fear that the dead do not come up again (verses 9 to 10).",
+    "I will speak in the anguish of my spirit (verse 11).",
+    "What is man, that thou shouldest magnify him? (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    6,
+    9,
+    11,
+    17,
+    20,
+    21
+   ],
+   "links": [
+    [
+     17,
+     18,
+     "Psalms 8:4",
+     "The psalmist asks What is man? in wonder at God's care; Job asks it in pain at God's scrutiny."
+    ],
+    [
+     6,
+     7,
+     "James 4:14",
+     "James likens life to a vapor that appears briefly and vanishes away."
+    ],
+    [
+     9,
+     10,
+     "Alma 11:42-44",
+     "Amulek taught that through Christ all will be raised and restored, the answer to Job's fear that the dead do not return."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Bildad the Shuhite, the second friend.",
+   "to": "Job.",
+   "where": "Bildad is blunter than Eliphaz. God does not pervert justice, so if Job's children died, they must have sinned. If Job is pure and seeks God, God will restore him. Bildad appeals to the wisdom of earlier generations, since we are only of yesterday. Like a reed without water, the godless wither, and their trust is a spider's web. God will not reject a blameless man nor help evildoers, so Job's mouth will yet be filled with laughter. His view leaves no room for innocent suffering.",
+   "expect": [
+    "Doth God pervert judgment? (verse 3).",
+    "A harsh judgment on Job's dead children (verse 4).",
+    "Ask the former age, for we are but of yesterday (verses 8 to 10).",
+    "The hope of the godless like a spider's web (verses 13 to 15)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    13,
+    20
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Luke 13:4-5",
+     "Jesus taught that those killed by the falling tower of Siloam were not worse sinners than others."
+    ],
+    [
+     8,
+     10,
+     "Deuteronomy 32:7",
+     "Moses also urged Israel to ask the fathers and elders about the days of old."
+    ],
+    [
+     13,
+     15,
+     "Helaman 5:12",
+     "Helaman taught that a life built on the rock of Christ will stand, unlike a house or a web that cannot hold."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Job.",
+   "to": "His friends, and in part God.",
+   "where": "Job agrees God is just, but asks how a mortal could ever win a case against Him. God moves mountains, shakes the earth, commands the sun, made the constellations and walks on the sea. He passes by unseen, and no one can ask Him what He is doing. Even if Job were righteous, he could only plead for mercy. In his pain Job says God destroys the blameless and the wicked alike. He wishes there were an umpire, a daysman, who could lay a hand on both God and himself.",
+   "expect": [
+    "How should man be just with God? (verse 2).",
+    "God as Creator of Arcturus, Orion and the Pleiades (verses 8 to 10).",
+    "Job's bitter charge that God destroys both perfect and wicked (verse 22).",
+    "The longing for a daysman, a mediator between God and man (verses 32 to 33)."
+   ],
+   "key": [
+    2,
+    8,
+    10,
+    11,
+    15,
+    22,
+    33
+   ],
+   "links": [
+    [
+     32,
+     33,
+     "2 Nephi 2:27-28",
+     "Lehi points to the great Mediator of all men, the one Job wished for."
+    ],
+    [
+     33,
+     33,
+     "1 Timothy 2:5",
+     "Paul names the one mediator between God and men, Christ Jesus."
+    ],
+    [
+     2,
+     3,
+     "2 Nephi 2:5",
+     "Lehi taught that by the law no flesh is justified, Job's own point about standing before God."
+    ],
+    [
+     9,
+     9,
+     "Amos 5:8",
+     "Amos also praises the God who made the seven stars and Orion."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Job.",
+   "to": "God, directly.",
+   "where": "Weary of life, Job speaks plainly to God. He asks God to show him why He contends with him. Does God see as mortals see, that He must hunt for Job's sin? Job reminds God that His own hands shaped him in the womb, clothed him with skin, knit him with bones, and gave him life and favor. Why make him only to destroy him? He wishes he had died at birth and asks for a little relief before he goes to a land of darkness from which no one returns.",
+   "expect": [
+    "Shew me wherefore thou contendest with me (verse 2).",
+    "God as the potter who shaped Job like clay (verses 8 to 9).",
+    "A tender picture of God forming a child in the womb (verses 10 to 12).",
+    "Job's dark view of death as a land without order (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    9,
+    12,
+    18,
+    21
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "Isaiah 64:8",
+     "Isaiah calls God the potter and His people the clay, all the work of His hand."
+    ],
+    [
+     10,
+     12,
+     "Psalms 139:13-15",
+     "The psalmist praises God for forming him in his mother's womb."
+    ],
+    [
+     21,
+     22,
+     "Alma 40:11-12",
+     "Alma learned that at death spirits return to God and the righteous enter paradise, a brighter view than Job's."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Zophar the Naamathite, the third friend.",
+   "to": "Job.",
+   "where": "Zophar is the harshest so far. Job claims to be clean, but if God would speak, He would show Job the depths of wisdom and that Job is being punished less than he deserves. Can anyone find out God by searching? His ways are higher than heaven and deeper than hell. If Job will set his heart right, stretch out his hands to God and put away sin, his misery will pass like flowing water and his life will shine like the morning. Zophar speaks truly about God's greatness but wrongly about Job.",
+   "expect": [
+    "God exacts less than your iniquity deserves (verse 6).",
+    "Canst thou by searching find out God? (verses 7 to 9).",
+    "Prepare thine heart and stretch out thine hands (verses 13 to 14).",
+    "Misery remembered as waters that pass away (verses 16 to 17)."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    8,
+    13,
+    16,
+    18
+   ],
+   "links": [
+    [
+     7,
+     9,
+     "Jacob 4:8",
+     "Jacob says the depths of God's mysteries are unsearchable and known only by revelation."
+    ],
+    [
+     7,
+     8,
+     "Mosiah 4:9",
+     "King Benjamin teaches that man does not comprehend all that the Lord comprehends."
+    ],
+    [
+     13,
+     15,
+     "Psalms 24:3-4",
+     "Those with clean hands and a pure heart may stand in God's holy place, the hope Zophar holds out."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Job.",
+   "to": "His three friends.",
+   "where": "Job answers with sarcasm: no doubt wisdom will die with them. He knows these things as well as they do. He is mocked though he calls on God, while robbers live at ease. Ask the beasts, birds, earth and fish, he says, and they will tell you the Lord made them all and holds every life and breath in His hand. Then Job describes God's power over the great: He sends counselors away stripped, makes judges fools, loosens kings' belts and raises and ruins nations. God's sovereignty is not in question, only how it fits Job's case.",
+   "expect": [
+    "No doubt but ye are the people, and wisdom shall die with you (verse 2).",
+    "The just and upright man laughed to scorn (verse 4).",
+    "Ask the beasts and they shall teach thee (verses 7 to 10).",
+    "God's power to raise and overthrow rulers and nations (verses 17 to 23)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    10,
+    13,
+    22
+   ],
+   "links": [
+    [
+     7,
+     10,
+     "Alma 30:44",
+     "Alma tells Korihor that the earth and all things on it, even the planets, witness of a Creator."
+    ],
+    [
+     10,
+     10,
+     "Daniel 5:23",
+     "Daniel reminds Belshazzar of the God in whose hand his breath is."
+    ],
+    [
+     17,
+     23,
+     "Daniel 2:21",
+     "Daniel praises the God who removes and sets up kings and gives wisdom to the wise."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Job.",
+   "to": "His friends, then God.",
+   "where": "Job tells his friends they are forgers of lies and worthless physicians, and their wisest course would be silence. He warns them that speaking falsely on God's behalf will not please God. Then, risking everything, he declares that though God slay him, he will still trust Him and argue his case before Him. He is sure he will be justified. Turning to God, he asks two things, that God remove His hand and not terrify him, and then asks to be shown his sins. Why does God hide His face and treat him as an enemy?",
+   "expect": [
+    "Physicians of no value, and silence as wisdom (verses 4 to 5).",
+    "Will ye speak wickedly for God? (verses 7 to 10).",
+    "Though he slay me, yet will I trust in him (verse 15).",
+    "Wherefore hidest thou thy face? (verse 24)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    15,
+    16,
+    18,
+    23,
+    24
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "2 Nephi 4:34",
+     "Nephi too declares that he has trusted in the Lord and will trust Him forever."
+    ],
+    [
+     15,
+     16,
+     "Doctrine and Covenants 98:14",
+     "The Lord proves His people to see whether they will abide in His covenant even unto death."
+    ],
+    [
+     7,
+     10,
+     "Job 42:7",
+     "In the end the Lord says the friends did not speak of Him what is right, as Job warned them here."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Job.",
+   "to": "God.",
+   "where": "Job reflects on how short and troubled mortal life is, like a flower cut down or a passing shadow. Even a felled tree can sprout again at the scent of water, but a man dies and seems to rise no more. Then a startling hope breaks through. He asks God to hide him in the grave until His anger passes and then remember him, and asks, If a man die, shall he live again? He would wait for his change to come, and God would call and he would answer. But the chapter ends with that hope fading under present pain.",
+   "expect": [
+    "Man born of a woman is of few days, and full of trouble (verses 1 to 2).",
+    "Hope for a cut-down tree that sprouts again (verses 7 to 9).",
+    "If a man die, shall he live again? (verse 14).",
+    "God calling and Job answering, longing for the work of His hands (verse 15)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "links": [
+    [
+     14,
+     15,
+     "John 11:25",
+     "Jesus answers Job's question: He is the resurrection and the life, and the one who believes will live."
+    ],
+    [
+     14,
+     14,
+     "1 Corinthians 15:20-22",
+     "Paul teaches that as in Adam all die, so in Christ all will be made alive."
+    ],
+    [
+     7,
+     9,
+     "Isaiah 11:1",
+     "Isaiah also uses a shoot from a cut-down stump as a picture of new life, a Branch from Jesse's roots."
+    ],
+    [
+     1,
+     2,
+     "Psalms 103:15-16",
+     "The psalmist likewise compares man's days to grass and a flower that the wind carries away."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Eliphaz the Temanite, beginning the second round.",
+   "to": "Job.",
+   "where": "Eliphaz is no longer gentle. He says Job's words are empty wind, that he is throwing off the fear of God, and that his own mouth condemns him. Does Job think he was the first man born, or that he alone heard God's secret counsel? Eliphaz repeats that no human being can be clean before God, then gives a long picture of the wicked man who lives in terror, stretches out his hand against God, and withers like an unripe grape. He means it as a warning aimed at Job.",
+   "expect": [
+    "Thine own mouth condemneth thee (verses 5 to 6).",
+    "Art thou the first man that was born? (verses 7 to 8).",
+    "Are the consolations of God small with thee? (verse 11).",
+    "The wicked man pictured in terror all his days (verses 20 to 35)."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    8,
+    11,
+    14,
+    20
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Job 4:17-19",
+     "Eliphaz repeats the thought of his first speech, that mortals cannot be pure before their Maker."
+    ],
+    [
+     14,
+     16,
+     "Mosiah 3:19",
+     "King Benjamin teaches that the natural man is an enemy to God unless he yields to the Spirit and becomes a saint through Christ."
+    ],
+    [
+     7,
+     8,
+     "Doctrine and Covenants 93:29",
+     "Eliphaz mocks the idea, but modern revelation teaches that man was also in the beginning with God."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Job.",
+   "to": "His friends, then God and the heavens.",
+   "where": "Job calls his friends miserable comforters. If they were in his place, he would strengthen them instead of heaping up words. He describes God as an enemy who tears him, sets him up as a target and breaks him again and again, while people strike him on the cheek and gather against him. His face is red with weeping, though his hands are clean and his prayer pure. Yet he believes he has a witness in heaven who keeps his record on high, and he longs for one who would plead for a man with God as a friend pleads for a neighbor.",
+   "expect": [
+    "Miserable comforters are ye all (verse 2).",
+    "What Job would have done in their place (verses 4 to 5).",
+    "Struck on the cheek and turned over to the wicked (verses 10 to 11).",
+    "My witness is in heaven, and my record is on high (verses 19 to 21)."
+   ],
+   "key": [
+    2,
+    5,
+    11,
+    17,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     19,
+     21,
+     "Doctrine and Covenants 45:3-5",
+     "Christ is the advocate with the Father who pleads the cause of those who believe, the one Job hoped for."
+    ],
+    [
+     10,
+     10,
+     "Matthew 26:67",
+     "Like Job struck on the cheek, Jesus was struck and buffeted by those who gathered against Him."
+    ],
+    [
+     2,
+     5,
+     "Mosiah 18:8-9",
+     "Covenant disciples are to mourn with those who mourn and comfort those who need comfort, not heap up words."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Job.",
+   "to": "God and his friends.",
+   "where": "Job feels his spirit broken and the grave ready for him. Surrounded by mockers, he asks God Himself to stand surety for him, since no one else will. He has become a byword, and his eyes are dim with grief. Yet in the middle of his lament comes a line of resolve: the righteous will hold to their way, and those with clean hands will grow stronger. He tells his friends he cannot find one wise man among them, and he ends asking where his hope is now, if the grave is his only house.",
+   "expect": [
+    "God asked to give a pledge for Job, since no one else will (verse 3).",
+    "Made a byword of the people (verse 6).",
+    "The righteous shall hold on his way (verse 9).",
+    "Where is now my hope? (verse 15)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    9,
+    11,
+    15
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "2 Nephi 31:20",
+     "Nephi urges pressing forward with steadfastness in Christ to the end, the resolve Job voices here."
+    ],
+    [
+     9,
+     9,
+     "Psalms 24:3-4",
+     "The psalmist promises God's presence to those with clean hands and a pure heart."
+    ],
+    [
+     15,
+     15,
+     "Ether 12:4",
+     "Moroni teaches that hope founded on faith is an anchor to the soul, answering Job's question about where his hope is."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Bildad the Shuhite.",
+   "to": "Job.",
+   "where": "Bildad, offended that Job treats the friends as beasts, asks whether the whole earth should be rearranged for Job's sake. Then he gives a grim poem on the fate of the wicked: his lamp goes out, his own plans trip him, traps and snares wait at every step, terror chases him, disease eats his skin, and he is brought to the king of terrors. His roots dry up, his memory perishes and he leaves no children. Every line seems aimed at Job, who has lost his children and wealth.",
+   "expect": [
+    "Shall the earth be forsaken for thee? (verse 4).",
+    "The light of the wicked put out (verses 5 to 6).",
+    "Snares, traps and terrors on every side (verses 8 to 11).",
+    "Death called the king of terrors (verse 14)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    8,
+    14,
+    17,
+    21
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Proverbs 13:9",
+     "Proverbs also says the lamp of the wicked will be put out."
+    ],
+    [
+     17,
+     19,
+     "Proverbs 10:7",
+     "The memory of the just is blessed, but the name of the wicked will rot."
+    ],
+    [
+     5,
+     21,
+     "Alma 41:10",
+     "Alma teaches that wickedness never was happiness, true in the eternities, though Bildad wrongly applies it to Job."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Job.",
+   "to": "His friends, then all who would read his words.",
+   "where": "Job asks how long his friends will crush him with words. God has fenced his way, stripped his honor and counted him an enemy. Brothers, relatives, servants, his wife and even children have turned from him, and he has escaped only by the skin of his teeth. He begs his friends for pity. Then he wishes his words were carved in rock forever, and makes the book's great confession: he knows his Redeemer lives, will stand on the earth at the last day, and that in his flesh he will see God with his own eyes.",
+   "expect": [
+    "Abandoned by family, servants and friends (verses 13 to 19).",
+    "Have pity upon me, O ye my friends (verse 21).",
+    "Oh that my words were graven in the rock for ever (verses 23 to 24).",
+    "I know that my redeemer liveth, and in my flesh I shall see God (verses 25 to 27)."
+   ],
+   "key": [
+    2,
+    13,
+    21,
+    23,
+    25,
+    26,
+    27
+   ],
+   "links": [
+    [
+     25,
+     27,
+     "2 Nephi 9:4",
+     "Jacob, like Job, testifies that though our flesh must waste away and die, in our bodies we shall see God."
+    ],
+    [
+     13,
+     22,
+     "Doctrine and Covenants 121:9-10",
+     "The Lord told Joseph Smith his friends still stood by him: thou art not yet as Job."
+    ],
+    [
+     26,
+     27,
+     "1 John 3:2",
+     "John teaches that when Christ appears, we shall be like Him and see Him as He is."
+    ],
+    [
+     25,
+     25,
+     "Isaiah 59:20",
+     "Isaiah also promises that the Redeemer shall come to Zion."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Zophar the Naamathite, the third of Job's friends, in his second and final speech.",
+   "to": "Job, whom Zophar treats as a hidden sinner without ever saying so outright.",
+   "where": "The debate in the land of Uz continues, in a story traditionally set in patriarchal times. Stung by Job's warning in chapter 19, Zophar answers with a vivid sermon on the fate of the wicked. Their joy is brief; they vanish like a dream; the riches they swallowed turn to poison and must be vomited up. His lesson is true in the long run, but he aims it at the wrong man, and he never answers Job's cry for a Redeemer. This is the last time Zophar speaks in the book.",
+   "expect": [
+    "The opening claim that the triumph of the wicked is short (verse 5), true in eternity but used here as a weapon against Job.",
+    "The images of food and poison: sweet wickedness turned to the gall of asps (verses 12 to 16).",
+    "The charge that such a man oppressed the poor (verse 19), a hint at what the friends suspect of Job.",
+    "The closing line calling this the portion appointed by God (verse 29)."
+   ],
+   "key": [
+    4,
+    5,
+    8,
+    12,
+    15,
+    19,
+    27,
+    29
+   ],
+   "links": [
+    [
+     5,
+     9,
+     "Psalms 37:35-36",
+     "The psalmist also saw the wicked flourish like a green tree and then disappear, so that he could not be found."
+    ],
+    [
+     12,
+     15,
+     "Proverbs 20:17",
+     "Proverbs pictures stolen gain as bread that tastes sweet at first and then fills the mouth with gravel."
+    ],
+    [
+     27,
+     27,
+     "Doctrine and Covenants 1:3",
+     "The Lord warns in modern revelation that the secret acts of the rebellious will be revealed and spoken from the housetops."
+    ],
+    [
+     0,
+     0,
+     "Job 21:7",
+     "Job answers Zophar head on by pointing out that many wicked people live long and prosper."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Job, replying to Zophar and to the friends together.",
+   "to": "Eliphaz, Bildad and Zophar, and their claim that the wicked always suffer quickly.",
+   "where": "Still sitting in grief in Uz, Job asks his friends simply to listen, since that would be real comfort. Then he takes apart their whole argument with plain observation: many wicked people live long, grow rich, see their children dance and die in peace, even after telling God to leave them alone. Rich and poor alike lie down in the dust. If suffering always proved sin, the world would look different. Job is not denying God's justice; he is denying that it always shows in this life, which opens the door to a larger view of judgment.",
+   "expect": [
+    "Job's plea that careful listening would be the consolation he needs (verse 2).",
+    "The great question why the wicked live, grow old and become mighty (verse 7).",
+    "The proud words of those who tell God to depart and ask what profit there is in prayer (verses 14 to 15).",
+    "The hint that the wicked are reserved for a day of wrath beyond this life (verse 30)."
+   ],
+   "key": [
+    2,
+    7,
+    9,
+    13,
+    14,
+    15,
+    26,
+    30
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Jeremiah 12:1",
+     "Jeremiah asks the same honest question, why the way of the wicked prospers, while still calling the Lord righteous."
+    ],
+    [
+     7,
+     13,
+     "Psalms 73:3-12",
+     "Asaph almost stumbled when he saw the ease and riches of the wicked, until he went into the sanctuary."
+    ],
+    [
+     14,
+     15,
+     "3 Nephi 24:14",
+     "The Savior quotes Malachi to the Nephites about people who say it is vain to serve God and ask what it profits."
+    ],
+    [
+     23,
+     26,
+     "Ecclesiastes 9:2",
+     "The Preacher also notes that, as far as this life shows, the same end comes to the righteous and the wicked."
+    ],
+    [
+     30,
+     30,
+     "2 Peter 2:9",
+     "Peter teaches that the Lord reserves the unjust for the day of judgment, much as Job hints here."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Eliphaz the Temanite, in his third and last speech.",
+   "to": "Job, now openly accused of great and specific sins.",
+   "where": "The third round of the debate begins in Uz. Eliphaz, who spoke first and most gently at the start, now drops all restraint. Since Job suffers so much, he reasons, his sins must be endless, and he invents a list: taking pledges unfairly, refusing water and bread, sending widows away empty. Then he turns to a beautiful call to return to God and be at peace, with promises of answered prayer and light on Job's path. His invitation is sound counsel in itself, but it rests on false charges that Job will answer point by point in chapter 31.",
+   "expect": [
+    "The cold idea that Job's righteousness gives God no pleasure or gain (verses 2 to 3).",
+    "The list of invented sins against the poor, the hungry and the widow (verses 5 to 9).",
+    "The famous invitation to become acquainted with God and be at peace (verse 21).",
+    "The promise that God lifts up the humble when people are cast down (verse 29)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    9,
+    21,
+    22,
+    27,
+    29
+   ],
+   "links": [
+    [
+     6,
+     9,
+     "Job 31:16-22",
+     "Job later swears that he never withheld help from the poor, the widow or the fatherless, answering these charges directly."
+    ],
+    [
+     21,
+     21,
+     "John 17:3",
+     "Jesus teaches that eternal life is to know the only true God and Jesus Christ, the deepest kind of acquaintance."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 84:85",
+     "The Lord counsels His servants to treasure up the words of life continually, like laying up God's words in the heart."
+    ],
+    [
+     29,
+     29,
+     "James 4:6",
+     "James teaches that God resists the proud but gives grace to the humble."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Job, answering Eliphaz.",
+   "to": "Partly the friends, but mostly himself and an absent God whom he longs to find.",
+   "where": "In the third round of the debate in Uz, Job no longer argues much with Eliphaz. Instead he voices a deep longing: if only he knew where to find God, he would lay out his case and God would listen. He searches forward and back, left and right, and cannot perceive Him. Yet in the middle of that darkness comes one of the most trusting lines in the book: God knows the way Job takes, and after the trial he will come forth as gold. The chapter shows faith that keeps holding on when God feels hidden.",
+   "expect": [
+    "The cry Oh that I knew where I might find him (verse 3).",
+    "Job's confidence that God would strengthen rather than crush him if they could meet (verse 6).",
+    "The search in every direction that finds no trace of God (verses 8 to 9).",
+    "The trust that he will come forth as gold, and his love for God's words more than food (verses 10 to 12)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 121:1-2",
+     "Joseph Smith in Liberty Jail cries out, O God, where art thou, with the same sense of a hidden God."
+    ],
+    [
+     10,
+     10,
+     "1 Peter 1:7",
+     "Peter compares the trial of faith to gold tried with fire, more precious than gold itself."
+    ],
+    [
+     10,
+     10,
+     "Zechariah 13:9",
+     "The Lord promises to refine His people as silver and try them as gold, until they call on His name."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 32:3",
+     "Nephi invites us to feast upon the words of Christ, the kind of hunger Job describes for God's words."
+    ],
+    [
+     8,
+     9,
+     "Isaiah 45:15",
+     "Isaiah calls the Lord a God who hides Himself, yet also the Savior of Israel."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Job, continuing his reply in the third round.",
+   "to": "The friends, and any listener who thinks the world plainly shows God's justice.",
+   "where": "Job widens his view from his own pain to the suffering of the poor everywhere. He describes people who move boundary stones, take the widow's ox, and drive the needy into the wilderness, where the poor gather scraps, shiver without clothing and work the winepresses while thirsty. He pictures murderers, adulterers and thieves who love the darkness. Why, he asks, does God not seem to set times for judging them? The end of the chapter, which some scholars think may belong to another speaker, affirms that the wicked are brought low after a little while.",
+   "expect": [
+    "The opening question why those who know God do not see His days of judgment (verse 1).",
+    "The detailed picture of the poor who are oppressed and left without shelter (verses 2 to 12).",
+    "Those who rebel against the light and do their deeds in darkness (verses 13 to 17).",
+    "Job's challenge for anyone to prove him a liar (verse 25)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    9,
+    12,
+    13,
+    15,
+    24
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Deuteronomy 19:14",
+     "The law of Moses forbade moving a neighbor's landmark, the first wrong Job names."
+    ],
+    [
+     3,
+     9,
+     "James 1:27",
+     "James calls caring for the fatherless and widows in their affliction pure religion, the opposite of what these oppressors do."
+    ],
+    [
+     13,
+     17,
+     "John 3:19-20",
+     "Jesus teaches that people who do evil love darkness rather than light and will not come to the light."
+    ],
+    [
+     15,
+     15,
+     "2 Nephi 27:27",
+     "Nephi warns those who work in the dark and say who sees us, for the Lord knows all their works."
+    ]
+   ]
+  },
+  "25": {
+   "who": "Bildad the Shuhite, in a very short third speech.",
+   "to": "Job, and his claim that he could stand before God and be found just.",
+   "where": "Bildad's last words are only six verses long, a sign that the friends are running out of things to say. He praises God's dominion, His numberless armies and the light that rises on everyone. Then he asks how a man born of a woman can be clean before such a God, when even the moon and stars are not pure in His sight. Man, he says, is only a worm. Zophar, whose turn should come next, never speaks again, and the debate with the three friends fades out here.",
+   "expect": [
+    "God's rule and the peace He makes in His high places (verse 2).",
+    "The question of how anyone can be justified before God (verse 4), an echo of Job's own question in chapter 9.",
+    "The comparison of man to a worm (verse 6), true of our weakness but empty of hope as Bildad uses it."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Job 9:2",
+     "Job had already asked how a man can be just with God; Bildad repeats the question without any answer."
+    ],
+    [
+     4,
+     4,
+     "Romans 3:23-24",
+     "Paul gives the answer Bildad lacks: all have sinned, but we are justified freely by grace through Christ."
+    ],
+    [
+     6,
+     6,
+     "Mosiah 4:2",
+     "King Benjamin's people saw themselves as less than the dust, then cried for the atoning blood of Christ."
+    ],
+    [
+     6,
+     6,
+     "Psalms 22:6",
+     "The psalm the Savior quoted on the cross says I am a worm, and no man, showing Christ took on that lowliness."
+    ]
+   ]
+  },
+  "26": {
+   "who": "Job, answering Bildad's short speech.",
+   "to": "Bildad first, then anyone who would describe God's greatness to him as if he did not know it.",
+   "where": "With the friends nearly silent, Job opens with biting irony: how much Bildad has helped a man with no strength. Then he outdoes Bildad in praising God. The realm of the dead lies open before Him; He stretches the north over empty space and hangs the earth on nothing; He binds the waters in clouds and calms the sea. Job ends with a humble insight: all these wonders are only the edges of God's ways, a whisper of Him, and the full thunder of His power is beyond understanding.",
+   "expect": [
+    "Job's sarcasm about the help his friends have given (verses 2 to 4).",
+    "The picture of God hanging the earth upon nothing (verse 7).",
+    "Creation as only the outskirts of God's ways, a small whisper of Him (verse 14)."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    8,
+    10,
+    12,
+    14
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Proverbs 15:11",
+     "Proverbs also teaches that hell and destruction lie open before the Lord, and so do human hearts."
+    ],
+    [
+     7,
+     7,
+     "Isaiah 40:22",
+     "Isaiah pictures God above the circle of the earth, stretching out the heavens like a curtain."
+    ],
+    [
+     14,
+     14,
+     "Moses 1:35",
+     "The Lord tells Moses He gives only an account of this earth, though worlds without number are known to Him."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 76:114-116",
+     "Joseph Smith says the works of the Lord surpass understanding and can be known only by the Spirit."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Job, continuing his discourse while the friends stay silent.",
+   "to": "Eliphaz, Bildad and Zophar.",
+   "where": "No third friend answers, so Job keeps speaking. He swears by the living God that he will not lie or admit to sins he has not committed: he will hold fast his integrity until he dies. He then describes the end of the hypocrite and the oppressor, who lose their hope, their children and the silver they heaped up like dust. Some readers think verses 13 to 23 may be a lost speech of Zophar, but read as Job's words they show that he too believes God judges the wicked; he only denies that he is one of them.",
+   "expect": [
+    "Job's oath that he will not remove his integrity while he lives (verses 5 to 6).",
+    "The question of what hope the hypocrite has when God takes away his soul (verse 8).",
+    "Wealth heaped up by the wicked that the just will someday wear and share (verses 16 to 17)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    13,
+    17
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Job 2:3",
+     "The Lord Himself had said Job still held fast his integrity, which Job now refuses to give up."
+    ],
+    [
+     8,
+     8,
+     "Matthew 16:26",
+     "Jesus asks what a man is profited if he gains the whole world and loses his own soul."
+    ],
+    [
+     16,
+     17,
+     "Proverbs 13:22",
+     "Proverbs also teaches that the wealth of the sinner is laid up for the just."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Job, or perhaps the narrator, in a poem on wisdom that stands as an interlude in the book.",
+   "to": "Any reader searching for true wisdom.",
+   "where": "This calm and beautiful poem pauses the heated debate. It first marvels at ancient miners who cut shafts into the rock, bring hidden ore to light and find sapphires and gold in places no bird or lion has seen. Yet for all that skill, no one can dig out wisdom. The deep and the sea do not hold it, and no gold or jewel can buy it. Only God knows where wisdom lives, because He made the wind, the rain and the lightning. The poem ends with God's own answer: the fear of the Lord is wisdom, and turning from evil is understanding.",
+   "expect": [
+    "The careful description of mining for silver, gold and precious stones (verses 1 to 11).",
+    "The repeated question where wisdom can be found (verses 12 and 20).",
+    "Wisdom valued above gold, jewels and rubies (verses 15 to 19).",
+    "The answer that the fear of the Lord is wisdom (verse 28)."
+   ],
+   "key": [
+    1,
+    12,
+    13,
+    18,
+    20,
+    23,
+    28
+   ],
+   "links": [
+    [
+     15,
+     18,
+     "Proverbs 3:13-15",
+     "Proverbs praises wisdom as better than silver and fine gold and more precious than rubies."
+    ],
+    [
+     28,
+     28,
+     "Proverbs 9:10",
+     "Proverbs calls the fear of the Lord the beginning of wisdom, the same answer this poem gives."
+    ],
+    [
+     12,
+     12,
+     "James 1:5",
+     "James tells anyone who lacks wisdom to ask God, who gives liberally, the verse that sent Joseph Smith to the grove."
+    ],
+    [
+     15,
+     18,
+     "Doctrine and Covenants 6:7",
+     "The Lord counsels seeking wisdom rather than riches, for the one who has eternal life is rich."
+    ]
+   ]
+  },
+  "29": {
+   "who": "Job, beginning his closing speech.",
+   "to": "The friends and any listener, as Job remembers his former life.",
+   "where": "Job begins his final defense with a tender look back at the days when God's lamp shone on his head and his children were around him. In the city gate the young stepped aside and the elders stood when he arrived, because he rescued the poor, the fatherless and the widow. He describes himself as eyes to the blind, feet to the lame and a father to the needy, clothed in righteousness as in a robe. He expected to die old in his nest. The chapter sets up the painful contrast of chapter 30 and shows what kind of man the friends have been accusing.",
+   "expect": [
+    "Job's longing for the months when God watched over him (verses 2 to 5).",
+    "The honor he received in the city gate (verses 7 to 11).",
+    "His care for the poor, the widow, the blind and the lame (verses 12 to 16).",
+    "Righteousness worn like a robe and a crown (verse 14)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "links": [
+    [
+     12,
+     16,
+     "Matthew 25:35-36",
+     "Jesus describes the righteous as those who fed, clothed and visited the needy, as Job did."
+    ],
+    [
+     12,
+     16,
+     "Mosiah 4:16",
+     "King Benjamin teaches that disciples will help those in need and not turn the beggar away."
+    ],
+    [
+     14,
+     14,
+     "2 Nephi 9:14",
+     "Jacob speaks of the righteous at the judgment, clothed with purity, even with the robe of righteousness."
+    ],
+    [
+     25,
+     25,
+     "Mosiah 18:9",
+     "The baptismal covenant at the waters of Mormon includes comforting those who need comfort, as Job comforted mourners."
+    ]
+   ]
+  },
+  "30": {
+   "who": "Job, continuing his closing speech.",
+   "to": "The friends, and then God Himself in direct lament.",
+   "where": "The bright memories of chapter 29 give way to But now. Young men whose fathers Job would not have trusted with his sheepdogs now mock him, make songs about him and spit in his face. His pain gnaws at his bones at night, his skin is blackened and burning, and he feels thrown into the mire like dust and ashes. Hardest of all, he cries to God and seems to get no answer. He hoped for good and received evil; he waited for light and darkness came. His harp now plays only mourning.",
+   "expect": [
+    "The sharp turn from honor to mockery with the words But now (verse 1).",
+    "Being made a byword and spat upon (verses 9 to 10).",
+    "Job's cry that God does not answer him (verse 20).",
+    "Waiting for light and receiving darkness (verse 26)."
+   ],
+   "key": [
+    1,
+    9,
+    10,
+    16,
+    19,
+    20,
+    26,
+    31
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "Matthew 26:67",
+     "The Savior too was mocked and spat upon, entering fully into the shame Job describes."
+    ],
+    [
+     20,
+     20,
+     "Psalms 22:2",
+     "The psalm Jesus quoted on the cross also cries day and night to a God who does not seem to hear."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 122:7-8",
+     "The Lord tells Joseph Smith that such trials give experience, and that the Son of Man has descended below them all."
+    ],
+    [
+     10,
+     10,
+     "Isaiah 50:6",
+     "Isaiah's Servant hides not his face from shame and spitting, a prophecy of Christ."
+    ]
+   ]
+  },
+  "31": {
+   "who": "Job, finishing his closing speech.",
+   "to": "God, the friends and any judge who would weigh his life.",
+   "where": "Job ends his defense with a solemn oath of innocence, a series of if I have done this, then let that happen. He covers lust, deceit, adultery, unfair treatment of servants, neglect of the poor, trust in gold, worship of the sun and moon, gloating over enemies, refusing hospitality and hiding sin as Adam did. Each line answers the charges the friends invented. He signs his case, as it were, and asks God to answer in writing. The chapter is one of the highest pictures of personal righteousness in the Old Testament, and it closes with The words of Job are ended.",
+   "expect": [
+    "The covenant Job made with his eyes not to look on a woman with lust (verse 1).",
+    "His belief that his servants share the same Maker as he does (verse 15).",
+    "His care for the widow, the fatherless and the stranger (verses 16 to 22 and 32).",
+    "His final plea for the Almighty to answer him (verse 35)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    15,
+    16,
+    24,
+    32,
+    35
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "3 Nephi 12:28-29",
+     "The Savior teaches the Nephites that lustful looks are adultery in the heart, and to let none of it enter."
+    ],
+    [
+     15,
+     15,
+     "2 Nephi 26:33",
+     "Nephi teaches that all are alike unto God, bond and free, which is why Job treated his servants fairly."
+    ],
+    [
+     33,
+     33,
+     "Proverbs 28:13",
+     "Proverbs warns that whoever covers sin will not prosper, but whoever confesses and forsakes it finds mercy."
+    ],
+    [
+     24,
+     25,
+     "Jacob 2:18-19",
+     "Jacob teaches to seek the kingdom of God before riches, and then to use riches to bless the needy."
+    ],
+    [
+     32,
+     32,
+     "Hebrews 13:2",
+     "Hebrews urges hospitality to strangers, for some have entertained angels unawares."
+    ]
+   ]
+  },
+  "32": {
+   "who": "The narrator, and then Elihu son of Barachel the Buzite, a young man who has been listening.",
+   "to": "Job and his three older friends.",
+   "where": "The three friends fall silent because Job holds to his innocence. A new voice appears that the book has not mentioned before: Elihu, younger than the others, who waited out of respect for age. He is angry with Job for justifying himself rather than God, and with the friends for condemning Job without answering him. He explains that wisdom does not come from age alone but from the spirit in man and the inspiration of the Almighty. Full of words he can no longer hold in, he promises to speak without flattery. His speeches run through chapter 37.",
+   "expect": [
+    "The two reasons for Elihu's anger, one at Job and one at the friends (verses 2 to 3).",
+    "His teaching that understanding comes from the inspiration of the Almighty, not from years alone (verse 8).",
+    "The picture of words bursting like new wine in a skin with no vent (verses 18 to 19).",
+    "His promise not to flatter anyone (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    9,
+    18,
+    21
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Moroni 10:5",
+     "Moroni teaches that by the power of the Holy Ghost we may know the truth of all things, not by age or learning alone."
+    ],
+    [
+     6,
+     9,
+     "1 Timothy 4:12",
+     "Paul tells young Timothy not to let anyone despise his youth but to be an example of the believers."
+    ],
+    [
+     8,
+     8,
+     "1 Corinthians 2:11",
+     "Paul teaches that the things of God are known only by the Spirit of God."
+    ]
+   ]
+  },
+  "33": {
+   "who": "Elihu, speaking directly to Job.",
+   "to": "Job, whom Elihu addresses by name.",
+   "where": "Unlike the three friends, Elihu speaks to Job by name and as an equal, formed from the same clay. He corrects Job's claim that God refuses to answer: God speaks once, even twice, through dreams and visions of the night, and through pain on a sickbed, to turn people from pride and keep them from the pit. Then comes a striking hope: a messenger, an interpreter, one among a thousand, who pleads for a person, and God says, deliver him, I have found a ransom. Suffering here becomes a teacher and not only a punishment.",
+   "expect": [
+    "Elihu's reminder that he too was made by the Spirit of God and formed of clay (verses 4 to 6).",
+    "God speaking through dreams and visions of the night (verses 14 to 16).",
+    "The messenger and interpreter who pleads, and God's words I have found a ransom (verses 23 to 24).",
+    "The joy of the one who confesses and is brought back to the light (verses 26 to 30)."
+   ],
+   "key": [
+    4,
+    6,
+    14,
+    15,
+    16,
+    23,
+    24,
+    28
+   ],
+   "links": [
+    [
+     23,
+     24,
+     "1 Timothy 2:5-6",
+     "Paul names Christ the one mediator between God and men, who gave Himself a ransom for all."
+    ],
+    [
+     23,
+     24,
+     "2 Nephi 2:9",
+     "Lehi teaches that Christ makes intercession for all the children of men, the great Intercessor such a messenger points toward."
+    ],
+    [
+     14,
+     16,
+     "Numbers 12:6",
+     "The Lord says He makes Himself known to prophets in visions and speaks in dreams."
+    ],
+    [
+     27,
+     28,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord promises to forgive and forget the sins of those who confess and forsake them."
+    ]
+   ]
+  },
+  "34": {
+   "who": "Elihu, in his second speech.",
+   "to": "The wise men listening, and Job, whose words Elihu quotes and answers.",
+   "where": "Elihu now appeals to the listeners as judges. He quotes Job's claims that he is righteous and that serving God brings no profit, and he answers with a firm defense of God's justice: far be it from God to do wickedness. God gives life and breath and could take them back at any moment; He shows no favor to princes over the poor; His eyes see every step, and no darkness can hide the wicked. Elihu urges Job to say, teach me what I do not see. His tone is harsh at the end, but his central point, that God never perverts judgment, is sound.",
+   "expect": [
+    "The comparison of the ear testing words as the mouth tastes food (verse 3).",
+    "The firm statement that God will never do wickedly or pervert judgment (verses 10 to 12).",
+    "God's eyes on every step, with no darkness where the wicked can hide (verses 21 to 22).",
+    "The humble prayer, teach me what I see not (verse 32)."
+   ],
+   "key": [
+    3,
+    10,
+    11,
+    12,
+    19,
+    21,
+    22,
+    32
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Alma 41:3",
+     "Alma teaches that God's justice requires that people be judged according to their works and the desires of their hearts."
+    ],
+    [
+     19,
+     19,
+     "Acts 10:34",
+     "Peter learns that God is no respecter of persons, as Elihu says of princes and the poor."
+    ],
+    [
+     21,
+     22,
+     "Psalms 139:11-12",
+     "The psalmist knows that darkness cannot hide anyone from God, for night shines like day before Him."
+    ],
+    [
+     14,
+     15,
+     "Ecclesiastes 12:7",
+     "The Preacher teaches that the body returns to dust and the spirit to God who gave it."
+    ],
+    [
+     32,
+     32,
+     "Psalms 139:23-24",
+     "The psalmist prays for God to search his heart and show him any wrong way, the spirit Elihu urges on Job."
+    ]
+   ]
+  },
+  "35": {
+   "who": "Elihu, in his third speech.",
+   "to": "Job and his companions.",
+   "where": "Elihu takes up Job's complaint that righteousness brings no advantage. He asks Job to look up at the clouds high above him: human sin cannot harm God, and human goodness adds nothing He lacks. Our choices matter most to other people and to ourselves. Many cry out under oppression, he says, but few seek God the Maker, who gives songs in the night and teaches more than the beasts know. Prayer born only of pain and pride goes unanswered. Even when Job cannot see God, judgment is before Him, so Job should trust Him.",
+   "expect": [
+    "The call to look at the heavens and the clouds higher than we are (verse 5).",
+    "The point that our sins and righteousness affect people more than they change God (verses 6 to 8).",
+    "God who gives songs in the night (verse 10).",
+    "The counsel to trust Him even when we cannot see Him (verse 14)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    13,
+    14
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Psalms 42:8",
+     "The psalmist also finds that in the night the Lord's song is with him."
+    ],
+    [
+     10,
+     10,
+     "Acts 16:25",
+     "Paul and Silas sang praises at midnight in prison, songs in the night in a dark place."
+    ],
+    [
+     12,
+     13,
+     "Moroni 7:9",
+     "Mormon teaches that prayer without real intent of heart profits nothing."
+    ],
+    [
+     14,
+     14,
+     "Proverbs 3:5",
+     "Proverbs counsels trusting the Lord with all the heart rather than leaning on our own understanding."
+    ]
+   ]
+  },
+  "36": {
+   "who": "Elihu, in his fourth and final speech.",
+   "to": "Job, whom Elihu tries to show the purpose of affliction.",
+   "where": "Elihu says he still has words to speak on God's behalf. God is mighty yet despises no one; He keeps His eye on the righteous and sets them with kings. When people are bound in cords of affliction, God uses it to open their ears, show them their faults and call them back. If they listen they prosper; if not, they die without knowledge. Elihu warns Job not to choose bitterness over learning from his trial. The chapter ends by turning to nature, with drops of rain drawn up and poured down, and leads into the storm of chapter 37.",
+   "expect": [
+    "God, mighty in strength, who despises no one (verse 5).",
+    "Affliction as a way God opens ears to instruction (verses 8 to 10 and 15).",
+    "The picture of being led out of a narrow place into a broad one (verse 16).",
+    "God's greatness beyond our knowing, seen in the rain and clouds (verses 26 to 28)."
+   ],
+   "key": [
+    5,
+    7,
+    8,
+    10,
+    15,
+    16,
+    22,
+    26
+   ],
+   "links": [
+    [
+     8,
+     10,
+     "Alma 32:6",
+     "Alma rejoiced that afflictions had humbled the poor Zoramites and prepared them to hear the word."
+    ],
+    [
+     8,
+     10,
+     "Hebrews 12:11",
+     "Hebrews teaches that chastening feels grievous now but later yields the peaceable fruit of righteousness."
+    ],
+    [
+     15,
+     15,
+     "Alma 36:3",
+     "Alma testifies that those who trust in God will be supported in their trials and afflictions."
+    ],
+    [
+     16,
+     16,
+     "Psalms 18:19",
+     "David praises the Lord who brought him out into a large place because He delighted in him."
+    ],
+    [
+     26,
+     26,
+     "Moses 1:3",
+     "God tells Moses that Endless is His name, without beginning of days or end of years."
+    ]
+   ]
+  },
+  "37": {
+   "who": "Elihu, closing his speeches as a storm seems to gather.",
+   "to": "Job, whom Elihu urges to stand still and consider God's works.",
+   "where": "Elihu's heart trembles at the thunder, which he hears as the voice of God rolling under the whole heaven. Snow, rain, frost, whirlwind and bright clouds all move at God's command, for correction, for the land or for mercy. Then he presses Job with questions: does he know how the clouds are balanced, or could he spread out the sky like a bronze mirror? No one can find out the Almighty, who is great in power and justice. Elihu's words about the whirlwind and the storm prepare the way for the Lord Himself to speak out of the whirlwind in the next chapter.",
+   "expect": [
+    "The thunder described as the voice of God (verses 2 to 5).",
+    "Weather sent for correction, for the land, or for mercy (verse 13).",
+    "The counsel to stand still and consider God's wondrous works (verse 14).",
+    "The confession that we cannot find out the Almighty (verse 23)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    9,
+    13,
+    14,
+    16,
+    23
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Doctrine and Covenants 123:17",
+     "From Liberty Jail Joseph Smith urges the Saints to do all they can and then stand still to see the salvation of God."
+    ],
+    [
+     14,
+     14,
+     "Exodus 14:13",
+     "At the Red Sea Moses tells Israel to stand still and see the salvation of the Lord."
+    ],
+    [
+     5,
+     5,
+     "Mosiah 4:9",
+     "King Benjamin teaches that man does not comprehend all the things the Lord can comprehend."
+    ],
+    [
+     23,
+     23,
+     "Romans 11:33",
+     "Paul marvels that God's judgments are unsearchable and His ways past finding out."
+    ],
+    [
+     2,
+     4,
+     "Psalms 29:3",
+     "A psalm of David also hears the voice of the Lord in the thunder over many waters."
+    ]
+   ]
+  },
+  "38": {
+   "who": "The Lord, speaking to Job out of the whirlwind.",
+   "to": "Job, who had longed for God to answer him.",
+   "where": "At last the Lord answers Job, not with an explanation of his suffering but with a storm of questions. Where was Job when the earth's foundations were laid, when the morning stars sang together and all the sons of God shouted for joy? Can he command the morning, walk the springs of the sea, open the gates of death, store the snow, bind the Pleiades or feed the young lions and ravens? The questions do not shame Job so much as widen his view. They show a Creator who knows and cares for every corner of His creation, and Latter-day Saints hear in them a hint that Job too was present before the world was made.",
+   "expect": [
+    "The Lord's first question, where Job was when the earth's foundations were laid (verse 4).",
+    "The morning stars singing and the sons of God shouting for joy at the Creation (verse 7).",
+    "Limits set for the proud waves of the sea (verse 11).",
+    "God's care for the lions and the young ravens that cry to Him (verses 39 to 41)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    11,
+    17,
+    31,
+    41
+   ],
+   "links": [
+    [
+     4,
+     7,
+     "Abraham 3:22-24",
+     "Abraham sees the noble spirits before the world was, and one like God who says we will make an earth, the scene the Lord recalls to Job."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 128:23",
+     "Joseph Smith echoes this verse, calling for the morning stars to sing together and the sons of God to shout for joy."
+    ],
+    [
+     4,
+     4,
+     "Jeremiah 1:5",
+     "The Lord tells Jeremiah He knew him before he was formed in the womb, a plain witness of premortal life."
+    ],
+    [
+     41,
+     41,
+     "Luke 12:24",
+     "Jesus points to the ravens that God feeds, and reminds us we are worth much more."
+    ],
+    [
+     31,
+     31,
+     "Amos 5:8",
+     "Amos also names the Lord as the One who made the seven stars and Orion."
+    ]
+   ]
+  },
+  "39": {
+   "who": "The Lord, continuing to speak from the whirlwind.",
+   "to": "Job.",
+   "where": "The Lord's questions move from sky and sea to wild animals that live far from human control. Does Job know when the mountain goats give birth, or free the wild donkey to roam? Can he harness the wild ox, which the King James Version calls a unicorn? The ostrich seems foolish yet outruns the horse; the war horse laughs at fear and charges into battle; the hawk and eagle soar and nest on high, not by Job's wisdom. Each creature is strange and free, yet God knows and provides for it, and that care reaches places no human eye sees.",
+   "expect": [
+    "God's knowledge of births in the wild that no person watches (verses 1 to 4).",
+    "The wild ox that will not serve at Job's crib (verses 9 to 12).",
+    "The fearless war horse who smells the battle from afar (verses 19 to 25).",
+    "The eagle making her nest on high at God's command, not man's (verses 27 to 28)."
+   ],
+   "key": [
+    1,
+    5,
+    9,
+    13,
+    19,
+    22,
+    26,
+    27
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Doctrine and Covenants 88:47",
+     "The Lord teaches that anyone who has seen even the least of His creations has seen God moving in His majesty and power."
+    ],
+    [
+     0,
+     0,
+     "Alma 30:44",
+     "Alma tells Korihor that the earth and all things on it witness that there is a Supreme Creator."
+    ],
+    [
+     27,
+     27,
+     "Isaiah 40:31",
+     "Isaiah promises that those who wait on the Lord will mount up with wings as eagles."
+    ],
+    [
+     19,
+     25,
+     "Proverbs 21:31",
+     "Proverbs reminds that the horse is prepared for battle, but safety comes from the Lord."
+    ]
+   ]
+  },
+  "40": {
+   "who": "The Lord, with Job's brief humble reply, and then the Lord again from the whirlwind.",
+   "to": "Job.",
+   "where": "The Lord pauses to ask if the one who argued with the Almighty will now answer. Job, humbled, says he is small and will lay his hand on his mouth; he has spoken once and will say no more. The Lord then begins a second speech with a sharper question: will Job condemn God so that he himself may appear righteous? If Job could clothe himself in majesty and bring down every proud person, then his own right hand could save him. The Lord then points to behemoth, a mighty beast of the river, likely the hippopotamus, whose strength only its Maker can master.",
+   "expect": [
+    "Job's humble words that he will lay his hand upon his mouth (verses 4 to 5).",
+    "The Lord's question whether Job would condemn God to justify himself (verse 8).",
+    "The challenge that only one who could humble all the proud could save himself (verses 10 to 14).",
+    "Behemoth, the first of two great creatures (verses 15 to 24)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    14,
+    15,
+    19
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Isaiah 6:5",
+     "Isaiah, seeing the Lord, also cries that he is undone and unclean, the natural response to God's presence."
+    ],
+    [
+     4,
+     4,
+     "Moses 1:10",
+     "After his vision of God, Moses learns that man is nothing compared to God, as Job now feels."
+    ],
+    [
+     8,
+     8,
+     "Romans 9:20",
+     "Paul asks who we are to reply against God, as the thing formed questioning the One who formed it."
+    ],
+    [
+     14,
+     14,
+     "2 Nephi 2:8",
+     "Lehi teaches that no one can dwell with God except through the merits, mercy and grace of the Holy Messiah, not our own hand."
+    ]
+   ]
+  },
+  "41": {
+   "who": "The Lord, ending His second speech from the whirlwind.",
+   "to": "Job.",
+   "where": "The Lord's last description is of leviathan, a fearsome creature of the waters, likely the crocodile, though elsewhere in scripture the name also stands for chaos and evil. No hook can catch it, no spear can pierce its scales, and it will never beg for mercy or serve as a pet. Fire and smoke seem to pour from its mouth, the deep boils as it passes, and it is king over all the children of pride. If no one dares to stir up this creature, the Lord asks, who can stand before its Maker? Everything under heaven belongs to Him.",
+   "expect": [
+    "The questions showing that no one can tame or capture leviathan (verses 1 to 8).",
+    "The Lord's claim that whatever is under the whole heaven is His (verse 11).",
+    "The picture of impenetrable scales and fiery breath (verses 15 to 21).",
+    "Leviathan as king over all the children of pride (verse 34)."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    10,
+    11,
+    15,
+    33,
+    34
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Romans 11:35",
+     "Paul echoes this verse, asking who has first given to God that God should repay him."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 104:14",
+     "The Lord declares in modern revelation that He built the earth and all things in it are His."
+    ],
+    [
+     1,
+     1,
+     "Isaiah 27:1",
+     "Isaiah foresees the Lord slaying leviathan, the crooked serpent, a symbol of evil defeated at last."
+    ],
+    [
+     34,
+     34,
+     "2 Nephi 12:12",
+     "Isaiah, quoted by Nephi, foresees the day of the Lord bringing low the proud and lofty."
+    ]
+   ]
+  },
+  "42": {
+   "who": "Job, in his last words to the Lord, and then the narrator closing the story.",
+   "to": "The Lord first, then the three friends, whom the Lord rebukes.",
+   "where": "Job answers that God can do all things and that he spoke of wonders too great for him. Before, he had only heard of God; now his eye sees Him, and he repents in dust and ashes. The Lord then tells Eliphaz that He is angry with the three friends, because they did not speak rightly of Him as Job did. They must bring offerings, and Job must pray for them. When Job prays for the very friends who wounded him, the Lord restores his fortunes double, gives him seven sons and three daughters, and he lives 140 more years, old and full of days.",
+   "expect": [
+    "Job's confession that his eye now sees God, after only hearing of Him (verse 5).",
+    "The Lord's judgment that Job, not the friends, spoke what was right (verses 7 to 8).",
+    "Job's blessings returning when he prayed for his friends (verse 10).",
+    "Job's daughters, named and given an inheritance with their brothers (verses 14 to 15)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    10,
+    12,
+    15
+   ],
+   "links": [
+    [
+     10,
+     17,
+     "James 5:11",
+     "James holds up the patience of Job and the end the Lord brought, showing He is full of tender mercy."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 121:7-10",
+     "The Lord tells Joseph Smith in Liberty Jail that his affliction is a small moment and that he is not yet as Job."
+    ],
+    [
+     10,
+     10,
+     "3 Nephi 12:44",
+     "The Savior teaches to pray for those who despitefully use us, as Job prayed for his friends."
+    ],
+    [
+     5,
+     5,
+     "Moses 1:2",
+     "Moses also moved from knowing about God to seeing Him face to face."
+    ],
+    [
+     15,
+     15,
+     "Numbers 27:7-8",
+     "The daughters of Zelophehad were also granted an inheritance, like Job's daughters among their brothers."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

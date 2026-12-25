@@ -1,0 +1,1452 @@
+{
+ "schema": 1,
+ "book": "1 Chronicles",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A retelling of Israel's history from Adam to David, written after the exile, centered on David's house and the worship of the Lord at the temple.",
+  "facts": [
+   [
+    "Written by",
+    "Unnamed; traditionally Ezra, often called the Chronicler"
+   ],
+   [
+    "Written",
+    "Likely about 450 to 400 BC, after the return from Babylon"
+   ],
+   [
+    "Covers",
+    "Adam to the death of David, about 970 BC"
+   ],
+   [
+    "Length",
+    "29 chapters"
+   ]
+  ],
+  "setting": "First and Second Chronicles were one book in Hebrew, placed last in the Hebrew Bible; its Greek title means things left out. It was written for Jews back from exile, living in a small province under Persia, with a rebuilt but modest temple and no king. The writer drew on Samuel and Kings and other records, but he retells the story for his own day. He begins with nine chapters of genealogies, from Adam to the returned exiles, to show who Israel is. He then tells of David with little about his sins and much about the ark, the temple plans and the organizing of priests, Levites and singers. The message to his readers: God's promise to David still stands, and Israel's life centers on true worship.",
+  "themes": [
+   "God's covenant with David's house, a throne established forever (17:11 to 14).",
+   "All Israel united in one heart around the Lord's anointed (11:1 to 3; 12:38).",
+   "Seeking the Lord in the right way, after the due order (13:3; 15:13).",
+   "Praise and thanksgiving, for His mercy endures forever (16:34; 29:11 to 13).",
+   "Willing, wholehearted giving and service to build the Lord's house (28:9; 29:9, 14)."
+  ],
+  "structure": [
+   [
+    1,
+    9,
+    "Genealogies from Adam to the returned exiles",
+    "Names of the nations, the tribes, the Levites and the people who resettled Jerusalem."
+   ],
+   [
+    10,
+    12,
+    "Saul falls and David becomes king",
+    "Saul's death, David anointed at Hebron, Jerusalem taken, and the mighty men who gathered to him."
+   ],
+   [
+    13,
+    16,
+    "The ark comes to Jerusalem",
+    "Uzza's death, the ark carried rightly by Levites, and David's psalm of thanks."
+   ],
+   [
+    17,
+    21,
+    "The covenant and David's wars",
+    "God promises David a lasting house; victories, the census, and the threshing floor of Ornan."
+   ],
+   [
+    22,
+    29,
+    "Preparing for the temple",
+    "Materials, the orders of Levites, priests, singers and gatekeepers, the plan given to Solomon, and David's death."
+   ]
+  ],
+  "expect": [
+   "Long lists of names at the start; reading them as a family record of all Israel helps.",
+   "Many passages match Samuel and Kings almost word for word, with telling differences.",
+   "David's sins with Bathsheba and the troubles in his family are left out, keeping the focus on worship and the temple."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Chronicler, traditionally Ezra, writing after the return from exile.",
+   "to": "About the line from Adam to Israel, with the peoples of the earth and the kings of Edom.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC. The book opens with a bare list of names, from Adam through Noah's sons and the nations that came from them, then from Shem to Abraham, Ishmael, Keturah's sons, Esau and the kings and chiefs of Edom. It condenses Genesis into a single chapter, placing Israel within the whole human family before narrowing to Jacob's sons. For returning exiles, the list answered the question of who they were and where they came from.",
+   "expect": [
+    "The book begins simply with Adam and nine of his descendants down to Noah (verses 1 to 4).",
+    "Peleg is named for the dividing of the earth in his days (verse 19).",
+    "Abram, the same as Abraham, is the turning point of the list (verse 27).",
+    "Edom had kings before any king reigned in Israel (verse 43)."
+   ],
+   "key": [
+    1,
+    4,
+    19,
+    27,
+    28,
+    34,
+    43
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Moses 6:10-22",
+     "The book of Moses gives the same patriarchs from Adam to Jared and adds that they taught their children the ways of God."
+    ],
+    [
+     1,
+     4,
+     "Doctrine and Covenants 107:41-42",
+     "Modern revelation says the priesthood order came down from Adam by lineage through these same fathers."
+    ],
+    [
+     19,
+     19,
+     "Genesis 10:25",
+     "Genesis gives the same note that the earth was divided in Peleg's days."
+    ],
+    [
+     27,
+     27,
+     "Genesis 17:5",
+     "God changed Abram's name to Abraham, a father of many nations."
+    ],
+    [
+     43,
+     54,
+     "Genesis 36:31",
+     "Genesis lists the same kings of Edom who reigned before Israel had a king."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the twelve sons of Israel and the families of Judah, especially the line of David.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC. After naming Jacob's twelve sons, the Chronicler turns at once to Judah, the tribe of the kings. He traces Judah's sons through Tamar, Achan the troubler, and the line from Hezron through Boaz and Jesse to David, the seventh son. Then come the clans of Jerahmeel and Caleb, including an Egyptian servant who married into the family, and the towns they founded. Starting with Judah shows where the book's heart lies: David and his house.",
+   "expect": [
+    "Judah comes first among the tribes, though he was not the firstborn (verses 3 to 4).",
+    "Achar, called Achan in Joshua, is remembered as the troubler of Israel (verse 7).",
+    "The line runs from Nahshon through Boaz and Obed to Jesse and David, his seventh son (verses 10 to 15).",
+    "Sheshan, having no sons, gives his daughter to his Egyptian servant Jarha, and the family line continues (verses 34 to 35)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    7,
+    12,
+    15,
+    34,
+    55
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Genesis 38:27-30",
+     "Genesis tells the birth of Pharez and Zarah, Tamar's twin sons by Judah."
+    ],
+    [
+     10,
+     15,
+     "Ruth 4:18-22",
+     "Ruth ends with the same line from Pharez to David."
+    ],
+    [
+     10,
+     15,
+     "Matthew 1:3-6",
+     "Matthew's genealogy of Jesus runs through these very names from Judah to David."
+    ],
+    [
+     7,
+     7,
+     "Joshua 7:25",
+     "Joshua asked Achan why he had troubled Israel, the source of the name the troubler of Israel."
+    ],
+    [
+     55,
+     55,
+     "Jeremiah 35:6",
+     "The house of Rechab, named here among the Kenites, later stood out for keeping their father's command."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the sons of David and the royal line of Judah through and after the exile.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC. The chapter lists David's sons born in Hebron and in Jerusalem, then the kings of Judah from Solomon to Josiah, and Josiah's sons who were the last kings. It does not stop at the exile: it carries David's line on through Jeconiah in Babylon to Zerubbabel, who led the first return, and several generations beyond. For readers after the exile, this showed that the Lord's promise to David's house had not failed.",
+   "expect": [
+    "David reigned seven and a half years in Hebron and thirty three in Jerusalem (verse 4).",
+    "Bathsheba appears as Bathshua, mother of Solomon and of Nathan (verse 5).",
+    "The kings from Solomon to Josiah are listed one after another, each as his father's son (verses 10 to 14).",
+    "Zerubbabel, leader of the return, belongs to David's line through Jeconiah (verses 17 to 19)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    10,
+    15,
+    17,
+    19
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "2 Samuel 3:2-5",
+     "Samuel lists the same six sons born to David in Hebron."
+    ],
+    [
+     10,
+     16,
+     "Matthew 1:7-12",
+     "Matthew's genealogy of Jesus follows this royal line from Solomon to Jechonias and Zorobabel."
+    ],
+    [
+     5,
+     5,
+     "Luke 3:31",
+     "Luke traces Jesus's ancestry through Nathan, another son of David by Bathsheba."
+    ],
+    [
+     17,
+     19,
+     "Ezra 3:2",
+     "Zerubbabel, son of Shealtiel (Salathiel), helped rebuild the altar after the return from Babylon."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About more families of Judah, the prayer of Jabez, and the tribe of Simeon.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC. The list of Judah's clans continues with founders of towns, craftsmen, linen workers and potters who served the king. In the middle stands Jabez, whose name recalls his mother's pain, and whose short prayer God granted. The chapter then turns to Simeon, a small tribe living within Judah's land, which spread out in Hezekiah's day to seek pasture and to settle near Mount Seir. Even a list of names pauses to show a man who called on God.",
+   "expect": [
+    "Jabez, more honorable than his brothers, asks God to bless him, widen his border and keep him from evil, and God grants it (verses 9 to 10).",
+    "Some families are known by their trade: craftsmen, linen workers and potters who worked for the king (verses 14, 21 and 23).",
+    "Mered marries Bithiah, a daughter of Pharaoh (verse 18).",
+    "Simeon's clans move out in Hezekiah's day to find good, quiet pasture (verses 39 to 41)."
+   ],
+   "key": [
+    1,
+    9,
+    10,
+    13,
+    15,
+    23,
+    27,
+    40
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Matthew 6:13",
+     "Jabez's plea to be kept from evil echoes the Lord's Prayer: deliver us from evil."
+    ],
+    [
+     13,
+     13,
+     "Judges 3:9",
+     "Othniel son of Kenaz, listed here, was the first deliverer the Lord raised up in the days of the judges."
+    ],
+    [
+     15,
+     15,
+     "Joshua 14:13-14",
+     "Caleb son of Jephunneh received Hebron because he wholly followed the Lord."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the tribes east of the Jordan: Reuben, Gad and the half tribe of Manasseh.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC, about tribes that lived in Gilead and Bashan from about 1400 to 732 BC. The chapter explains why Reuben, the firstborn, does not head the list: the birthright went to Joseph's sons, while kingship came through Judah. It traces Reuben's and Gad's families, tells of a war with the Hagarites won because the people cried to God and trusted Him, and ends with their idolatry and exile by the Assyrian kings Pul and Tiglath-pileser. The lesson of trust and of turning away is plain.",
+   "expect": [
+    "The birthright passes from Reuben to Joseph, while the chief ruler comes from Judah (verses 1 to 2).",
+    "The eastern tribes win their battle because they cry to God in the fight and trust in Him (verse 20).",
+    "The same tribes later go after other gods, and God stirs up the kings of Assyria against them (verses 25 to 26)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    18,
+    20,
+    22,
+    25,
+    26
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Genesis 49:3-4",
+     "Jacob's blessing tells why Reuben, his firstborn, lost the preeminence."
+    ],
+    [
+     1,
+     2,
+     "2 Nephi 3:4",
+     "Lehi was a descendant of Joseph, who received the birthright and great covenants from the Lord."
+    ],
+    [
+     20,
+     20,
+     "Alma 2:28",
+     "The Nephites, too, prayed mightily in battle and were strengthened by the hand of the Lord."
+    ],
+    [
+     26,
+     26,
+     "2 Kings 15:29",
+     "Kings tells of Tiglath-pileser's campaign that carried Gilead and Galilee captive to Assyria."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the tribe of Levi: the high priests, the temple singers, and the Levites' cities.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC, when the temple and its service mattered greatly. The chapter is the longest list in the opening section, showing how much the Chronicler cared about worship. It traces the high priests from Aaron to Jehozadak, who went into exile, then the three Levite clans, then the singers David appointed, Heman, Asaph and Ethan, each with a line reaching back to Levi. It closes with the cities given to the priests and Levites throughout the tribes, including the cities of refuge.",
+   "expect": [
+    "Aaron, Moses and Miriam appear as the children of Amram (verse 3).",
+    "The high priestly line runs unbroken from Aaron to the exile (verses 4 to 15).",
+    "Samuel's family appears among the Levites, and David sets singers over the service of song (verses 28 and 31 to 33).",
+    "Only Aaron and his sons offer on the altars and make atonement for Israel (verse 49)."
+   ],
+   "key": [
+    1,
+    3,
+    10,
+    15,
+    31,
+    32,
+    49,
+    57
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Exodus 6:20",
+     "Exodus names Amram and Jochebed as the parents of Aaron and Moses."
+    ],
+    [
+     49,
+     49,
+     "Doctrine and Covenants 84:18",
+     "Modern revelation says the Lord confirmed a priesthood on Aaron and his seed throughout their generations."
+    ],
+    [
+     26,
+     28,
+     "1 Samuel 1:1",
+     "Samuel's father Elkanah is traced back to Zuph, the same family line found here."
+    ],
+    [
+     53,
+     53,
+     "1 Kings 1:39",
+     "Zadok, in this priestly line, anointed Solomon king with oil from the tabernacle."
+    ],
+    [
+     57,
+     57,
+     "Joshua 20:7",
+     "Joshua appointed Hebron in Judah as one of the cities of refuge."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the northern tribes: Issachar, Benjamin, Naphtali, Manasseh, Ephraim and Asher.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC, about tribes that had been scattered by Assyria. The chapter quickly lists the families and fighting men of six tribes, partly drawn from military musters. Small stories break through: Ephraim mourns sons killed in a cattle raid and names a new son Beriah, and a daughter, Sherah, builds towns. Joshua appears as a descendant of Ephraim. Including the northern tribes shows that the Chronicler still thought of all Israel as one family.",
+   "expect": [
+    "The tribes are counted by their mighty men of valor, likely from military records (verses 2, 5 and 11).",
+    "Zelophehad, whose daughters won an inheritance, is named among Manasseh's family (verse 15).",
+    "Ephraim grieves for his slain sons and his brothers come to comfort him (verses 21 to 23).",
+    "Joshua son of Nun is traced back to Ephraim (verses 26 to 27)."
+   ],
+   "key": [
+    5,
+    14,
+    15,
+    21,
+    22,
+    24,
+    27,
+    40
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Numbers 27:1",
+     "The daughters of Zelophehad came before Moses to ask for their father's inheritance."
+    ],
+    [
+     27,
+     27,
+     "Numbers 13:16",
+     "Moses gave Oshea son of Nun the name Jehoshua, the Joshua named here."
+    ],
+    [
+     14,
+     19,
+     "Alma 10:3",
+     "Lehi, father of the Nephites, was a descendant of Manasseh, the son of Joseph."
+    ],
+    [
+     20,
+     29,
+     "Genesis 48:19",
+     "Jacob foretold that Ephraim, the younger, would become greater than Manasseh."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the tribe of Benjamin and the family of King Saul.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC. Benjamin receives a second, fuller list, because it stood with Judah, lived near Jerusalem, and returned with Judah from exile. The chapter names families who settled in Geba, Ono, Lod, Aijalon and Jerusalem, and then traces the house of Saul from Ner and Kish through Jonathan and Merib-baal for many generations. Saul's line leads straight into the next chapters, where his death opens the way for David.",
+   "expect": [
+    "Some Benjamites build towns like Ono and Lod and drive out the people of Gath (verses 12 to 13).",
+    "Saul's sons include Esh-baal, called Ishbosheth in Samuel (verse 33).",
+    "Jonathan's son is Merib-baal, the Mephibosheth whom David showed kindness (verse 34).",
+    "The chapter ends with Ulam's sons, skilled archers with many descendants (verse 40)."
+   ],
+   "key": [
+    1,
+    12,
+    28,
+    33,
+    34,
+    40
+   ],
+   "links": [
+    [
+     33,
+     33,
+     "1 Samuel 9:1-2",
+     "Samuel introduces Kish the Benjamite and his tall, choice son Saul."
+    ],
+    [
+     33,
+     33,
+     "2 Samuel 2:8",
+     "Saul's son Esh-baal appears in Samuel as Ish-bosheth, made king by Abner."
+    ],
+    [
+     34,
+     34,
+     "2 Samuel 9:6",
+     "Jonathan's son Merib-baal is Mephibosheth, who bowed before David and was treated kindly."
+    ],
+    [
+     1,
+     40,
+     "Romans 11:1",
+     "Paul, the Apostle to the Gentiles, counted himself of the tribe of Benjamin."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About those who returned from Babylon to live in Jerusalem, especially priests, Levites and gatekeepers.",
+   "where": "Written in Judah after the exile, likely about 450 to 400 BC, describing the people who resettled Jerusalem after about 538 BC. The chapter first says all Israel had been recorded by genealogy and then exiled for transgression. It then lists the returned families of Judah, Benjamin, Ephraim and Manasseh, the priests, and the Levites with their duties: guarding the gates, opening the temple each morning, keeping the vessels, mixing spices and baking the showbread. It ends by repeating Saul's family, leading into his death.",
+   "expect": [
+    "Israel's records were kept by genealogy, and the people went into exile because of transgression (verse 1).",
+    "Gatekeepers guard all four sides of the temple and open it every morning (verses 24 to 27).",
+    "David and Samuel the seer set the gatekeepers in their office (verse 22).",
+    "Singers serve day and night, free from other duties (verse 33)."
+   ],
+   "key": [
+    1,
+    2,
+    22,
+    23,
+    27,
+    32,
+    33
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 128:24",
+     "Latter-day Saints are asked to present a book of the records of their dead, worthy of all acceptation."
+    ],
+    [
+     2,
+     9,
+     "Nehemiah 11:3-4",
+     "Nehemiah gives a parallel list of the leaders of Judah and Benjamin who lived in Jerusalem."
+    ],
+    [
+     22,
+     22,
+     "1 Samuel 9:9",
+     "Samuel notes that a prophet was once called a seer, the title given Samuel here."
+    ],
+    [
+     1,
+     1,
+     "Ezra 2:62",
+     "Those who could not find their names in the genealogy were set aside from the priesthood, showing why records mattered."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the death of King Saul and his sons on Mount Gilboa.",
+   "where": "Mount Gilboa in the north of Israel, about 1010 BC. After nine chapters of names, the story proper begins with a single scene: the Philistines defeat Israel, Saul's sons fall, and the wounded Saul falls on his own sword. The Philistines hang his armor in their temple and his head in the house of Dagon, while the brave men of Jabesh-gilead rescue the bodies and fast seven days. The Chronicler skips most of Saul's reign and gives only its end, with a clear verdict on why the kingdom passed to David.",
+   "expect": [
+    "Saul and his three sons die together, and his house falls with him (verse 6).",
+    "The men of Jabesh-gilead risk their lives to give Saul an honorable burial (verses 11 to 12).",
+    "The Chronicler's verdict: Saul did not keep the word of the Lord, sought a medium, and did not inquire of the Lord (verses 13 to 14)."
+   ],
+   "key": [
+    4,
+    6,
+    10,
+    12,
+    13,
+    14
+   ],
+   "links": [
+    [
+     1,
+     12,
+     "1 Samuel 31:4-6",
+     "Samuel gives the parallel account of Saul's death with his sons and armor bearer on Gilboa."
+    ],
+    [
+     13,
+     13,
+     "1 Samuel 28:7",
+     "Saul sought out a woman with a familiar spirit when the Lord no longer answered him."
+    ],
+    [
+     13,
+     14,
+     "2 Nephi 18:19",
+     "Nephi quotes Isaiah: rather than seek those with familiar spirits, should not a people seek unto their God?"
+    ],
+    [
+     13,
+     13,
+     "1 Samuel 15:22-23",
+     "Samuel had warned Saul that obeying the voice of the Lord is better than sacrifice."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Chronicler, traditionally Ezra; David, the elders of Israel and David's mighty men.",
+   "to": "About David becoming king over all Israel, taking Jerusalem, and the warriors who stood with him.",
+   "where": "Hebron and Jerusalem, about 1003 BC. All Israel comes to David at Hebron, reminds him that the Lord called him to shepherd His people, and anoints him king as Samuel had said. David takes the stronghold of Zion from the Jebusites, and it becomes the city of David. The chapter then honors his mighty men, including the three who broke through Philistine lines to bring him water from Bethlehem. The Chronicler moves straight from Saul's death to all Israel united under David.",
+   "expect": [
+    "All Israel, not only Judah, comes to make David king, a theme the Chronicler stresses (verses 1 to 3).",
+    "David takes the castle of Zion, and Joab wins command by going up first (verses 5 to 6).",
+    "David pours out the water his men risked their lives for, as an offering to the Lord (verses 17 to 19).",
+    "Uriah the Hittite is quietly listed among the mighty men (verse 41)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    18,
+    19
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Samuel 5:1-3",
+     "Samuel gives the parallel account of the tribes coming to Hebron to anoint David."
+    ],
+    [
+     2,
+     2,
+     "Psalms 78:70-72",
+     "The Psalm tells how God took David from the sheepfolds to feed His people Israel."
+    ],
+    [
+     15,
+     19,
+     "2 Samuel 23:13-17",
+     "Samuel tells the same story of the water from the well of Bethlehem poured out to the Lord."
+    ],
+    [
+     41,
+     41,
+     "2 Samuel 11:3",
+     "Uriah the Hittite, one of David's loyal mighty men, was the husband of Bathsheba."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the men from every tribe who joined David, first at Ziklag and then at Hebron.",
+   "where": "Ziklag and Hebron, about 1012 to 1003 BC. The chapter looks back to the years when David hid from Saul and lists those who came to him: ambidextrous archers from Saul's own tribe, fierce Gadites who crossed the flooded Jordan, and men of Judah and Benjamin. When David asks whether they come in peace, the Spirit moves Amasai to pledge loyalty. Then comes a muster of all the tribes at Hebron, of one heart to make David king, ending in three days of feasting and joy.",
+   "expect": [
+    "Benjamite warriors, Saul's own kin, could sling and shoot with either hand (verse 2).",
+    "The Spirit comes upon Amasai, who answers David with words of peace and loyalty (verse 18).",
+    "Issachar's men understood the times and knew what Israel ought to do (verse 32).",
+    "All Israel comes with a perfect heart and is of one heart to make David king (verse 38)."
+   ],
+   "key": [
+    1,
+    2,
+    17,
+    18,
+    22,
+    32,
+    33,
+    38
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Samuel 27:6",
+     "Achish king of Gath gave David the town of Ziklag while he hid from Saul."
+    ],
+    [
+     17,
+     18,
+     "Mosiah 18:21",
+     "Alma asked his people to have their hearts knit together in unity and love, the same image David uses."
+    ],
+    [
+     32,
+     32,
+     "Matthew 16:3",
+     "Jesus faulted those who could read the sky but not discern the signs of the times."
+    ],
+    [
+     38,
+     38,
+     "Moses 7:18",
+     "Enoch's people were called Zion because they were of one heart and one mind."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Chronicler, traditionally Ezra; David, Uzza and the people of Israel.",
+   "to": "About David's first attempt to bring the ark of God to Jerusalem.",
+   "where": "Kirjath-jearim and the road toward Jerusalem, about 1000 BC. David consults the leaders and all the people, and together they set out to bring back the ark, which had been neglected in Saul's days. They carry it on a new cart with great music and joy, but when the oxen stumble, Uzza reaches out to steady it and is struck dead. David, angry and afraid, leaves the ark at the house of Obed-edom, which the Lord then blesses for three months. The chapter shows that zeal must be joined with the Lord's way.",
+   "expect": [
+    "David seeks the people's consent and the Lord's will before acting (verses 1 to 4).",
+    "The ark rides on a new cart, a Philistine method rather than the way the law prescribed (verse 7).",
+    "Uzza touches the ark to steady it and dies before God (verses 9 to 10).",
+    "The house of Obed-edom is blessed while the ark rests there (verse 14)."
+   ],
+   "key": [
+    3,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "2 Samuel 6:6-7",
+     "Samuel gives the parallel account of Uzzah's death beside the ark."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 85:8",
+     "Modern revelation uses steadying the ark as an image for one who takes on what God has not appointed him to do."
+    ],
+    [
+     7,
+     7,
+     "Numbers 4:15",
+     "The law said the Kohathites must carry the holy things and not touch them, lest they die."
+    ],
+    [
+     13,
+     14,
+     "2 Samuel 6:11",
+     "Samuel also tells how the Lord blessed Obed-edom and all his household."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The Chronicler, traditionally Ezra; David, Hiram king of Tyre and the Philistines.",
+   "to": "About David's house and family in Jerusalem and his victories over the Philistines.",
+   "where": "Jerusalem and the valley of Rephaim, about 1000 BC. Hiram of Tyre sends cedar and craftsmen to build David a house, and David sees that the Lord has established his kingdom for the sake of His people. His family grows in Jerusalem. When the Philistines attack, David asks God before each battle and follows the different answers he receives, once to go straight up and once to circle behind and wait for the sound in the treetops. The chapter shows a king who inquires of the Lord, in contrast to Saul.",
+   "expect": [
+    "David understands his kingdom was lifted up for the sake of Israel, not for himself (verse 2).",
+    "David inquires of God before battle and is told to go up (verse 10).",
+    "The second time God gives a different plan: wait for the sound of marching in the mulberry trees (verses 14 to 15).",
+    "David burns the idols the Philistines left behind (verse 12)."
+   ],
+   "key": [
+    2,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17
+   ],
+   "links": [
+    [
+     8,
+     16,
+     "2 Samuel 5:19-25",
+     "Samuel gives the parallel account of the two battles in the valley of Rephaim."
+    ],
+    [
+     10,
+     14,
+     "Alma 43:23",
+     "Captain Moroni sent to the prophet Alma to inquire of the Lord where the enemy armies would go."
+    ],
+    [
+     11,
+     11,
+     "Isaiah 28:21",
+     "Isaiah recalls the Lord rising up as at Mount Perazim to do His strange work."
+    ],
+    [
+     1,
+     1,
+     "1 Kings 5:1",
+     "Hiram, ever a lover of David, later supplied Solomon too for the temple."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The Chronicler, traditionally Ezra; David, the priests and the Levites.",
+   "to": "About the second, successful bringing of the ark to Jerusalem.",
+   "where": "Jerusalem, about 1000 BC, three months after Uzza's death. David prepares a tent for the ark and this time follows the law: only Levites will carry it, on their shoulders with poles, after sanctifying themselves. He admits that the first attempt failed because they did not seek the Lord after the due order. The Levites appoint singers and players, Heman, Asaph and Ethan among them, and the ark comes up with shouting, trumpets and joy. Only Michal, watching from a window, despises David as he dances.",
+   "expect": [
+    "David now insists that only the Levites may carry the ark (verse 2).",
+    "He names the reason for the earlier breach: they did not seek the Lord after the due order (verse 13).",
+    "The Levites carry the ark on their shoulders with poles, as Moses commanded (verse 15).",
+    "Michal sees David dancing and despises him in her heart (verse 29)."
+   ],
+   "key": [
+    2,
+    12,
+    13,
+    15,
+    16,
+    26,
+    28,
+    29
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Exodus 25:14",
+     "The ark was made with rings and poles so that it could be carried by hand."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 132:8",
+     "The Lord's house is a house of order, not a house of confusion."
+    ],
+    [
+     2,
+     2,
+     "Numbers 4:15",
+     "The law gave the sons of Kohath the charge to bear the holy things."
+    ],
+    [
+     29,
+     29,
+     "2 Samuel 6:16",
+     "Samuel tells of Michal looking down and despising David as he danced before the Lord."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The Chronicler, traditionally Ezra; David, with a psalm sung by Asaph and the Levites.",
+   "to": "About the ark set in its tent, and a psalm of thanks for the Lord's covenant and goodness.",
+   "where": "Jerusalem and Gibeon, about 1000 BC. With the ark resting in its tent, David offers sacrifices, blesses the people and gives every man and woman bread, meat and raisins. He appoints Levites to minister and praise before the ark continually, and gives Asaph a psalm of thanks made of parts of three later Psalms: remember the covenant with Abraham, sing to the Lord all the earth, and give thanks for His mercy endures forever. Meanwhile the priests keep the daily offerings at the tabernacle at Gibeon.",
+   "expect": [
+    "David blesses the people and gives every person food, both men and women (verses 2 to 3).",
+    "The psalm calls Israel to remember the covenant made with Abraham, Isaac and Jacob (verses 15 to 17).",
+    "All the earth is invited to worship the Lord in the beauty of holiness (verse 29).",
+    "The refrain of thanks: the Lord is good, and His mercy endures forever (verses 34 and 41)."
+   ],
+   "key": [
+    4,
+    8,
+    11,
+    15,
+    29,
+    34,
+    36
+   ],
+   "links": [
+    [
+     8,
+     22,
+     "Psalms 105:1-2",
+     "The first part of David's psalm appears again as the opening of Psalm 105."
+    ],
+    [
+     23,
+     33,
+     "Psalms 96:1",
+     "The middle of the psalm, calling all the earth to sing, matches Psalm 96."
+    ],
+    [
+     34,
+     36,
+     "Psalms 106:47-48",
+     "The closing plea to be gathered and the blessing with Amen match the end of Psalm 106."
+    ],
+    [
+     7,
+     9,
+     "Doctrine and Covenants 25:12",
+     "The Lord says the song of the righteous is a prayer to Him, answered with blessings."
+    ],
+    [
+     22,
+     22,
+     "1 Samuel 24:6",
+     "David himself refused to harm the Lord's anointed when Saul was in his power."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The Chronicler, traditionally Ezra; the Lord speaking through Nathan the prophet, and David in prayer.",
+   "to": "About the Lord's covenant to build David a lasting house and David's humble prayer of thanks.",
+   "where": "Jerusalem, about 995 BC. Living in a cedar palace, David wants to build a house for the ark, and Nathan at first agrees. That night the Lord tells Nathan that David will not build the temple; instead the Lord will build David a house, a lasting dynasty, and David's son will build the temple and reign on a throne established forever. David sits before the Lord in wonder and gratitude. This promise is the center of the Chronicler's message and a root of the hope for the Messiah, the Son of David.",
+   "expect": [
+    "The Lord turns David's offer around: He will build David a house (verse 10).",
+    "David's son will build the temple, and his throne will be established forever (verses 11 to 14).",
+    "Unlike Samuel, Chronicles omits the warning about chastening the king, keeping the focus on the promise (verse 13).",
+    "David asks, Who am I, and marvels that God has spoken of his house for a great while to come (verses 16 to 17)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    10,
+    12,
+    14,
+    16,
+    27
+   ],
+   "links": [
+    [
+     11,
+     14,
+     "2 Samuel 7:12-16",
+     "Samuel records the same covenant, including the warning that the king would be chastened if he sinned."
+    ],
+    [
+     11,
+     14,
+     "Luke 1:32-33",
+     "Gabriel told Mary that the Lord would give her son the throne of His father David forever."
+    ],
+    [
+     12,
+     14,
+     "2 Nephi 19:7",
+     "Nephi quotes Isaiah's promise of a child whose reign on David's throne will have no end."
+    ],
+    [
+     13,
+     13,
+     "Hebrews 1:5",
+     "Hebrews applies I will be to him a Father, and he shall be to me a Son to Christ."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About David's victories over the surrounding nations and the officers of his kingdom.",
+   "where": "Israel and its neighbors, about 990 BC. In a quick summary, David subdues the Philistines, Moab, Hadarezer of Zobah, the Syrians of Damascus and Edom, and receives gifts and tribute. He dedicates the captured gold, silver and bronze to the Lord, and the bronze later becomes Solomon's sea, pillars and temple vessels. The chapter ends with David reigning with justice and the list of his officials. Twice the writer says the Lord preserved David wherever he went.",
+   "expect": [
+    "David lames most of the captured chariot horses and keeps only a hundred chariots (verse 4).",
+    "The refrain: the Lord preserved David wherever he went (verses 6 and 13).",
+    "Captured bronze is set aside and later used for the temple's sea and pillars (verse 8).",
+    "David reigns over all Israel and does judgment and justice for all his people (verse 14)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     1,
+     13,
+     "2 Samuel 8:1-2",
+     "Samuel gives the parallel summary of David's wars, beginning with the Philistines and Moab."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 17:16",
+     "The law warned Israel's king not to multiply horses for himself."
+    ],
+    [
+     8,
+     8,
+     "1 Kings 7:23",
+     "Solomon cast the great bronze sea, made in part from the bronze David captured."
+    ],
+    [
+     14,
+     14,
+     "Jeremiah 23:5",
+     "Jeremiah foretold a righteous Branch of David who would execute judgment and justice in the earth."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The Chronicler, traditionally Ezra; David, Hanun king of Ammon, Joab and Abishai.",
+   "to": "About the insult to David's messengers and the war with Ammon and Syria that followed.",
+   "where": "Ammon, Medeba and lands beyond the Jordan, about 990 BC. David sends comforters to Hanun of Ammon after his father's death, but Hanun's princes call them spies, and Hanun shames them by shaving them and cutting their garments. Ammon hires a large Syrian army. Joab divides his forces with his brother Abishai, promises mutual help, and urges courage for the people and the cities of God. Both enemy armies flee, and when Syria regroups David defeats it, and Hadarezer's servants make peace.",
+   "expect": [
+    "David's kindness is twisted into suspicion by Hanun's advisers (verses 2 to 3).",
+    "David spares his men further shame: they wait at Jericho until their beards grow back (verse 5).",
+    "Joab's charge to be of good courage and leave the outcome to the Lord (verses 12 to 13).",
+    "Syria makes peace with David and stops helping Ammon (verse 19)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    12,
+    13,
+    19
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "2 Samuel 10:4-5",
+     "Samuel tells the same story of the shamed messengers waiting at Jericho."
+    ],
+    [
+     12,
+     13,
+     "2 Samuel 10:12",
+     "Joab's words of courage for our people and the cities of our God appear in Samuel too."
+    ],
+    [
+     13,
+     13,
+     "Alma 46:12",
+     "Captain Moroni rallied the Nephites in memory of their God, religion, freedom, peace and families."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The Chronicler, traditionally Ezra; Joab, David and his warriors.",
+   "to": "About the capture of Rabbah and victories over Philistine giants.",
+   "where": "Rabbah of Ammon and Philistine Gath, about 990 BC and after. In the spring, when kings went to war, Joab besieges and destroys Rabbah, and David takes the heavy gold crown of its king and forces its people to labor. The chapter then tells of three Philistine giants, kin of Goliath, killed by David's men, including one with six fingers on each hand. Notably, the Chronicler passes over the story of David and Bathsheba, which in Samuel happens during this very siege, and keeps the focus on David as the founder of the temple.",
+   "expect": [
+    "David stays in Jerusalem while Joab leads the army, the setting of the Bathsheba story Chronicles leaves out (verse 1).",
+    "The crown of Ammon's king weighs a talent of gold and is set on David's head (verse 2).",
+    "Elhanan kills Lahmi, Goliath's brother, whose spear was like a weaver's beam (verse 5).",
+    "A giant with six fingers and six toes is killed by David's nephew Jonathan (verses 6 to 7)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "2 Samuel 11:1",
+     "Samuel uses the same opening, then tells of David and Bathsheba, which Chronicles omits."
+    ],
+    [
+     2,
+     2,
+     "2 Samuel 12:30",
+     "Samuel also records the talent of gold crown placed on David's head."
+    ],
+    [
+     5,
+     5,
+     "1 Samuel 17:7",
+     "Goliath's own spear was like a weaver's beam, the same description used for his brother's."
+    ],
+    [
+     5,
+     5,
+     "2 Samuel 21:19",
+     "Samuel's parallel names Elhanan as slayer of Goliath's brother at Gob."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The Chronicler, traditionally Ezra; David, Joab, Gad the seer, the angel of the Lord and Ornan the Jebusite.",
+   "to": "About David's census, the plague that followed, and the purchase of Ornan's threshing floor.",
+   "where": "Jerusalem, near the end of David's reign, about 975 BC. Satan provokes David to number Israel, and Joab objects, but the king insists. God is displeased, and David confesses. Offered three judgments, David chooses to fall into the Lord's hands, and a plague follows. When the angel stands over Jerusalem with a drawn sword, David pleads for the people and is told to build an altar on Ornan's threshing floor. He insists on paying full price, and the Lord answers by fire. This spot becomes the site of the temple.",
+   "expect": [
+    "Chronicles says Satan provoked David, where Samuel speaks of the Lord's anger moving him (verse 1).",
+    "David chooses to fall into the Lord's hands, for His mercies are great (verse 13).",
+    "David takes the blame on himself and pleads for the people, his sheep (verse 17).",
+    "He will not offer to the Lord what costs him nothing (verse 24), and the Lord answers by fire (verse 26)."
+   ],
+   "key": [
+    1,
+    8,
+    13,
+    15,
+    16,
+    17,
+    24,
+    26
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "2 Samuel 24:1",
+     "Samuel's version says the Lord's anger moved David, so the two accounts are worth comparing."
+    ],
+    [
+     22,
+     25,
+     "2 Samuel 24:24",
+     "Samuel records David's refusal to offer burnt offerings that cost him nothing."
+    ],
+    [
+     18,
+     28,
+     "2 Chronicles 3:1",
+     "Solomon built the temple on Mount Moriah, at the very threshing floor of Ornan."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 97:8",
+     "Those who are willing to observe their covenants by sacrifice are accepted of the Lord."
+    ],
+    [
+     26,
+     26,
+     "1 Kings 18:38",
+     "Fire from the Lord also fell on Elijah's sacrifice at Mount Carmel."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The Chronicler, traditionally Ezra; King David speaking to Solomon and the leaders of Israel.",
+   "to": "About David's preparations for the temple and his charge to Solomon to build it.",
+   "where": "Jerusalem, late in David's reign, about 970 BC. Having named Ornan's threshing floor as the place of the Lord's house and altar, David gathers stonecutters, iron, bronze and cedar in great amounts, because Solomon is young and the house must be glorious. He explains that the Lord forbade him to build because he had shed much blood, and that Solomon, a man of rest whose name suggests peace, will build it. He charges Solomon to keep the law, be strong and courageous, and he urges the princes to help.",
+   "expect": [
+    "David marks the place: this is the house of the Lord and the altar for Israel (verse 1).",
+    "David was not allowed to build because he had shed much blood; Solomon will be a man of rest (verses 8 to 9).",
+    "Prosperity depends on keeping the law given through Moses: be strong and of good courage (verse 13).",
+    "David gathers materials in his trouble and tells Solomon to arise and be doing (verses 14 to 16)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    9,
+    10,
+    13,
+    16,
+    19
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "1 Kings 5:3-4",
+     "Solomon later told Hiram that David could not build because of wars, while he himself had rest."
+    ],
+    [
+     13,
+     13,
+     "Joshua 1:6-7",
+     "The Lord gave Joshua the same charge: be strong and courageous and keep the law of Moses."
+    ],
+    [
+     14,
+     16,
+     "Doctrine and Covenants 109:5",
+     "The early Saints built the Kirtland Temple through great tribulation and out of their poverty."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 88:119",
+     "The Lord commanded His latter-day people to prepare every needful thing and establish a house of God."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The Chronicler, traditionally Ezra; King David organizing the Levites.",
+   "to": "About the numbering and duties of the Levites as David prepares for the temple.",
+   "where": "Jerusalem, at the end of David's life, about 970 BC. David makes Solomon king and gathers the leaders, priests and Levites. The Levites are counted and divided among the three clans of Gershon, Kohath and Merari, with tasks in the temple work, as officers and judges, as gatekeepers and as musicians. Since the ark has come to rest and the tabernacle no longer needs carrying, David sets new duties: helping the priests, caring for the bread and offerings, and standing every morning and evening to thank and praise the Lord.",
+   "expect": [
+    "Aaron and his sons are set apart to sanctify the most holy things and to bless in the Lord's name forever (verse 13).",
+    "Moses's own sons are counted among the ordinary Levites, not the priests (verse 14).",
+    "With the Lord giving rest, the Levites no longer carry the tabernacle (verses 25 to 26).",
+    "Levites stand every morning and evening to thank and praise the Lord (verse 30)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    13,
+    14,
+    26,
+    28,
+    30
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Numbers 6:23-27",
+     "Aaron and his sons were given the priestly blessing to put the Lord's name on Israel."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 107:13",
+     "The lesser priesthood is called the Priesthood of Aaron because it was conferred on Aaron and his seed."
+    ],
+    [
+     3,
+     3,
+     "Numbers 4:3",
+     "In Moses's day Levites served from thirty years old, the age David first counted from."
+    ],
+    [
+     30,
+     30,
+     "Alma 37:37",
+     "Alma counsels us to let our hearts be full of thanks to God each morning and to pray at night."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The Chronicler, traditionally Ezra; King David with Zadok and Ahimelech.",
+   "to": "About the twenty four divisions of priests and the remaining Levite families.",
+   "where": "Jerusalem, about 970 BC. With help from Zadok of Eleazar's line and Ahimelech of Ithamar's line, David divides the descendants of Aaron into twenty four courses. Lots decide the order, with a Levite scribe recording them before the king and leaders, so that each course takes its turn serving in the temple. The other Levite families also cast lots. These courses lasted for centuries: in the New Testament Zacharias, father of John the Baptist, served in the course of Abijah, the eighth listed here.",
+   "expect": [
+    "Nadab and Abihu died without sons, so the priesthood passes through Eleazar and Ithamar (verse 2).",
+    "The order of service is set by lot, fairly, for great and small families alike (verses 5 and 31).",
+    "The eighth lot falls to Abijah, the course of Zacharias in Luke (verse 10).",
+    "Each course serves according to the order the Lord gave Aaron (verse 19)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    19,
+    31
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Luke 1:5",
+     "Zacharias, father of John the Baptist, was a priest of the course of Abia, that is Abijah."
+    ],
+    [
+     2,
+     2,
+     "Leviticus 10:1-2",
+     "Nadab and Abihu died before the Lord after offering strange fire."
+    ],
+    [
+     5,
+     5,
+     "Acts 1:26",
+     "The apostles also cast lots, with prayer, when Matthias was chosen."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 107:99",
+     "Every man is to learn his duty and act in the office to which he is appointed."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The Chronicler, traditionally Ezra; King David with the leaders of the singers.",
+   "to": "About the families of Asaph, Heman and Jeduthun and the twenty four courses of temple musicians.",
+   "where": "Jerusalem, about 970 BC. David and his captains set apart the sons of Asaph, Heman and Jeduthun to prophesy with harps, lyres and cymbals, giving thanks and praising the Lord. Heman is called the king's seer, and God blessed him with fourteen sons and three daughters. Two hundred eighty eight trained singers are divided into twenty four courses of twelve by lot, small and great, teacher and student together. Temple music here is treated as a form of prophecy and worship, not mere performance.",
+   "expect": [
+    "The musicians are said to prophesy with their instruments (verses 1 to 3).",
+    "Heman, the king's seer, has fourteen sons and three daughters who all serve in song (verses 5 to 6).",
+    "Lots are cast with no favor shown, the teacher alongside the scholar (verse 8).",
+    "Twenty four courses of twelve singers match the twenty four courses of priests (verses 9 to 31)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "1 Samuel 10:5",
+     "Saul met a company of prophets coming down with lyre, tambourine, flute and harp."
+    ],
+    [
+     1,
+     7,
+     "Doctrine and Covenants 25:12",
+     "The song of the righteous is a prayer to the Lord, answered with a blessing."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 88:122",
+     "In the School of the Prophets each was to speak in turn so that all might be edified of all."
+    ],
+    [
+     6,
+     7,
+     "Colossians 3:16",
+     "Paul urges Saints to teach one another in psalms, hymns and spiritual songs."
+    ]
+   ]
+  },
+  "26": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the temple gatekeepers, the keepers of the treasuries, and Levite officers and judges.",
+   "where": "Jerusalem and the lands of Israel, about 970 BC. Gatekeepers from the families of Korah, Obed-edom and Merari are assigned by lot to the four sides of the temple, with posts at the storehouse and the causeway. Obed-edom, who once sheltered the ark, has a large family because God blessed him. Other Levites oversee the treasuries, including gifts dedicated from the spoils of war by Samuel, Saul, Abner, Joab and David. Still others serve as officers and judges both west and east of the Jordan, in matters of the Lord and of the king.",
+   "expect": [
+    "Obed-edom's many sons are a sign that God blessed him (verses 4 to 5).",
+    "Lots are cast for every gate, small and great alike (verse 13).",
+    "Spoils of war are dedicated to maintain the house of the Lord (verses 26 to 28).",
+    "Levites serve in the business of the Lord and the service of the king across the land (verses 30 and 32)."
+   ],
+   "key": [
+    1,
+    5,
+    12,
+    13,
+    20,
+    27,
+    30,
+    32
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "2 Samuel 6:11",
+     "The Lord blessed Obed-edom and all his household while the ark stayed in his house."
+    ],
+    [
+     12,
+     16,
+     "Psalms 84:10",
+     "A psalmist would rather be a doorkeeper in the house of God than dwell with the wicked."
+    ],
+    [
+     24,
+     24,
+     "Exodus 2:22",
+     "Moses named his son Gershom because he was a stranger in a strange land."
+    ],
+    [
+     26,
+     27,
+     "Doctrine and Covenants 119:2",
+     "Tithing in this dispensation is given for building the Lord's house and other sacred purposes."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About David's army divisions, the leaders of the tribes, and the officials over his property and court.",
+   "where": "Israel under David, about 970 BC. Twelve divisions of twenty four thousand men each serve the king one month a year, led mostly by mighty men from chapter 11 such as Benaiah and Asahel. Then come the leaders of each tribe, a note that David did not count those under twenty because the Lord promised to make Israel as many as the stars, and a reminder that Joab's census was never finished. The chapter ends with stewards over treasuries, fields, vineyards, olive trees, herds and flocks, and David's counselors.",
+   "expect": [
+    "A rotating army: each division serves one month of the year (verses 1 to 15).",
+    "David does not count those under twenty, trusting the promise of countless descendants (verse 23).",
+    "Joab's census was stopped by wrath and left out of the official chronicles (verse 24).",
+    "Ahithophel and Hushai, later on opposite sides in Absalom's revolt, appear as the king's counselor and friend (verse 33)."
+   ],
+   "key": [
+    1,
+    6,
+    16,
+    22,
+    23,
+    24,
+    31,
+    33
+   ],
+   "links": [
+    [
+     23,
+     23,
+     "Genesis 15:5",
+     "The Lord told Abraham to count the stars, if he could, for so his seed would be."
+    ],
+    [
+     23,
+     23,
+     "Abraham 3:14",
+     "In the book of Abraham the Lord promises to multiply Abraham's seed beyond counting."
+    ],
+    [
+     25,
+     31,
+     "Doctrine and Covenants 104:13",
+     "The Lord makes every man accountable as a steward over earthly blessings."
+    ],
+    [
+     33,
+     33,
+     "2 Samuel 15:31",
+     "When Ahithophel joined Absalom, David prayed that his counsel would be turned to foolishness."
+    ]
+   ]
+  },
+  "28": {
+   "who": "The Chronicler, traditionally Ezra; King David addressing Israel's leaders and Solomon.",
+   "to": "About David's public charge to Solomon and the handing over of the temple plans.",
+   "where": "Jerusalem, about 970 BC, before an assembly of all Israel's leaders. David stands and explains that the Lord chose Judah, then his family, then him, and from his many sons chose Solomon to sit on the throne of the kingdom of the Lord. He urges all to keep the commandments and charges Solomon to know God and serve Him with a whole heart and a willing mind. Then he hands Solomon the plans for the temple, received by the Spirit and in writing from the Lord, and repeats his charge to be strong.",
+   "expect": [
+    "Solomon sits on the throne of the kingdom of the Lord, a reminder of who the true King is (verse 5).",
+    "The promise is conditional: if Solomon is constant in keeping the commandments (verse 7).",
+    "Serve God with a perfect heart and a willing mind, for He searches all hearts (verse 9).",
+    "David received the temple plan by the Spirit and in writing from the Lord's hand (verses 12 and 19)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    9,
+    10,
+    12,
+    19,
+    20
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Doctrine and Covenants 64:34",
+     "The Lord requires the heart and a willing mind, the same pairing David gives Solomon."
+    ],
+    [
+     9,
+     9,
+     "Jeremiah 29:13",
+     "Those who seek the Lord with all their heart will find Him."
+    ],
+    [
+     11,
+     19,
+     "Exodus 25:40",
+     "Moses was told to make the tabernacle after the pattern shown him on the mount."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 95:14",
+     "The Kirtland Temple was to be built after the manner the Lord would show."
+    ],
+    [
+     20,
+     20,
+     "Joshua 1:5",
+     "The Lord promised Joshua He would not fail him nor forsake him, as David promises Solomon."
+    ]
+   ]
+  },
+  "29": {
+   "who": "The Chronicler, traditionally Ezra; King David, the leaders of Israel and the congregation.",
+   "to": "About the people's willing offerings for the temple, David's prayer of praise, Solomon's anointing and David's death.",
+   "where": "Jerusalem, about 970 BC. David gives his own treasure for the temple and asks who will consecrate their service; the leaders and people give gold, silver, bronze, iron and jewels, and all rejoice because they gave willingly. David blesses the Lord in one of the Bible's great prayers: all things come from God, and we give Him only what is His. The next day there are sacrifices and feasting, Solomon is anointed again, and he sits on the throne of the Lord. David dies full of days after forty years as king.",
+   "expect": [
+    "David asks who is willing to consecrate his service to the Lord this day (verse 5).",
+    "The joy comes from giving willingly and with a perfect heart (verse 9).",
+    "David's praise: greatness, power, glory and the kingdom are the Lord's (verse 11).",
+    "All things come of thee, and of thine own have we given thee (verse 14)."
+   ],
+   "key": [
+    3,
+    5,
+    9,
+    11,
+    14,
+    15,
+    17,
+    23
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Matthew 6:13",
+     "The Lord's Prayer closes with a doxology much like David's: thine is the kingdom, the power and the glory."
+    ],
+    [
+     14,
+     16,
+     "Mosiah 4:21",
+     "King Benjamin taught that we depend on God for all that we have and are."
+    ],
+    [
+     9,
+     9,
+     "Moroni 7:8",
+     "Mormon teaches that a gift given grudgingly counts for nothing before God."
+    ],
+    [
+     15,
+     15,
+     "Hebrews 11:13",
+     "The faithful confessed that they were strangers and pilgrims on the earth."
+    ],
+    [
+     26,
+     28,
+     "1 Kings 2:10-12",
+     "Kings gives the same forty year reign and Solomon taking his father's throne."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

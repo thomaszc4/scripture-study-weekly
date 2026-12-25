@@ -1,0 +1,341 @@
+{
+ "schema": 1,
+ "book": "Solomon's Song",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A book of love poetry between a bride and her beloved, titled as Solomon's, which the Joseph Smith Translation manuscript says is not inspired scripture.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; the title links it to Solomon (1:1)"
+   ],
+   [
+    "When",
+    "Uncertain; traditionally Solomon's reign, about 950 BC, though many scholars date it later"
+   ],
+   [
+    "Where",
+    "Israel, with places such as Jerusalem, Lebanon, En-gedi and Gilead"
+   ],
+   [
+    "Joseph Smith Translation",
+    "Joseph Smith's manuscript notes that the Songs of Solomon are not inspired writings"
+   ],
+   [
+    "Length",
+    "8 chapters"
+   ]
+  ],
+  "setting": "The Song of Solomon, also called the Song of Songs, is a set of Hebrew love poems. A young woman, a group called the daughters of Jerusalem, and her beloved speak in turn, praising one another with images drawn from gardens, vineyards, spices and the hills of Israel. The book never mentions God by name. Its title connects it with Solomon, who is said to have written over a thousand songs, but the author and date are unknown. Jewish tradition came to read it as a picture of the Lord and Israel, and many Christians read it as Christ and the Church. While working on his inspired revision of the Bible, Joseph Smith noted in his manuscript that the Songs of Solomon are not inspired writings, and the Church's Bible Dictionary repeats that note. Latter-day Saints therefore read it as part of the Bible's history and literature rather than as revelation, while appreciating its celebration of faithful married love. One phrase from it is used in modern revelation to describe the Church.",
+  "themes": [
+   "Mutual delight between a bride and her beloved (2:16; 6:3).",
+   "Patience in love: do not stir up love until it pleases (2:7; 8:4).",
+   "Faithful, exclusive devotion, pictured as a garden enclosed (4:12).",
+   "Love strong as death that many waters cannot quench (8:6 to 7).",
+   "A phrase later used for the Church: fair as the moon, clear as the sun (6:10)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Longing and spring",
+    "The bride longs for her beloved, and he calls her to come away in the springtime."
+   ],
+   [
+    3,
+    4,
+    "Seeking and the wedding",
+    "She seeks him by night, Solomon's procession arrives, and the groom praises his bride."
+   ],
+   [
+    5,
+    6,
+    "Lost and found",
+    "She hesitates, loses him, searches the city and describes him to her friends."
+   ],
+   [
+    7,
+    8,
+    "Love strong as death",
+    "Mutual praise and a closing poem on the strength and worth of love."
+   ]
+  ],
+  "expect": [
+   "The Joseph Smith Translation manuscript says the book is not inspired, so read it as literature in the Bible rather than as prophecy.",
+   "Speakers change without notice; most modern translations add labels for the bride, the groom and the friends.",
+   "Rich imagery of plants, spices and animals from the land of Israel."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "A young woman who loves her beloved, with replies from him and from her companions.",
+   "to": "Her beloved, who is called a king and a shepherd, and the daughters of Jerusalem.",
+   "where": "The poems open with a title linking them to Solomon. The woman longs for her beloved's love, which she calls better than wine. She speaks of her skin darkened by working in the family vineyards, and asks where he pastures his flock. The two praise each other with images of jewels, spices and cedar beams. As with the whole book, the Joseph Smith Translation manuscript notes that it is not an inspired writing.",
+   "expect": [
+    "The title, the song of songs, a Hebrew way of saying the finest song (verse 1).",
+    "Her plea to the daughters of Jerusalem not to look down on her sunburned skin (verses 5 to 6).",
+    "The two lovers praising each other in turn (verses 15 to 16)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    15
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Kings 4:32",
+     "Solomon is said to have spoken three thousand proverbs and written a thousand and five songs."
+    ],
+    [
+     0,
+     0,
+     "Moses 3:24",
+     "Scripture honors the love of husband and wife, who leave father and mother and become one flesh."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The young woman, quoting her beloved's words to her.",
+   "to": "Her beloved and the daughters of Jerusalem.",
+   "where": "The woman compares herself to a flower of Sharon and a lily, and her beloved to an apple tree giving shade. She asks the daughters of Jerusalem not to awaken love before its time. Then she hears him coming over the hills, calling her to rise and come away, for winter is past and spring has come. The chapter is known for its gentle pictures of spring in the land of Israel.",
+   "expect": [
+    "The rose of Sharon and the lily of the valleys (verse 1).",
+    "The refrain not to stir up love until it pleases (verse 7).",
+    "The spring song: winter is past and the flowers appear (verses 10 to 13).",
+    "My beloved is mine, and I am his (verse 16)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    10,
+    11,
+    16
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Isaiah 35:1-2",
+     "Isaiah pictures the desert blossoming as the rose, with the beauty of Carmel and Sharon."
+    ],
+    [
+     11,
+     13,
+     "Matthew 24:32",
+     "Jesus uses the same sign of spring, the fig tree putting forth tender leaves, in His parable."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The young woman, and then a narrator describing Solomon's procession.",
+   "to": "The daughters of Jerusalem and the daughters of Zion.",
+   "where": "By night the woman seeks her beloved through the city streets, asks the watchmen, and at last finds him and will not let him go. She repeats her plea not to awaken love early. The scene then shifts to a grand procession coming up from the wilderness, with Solomon's carriage guarded by sixty mighty men. The chapter ends on the day of the king's wedding, when his mother crowned him.",
+   "expect": [
+    "Seeking and finding the one whom my soul loveth (verses 1 to 4).",
+    "Solomon's carriage of cedar, silver and gold (verses 9 to 10).",
+    "The king crowned on the day of his wedding (verse 11)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    11
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Proverbs 8:17",
+     "Wisdom says that those who seek her early will find her, a similar pattern of seeking and finding."
+    ],
+    [
+     11,
+     11,
+     "1 Kings 3:1",
+     "The historical books record Solomon's marriage alliance with the daughter of Pharaoh."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The groom, with a brief reply from the bride at the end.",
+   "to": "His bride, whom he calls my sister, my spouse.",
+   "where": "The groom praises his bride from head to toe using images from the land: flocks on Gilead, the tower of David, pomegranates and lilies. He calls her to come with him from the mountains of Lebanon. He then pictures her as a garden enclosed and a sealed fountain, full of fruits and spices, a picture of faithful and exclusive love. In the last verse she invites him into the garden.",
+   "expect": [
+    "A poem of praise using pictures from Israel's hills and towns (verses 1 to 5).",
+    "There is no spot in thee (verse 7).",
+    "A garden enclosed and a fountain sealed, symbols of faithfulness (verse 12)."
+   ],
+   "key": [
+    1,
+    7,
+    9,
+    12,
+    15,
+    16
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Ephesians 5:25-27",
+     "Paul pictures Christ presenting His Church to Himself without spot or wrinkle."
+    ],
+    [
+     12,
+     15,
+     "Proverbs 5:15-18",
+     "Proverbs also uses a well and fountain kept for oneself as a picture of faithful marriage."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The bride, with questions from the daughters of Jerusalem.",
+   "to": "Her beloved and her friends in Jerusalem.",
+   "where": "The chapter opens with the groom in his garden. Then the bride, half asleep, hears her beloved knocking but delays opening the door. When she rises, he is gone. She searches the city, is mistreated by the watchmen, and asks her friends to tell him she is faint with love. When they ask what makes him special, she describes him in glowing terms as the chief among ten thousand.",
+   "expect": [
+    "The beloved knocking at the door at night (verse 2).",
+    "Her delay and his absence when she finally opens (verses 3 to 6).",
+    "Her description of him as the chiefest among ten thousand (verses 10 to 16)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    8,
+    10,
+    16
+   ],
+   "links": [
+    [
+     2,
+     6,
+     "Revelation 3:20",
+     "The risen Lord stands at the door and knocks, promising to come in to all who open."
+    ],
+    [
+     6,
+     6,
+     "Jeremiah 29:13",
+     "The Lord promises to be found by those who search for Him with all their heart."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The bride, the groom and the daughters of Jerusalem in turn.",
+   "to": "The bride, called the Shulamite, and her friends.",
+   "where": "The friends offer to help find the beloved, and the bride answers that he has gone down to his garden and that they belong to each other. The groom again praises her beauty and says that among many queens his dove is the only one. A striking line asks who looks forth like the dawn, fair as the moon, clear as the sun and awesome as an army with banners, words the Lord later used in modern revelation for His Church.",
+   "expect": [
+    "I am my beloved's, and my beloved is mine (verse 3).",
+    "My dove, my undefiled, is but one (verse 9).",
+    "Fair as the moon, clear as the sun, and terrible as an army with banners (verse 10)."
+   ],
+   "key": [
+    3,
+    4,
+    9,
+    10,
+    13
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Doctrine and Covenants 5:14",
+     "The Lord describes His Church coming forth out of the wilderness in nearly these words."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 109:73",
+     "Joseph Smith prayed at the Kirtland Temple that the Church would shine forth fair as the moon and clear as the sun."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 105:31",
+     "The Lord asks that His army become fair as the sun and clear as the moon, with banners terrible to the nations."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The groom, then the bride.",
+   "to": "The bride, called a prince's daughter, and then the groom.",
+   "where": "The groom praises his bride once more, comparing her to a palm tree, towers and pools. She answers that she belongs to her beloved and his desire is toward her, and invites him to go out with her to the fields and vineyards in spring. Like the other chapters, it celebrates mutual love in poetic language and is read by Latter-day Saints as literature, not revelation.",
+   "expect": [
+    "Another song of praise, this time from the feet upward (verses 1 to 9).",
+    "I am my beloved's, and his desire is toward me (verse 10).",
+    "An invitation to the vineyards in spring (verses 11 to 12)."
+   ],
+   "key": [
+    1,
+    6,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Moses 4:22",
+     "After the Fall the woman's desire is toward her husband; here the man's desire is toward the woman."
+    ],
+    [
+     1,
+     9,
+     "Proverbs 5:18-19",
+     "Proverbs counsels a man to rejoice in the wife of his youth and be delighted with her love."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The bride, her brothers and her beloved.",
+   "to": "Her beloved, the daughters of Jerusalem and her family.",
+   "where": "The book closes with the bride wishing she could show her love openly and repeating her plea not to awaken love early. The best known lines come next: love is as strong as death, its flames cannot be quenched by many waters, and it cannot be bought with all a man's wealth. Her brothers speak of protecting their little sister, and the book ends with a call to the beloved to come quickly.",
+   "expect": [
+    "Set me as a seal upon thine heart (verse 6).",
+    "Love is strong as death, and many waters cannot quench it (verses 6 to 7).",
+    "Love cannot be bought with all the wealth of a house (verse 7)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    7,
+    14
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Romans 8:38-39",
+     "Paul teaches that neither death nor any other power can separate us from the love of God."
+    ],
+    [
+     7,
+     7,
+     "Moroni 7:47",
+     "Mormon teaches that charity, the pure love of Christ, endures forever."
+    ],
+    [
+     7,
+     7,
+     "1 Corinthians 13:7-8",
+     "Paul says that charity bears and endures all things and never fails."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

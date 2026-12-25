@@ -1,0 +1,1750 @@
+{
+ "schema": 1,
+ "book": "2 Chronicles",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of Solomon's temple and the kings of Judah to the exile, showing that seeking the Lord brings blessing and forsaking Him brings ruin.",
+  "facts": [
+   [
+    "Written by",
+    "Unnamed; traditionally Ezra, often called the Chronicler"
+   ],
+   [
+    "Written",
+    "Likely about 450 to 400 BC, after the return from Babylon"
+   ],
+   [
+    "Covers",
+    "About 970 to 586 BC, ending with Cyrus's decree of about 538 BC"
+   ],
+   [
+    "Length",
+    "36 chapters"
+   ]
+  ],
+  "setting": "Second Chronicles continues the one Hebrew book of Chronicles. It opens with Solomon building and dedicating the temple, then follows only the kings of Judah, David's line, after the kingdom divided about 931 BC; the northern kingdom appears mainly when it touches Judah. The Chronicler adds many stories not found in Kings, such as Jehoshaphat's choir leading the army, Hezekiah's great Passover and Manasseh's repentance. Again and again a king who seeks the Lord prospers, and one who forsakes Him suffers. The book ends with Jerusalem burned and then, after seventy years, with Cyrus of Persia's decree that the house of the Lord be rebuilt, giving the returned exiles a hopeful last word.",
+  "themes": [
+   "If my people humble themselves, pray and turn, the Lord will hear and heal (7:14).",
+   "The Lord is with you while you are with Him (15:2).",
+   "The eyes of the Lord run through the earth to strengthen the faithful (16:9).",
+   "Believe in the Lord your God, and you will be established (20:20).",
+   "Pride brings a fall, and humble repentance is heard, even for Manasseh (26:16; 33:12 to 13).",
+   "The temple at the center of national life, from its dedication to Cyrus's call to rebuild it (5:13 to 14; 36:23)."
+  ],
+  "structure": [
+   [
+    1,
+    9,
+    "Solomon and the temple",
+    "Wisdom at Gibeon, the temple built and dedicated, and Solomon's glory."
+   ],
+   [
+    10,
+    12,
+    "The kingdom divides",
+    "Rehoboam's harsh answer, the northern tribes break away, and Egypt invades."
+   ],
+   [
+    13,
+    16,
+    "Abijah and Asa",
+    "Victory by trusting the Lord, Asa's reforms, and his later reliance on men."
+   ],
+   [
+    17,
+    20,
+    "Jehoshaphat",
+    "Teaching the law, a dangerous alliance with Ahab, and deliverance through praise."
+   ],
+   [
+    21,
+    28,
+    "Judah's kings from Jehoram to Ahaz",
+    "Athaliah, Joash and the temple repaired, Uzziah's pride, and Ahaz's apostasy."
+   ],
+   [
+    29,
+    32,
+    "Hezekiah",
+    "The temple cleansed, a great Passover for all Israel, and Jerusalem saved from Assyria."
+   ],
+   [
+    33,
+    36,
+    "Manasseh to the exile",
+    "Manasseh's sin and repentance, Josiah's reforms, the fall of Jerusalem, and Cyrus's decree."
+   ]
+  ],
+  "expect": [
+   "Only the kings of Judah are followed; the northern kings appear mostly at the edges.",
+   "Prophets appear often to warn or encourage kings, and their words are quickly fulfilled.",
+   "Lehi lived in Jerusalem during the last reigns described in chapter 36, so the Book of Mormon begins in this world."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Chronicler, traditionally Ezra; Solomon and the Lord.",
+   "to": "About Solomon's worship at Gibeon, his request for wisdom, and his growing wealth.",
+   "where": "Gibeon and Jerusalem, about 970 BC, at the start of Solomon's reign. Solomon leads all Israel's leaders to Gibeon, where the tabernacle of Moses and Bezaleel's bronze altar still stood, and offers a thousand burnt offerings. That night God invites him to ask for anything. Solomon asks for wisdom and knowledge to lead so great a people, and God, pleased that he did not ask for riches, long life or his enemies' death, grants wisdom and adds wealth and honor. The chapter ends with a picture of Solomon's horses, chariots, silver and gold.",
+   "expect": [
+    "The whole congregation goes with Solomon to seek the Lord at the tabernacle (verses 3 to 6).",
+    "God says, Ask what I shall give thee (verse 7).",
+    "Solomon asks for wisdom and knowledge to serve the people, not for himself (verse 10).",
+    "God grants wisdom and adds riches and honor beyond any king (verses 11 to 12)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    7,
+    10,
+    11,
+    12,
+    15
+   ],
+   "links": [
+    [
+     7,
+     12,
+     "1 Kings 3:9-13",
+     "Kings gives the parallel account, where Solomon asks for an understanding heart to judge the people."
+    ],
+    [
+     10,
+     10,
+     "Joseph Smith—History 1:11",
+     "Joseph Smith acted on James's promise that anyone lacking wisdom may ask of God."
+    ],
+    [
+     11,
+     12,
+     "Matthew 6:33",
+     "Jesus taught to seek first the kingdom of God, and other things would be added."
+    ],
+    [
+     14,
+     17,
+     "Deuteronomy 17:16",
+     "The law warned kings not to multiply horses or send to Egypt for them, as Solomon later did."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Chronicler, traditionally Ezra; Solomon and Huram (Hiram) king of Tyre.",
+   "to": "About Solomon's agreement with Tyre for skilled workers and timber to build the temple.",
+   "where": "Jerusalem and Tyre, about 967 BC. Solomon resolves to build a house for the Lord's name and drafts tens of thousands of laborers and overseers. He writes to Huram of Tyre, who had supplied David, asking for cedar, cypress and algum timber from Lebanon and for a master craftsman. He also confesses that no house can contain God, whom even the heaven of heavens cannot hold. Huram blesses the Lord who gave David a wise son and sends Huram-abi, a skilled worker whose mother was of Dan, while the timber comes by sea to Joppa.",
+   "expect": [
+    "Solomon builds because the Lord is great above all gods (verse 5).",
+    "His humble question: who can build a house for One the heaven of heavens cannot contain (verse 6)?",
+    "A foreign king blesses the Lord God of Israel, maker of heaven and earth (verses 11 to 12).",
+    "The skilled craftsman sent from Tyre has a mother from the tribe of Dan (verses 13 to 14)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    11,
+    12,
+    14,
+    16
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "1 Kings 8:27",
+     "At the dedication Solomon again marveled that the heaven of heavens cannot contain God."
+    ],
+    [
+     3,
+     10,
+     "1 Kings 5:6",
+     "Kings records Solomon's request that Hiram's servants cut cedars in Lebanon."
+    ],
+    [
+     13,
+     14,
+     "1 Kings 7:13-14",
+     "Kings describes the same craftsman, saying his mother was a widow of Naphtali."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 124:27-28",
+     "In Nauvoo the Lord asked His people to bring their precious things and build a house for the Most High to dwell in."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About the building of the temple: its site, size, gold, cherubim, veil and pillars.",
+   "where": "Jerusalem, beginning about 966 BC, in the fourth year of Solomon's reign. Solomon builds on Mount Moriah, at Ornan's threshing floor where the Lord answered David, a place long tied to Abraham's offering of Isaac. The chapter gives the measures of the house and porch, the gold overlay, the engraved cherubim, and the Most Holy Place covered with six hundred talents of gold. Two great cherubim spread their wings across the inner room, a veil of blue, purple and crimson hangs before it, and two bronze pillars named Jachin and Boaz stand at the entrance.",
+   "expect": [
+    "The site is Mount Moriah, where the Lord appeared to David (verse 1).",
+    "Everything is overlaid with gold, and cherubim are carved on the walls (verses 5 to 7).",
+    "Two golden cherubim with wings touching span the Most Holy Place (verses 10 to 13).",
+    "A colored veil with cherubim separates the Most Holy Place (verse 14), and the pillars are named Jachin and Boaz (verse 17)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    10,
+    13,
+    14,
+    17
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Genesis 22:2",
+     "Abraham was sent to the land of Moriah to offer Isaac, linking the temple site to that great sacrifice."
+    ],
+    [
+     1,
+     2,
+     "1 Kings 6:1",
+     "Kings dates the start of building to the fourth year of Solomon, four hundred eighty years after the Exodus."
+    ],
+    [
+     10,
+     13,
+     "Exodus 25:20",
+     "The cherubim over the ark in the tabernacle also spread their wings and faced each other."
+    ],
+    [
+     14,
+     14,
+     "Matthew 27:51",
+     "At the Savior's death the veil of the temple was torn from top to bottom."
+    ],
+    [
+     3,
+     9,
+     "2 Nephi 5:16",
+     "Nephi built a temple after the manner of Solomon's, though without so many precious things."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Chronicler, traditionally Ezra; Solomon and Huram the craftsman.",
+   "to": "About the bronze altar, the great sea on twelve oxen, and the temple's furnishings of bronze and gold.",
+   "where": "Jerusalem and the Jordan valley, about 966 to 959 BC. Solomon makes a huge bronze altar and a cast bronze sea resting on twelve oxen facing the four directions, used by the priests for washing. Ten lavers wash the offerings, and ten golden lampstands and ten tables stand in the temple. Huram finishes the pillars, pomegranates and vessels, all cast in clay ground near the Jordan, with bronze too great to weigh. The golden altar, showbread tables, lamps and doors complete the house.",
+   "expect": [
+    "The sea stands on twelve oxen in groups of three facing each direction (verse 4); Latter-day Saint baptismal fonts echo this design.",
+    "The sea holds three thousand baths here, where Kings gives two thousand (verse 5).",
+    "The sea is for the priests to wash in, and the lavers are for washing the offerings (verse 6).",
+    "Ten lampstands and ten tables stand five on each side (verses 7 to 8)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     2,
+     5,
+     "1 Kings 7:23-26",
+     "Kings describes the same molten sea on twelve oxen with a brim like a lily."
+    ],
+    [
+     6,
+     6,
+     "Exodus 30:18-21",
+     "The tabernacle's bronze laver was for Aaron and his sons to wash before ministering."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 124:39",
+     "Modern revelation speaks of washings, anointings and baptisms for the dead in a house built to the Lord's name."
+    ],
+    [
+     7,
+     7,
+     "Exodus 25:31",
+     "The pattern for the golden lampstand began with the one made for the tabernacle."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Chronicler, traditionally Ezra; Solomon, the priests and the Levite singers.",
+   "to": "About bringing the ark into the finished temple and the glory of the Lord filling the house.",
+   "where": "Jerusalem, about 959 BC, at the feast of the seventh month. With the work finished and David's dedicated treasures stored, Solomon gathers the elders, and the Levites carry the ark, the tabernacle and its holy vessels to the temple. The priests set the ark beneath the cherubim's wings; inside are only the two tablets Moses placed there at Horeb. As priests, singers and trumpeters praise as one voice, saying the Lord is good and His mercy endures forever, a cloud fills the house, and the priests cannot stand to minister.",
+   "expect": [
+    "So many sheep and oxen are sacrificed they cannot be counted (verse 6).",
+    "Only the two tablets of the covenant are in the ark (verse 10).",
+    "Priests and singers make one sound in praise, as if with one voice (verse 13).",
+    "The glory of the Lord fills the house in a cloud (verses 13 to 14)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    10,
+    12,
+    13,
+    14
+   ],
+   "links": [
+    [
+     13,
+     14,
+     "1 Kings 8:10-11",
+     "Kings also tells of the cloud that kept the priests from ministering."
+    ],
+    [
+     13,
+     14,
+     "Exodus 40:34-35",
+     "The glory of the Lord filled the tabernacle in Moses's day so that he could not enter."
+    ],
+    [
+     10,
+     10,
+     "Deuteronomy 10:5",
+     "Moses put the tablets in the ark, and there they remained."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 109:37",
+     "At the Kirtland Temple dedication Joseph Smith prayed that the house would be filled with the Lord's glory."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Solomon, blessing the people and praying at the dedication of the temple, as recorded by the Chronicler.",
+   "to": "To the congregation of Israel and to the Lord God of Israel.",
+   "where": "Jerusalem, about 959 BC, before the bronze altar of the new temple. Solomon blesses the people and praises the Lord for keeping His promise to David. Then, kneeling on a bronze platform with hands spread toward heaven, he offers a long dedicatory prayer. He admits that heaven cannot contain God, yet asks Him to hear every prayer made toward this house: for justice, in defeat, drought, plague and war, for the foreigner who comes, and for His people repenting in captivity. The prayer closes by inviting the Lord into His resting place.",
+   "expect": [
+    "God honored David's desire to build even though he could not do it (verse 8).",
+    "Solomon kneels before all Israel and spreads his hands toward heaven (verse 13).",
+    "Each plea repeats a pattern: if the people pray toward this place, hear from heaven and forgive (verses 21 to 39).",
+    "The temple is open to the stranger from a far country, that all people may know the Lord's name (verses 32 to 33)."
+   ],
+   "key": [
+    8,
+    13,
+    14,
+    18,
+    21,
+    33,
+    38,
+    41
+   ],
+   "links": [
+    [
+     12,
+     13,
+     "1 Kings 8:22",
+     "Kings also shows Solomon standing before the altar with hands spread toward heaven."
+    ],
+    [
+     18,
+     18,
+     "1 Kings 8:27",
+     "The same words of wonder, that the heaven of heavens cannot contain God, appear in Kings."
+    ],
+    [
+     20,
+     21,
+     "Doctrine and Covenants 109:12",
+     "The Kirtland dedicatory prayer asks that the Lord's holy presence be continually in His house."
+    ],
+    [
+     36,
+     39,
+     "Mosiah 26:30",
+     "The Lord promises that as often as His people repent He will forgive them."
+    ],
+    [
+     41,
+     42,
+     "Psalms 132:8-10",
+     "Solomon closes with words also found in Psalm 132: arise into thy rest, thou and the ark of thy strength."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Chronicler, traditionally Ezra; Solomon, the people, and the Lord appearing to Solomon by night.",
+   "to": "About fire from heaven at the dedication, the great feast, and the Lord's promise and warning to Solomon.",
+   "where": "Jerusalem, about 959 BC. When Solomon finishes praying, fire falls from heaven on the offerings and the glory of the Lord fills the house, and all Israel bows and praises. The dedication goes on with huge sacrifices, music and a seven day feast followed by the feast of tabernacles, and the people go home glad. Later the Lord appears to Solomon by night: if His people humble themselves, pray, seek His face and turn from evil, He will heal their land. But if they turn to other gods, this temple will become a byword.",
+   "expect": [
+    "Fire from heaven consumes the offerings and the people fall on their faces in worship (verses 1 to 3).",
+    "The people go home glad and merry in heart for the Lord's goodness (verse 10).",
+    "If my people, which are called by my name, shall humble themselves: one of the Old Testament's best known promises (verse 14).",
+    "The warning: forsaking the Lord will make even this temple an astonishment and a byword (verses 19 to 22)."
+   ],
+   "key": [
+    1,
+    3,
+    10,
+    12,
+    14,
+    16,
+    19,
+    22
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Leviticus 9:24",
+     "At the first offering in the tabernacle, fire from the Lord also consumed the sacrifice and the people fell on their faces."
+    ],
+    [
+     12,
+     22,
+     "1 Kings 9:3",
+     "Kings records the same appearance of the Lord, hallowing the house and putting His name there forever."
+    ],
+    [
+     14,
+     14,
+     "3 Nephi 9:13",
+     "The risen Lord invited the Nephites to return, repent and be converted that He might heal them."
+    ],
+    [
+     20,
+     21,
+     "1 Nephi 19:14",
+     "Nephi foresaw that those who turned from the Holy One of Israel would become a hiss and a byword."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Chronicler, traditionally Ezra.",
+   "to": "About Solomon's building projects, his labor force, his worship and his ships to Ophir.",
+   "where": "Israel and lands from Hamath to the Red Sea, about 950 BC, after twenty years of building the temple and palace. Solomon builds store cities, chariot cities and fortified towns, takes Hamath-zobah and builds Tadmor in the wilderness. He puts the remaining Canaanite peoples to forced labor but makes Israelites soldiers and officers. He moves Pharaoh's daughter out of the city of David because places where the ark had been are holy. He keeps the offerings of Moses's law and David's order of priests and Levites, and sends ships with Huram's sailors to Ophir for gold.",
+   "expect": [
+    "Israelites serve as soldiers and officers rather than as forced laborers (verse 9).",
+    "Solomon keeps his Egyptian wife away from places made holy by the ark (verse 11).",
+    "He offers sacrifices by the law of Moses at the three great feasts (verse 13).",
+    "The courses of priests and Levites follow the order of David, the man of God (verse 14)."
+   ],
+   "key": [
+    1,
+    4,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16
+   ],
+   "links": [
+    [
+     4,
+     6,
+     "1 Kings 9:17-19",
+     "Kings lists the same building works, including Tadmor in the wilderness and the store cities."
+    ],
+    [
+     11,
+     11,
+     "1 Kings 3:1",
+     "Kings tells of Solomon's marriage alliance with Pharaoh and bringing his daughter to the city of David."
+    ],
+    [
+     13,
+     13,
+     "Deuteronomy 16:16",
+     "The law required Israel to appear before the Lord three times a year at these same feasts."
+    ],
+    [
+     14,
+     14,
+     "Luke 1:8-9",
+     "Zacharias served in the temple in the order of his course, an arrangement still in use a thousand years later."
+    ],
+    [
+     17,
+     18,
+     "1 Kings 9:26-28",
+     "Kings describes Solomon's navy at Ezion-geber and Hiram's sailors bringing gold from Ophir."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The Chronicler, traditionally Ezra; Solomon and the queen of Sheba.",
+   "to": "About the visit of the queen of Sheba, Solomon's wealth and fame, and his death.",
+   "where": "Jerusalem, about 950 to 931 BC. The queen of Sheba, likely from southern Arabia, comes with spices, gold and hard questions, and Solomon answers them all. Seeing his wisdom, his house and his worship, she says she had not been told the half, and she blesses the Lord who set Solomon on His throne. The chapter then describes gold shields, an ivory throne with lions, ships of Tarshish, and kings seeking his wisdom. Solomon reigns forty years and dies. Unlike Kings, Chronicles says nothing of his many wives or his turning to other gods.",
+   "expect": [
+    "The queen admits the half had not been told her (verse 6).",
+    "She sees Solomon as set on God's own throne to do judgment and justice (verse 8).",
+    "Gold flows in: six hundred sixty six talents in a year, and silver counted as nothing (verses 13 and 20).",
+    "All the kings of the earth seek Solomon's God-given wisdom (verse 23)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    22,
+    23,
+    31
+   ],
+   "links": [
+    [
+     1,
+     12,
+     "1 Kings 10:1",
+     "Kings tells the same story of the queen of Sheba coming to prove Solomon with hard questions."
+    ],
+    [
+     1,
+     6,
+     "Matthew 12:42",
+     "Jesus said the queen of the south came far to hear Solomon, and a greater than Solomon was here."
+    ],
+    [
+     22,
+     28,
+     "Deuteronomy 17:17",
+     "The law warned kings not to multiply silver and gold or wives for themselves."
+    ],
+    [
+     29,
+     31,
+     "1 Kings 11:4",
+     "Kings adds what Chronicles leaves out: in old age Solomon's wives turned his heart to other gods."
+    ],
+    [
+     29,
+     31,
+     "Jacob 2:24",
+     "In the Book of Mormon the Lord condemns the many wives and concubines of David and Solomon."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The Chronicler narrates Rehoboam's harsh answer and the revolt of the northern tribes.",
+   "to": "Rehoboam son of Solomon, Jeroboam son of Nebat, and the tribes of Israel gathered at Shechem.",
+   "where": "Shechem, about 930 BC, just after Solomon's death. The tribes ask the new king to lighten the heavy labor and taxes his father laid on them. Rehoboam ignores the older counselors who served Solomon, follows the young men he grew up with, and promises an even heavier yoke. The northern tribes reject the house of David and stone his tax officer. From here on Chronicles follows only the kings of Judah, and the split it records shapes the rest of Israel's history.",
+   "expect": [
+    "Two sets of advisers: the older men urge kindness and the younger men urge force (verses 6 to 11).",
+    "The king's boast of whips and scorpions (verses 11 and 14).",
+    "The Chronicler says the turn of events came from God to fulfill Ahijah's word (verse 15).",
+    "The cry every man to your tents, the break with David's house (verse 16)."
+   ],
+   "key": [
+    4,
+    7,
+    8,
+    14,
+    15,
+    16,
+    19
+   ],
+   "links": [
+    [
+     1,
+     19,
+     "1 Kings 12:1-19",
+     "The parallel account of the meeting at Shechem and the revolt of the ten tribes, told in nearly the same words."
+    ],
+    [
+     15,
+     15,
+     "1 Kings 11:29-31",
+     "Ahijah tore a new garment into twelve pieces and gave Jeroboam ten, the prophecy this chapter says was fulfilled."
+    ],
+    [
+     4,
+     14,
+     "Matthew 11:29-30",
+     "Rehoboam promised a heavier yoke; the Savior offers a yoke that is easy and a burden that is light."
+    ],
+    [
+     10,
+     14,
+     "Mosiah 29:21-23",
+     "King Mosiah warned that an unrighteous king makes his people suffer, the danger Rehoboam's answer displays."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Chronicler narrates; Shemaiah the man of God brings the Lord's word to Rehoboam.",
+   "to": "Rehoboam and the people of Judah and Benjamin, plus priests, Levites and faithful people who come south from Israel.",
+   "where": "Jerusalem and the towns of Judah, about 930 to 925 BC. Rehoboam musters an army to win back the north, but the prophet Shemaiah tells him not to fight his brethren, and he obeys. He fortifies a ring of cities. Priests and Levites, pushed out by Jeroboam's new worship of calves, move to Judah, along with others from every tribe who want to worship the Lord at the temple. For three years Judah is strong because it walks in the ways of David and Solomon.",
+   "expect": [
+    "A king who actually listens to a prophet and calls off a war (verse 4).",
+    "A list of fifteen fortified cities that guarded Judah's approaches (verses 5 to 12).",
+    "Levites leaving their lands to stay true to the temple (verses 13 to 14).",
+    "Faithful people from every tribe who set their hearts to seek the Lord (verse 16)."
+   ],
+   "key": [
+    4,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "1 Kings 12:21-24",
+     "Kings tells the same story of Shemaiah stopping Rehoboam's war against the northern tribes."
+    ],
+    [
+     14,
+     15,
+     "1 Kings 12:31",
+     "Jeroboam made priests from people who were not Levites, which is why the Levites left the north."
+    ],
+    [
+     16,
+     16,
+     "Deuteronomy 4:29",
+     "Moses promised that those who seek the Lord with all their heart will find Him, as these northern families did."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 88:63",
+     "The Lord promises that those who seek Him diligently will find Him and that He draws near to those who draw near."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Chronicler narrates; Shemaiah the prophet delivers the Lord's message.",
+   "to": "Rehoboam, the princes of Judah, and the people of Jerusalem.",
+   "where": "Jerusalem, about 925 BC, in Rehoboam's fifth year. Once his kingdom feels secure, Rehoboam and the people forsake the Lord's law. Pharaoh Shishak of Egypt invades with a huge army and takes Judah's fortified cities. Shemaiah tells the leaders the Lord has left them to Shishak because they left Him. They humble themselves, and the Lord spares Jerusalem, though Shishak strips the temple and palace treasuries. The chapter states a theme Chronicles repeats often: humility turns away wrath.",
+   "expect": [
+    "Strength and security leading straight to forsaking the law (verse 1).",
+    "The leaders confess the Lord is righteous, and the Lord answers by easing the judgment (verses 6 to 7).",
+    "Solomon's gold shields replaced with bronze ones, a picture of lost glory (verses 9 to 10).",
+    "The summary of Rehoboam's reign: he did not prepare his heart to seek the Lord (verse 14)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    7,
+    12,
+    14
+   ],
+   "links": [
+    [
+     2,
+     9,
+     "1 Kings 14:25-26",
+     "The parallel account of Shishak's invasion and the loss of the temple treasures and gold shields."
+    ],
+    [
+     1,
+     1,
+     "Helaman 12:2",
+     "Mormon observes that when the Lord prospers His people, that is when they tend to forget Him, the pattern of verse 1."
+    ],
+    [
+     6,
+     7,
+     "Doctrine and Covenants 112:10",
+     "The Lord promises to lead the humble by the hand, as He softened His judgment when Judah humbled itself."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Chronicler narrates; King Abijah gives a speech from a mountain before battle.",
+   "to": "Jeroboam and the army of the northern kingdom, and the people of Judah.",
+   "where": "Mount Zemaraim in the hill country of Ephraim, about 913 to 911 BC. Abijah, son of Rehoboam, faces Jeroboam's army, which is twice the size of his. Before the battle he reminds Israel that God gave the kingdom to David's line by a lasting covenant and that Judah still has the true priests and temple worship while the north worships golden calves. Caught in an ambush, Judah cries to the Lord, the priests blow trumpets, and God gives them victory. The chapter stresses that reliance on the Lord, not numbers, decides the outcome.",
+   "expect": [
+    "The covenant of salt, a phrase for a lasting and unbreakable covenant (verse 5).",
+    "A contrast between true priesthood and priests anyone could become for a price (verses 9 to 11).",
+    "God Himself as captain, with priests sounding trumpets (verse 12).",
+    "Judah prevails because they relied on the Lord (verse 18)."
+   ],
+   "key": [
+    5,
+    8,
+    10,
+    12,
+    14,
+    15,
+    18
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "1 Kings 15:1-3",
+     "Kings names this king Abijam and judges him more harshly, a useful contrast with the Chronicler's focus on his speech."
+    ],
+    [
+     5,
+     5,
+     "Numbers 18:19",
+     "The phrase covenant of salt also describes the Lord's lasting covenant with the priests."
+    ],
+    [
+     14,
+     16,
+     "Alma 43:49-50",
+     "Captain Moroni's men cried to the Lord in battle, and in that very hour their enemies began to flee."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The Chronicler narrates the early, faithful years of King Asa.",
+   "to": "Asa king of Judah, the people of Judah and Benjamin, and Zerah the Ethiopian's invading army.",
+   "where": "Judah, about 911 to 895 BC. Asa, Abijah's son, clears out foreign altars, high places and idols and tells Judah to seek the Lord and keep His law. The land enjoys ten quiet years, which Asa uses to build walled cities. Then Zerah the Ethiopian (likely a Cushite commander tied to Egypt) comes with a vast army to Mareshah. Asa prays a short, humble prayer of complete trust, and the Lord routs the invaders. The chapter shows the Chronicler's pattern that seeking the Lord brings rest and deliverance.",
+   "expect": [
+    "Reform first, then rest: the Lord gave him rest on every side (verses 3 to 7).",
+    "Asa's prayer that it is nothing for the Lord to help, whether many or few (verse 11).",
+    "We rest on thee, a phrase of full reliance on the Lord (verse 11)."
+   ],
+   "key": [
+    2,
+    4,
+    6,
+    7,
+    11,
+    12
+   ],
+   "links": [
+    [
+     2,
+     5,
+     "1 Kings 15:9-14",
+     "Kings gives a briefer account of Asa's reforms and calls his heart perfect with the Lord."
+    ],
+    [
+     11,
+     11,
+     "1 Samuel 14:6",
+     "Jonathan had the same faith that nothing restrains the Lord from saving, whether by many or by few."
+    ],
+    [
+     11,
+     12,
+     "1 Nephi 4:1",
+     "Nephi reasoned that the Lord who is mightier than all the earth can surely overcome Laban and his tens of thousands."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The prophet Azariah son of Oded speaks by the Spirit; the Chronicler narrates Asa's response.",
+   "to": "King Asa and all Judah and Benjamin, with faithful people who join them from the northern tribes.",
+   "where": "Jerusalem, about 895 BC, after the victory over Zerah. The Spirit comes on Azariah, who tells Asa the Lord is with them as long as they are with Him, recalling Israel's chaotic past when they lived without God, a teaching priest or law. Encouraged, Asa removes idols, repairs the altar, and gathers a great assembly in the third month where the people swear with joy to seek the Lord with all their heart. Asa even removes his own grandmother from her royal place for making an idol. The chapter is a model of covenant renewal.",
+   "expect": [
+    "A plain law of the covenant: seek Him and He will be found, forsake Him and He will forsake you (verse 2).",
+    "A people without a teaching priest and without law fall into confusion (verses 3 to 6).",
+    "The joyful oath sworn with all their heart and whole desire (verses 12 to 15).",
+    "Asa's reform reaches into his own family (verse 16)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    8,
+    12,
+    15,
+    17
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "2 Nephi 1:20",
+     "Lehi repeated the same covenant terms: keep the commandments and prosper, forsake them and be cut off from His presence."
+    ],
+    [
+     7,
+     7,
+     "Jeremiah 31:16",
+     "Jeremiah uses the same promise, your work shall be rewarded, to comfort those waiting for the Lord."
+    ],
+    [
+     12,
+     15,
+     "Mosiah 5:5",
+     "King Benjamin's people likewise entered a covenant to do God's will all their days."
+    ],
+    [
+     16,
+     16,
+     "1 Kings 15:13",
+     "Kings records the same removal of Maachah from her royal position because of her idol."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The Chronicler narrates Asa's last years; Hanani the seer rebukes him.",
+   "to": "King Asa, Baasha king of Israel, and Ben-hadad king of Syria.",
+   "where": "Judah and Damascus, about 875 to 870 BC, late in Asa's long reign. When Baasha of Israel fortifies Ramah to cut Judah off, Asa takes silver and gold from the temple and pays Ben-hadad of Syria to attack Israel. The plan works, but Hanani the seer tells Asa he relied on a foreign king instead of the Lord who once saved him from a far larger army. Asa angrily jails the prophet and oppresses people, and when disease strikes his feet he does not seek the Lord. The chapter is a sober warning that a good start does not guarantee a good finish.",
+   "expect": [
+    "Temple treasure spent to buy a political alliance (verses 2 to 3).",
+    "Hanani's reminder of the earlier deliverance from the Ethiopians (verse 8).",
+    "The eyes of the Lord run to and fro to strengthen those whose heart is perfect toward Him (verse 9).",
+    "A king who once prayed in trust now turns away from the Lord in illness (verse 12)."
+   ],
+   "key": [
+    2,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "1 Kings 15:16-22",
+     "The parallel account of Baasha's fort at Ramah and Asa's payment to Ben-hadad."
+    ],
+    [
+     9,
+     9,
+     "Zechariah 4:10",
+     "Zechariah also pictures the eyes of the Lord running to and fro through the whole earth."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 42:43-44",
+     "The Lord counsels the sick to use good care and also to call the elders for prayer and blessing, seeking both and not leaving Him out."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The Chronicler narrates the first part of Jehoshaphat's reign.",
+   "to": "Jehoshaphat king of Judah, his princes, Levites and priests, and the people of Judah's cities.",
+   "where": "Judah, about 872 to 865 BC. Jehoshaphat, son of Asa, follows the early ways of David and seeks the Lord rather than Baal. He removes high places and, in his third year, sends princes, Levites and priests through every city of Judah carrying the book of the law to teach the people. The surrounding nations fear the Lord and leave Judah in peace, and some even bring tribute. A long list of commanders shows the kingdom's strength. The chapter ties national security to teaching God's word.",
+   "expect": [
+    "His heart was lifted up in the ways of the Lord, a good kind of courage (verse 6).",
+    "A traveling teaching mission with the book of the law (verses 7 to 9).",
+    "Peace that comes as a result of the fear of the Lord on surrounding nations (verse 10).",
+    "Amasiah, who willingly offered himself to the Lord (verse 16)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    16
+   ],
+   "links": [
+    [
+     7,
+     9,
+     "Nehemiah 8:7-8",
+     "Centuries later the Levites again read and explained the law so the people could understand it."
+    ],
+    [
+     7,
+     9,
+     "Mosiah 18:18-20",
+     "Alma ordained priests to go among the people and teach only what the prophets had taught."
+    ],
+    [
+     3,
+     6,
+     "1 Kings 22:41-43",
+     "Kings summarizes Jehoshaphat as one who did right in the eyes of the Lord, though some high places remained."
+    ],
+    [
+     16,
+     16,
+     "Judges 5:9",
+     "Deborah's song praises leaders who offered themselves willingly, like Amasiah."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The Chronicler narrates; the prophet Micaiah son of Imla speaks the Lord's word against the court prophets.",
+   "to": "Jehoshaphat king of Judah and Ahab king of Israel, with Ahab's four hundred prophets.",
+   "where": "Samaria and Ramoth-gilead east of the Jordan, about 853 BC. Jehoshaphat allies himself by marriage with wicked King Ahab and agrees to join him against Syria. He insists on asking the Lord first, and when four hundred prophets all promise victory he asks for a true prophet. Micaiah, whom Ahab hates, foretells Israel scattered like sheep and describes a heavenly council in which a lying spirit deceives Ahab's prophets. Ahab jails him, goes to battle in disguise, and is killed by a random arrow, while Jehoshaphat cries out and is spared.",
+   "expect": [
+    "Pressure on Micaiah to agree with the majority, and his answer that he will speak only what God says (verses 12 to 13).",
+    "Israel scattered on the mountains as sheep with no shepherd (verse 16).",
+    "A vision of the Lord's council, showing that people who want flattering prophets can be given what they want (verses 18 to 22).",
+    "Jehoshaphat cried out and the Lord helped him, a small note of grace in a foolish alliance (verse 31)."
+   ],
+   "key": [
+    4,
+    6,
+    13,
+    16,
+    27,
+    31,
+    33
+   ],
+   "links": [
+    [
+     12,
+     16,
+     "1 Kings 22:13-17",
+     "The parallel account in Kings tells Micaiah's story almost word for word."
+    ],
+    [
+     13,
+     13,
+     "Numbers 22:38",
+     "Balaam likewise said he could speak only the word God put in his mouth."
+    ],
+    [
+     5,
+     11,
+     "Helaman 13:26-27",
+     "Samuel the Lamanite warned that people accept prophets who tell them what they want and reject those who testify of sin."
+    ],
+    [
+     16,
+     16,
+     "Matthew 9:36",
+     "Jesus had compassion on crowds who were scattered like sheep without a shepherd, Micaiah's very image."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The Chronicler narrates; Jehu son of Hanani the seer rebukes and encourages Jehoshaphat.",
+   "to": "King Jehoshaphat, and the judges, Levites and priests he appoints.",
+   "where": "Jerusalem and the towns of Judah, about 853 BC, just after the disaster at Ramoth-gilead. The seer Jehu asks Jehoshaphat why he helped the wicked and loved those who hate the Lord, yet he also names the good in the king's heart. Jehoshaphat answers with action. He travels his kingdom from Beersheba to the hill country of Ephraim turning people back to the Lord, appoints judges in every fortified city, and sets up a high court in Jerusalem of Levites, priests and family heads. His charge to the judges is one of the Bible's clearest statements on justice.",
+   "expect": [
+    "A prophet's rebuke balanced with honest praise (verses 2 to 3).",
+    "Judges reminded that they judge for the Lord, not for people (verse 6).",
+    "No injustice, partiality or bribe-taking with God (verse 7).",
+    "Deal courageously, and the Lord will be with the good (verse 11)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Deuteronomy 16:18-19",
+     "The law of Moses required judges in every town who would not show favoritism or take a bribe."
+    ],
+    [
+     5,
+     8,
+     "Mosiah 29:11",
+     "King Mosiah likewise appointed wise judges to judge by the commandments of God."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 38:16",
+     "The Lord declares that He is no respecter of persons, the standard Jehoshaphat set for his judges."
+    ],
+    [
+     2,
+     2,
+     "2 Corinthians 6:14",
+     "Paul's counsel not to be unequally yoked echoes Jehu's warning about Jehoshaphat's alliance with Ahab."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The Chronicler narrates; Jehoshaphat prays, and the Levite Jahaziel prophesies by the Spirit.",
+   "to": "Jehoshaphat and all Judah, with their wives and children, facing Moab, Ammon and Mount Seir.",
+   "where": "The temple in Jerusalem and the wilderness of Tekoa, about 850 BC. A huge allied army from Moab, Ammon and Edom reaches En-gedi. Jehoshaphat proclaims a fast, and the whole nation gathers at the temple, where he prays, recalling Solomon's dedication and admitting they do not know what to do. The Spirit comes on Jahaziel, who says the battle is God's. Judah marches out with singers leading the army in praise, and the enemies destroy each other. The chapter is one of the Old Testament's great stories of faith, fasting and worship.",
+   "expect": [
+    "A national fast where whole families stand before the Lord (verses 3 to 4 and 13).",
+    "We do not know what to do, but our eyes are upon thee (verse 12).",
+    "The battle is not yours, but God's (verse 15).",
+    "Believe His prophets and you will prosper, and singers praising the beauty of holiness ahead of the army (verses 20 to 22)."
+   ],
+   "key": [
+    3,
+    6,
+    12,
+    15,
+    17,
+    20,
+    21,
+    22
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "1 Samuel 17:47",
+     "David told Goliath that the battle is the Lord's, the same truth Jahaziel spoke."
+    ],
+    [
+     17,
+     17,
+     "Exodus 14:13",
+     "Moses told Israel at the Red Sea to stand still and see the salvation of the Lord, words Jahaziel echoes."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 21:4-6",
+     "The Lord promises that receiving the prophet's words in faith keeps the gates of hell from prevailing."
+    ],
+    [
+     21,
+     21,
+     "Psalms 136:1",
+     "The song of praise sung before the army is the refrain of Psalm 136, that His mercy endures forever."
+    ],
+    [
+     3,
+     12,
+     "Alma 58:10-11",
+     "Helaman's armies poured out their souls in prayer when outmatched and received assurance and peace."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The Chronicler narrates; a letter from the prophet Elijah condemns the king.",
+   "to": "Jehoram king of Judah, son of Jehoshaphat and husband of Ahab's daughter.",
+   "where": "Jerusalem, about 848 to 841 BC. Jehoram secures his throne by killing his six brothers and some princes, then leads Judah into the ways of Ahab's house through his marriage to Ahab's daughter. Edom and Libnah break away, Philistines and Arabians raid the palace and carry off his family, and a written message from Elijah announces a painful disease, which comes to pass. He dies unmourned. Yet the Lord does not wipe out David's line because of His covenant, a thread of hope that runs through the darkest chapters.",
+   "expect": [
+    "A brutal start to a reign as Jehoram kills his brothers (verse 4).",
+    "The Lord keeps His promise to give David a lamp despite a wicked king (verse 7).",
+    "Elijah's written prophecy, the only writing from him recorded in scripture (verses 12 to 15).",
+    "He departed without being desired, a sad epitaph (verse 20)."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    10,
+    12,
+    18,
+    20
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "2 Kings 8:16-19",
+     "Kings tells the same story of Jehoram's evil reign and the Lord's promise to keep a light for David."
+    ],
+    [
+     7,
+     7,
+     "2 Samuel 7:16",
+     "The covenant with David that his house and throne would be established forever is why Judah was spared."
+    ],
+    [
+     4,
+     11,
+     "Mosiah 29:17",
+     "King Mosiah observed how much sin and destruction one wicked king can bring on a whole people."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The Chronicler narrates the brief reign of Ahaziah and the rise of Queen Athaliah.",
+   "to": "Ahaziah king of Judah, his mother Athaliah, and the baby Joash, rescued by his aunt Jehoshabeath.",
+   "where": "Jerusalem, Jezreel and Samaria, about 841 BC. Ahaziah, Jehoram's youngest surviving son, rules only a year, guided by his mother Athaliah and Ahab's family. Visiting his wounded uncle Joram of Israel, he is caught up in Jehu's revolt against Ahab's house and killed. Athaliah then seizes the throne and murders the royal heirs. Only the infant Joash survives, hidden in the temple for six years by his aunt Jehoshabeath and her husband, the priest Jehoiada. David's line hangs by a single child.",
+   "expect": [
+    "His mother was his counselor to do wickedly, showing the power of family influence (verse 3).",
+    "Kings gives Ahaziah's age as twenty-two, likely the better reading than the forty-two here (verse 2).",
+    "A courageous woman, Jehoshabeath, saves the royal line (verse 11).",
+    "The temple as a hiding place for the promised line (verse 12)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "2 Kings 8:25-27",
+     "The parallel account of Ahaziah's short, wicked reign under the influence of Ahab's house."
+    ],
+    [
+     10,
+     12,
+     "2 Kings 11:1-3",
+     "Kings tells the same story of Athaliah's massacre and the hidden child Joash."
+    ],
+    [
+     3,
+     3,
+     "Alma 56:47-48",
+     "In contrast to Athaliah, the stripling warriors' mothers taught their sons faith that God would deliver them."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The Chronicler narrates; Jehoiada the priest leads the restoration of David's line.",
+   "to": "Jehoiada, the captains, Levites and people of Judah, the boy king Joash, and Queen Athaliah.",
+   "where": "The temple and palace in Jerusalem, about 835 BC, in the seventh year of Athaliah's rule. Jehoiada makes a covenant with army captains and Levites, organizes guards around the temple on the Sabbath, and brings out seven-year-old Joash. They crown him, give him the testimony, anoint him, and shout for the king. Athaliah cries treason and is executed outside the temple. Jehoiada leads a covenant that the people will be the Lord's, and they tear down Baal's temple and restore temple worship as David ordered it.",
+   "expect": [
+    "A carefully planned coup led by a priest and carried out by Levites (verses 4 to 8).",
+    "The crowned king is handed the testimony, likely a copy of the law (verse 11).",
+    "Athaliah's cry of treason as the people rejoice (verse 13).",
+    "A covenant that king and people will be the Lord's people (verse 16)."
+   ],
+   "key": [
+    3,
+    11,
+    13,
+    16,
+    17,
+    18,
+    21
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "2 Kings 11:12",
+     "The parallel account also records the crown, the testimony and the shout God save the king."
+    ],
+    [
+     11,
+     11,
+     "Deuteronomy 17:18-19",
+     "Moses commanded each king to keep a copy of the law and read it all his life."
+    ],
+    [
+     16,
+     16,
+     "Mosiah 6:1-2",
+     "King Benjamin's people also entered a covenant together, and their names were recorded."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The Chronicler narrates the reign of Joash; Zechariah son of Jehoiada prophesies by the Spirit.",
+   "to": "Joash king of Judah, Jehoiada the priest, the princes of Judah, and the people.",
+   "where": "Jerusalem, about 835 to 796 BC. While Jehoiada lives, Joash does right and repairs the neglected temple, using a chest at the gate where the people joyfully give. After Jehoiada dies at a great age, Judah's princes flatter the king into turning to idols. When Jehoiada's son Zechariah warns them by the Spirit, Joash has him stoned in the temple court. A small Syrian force defeats Judah, and Joash is killed by his own servants. The chapter shows how faith that leans on another person can collapse when that support is gone.",
+   "expect": [
+    "Joash did right all the days of Jehoiada, a hint of borrowed faith (verse 2).",
+    "The temple offering chest and people who rejoice to give (verses 8 to 11).",
+    "The Lord kept sending prophets, but the people would not listen (verse 19).",
+    "Zechariah's dying words asking the Lord to see and require it (verses 20 to 22)."
+   ],
+   "key": [
+    2,
+    4,
+    10,
+    17,
+    19,
+    20,
+    22,
+    24
+   ],
+   "links": [
+    [
+     4,
+     14,
+     "2 Kings 12:4-5",
+     "Kings tells of Joash's plan to repair the temple with the people's offerings."
+    ],
+    [
+     20,
+     21,
+     "Matthew 23:35",
+     "Jesus spoke of the blood of Zacharias slain between the temple and the altar, likely this same martyr."
+    ],
+    [
+     19,
+     19,
+     "1 Nephi 1:4",
+     "In Lehi's day too the Lord sent many prophets to call Jerusalem to repent."
+    ],
+    [
+     22,
+     22,
+     "Alma 14:11",
+     "Alma taught that the blood of innocent martyrs stands as a witness against those who shed it."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The Chronicler narrates; an unnamed man of God and a prophet counsel Amaziah.",
+   "to": "Amaziah king of Judah, the hired soldiers from Israel, the Edomites, and Joash king of Israel.",
+   "where": "Judah, Edom and Beth-shemesh, about 796 to 767 BC. Amaziah begins well, punishing his father's murderers but sparing their children as the law requires. He hires an army from Israel, but a man of God tells him to send them home, promising the Lord can repay the lost silver. Amaziah obeys and defeats Edom, then foolishly brings home Edom's gods and silences the prophet who rebukes him. Proud of his victory, he challenges Joash of Israel, who mocks him with a fable, defeats him, breaks Jerusalem's wall and loots the temple.",
+   "expect": [
+    "Right in the Lord's sight, but not with a perfect heart, the key to Amaziah's life (verse 2).",
+    "Children not punished for their fathers' sins (verse 4).",
+    "The Lord is able to give much more than the money lost by obeying (verse 9).",
+    "The thistle and the cedar, a fable warning against pride (verses 18 to 19)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    14,
+    15,
+    16,
+    20
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Deuteronomy 24:16",
+     "Amaziah followed this law of Moses that each person dies for his own sin, not for a parent's."
+    ],
+    [
+     4,
+     4,
+     "Articles of Faith 1:2",
+     "The second article of faith teaches the same principle, that people are punished for their own sins."
+    ],
+    [
+     17,
+     19,
+     "2 Kings 14:9-10",
+     "Kings records the same fable of the thistle and the cedar sent by Joash of Israel."
+    ],
+    [
+     9,
+     10,
+     "Mosiah 2:24",
+     "King Benjamin taught that when we obey, God immediately blesses us, so we always remain in His debt."
+    ]
+   ]
+  },
+  "26": {
+   "who": "The Chronicler narrates the long reign of Uzziah; the priest Azariah confronts him.",
+   "to": "Uzziah king of Judah, also called Azariah in Kings, and the priests of the temple.",
+   "where": "Judah, about 792 to 740 BC. Uzziah becomes king at sixteen and prospers while he seeks God under the guidance of a man named Zechariah. He defeats the Philistines and Arabians, builds towers and wells, loves farming, equips a large army and installs new war machines on Jerusalem's walls. But strength makes him proud. He enters the temple to burn incense, a duty reserved for the priests, and when eighty priests stop him and he rages, leprosy breaks out on his forehead. He lives isolated until death. Isaiah received his great temple vision in the year Uzziah died.",
+   "expect": [
+    "As long as he sought the Lord, God made him prosper (verse 5).",
+    "He was marvellously helped till he was strong, then pride came (verses 15 to 16).",
+    "Priests with courage to stand against a king (verses 17 to 18).",
+    "Leprosy appearing on his forehead while he holds the censer (verse 19)."
+   ],
+   "key": [
+    4,
+    5,
+    15,
+    16,
+    18,
+    19,
+    21
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "Proverbs 16:18",
+     "Pride goes before destruction, the exact path of Uzziah's life."
+    ],
+    [
+     16,
+     18,
+     "Hebrews 5:4",
+     "No one takes priesthood honor to himself unless called of God as Aaron was."
+    ],
+    [
+     18,
+     18,
+     "Articles of Faith 1:5",
+     "Latter-day Saints believe one must be called of God and given authority to administer ordinances."
+    ],
+    [
+     22,
+     23,
+     "Isaiah 6:1",
+     "Isaiah saw the Lord on His throne in the year Uzziah died, a holy contrast to the king who forced his way in."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The Chronicler narrates the reign of Jotham.",
+   "to": "Jotham king of Judah, the people of Judah, and the Ammonites.",
+   "where": "Jerusalem and Judah, about 750 to 735 BC, including years as regent while his father Uzziah was a leper. Jotham does right like his father but, unlike him, stays out of the temple's priestly areas. He builds the upper gate of the temple and the wall of Ophel, builds towns and towers, and defeats the Ammonites, who pay heavy tribute. The Chronicler sums up his success in one line, that he prepared his ways before the Lord. Yet the people still act corruptly. Isaiah and Micah were both prophesying in these years.",
+   "expect": [
+    "A good king whose people still did corruptly (verse 2).",
+    "Strength because he prepared his ways before the Lord (verse 6).",
+    "A short chapter that repeats his age and reign, framing a steady life (verses 1 and 8)."
+   ],
+   "key": [
+    2,
+    3,
+    6
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Kings 15:32-35",
+     "Kings gives the same summary of Jotham's reign and his building of the upper temple gate."
+    ],
+    [
+     1,
+     1,
+     "Isaiah 1:1",
+     "Isaiah's ministry spanned Uzziah, Jotham, Ahaz and Hezekiah, so Jotham reigned in Isaiah's day."
+    ],
+    [
+     1,
+     1,
+     "Micah 1:1",
+     "Micah also prophesied in the days of Jotham, Ahaz and Hezekiah."
+    ]
+   ]
+  },
+  "28": {
+   "who": "The Chronicler narrates; the prophet Oded speaks to Israel's victorious army.",
+   "to": "Ahaz king of Judah, Pekah king of Israel and his army, the leaders of Ephraim, and the king of Assyria.",
+   "where": "Judah, Samaria and Damascus, about 735 to 715 BC. Ahaz is among Judah's worst kings. He makes images for Baal and even burns his own children in the valley of Hinnom. Syria and Israel crush his army and take thousands of captives. In Samaria the prophet Oded warns the northern army not to enslave their brethren, and leaders of Ephraim clothe, feed, anoint and carry the captives home to Jericho. Ahaz turns to Assyria for help, which only distresses him, then worships Syria's gods and shuts the temple doors.",
+   "expect": [
+    "Child sacrifice in the valley of Hinnom, the depth of Ahaz's apostasy (verse 3).",
+    "A prophet in the north asks the victors to remember their own sins (verses 9 to 11).",
+    "Northern leaders who care for enemy captives with clothing, food, oil and donkeys (verse 15).",
+    "In his distress he trespassed yet more, the opposite of humility (verse 22)."
+   ],
+   "key": [
+    3,
+    5,
+    9,
+    10,
+    11,
+    15,
+    22,
+    24
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Luke 10:33-34",
+     "The Good Samaritan's oil, donkey and care echo these men of Samaria who brought the captives to Jericho."
+    ],
+    [
+     5,
+     8,
+     "2 Nephi 17:1-4",
+     "Nephi quotes Isaiah's message to Ahaz during this same war with Syria and Israel, urging him not to fear."
+    ],
+    [
+     16,
+     21,
+     "2 Kings 16:7-8",
+     "Kings records Ahaz sending temple silver and gold to the king of Assyria for help."
+    ],
+    [
+     1,
+     4,
+     "2 Kings 16:2-3",
+     "The parallel account also says Ahaz made his son pass through the fire."
+    ]
+   ]
+  },
+  "29": {
+   "who": "The Chronicler narrates; King Hezekiah addresses the priests and Levites.",
+   "to": "The priests and Levites, the rulers of Jerusalem, and the whole congregation of Judah.",
+   "where": "The temple in Jerusalem, about 715 BC, in the first month of Hezekiah's reign. His father Ahaz had shut the temple doors and let worship lapse. Hezekiah immediately reopens and repairs the doors, calls the Levites to sanctify themselves, and has them carry the accumulated filth out of the holy place. In sixteen days the temple is cleansed, then sin offerings are made to atone for all Israel, while Levites play David's instruments and sing his psalms. The chapter is the Chronicler's fullest picture of temple renewal and joyful worship.",
+   "expect": [
+    "Reform begins in the first month of the first year, with no delay (verse 3).",
+    "Sanctify yourselves and then sanctify the house (verse 5).",
+    "Offerings made to atone for all Israel, north as well as south (verse 24).",
+    "Song begins when the offering begins, and the Levites prove more willing than the priests (verses 27 and 34)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    10,
+    11,
+    24,
+    27,
+    36
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Kings 18:1-3",
+     "Kings introduces Hezekiah with the same praise, that he did right as David had done."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 88:74",
+     "The Lord commanded the early Saints to sanctify themselves and cleanse their hands and feet before Him."
+    ],
+    [
+     21,
+     24,
+     "Alma 34:14",
+     "Amulek taught that every sacrifice of the law pointed to the great and last sacrifice of the Son of God."
+    ],
+    [
+     27,
+     30,
+     "Doctrine and Covenants 25:12",
+     "The Lord delights in the song of the heart; the song of the righteous is a prayer to Him."
+    ]
+   ]
+  },
+  "30": {
+   "who": "The Chronicler narrates; King Hezekiah writes letters and prays for the people.",
+   "to": "All Israel and Judah, including the remnant of the northern tribes left after Assyria's conquest.",
+   "where": "Jerusalem, about 715 BC, soon after Samaria fell to Assyria in 722 BC. Hezekiah invites the whole nation, north and south, to a Passover at Jerusalem. Because the priests are not ready in time, it is held in the second month, as the law allows. Runners carry his letters through Ephraim and Manasseh. Many mock, but some humble themselves and come. Some eat without being ritually clean, and Hezekiah prays for the Lord to pardon every one who prepares his heart to seek God. The feast is so joyful they extend it seven more days, the greatest since Solomon.",
+   "expect": [
+    "A Passover moved to the second month so more could take part (verses 2 to 3).",
+    "Turn again to the Lord, and He will turn to you (verses 6 to 9).",
+    "Messengers laughed to scorn, yet some humbled themselves and came (verses 10 to 11).",
+    "Hezekiah's prayer for those whose hearts were right even if their ritual was not (verses 18 to 20)."
+   ],
+   "key": [
+    6,
+    8,
+    9,
+    11,
+    12,
+    18,
+    19,
+    26
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Numbers 9:10-11",
+     "The law allowed those unclean or far away to keep the Passover in the second month."
+    ],
+    [
+     6,
+     9,
+     "3 Nephi 10:6",
+     "The Lord pleaded with the house of Israel to repent and return so He could gather them as a hen gathers her chicks."
+    ],
+    [
+     10,
+     11,
+     "1 Nephi 8:26-27",
+     "In Lehi's dream, those in the great and spacious building mocked those who came to the tree."
+    ],
+    [
+     18,
+     19,
+     "Doctrine and Covenants 46:9",
+     "The Lord gives His gifts to those who keep His commandments and to those who seek to do so."
+    ]
+   ]
+  },
+  "31": {
+   "who": "The Chronicler narrates Hezekiah's organization of temple service and offerings.",
+   "to": "The priests and Levites, and the people of Judah and Israel who bring their tithes.",
+   "where": "Judah and Jerusalem, about 715 BC, right after the great Passover. The worshipers go home and destroy idols and high places throughout the land. Hezekiah reorganizes the priests and Levites by their divisions, gives from his own wealth for the regular offerings, and asks the people to support the priests. They respond with abundant firstfruits and tithes, piled in heaps from the third to the seventh month. The chief priest reports that since the giving began there has been plenty to eat and much left over, and storerooms are prepared for the surplus.",
+   "expect": [
+    "The people's zeal reaches beyond the temple to tear down idols in their towns (verse 1).",
+    "Support for the priests so they could give themselves to the law of the Lord (verse 4).",
+    "Tithes and firstfruits brought in such abundance that they lay in heaps (verses 5 to 8).",
+    "Whatever he did to seek God, he did with all his heart and prospered (verse 21)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    8,
+    10,
+    20,
+    21
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "2 Kings 18:4",
+     "Kings notes that Hezekiah's reform even destroyed the bronze serpent of Moses, which people had made an idol."
+    ],
+    [
+     5,
+     10,
+     "Malachi 3:10",
+     "The Lord promises that those who bring their tithes will receive a blessing with no room to receive it."
+    ],
+    [
+     5,
+     10,
+     "3 Nephi 24:10",
+     "The risen Lord gave the Nephites Malachi's promise about tithes and the windows of heaven."
+    ],
+    [
+     5,
+     6,
+     "Doctrine and Covenants 119:3-4",
+     "In this dispensation the Lord gave the law of tithing as a standing law for His people."
+    ]
+   ]
+  },
+  "32": {
+   "who": "The Chronicler narrates; Hezekiah encourages his people, and Sennacherib's servants taunt them.",
+   "to": "Hezekiah and the people of Jerusalem, besieged by Sennacherib king of Assyria.",
+   "where": "Jerusalem and Lachish, 701 BC. Sennacherib invades Judah and takes its fortified towns. Hezekiah stops up the springs outside the city, rebuilds the walls, and tells his people that the Assyrian has only an arm of flesh while Judah has the Lord. Assyrian officials mock the Lord as no better than the idols of other nations and shout in Hebrew to frighten those on the wall. Hezekiah and Isaiah pray, and an angel destroys the Assyrian leaders. The chapter then briefly notes Hezekiah's illness and healing, his pride and repentance, his famous water tunnel, and the Babylonian envoys who test his heart.",
+   "expect": [
+    "Practical preparation joined with faith: water, walls and weapons (verses 3 to 5).",
+    "With him is an arm of flesh, but with us is the Lord (verses 7 to 8).",
+    "Hezekiah and Isaiah praying together, and the angel's deliverance (verses 20 to 21).",
+    "God left him, to try him, that he might know all that was in his heart (verse 31)."
+   ],
+   "key": [
+    7,
+    8,
+    20,
+    21,
+    24,
+    26,
+    30,
+    31
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "2 Kings 6:16",
+     "Elisha told his frightened servant that those with them were more than those against them."
+    ],
+    [
+     8,
+     8,
+     "2 Nephi 4:34",
+     "Nephi vowed never to trust in the arm of flesh but in the Lord forever."
+    ],
+    [
+     20,
+     21,
+     "Isaiah 37:36-38",
+     "Isaiah records the angel's destruction of the Assyrian camp and Sennacherib's death at the hands of his sons."
+    ],
+    [
+     24,
+     26,
+     "Isaiah 38:1-5",
+     "Isaiah tells the full story of Hezekiah's illness, his tearful prayer, and fifteen more years of life."
+    ],
+    [
+     31,
+     31,
+     "Abraham 3:25",
+     "The Lord said He would prove His children to see whether they would do all He commands."
+    ]
+   ]
+  },
+  "33": {
+   "who": "The Chronicler narrates the reigns of Manasseh and his son Amon.",
+   "to": "Manasseh and Amon, kings of Judah, and the people of Jerusalem.",
+   "where": "Jerusalem and Babylon, about 697 to 640 BC. Manasseh, king at twelve, reigns fifty-five years and undoes his father's reforms. He rebuilds high places, puts altars to the stars in the temple courts, sacrifices his sons and practices sorcery. When he will not listen, Assyrian commanders take him in chains to Babylon. There, in affliction, he humbles himself greatly and prays, and the Lord hears him and restores him to his throne. He removes the idols and commands Judah to serve the Lord. His son Amon follows only his early ways and is assassinated after two years.",
+   "expect": [
+    "A catalog of evils that made Judah worse than the nations the Lord had driven out (verses 2 to 9).",
+    "Taken among the thorns and bound with fetters to Babylon (verse 11).",
+    "In his affliction he humbled himself greatly, and God heard him (verses 12 to 13).",
+    "Amon did not humble himself as his father had (verse 23)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    10,
+    12,
+    13,
+    15,
+    23
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "2 Kings 21:1-6",
+     "Kings describes Manasseh's evils in the same terms but does not record his repentance."
+    ],
+    [
+     6,
+     6,
+     "Deuteronomy 18:10-11",
+     "The law forbade passing children through the fire, divination, enchantments and consulting familiar spirits."
+    ],
+    [
+     12,
+     13,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord forgives and remembers no more the sins of those who truly confess and forsake them."
+    ],
+    [
+     12,
+     13,
+     "Mosiah 26:30",
+     "The Lord promised that as often as His people repent He will forgive them."
+    ]
+   ]
+  },
+  "34": {
+   "who": "The Chronicler narrates; the prophetess Huldah delivers the Lord's word.",
+   "to": "King Josiah, the high priest Hilkiah, Shaphan the scribe, and all the people of Judah and Jerusalem.",
+   "where": "Jerusalem, about 632 to 622 BC. Josiah becomes king at eight and begins seeking God at sixteen. At twenty he starts purging idols from Judah and even from the old northern territories. In his eighteenth year, while the temple is being repaired, Hilkiah the high priest finds the book of the law. When it is read to Josiah he tears his clothes. The prophetess Huldah confirms that judgment will come but that Josiah, because his heart was tender, will not see it. Josiah reads the book to all the people and leads them in a covenant to keep it with all their heart.",
+   "expect": [
+    "A young king who began to seek God while yet young (verse 3).",
+    "The book of the law found during temple repairs (verses 14 to 15).",
+    "Josiah's tender heart and humble weeping when he hears the law (verses 19 and 27).",
+    "The whole nation, great and small, hears the book and stands to the covenant (verses 30 to 32)."
+   ],
+   "key": [
+    2,
+    3,
+    14,
+    19,
+    21,
+    27,
+    31,
+    33
+   ],
+   "links": [
+    [
+     14,
+     19,
+     "2 Kings 22:8-11",
+     "Kings tells the same discovery of the book of the law and the king tearing his clothes."
+    ],
+    [
+     14,
+     21,
+     "Mosiah 1:3-5",
+     "King Benjamin taught that without the brass plates his people would have dwindled in ignorance of God's commandments."
+    ],
+    [
+     27,
+     27,
+     "3 Nephi 9:20",
+     "The Lord asks for the offering of a broken heart and a contrite spirit, which Josiah showed."
+    ],
+    [
+     30,
+     32,
+     "2 Kings 23:3",
+     "The parallel account of Josiah standing by a pillar and leading the people in covenant."
+    ]
+   ]
+  },
+  "35": {
+   "who": "The Chronicler narrates Josiah's Passover and death.",
+   "to": "King Josiah, the priests, Levites and people, and Pharaoh Necho of Egypt.",
+   "where": "Jerusalem and the valley of Megiddo, about 622 to 609 BC. Josiah holds a Passover on the proper date, organizing priests and Levites by divisions as David and Solomon had arranged and giving thousands of animals from his own flocks so everyone can take part. No Passover like it had been kept since Samuel. Years later Pharaoh Necho marches north to fight at Carchemish and warns Josiah that God is directing him. Josiah ignores the warning, goes out in disguise, is fatally wounded by archers at Megiddo, and is mourned by all Judah and by Jeremiah.",
+   "expect": [
+    "Levites told the ark need no longer be carried on their shoulders, so they can serve the people (verse 3).",
+    "The king and princes give generously so all can keep the feast (verses 7 to 9).",
+    "No Passover like it since the days of Samuel (verse 18).",
+    "Josiah does not heed words from God spoken through a foreign king (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    7,
+    18,
+    21,
+    22,
+    25
+   ],
+   "links": [
+    [
+     1,
+     19,
+     "2 Kings 23:21-23",
+     "Kings also says no Passover like Josiah's had been kept since the days of the judges."
+    ],
+    [
+     20,
+     24,
+     "2 Kings 23:29-30",
+     "The briefer account of Josiah's death at Megiddo fighting Pharaoh Necho."
+    ],
+    [
+     24,
+     25,
+     "Zechariah 12:11",
+     "Zechariah compares a future great mourning to the mourning in the valley of Megiddo, likely recalling Josiah."
+    ],
+    [
+     1,
+     6,
+     "1 Corinthians 5:7",
+     "Paul teaches that Christ is our Passover, the Lamb these sacrifices pointed toward."
+    ]
+   ]
+  },
+  "36": {
+   "who": "The Chronicler narrates the last kings of Judah, the fall of Jerusalem, and Cyrus's decree.",
+   "to": "Judah's last four kings, Nebuchadnezzar of Babylon, the exiles, and Cyrus king of Persia.",
+   "where": "Jerusalem, Egypt and Babylon, about 609 to 538 BC. In quick succession Egypt deposes Jehoahaz, and Babylon takes Jehoiakim, Jehoiachin and the temple vessels. Zedekiah ignores Jeremiah and rebels. The Lord keeps sending messengers out of compassion, but they are mocked until there is no remedy. In 587 or 586 BC Babylon burns the temple and walls and carries survivors into exile, and the land rests seventy years as Jeremiah foretold. The Hebrew Bible ends here with Cyrus inviting the Lord's people to go up and rebuild, a note of hope.",
+   "expect": [
+    "Four kings in about twenty-two years, each weaker than the last (verses 1 to 13).",
+    "The Lord sent messengers early and often because He had compassion (verse 15).",
+    "They mocked the messengers until there was no remedy (verse 16).",
+    "The book ends with Cyrus's call to go up, the same words that open Ezra (verses 22 to 23)."
+   ],
+   "key": [
+    12,
+    13,
+    15,
+    16,
+    19,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    [
+     11,
+     16,
+     "1 Nephi 1:19-20",
+     "Lehi was one of the messengers mocked in Zedekiah's day, and his family left just before the fall."
+    ],
+    [
+     11,
+     13,
+     "Helaman 8:21",
+     "Nephi son of Helaman says one son of Zedekiah, Mulek, escaped, and his descendants lived among the Nephites."
+    ],
+    [
+     21,
+     21,
+     "Jeremiah 25:11-12",
+     "Jeremiah foretold that Judah would serve Babylon seventy years."
+    ],
+    [
+     22,
+     23,
+     "Ezra 1:1-3",
+     "Ezra begins with the same decree of Cyrus, carrying the story forward to the return."
+    ],
+    [
+     22,
+     23,
+     "Isaiah 44:28",
+     "Isaiah named Cyrus as the Lord's shepherd who would order Jerusalem and the temple rebuilt."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

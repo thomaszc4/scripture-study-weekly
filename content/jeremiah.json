@@ -1,0 +1,2608 @@
+{
+ "schema": 1,
+ "book": "Jeremiah",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The words and trials of Jeremiah, who warned Jerusalem for forty years before its fall to Babylon and foresaw a new covenant written in the heart.",
+  "facts": [
+   [
+    "Prophet",
+    "Jeremiah son of Hilkiah, a priest from Anathoth (1:1)"
+   ],
+   [
+    "Scribe",
+    "Baruch son of Neriah, who wrote at his dictation (36:4)"
+   ],
+   [
+    "When",
+    "About 627 to 580 BC, from Josiah's thirteenth year past the fall of Jerusalem (1:2 to 3)"
+   ],
+   [
+    "Where",
+    "Jerusalem and Judah, later Mizpah and Egypt"
+   ],
+   [
+    "Length",
+    "52 chapters"
+   ]
+  ],
+  "setting": "Jeremiah was called as a youth in about 627 BC, while good King Josiah was reforming Judah. After Josiah died in battle in 609 BC, his sons Jehoahaz, Jehoiakim and Zedekiah, and his grandson Jehoiachin, ruled a kingdom caught between Egypt and the rising power of Babylon. Babylon deported King Jehoiachin and many leaders in 597 BC, and after Zedekiah rebelled it besieged Jerusalem, burned the city and the temple, and carried most of the people away in 587 BC. Through it all Jeremiah urged repentance and, later, surrender to Babylon, and was beaten, jailed and branded a traitor. He was a contemporary of Lehi, who left Jerusalem in the first year of Zedekiah, and the Book of Mormon mentions him by name (1 Nephi 5:13; 7:14). The book is arranged more by topic than by date, and its Hebrew and Greek versions differ in length and order.",
+  "themes": [
+   "Return to the Lord with the whole heart, not in pretense (3:10 to 14).",
+   "False security: trusting the temple or prophets who cry peace when there is no peace (6:14; 7:4).",
+   "The Lord as potter, with prophecies that depend on how people respond (18:6 to 10).",
+   "Glory not in wisdom, might or riches, but in knowing the Lord (9:23 to 24).",
+   "The gathering of scattered Israel from the north and all lands (16:14 to 16; 31:8 to 10).",
+   "A new covenant with the law written in the heart and sins remembered no more (31:31 to 34)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "The call of Jeremiah",
+    "The Lord ordains Jeremiah before birth and sends him to the nations."
+   ],
+   [
+    2,
+    20,
+    "Sermons and signs to a stubborn people",
+    "Warnings, the temple sermon, object lessons and Jeremiah's personal laments."
+   ],
+   [
+    21,
+    29,
+    "Kings, false prophets and seventy years",
+    "Messages to the last kings, true and false prophets, and a letter to the exiles."
+   ],
+   [
+    30,
+    33,
+    "The Book of Consolation",
+    "Promises of healing, gathering, a righteous Branch and a new covenant."
+   ],
+   [
+    34,
+    45,
+    "The fall of Jerusalem and after",
+    "The siege, Jeremiah's imprisonment, the city's fall, Gedaliah's murder and the flight to Egypt."
+   ],
+   [
+    46,
+    51,
+    "Prophecies against the nations",
+    "Judgments on Egypt, Philistia, Moab, Ammon, Edom and others, ending with Babylon."
+   ],
+   [
+    52,
+    52,
+    "The fall retold",
+    "A historical appendix on Jerusalem's destruction and Jehoiachin's release."
+   ]
+  ],
+  "expect": [
+   "Stories are not in time order: a chapter from 588 BC can sit next to one from 605 BC, so the dates named in verse 1 of many chapters help.",
+   "Unusually honest prayers in which Jeremiah complains to God and wrestles with his calling (12:1; 15:18; 20:7 to 18).",
+   "Many acted signs: a rotten sash, a broken jar, a wooden yoke and a field bought during a siege.",
+   "Ties to the Book of Mormon, since Lehi lived in Jerusalem in these same years."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Jeremiah, a young priest's son from Anathoth, telling how the Lord called him.",
+   "to": "Jeremiah himself, and through him Judah and the nations.",
+   "where": "Anathoth, a priestly village a few miles north of Jerusalem, about 627 BC, the thirteenth year of King Josiah. The opening verses frame a ministry of about forty years that runs to the fall of Jerusalem in 587 BC. The Lord tells Jeremiah he was known and set apart before birth, touches his mouth, and shows him two visions: an almond branch and a boiling pot tipped from the north. The chapter sets the pattern for the whole book, a reluctant but faithful prophet carrying a hard message, with the Lord's promise to stand by him.",
+   "expect": [
+    "Jeremiah was known, sanctified and ordained before he was born (verse 5), a strong Old Testament witness of premortal life.",
+    "His objection that he is only a youth, and the Lord's answer to go and speak without fear (verses 6 to 8).",
+    "A wordplay in Hebrew: the almond (shaqed) and the Lord watching (shoqed) over His word (verses 11 to 12).",
+    "Six verbs for his mission, four to tear down and two to build and plant (verse 10)."
+   ],
+   "key": [
+    5,
+    7,
+    8,
+    9,
+    10,
+    19
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Abraham 3:23",
+     "Abraham too was told he was chosen before he was born, among the noble spirits God saw before the world."
+    ],
+    [
+     5,
+     5,
+     "Alma 13:3",
+     "Alma teaches that priesthood holders were called and prepared from the foundation of the world, the same premortal calling Jeremiah received."
+    ],
+    [
+     6,
+     9,
+     "Moses 6:31-32",
+     "Enoch also called himself a lad and slow of speech, and the Lord promised to fill his mouth, just as He touched Jeremiah's."
+    ],
+    [
+     1,
+     3,
+     "1 Nephi 1:4",
+     "Lehi's story opens in the first year of Zedekiah, when many prophets, Jeremiah among them, warned Jerusalem to repent."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Lord, speaking through Jeremiah.",
+   "to": "Jerusalem and the whole house of Israel.",
+   "where": "Likely among Jeremiah's earliest sermons in Jerusalem, in the days of Josiah, about 627 to 620 BC. The Lord remembers Israel's early devotion in the wilderness like a young bride, then brings a case against the people as in a court. They have traded the living God for idols, sought help from Egypt and Assyria, and still claim to be innocent. The chapter introduces the book's main charges: forsaking the Lord, false worship, foreign alliances, and a refusal to admit sin.",
+   "expect": [
+    "The image of a bride's first love in the wilderness (verse 2), which the rest of the chapter contrasts with unfaithfulness.",
+    "Two evils: forsaking the fountain of living waters and digging broken cisterns (verse 13).",
+    "A noble vine that turned wild (verse 21), and stains no soap can wash away (verse 22).",
+    "People who turn their backs on God until trouble comes, then cry for rescue (verses 27 to 28)."
+   ],
+   "key": [
+    2,
+    5,
+    11,
+    13,
+    19,
+    21,
+    32
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "1 Nephi 11:25",
+     "Nephi learns that the fountain of living waters is a picture of the love of God, the very source Israel abandoned."
+    ],
+    [
+     13,
+     13,
+     "John 4:10-14",
+     "Jesus offers the Samaritan woman living water that becomes a spring within, the true fountain Jeremiah says the people forsook."
+    ],
+    [
+     21,
+     21,
+     "Isaiah 5:1-4",
+     "Isaiah's song of the vineyard tells the same story: a choice vine carefully planted that brought forth wild grapes."
+    ],
+    [
+     13,
+     13,
+     "Jeremiah 17:13",
+     "Later Jeremiah again calls the Lord the fountain of living waters and warns those who leave Him."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Lord, speaking through Jeremiah.",
+   "to": "Judah, and the scattered northern kingdom of Israel.",
+   "where": "Given in the days of Josiah (verse 6), likely after his reforms began, about 620 BC. The northern kingdom had already been carried off by Assyria a century earlier, yet Judah learned nothing from her sister's fall and returned to God only in pretense. Using the language of a broken marriage, the Lord still pleads, Return. The chapter then opens a wide view of the future gathering, when Israel and Judah come home together, Jerusalem becomes the Lord's throne, and the nations gather to His name.",
+   "expect": [
+    "Judah's repentance was only in pretense, not with her whole heart (verse 10).",
+    "The repeated call to return, with a promise that the Lord will not stay angry forever (verses 12 to 14 and 22).",
+    "Gathering one of a city and two of a family to Zion, with shepherds after God's own heart (verses 14 to 15).",
+    "Judah and Israel coming together out of the land of the north (verse 18)."
+   ],
+   "key": [
+    10,
+    12,
+    14,
+    15,
+    17,
+    18,
+    22
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Doctrine and Covenants 133:26-32",
+     "Modern revelation also foresees those in the north countries coming home to Zion, rich with blessings, in the last days."
+    ],
+    [
+     17,
+     18,
+     "Ether 13:11",
+     "Moroni records that old Jerusalem will be rebuilt by those gathered from the four quarters and the north countries."
+    ],
+    [
+     18,
+     18,
+     "Ezekiel 37:16-22",
+     "Ezekiel's two sticks show Judah and Joseph made one again in God's hand, the reunion Jeremiah foresees."
+    ],
+    [
+     15,
+     15,
+     "Jeremiah 23:4",
+     "The Lord repeats His promise to raise up faithful shepherds who will feed His flock."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Lord, and Jeremiah crying out in his own anguish.",
+   "to": "Judah and Jerusalem.",
+   "where": "Jerusalem in the late seventh century BC, likely early in Jeremiah's ministry. The Lord offers one more chance: return, break up hard ground, and change the heart. Then the warning turns urgent. A destroyer comes from the north like a lion, and trumpets and signal flags call people into the walled cities. Jeremiah breaks into personal grief and sees the land undone, as if creation itself ran backward. The enemy is not yet named, but readers later learn it is Babylon.",
+   "expect": [
+    "A call to circumcise the heart, not only the body (verse 4).",
+    "Jeremiah's own cry of pain, showing a prophet who feels the message he carries (verse 19).",
+    "A vision of the earth without form and void and the heavens without light, creation reversed (verses 23 to 26).",
+    "Even in judgment, the Lord will not make a full end (verse 27)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    14,
+    19,
+    22,
+    23,
+    27
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Deuteronomy 10:16",
+     "Moses first gave the command to circumcise the heart and stop being stiffnecked."
+    ],
+    [
+     4,
+     4,
+     "Romans 2:29",
+     "Paul teaches that true circumcision is of the heart and the spirit, building on Jeremiah's call."
+    ],
+    [
+     23,
+     23,
+     "Moses 2:2",
+     "The words without form and void echo the creation account, showing judgment as creation undone."
+    ],
+    [
+     3,
+     3,
+     "Hosea 10:12",
+     "Hosea uses the same farming image: break up the fallow ground, for it is time to seek the Lord."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Lord, with Jeremiah answering and observing.",
+   "to": "Jerusalem, Judah and the house of Jacob.",
+   "where": "Jerusalem, likely in the reign of Josiah or early Jehoiakim, about 620 to 605 BC. The Lord sends Jeremiah through the streets to find even one honest person, and he finds none among poor or great. The people swear by the Lord falsely, deny that trouble will come, and grow rich by snaring others and ignoring the orphan and the needy. A distant nation with a strange language will come. The chapter ends with a sharp summary: prophets lie, priests rule by them, and the people like it that way.",
+   "expect": [
+    "A search for one person who does justice and seeks truth, for whose sake the city could be pardoned (verse 1).",
+    "Faces made harder than rock against correction (verse 3).",
+    "The sea held back by sand, yet people refuse to fear the God who set that boundary (verse 22).",
+    "Prophets prophesy falsely and the people love to have it so (verse 31)."
+   ],
+   "key": [
+    1,
+    3,
+    14,
+    21,
+    22,
+    25,
+    28,
+    31
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Helaman 13:14",
+     "Samuel the Lamanite says Zarahemla is spared for the sake of the righteous, the same principle as the search for one just man."
+    ],
+    [
+     31,
+     31,
+     "Helaman 13:27-28",
+     "Samuel also warns that people gladly accept a prophet who says all is well, much like those who love false prophets here."
+    ],
+    [
+     21,
+     21,
+     "Mark 8:18",
+     "Jesus asks His disciples whether, having eyes, they still do not see, the same words Jeremiah speaks to a foolish people."
+    ],
+    [
+     22,
+     22,
+     "Job 38:8-11",
+     "The Lord tells Job He set bounds for the sea that its proud waves cannot pass."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Lord, speaking through Jeremiah.",
+   "to": "Jerusalem, the daughter of Zion, and the people of Benjamin.",
+   "where": "Jerusalem, likely in the reign of Jehoiakim, about 609 to 605 BC, as the threat from the north grew closer. Jeremiah tells the people of his own tribe, Benjamin, to flee and light warning fires, for an army will lay siege to the city. Everyone from prophet to priest is greedy and deceitful, healing the people's wound lightly with empty promises of peace. The Lord invites them to ask for the old paths, but they refuse. The chapter closes with Jeremiah as a tester of metals who finds only refuse silver.",
+   "expect": [
+    "Leaders who cry Peace, peace, when there is no peace (verse 14).",
+    "The invitation to stand at the crossroads and ask for the old paths, and find rest for the soul (verse 16).",
+    "Watchmen sent with a trumpet, but the people will not listen (verse 17).",
+    "Jeremiah as an assayer: the refining fails, and the people are called rejected silver (verses 27 to 30)."
+   ],
+   "key": [
+    10,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    30
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "2 Nephi 28:21",
+     "Nephi warns of those lulled into carnal security saying all is well in Zion, a latter-day form of Peace, peace."
+    ],
+    [
+     16,
+     16,
+     "Matthew 11:28-29",
+     "Jesus promises rest unto your souls to those who take His yoke, the same rest Jeremiah offers on the old paths."
+    ],
+    [
+     17,
+     17,
+     "Ezekiel 33:7",
+     "Ezekiel too was set as a watchman to warn the house of Israel."
+    ],
+    [
+     27,
+     30,
+     "Malachi 3:3",
+     "Malachi pictures the Lord as a refiner of silver who will purify His people, the work Jeremiah's refining could not finish."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Lord, speaking through Jeremiah at the temple gate.",
+   "to": "The people of Judah coming to worship at the temple.",
+   "where": "The gate of the temple in Jerusalem, likely at the start of Jehoiakim's reign, about 609 BC (chapter 26 tells what happened after this sermon). People believed the temple made the city safe no matter how they lived. Jeremiah warns that the Lord's house has become a hideout for robbers, and that it can fall just as the old sanctuary at Shiloh did. He condemns worship of the queen of heaven and child sacrifice in the valley of Hinnom. The sermon teaches that God wants obedience and justice more than ritual.",
+   "expect": [
+    "The empty chant, The temple of the LORD, repeated three times (verse 4).",
+    "A den of robbers (verse 11), the phrase Jesus used when He cleansed the temple.",
+    "Shiloh as a warning that a holy place can be lost (verses 12 to 14).",
+    "Obedience before sacrifice: obey my voice, and I will be your God (verses 22 to 23)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    11,
+    12,
+    23,
+    28
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Matthew 21:13",
+     "Jesus quotes this chapter when He drives the money changers out, calling the temple a den of thieves."
+    ],
+    [
+     4,
+     11,
+     "Doctrine and Covenants 97:15-17",
+     "The Lord says His glory rests only on a house kept pure, and He will not come into unholy temples."
+    ],
+    [
+     12,
+     14,
+     "Psalms 78:60",
+     "The psalm recalls how the Lord forsook the tabernacle at Shiloh, the example Jeremiah points to."
+    ],
+    [
+     22,
+     23,
+     "1 Samuel 15:22",
+     "Samuel taught Saul that to obey is better than sacrifice, the same priority Jeremiah presses here."
+    ],
+    [
+     1,
+     15,
+     "Jeremiah 26:4-6",
+     "Chapter 26 retells this temple sermon and how the priests and people tried to have Jeremiah killed for it."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Lord, and Jeremiah mourning over his people.",
+   "to": "The people of Jerusalem and Judah.",
+   "where": "Jerusalem in the years before the Babylonian attacks, likely about 609 to 598 BC. The Lord says even birds know their seasons, but His people do not know His ways; scribes and wise men have twisted the law. False leaders still cry peace. Then the enemy's horses are heard from Dan in the north. The chapter ends in Jeremiah's grief: the harvest is past and the people are not saved, and he asks why there is no healing balm for them.",
+   "expect": [
+    "The stork, dove, crane and swallow keep their seasons, but God's people miss His (verse 7).",
+    "Leaders again heal the wound lightly, crying peace when there is none (verse 11).",
+    "The harvest is past, the summer is ended (verse 20), words the Lord repeats in modern revelation.",
+    "Is there no balm in Gilead? (verse 22), a lament that healing is near yet refused."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    9,
+    11,
+    20,
+    21,
+    22
+   ],
+   "links": [
+    [
+     20,
+     20,
+     "Doctrine and Covenants 45:2",
+     "The Lord warns the Saints that the summer may be past and the harvest ended before their souls are saved."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 56:16",
+     "The same lament is put in the mouths of rich men who would not share with the poor."
+    ],
+    [
+     22,
+     22,
+     "Genesis 37:25",
+     "Gilead was famous for balm; the traders who bought Joseph were carrying it to Egypt."
+    ],
+    [
+     7,
+     7,
+     "Matthew 16:2-3",
+     "Jesus scolds those who can read the sky but not the signs of the times, as Jeremiah contrasts birds and people."
+    ],
+    [
+     11,
+     11,
+     "Jeremiah 6:14",
+     "These words about false peace repeat an earlier warning almost word for word."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Jeremiah weeping, and the Lord answering him.",
+   "to": "The people of Judah and Jerusalem.",
+   "where": "Jerusalem before the fall, likely about 605 to 598 BC. Jeremiah, often called the weeping prophet, wishes his eyes were a fountain of tears, yet also longs to escape a people full of lies. Neighbors trap one another with their tongues, and the Lord will test them like metal in a fire. Mourning women are called to wail over the coming death and exile. In the middle of the gloom comes one of the Bible's great teachings: boast not in wisdom, strength or riches, but in knowing the Lord.",
+   "expect": [
+    "Jeremiah's wish that his head were waters and his eyes a fountain of tears (verse 1).",
+    "Tongues bent like bows to shoot lies, and people not valiant for the truth (verses 3 and 8).",
+    "Glory in knowing the Lord, who delights in lovingkindness, judgment and righteousness (verses 23 to 24).",
+    "Israel uncircumcised in the heart, no better than the nations (verse 26)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    13,
+    16,
+    23,
+    24
+   ],
+   "links": [
+    [
+     23,
+     24,
+     "1 Corinthians 1:31",
+     "Paul sums up this passage: let him who glories glory in the Lord."
+    ],
+    [
+     24,
+     24,
+     "John 17:3",
+     "Jesus teaches that life eternal is to know the only true God, the knowledge Jeremiah calls worth boasting of."
+    ],
+    [
+     23,
+     23,
+     "2 Nephi 9:28-29",
+     "Jacob warns that the learned who think they are wise are foolish, yet learning is good when people heed God's counsel."
+    ],
+    [
+     1,
+     1,
+     "Luke 19:41",
+     "Jesus also wept over Jerusalem as He saw its coming destruction."
+    ],
+    [
+     23,
+     24,
+     "Alma 26:12",
+     "Ammon refuses to boast of himself but will boast of his God, a living example of Jeremiah's counsel."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The Lord through Jeremiah, then Jeremiah praying.",
+   "to": "The house of Israel, tempted by the idols of the nations.",
+   "where": "Likely Jerusalem in the late seventh or early sixth century BC, when Judah was surrounded by nations whose gods were carved, gilded and carried about. The Lord mocks idols that cannot speak or walk and contrasts them with Himself, the living God and everlasting King who made the earth by His power. One verse is written in Aramaic, the language of the nations, as if to speak to them directly. The chapter ends with Jeremiah's humble prayer, confessing that people cannot direct their own steps.",
+   "expect": [
+    "A satire of idol making: a tree cut, decorated and nailed down so it will not fall over (verses 3 to 5).",
+    "The Lord is the true God, the living God, and an everlasting king (verse 10).",
+    "Verse 11 is in Aramaic in the original, a message aimed at the nations.",
+    "Jeremiah's confession that it is not in a person to direct his own steps (verse 23)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    10,
+    12,
+    16,
+    23,
+    24
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Isaiah 44:14-17",
+     "Isaiah also mocks the man who burns half a tree for cooking and bows down to the other half as a god."
+    ],
+    [
+     12,
+     13,
+     "Jeremiah 51:15-16",
+     "These lines on God as Creator are repeated almost exactly in the prophecy against Babylon."
+    ],
+    [
+     23,
+     23,
+     "Alma 37:37",
+     "Alma counsels his son to counsel with the Lord in all he does, and the Lord will direct him for good."
+    ],
+    [
+     23,
+     23,
+     "Proverbs 16:9",
+     "A person plans his way, but the Lord directs his steps, the same lesson Jeremiah prays."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Lord, and Jeremiah, who learns of a plot against his life.",
+   "to": "The men of Judah and Jerusalem, and the men of Anathoth.",
+   "where": "Likely during or after Josiah's reform, when a book of the law was found in the temple about 622 BC and the covenant was renewed. Jeremiah is told to proclaim the words of the covenant and its curse on those who break it. The people have returned to Baal, so the Lord tells him not to pray for them. Then the Lord reveals that men of his own hometown, Anathoth, plan to kill him to silence his preaching. Jeremiah, unaware, had been like a gentle lamb led to slaughter.",
+   "expect": [
+    "Hear the words of this covenant (verses 2 to 6), possibly tied to Josiah's covenant renewal.",
+    "Israel once a green olive tree, now set on fire (verse 16).",
+    "Jeremiah as a gentle lamb led to the slaughter (verse 19), an image later used of the Messiah.",
+    "The plot by the men of Anathoth, his own neighbors and kin (verse 21)."
+   ],
+   "key": [
+    3,
+    4,
+    8,
+    10,
+    16,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Mosiah 14:7",
+     "Abinadi quotes Isaiah's prophecy of the Messiah brought as a lamb to the slaughter, an image Jeremiah lived out in part."
+    ],
+    [
+     16,
+     17,
+     "Jacob 5:3",
+     "Zenos likens the house of Israel to a tame olive tree that began to decay, the same symbol Jeremiah uses."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 4:20",
+     "Moses also called Egypt an iron furnace from which the Lord brought Israel out to be His people."
+    ],
+    [
+     20,
+     20,
+     "Revelation 2:23",
+     "The risen Lord says He searches the reins and hearts, the trust Jeremiah expresses in verse 20."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Jeremiah questioning God, and the Lord answering.",
+   "to": "The Lord, then Judah and her evil neighbors.",
+   "where": "Jerusalem or Anathoth, likely soon after the plot in chapter 11, in the late seventh century BC. Jeremiah asks an honest question many believers ask: why do the wicked prosper? The Lord does not answer directly but warns that harder trials are coming; if running with men on foot tires him, how will he race horses? The Lord then mourns over His own heritage, ruined by careless shepherds. The chapter ends with a surprising promise of mercy even for the nations that harmed Israel, if they learn the Lord's ways.",
+   "expect": [
+    "Why does the way of the wicked prosper? (verse 1), an honest complaint in prayer.",
+    "People with God near in their mouth but far from their hearts (verse 2).",
+    "Running with footmen versus contending with horses (verse 5), preparation for greater trials.",
+    "Neighbor nations can be built up among God's people if they learn His ways (verses 15 to 16)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    15,
+    16
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Psalms 73:3",
+     "The psalmist confesses he too envied the prosperity of the wicked until he went into the sanctuary."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 122:7",
+     "The Lord told Joseph Smith in Liberty Jail that even the worst trials would give him experience and be for his good."
+    ],
+    [
+     2,
+     2,
+     "Joseph Smith—History 1:19",
+     "In the First Vision the Lord describes people who draw near with their lips while their hearts are far from Him."
+    ],
+    [
+     15,
+     16,
+     "2 Nephi 30:2",
+     "Nephi teaches that all who repent, from any nation, become the Lord's covenant people."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Lord, and Jeremiah acting out an object lesson.",
+   "to": "Judah and Jerusalem, including the king and the queen mother.",
+   "where": "Likely in the reign of Jehoiakim or his son Jehoiachin, about 605 to 597 BC. The Lord has Jeremiah wear a linen sash, hide it in a rock by the Perath, usually read as the Euphrates though some think of a nearer stream with that name, and later dig it up rotten. Israel was meant to cling to God as a sash clings to the waist, but pride has spoiled it. A saying about wine jars becomes a warning of drunken confusion. The chapter closes with a call to the king and queen mother to humble themselves before captivity comes.",
+   "expect": [
+    "The ruined linen sash, a picture of Judah's pride spoiled (verses 7 to 9).",
+    "Israel meant to cling to God for a name, a praise and a glory (verse 11).",
+    "Give glory to God before darkness comes (verse 16).",
+    "Can the Ethiopian change his skin, or the leopard his spots? (verse 23), on how habits of sin harden."
+   ],
+   "key": [
+    1,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    23
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Deuteronomy 26:18-19",
+     "Moses promised Israel would be the Lord's special people, set high in praise, name and honor, the purpose the sash pictures."
+    ],
+    [
+     16,
+     16,
+     "John 12:35",
+     "Jesus also warns His hearers to walk while they have the light, before darkness comes upon them."
+    ],
+    [
+     23,
+     23,
+     "Alma 34:33-34",
+     "Amulek warns not to delay repentance, since the spirit we have at death keeps its hold on us, much as long habit hardens here."
+    ],
+    [
+     18,
+     19,
+     "2 Kings 24:12",
+     "King Jehoiachin and his mother surrendered to Babylon in 597 BC, fulfilling the warning to the king and queen."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Jeremiah praying for his people, and the Lord answering.",
+   "to": "The Lord, about Judah in a time of drought.",
+   "where": "Judah during a severe drought, date uncertain but likely in Jehoiakim's reign, about 609 to 598 BC. Cisterns are dry, fields crack, and even wild animals abandon their young. Jeremiah prays in the people's name, confessing sin and pleading with God for His name's sake. The Lord answers that He will not accept their fasts, and that the prophets promising peace are lying. Jeremiah weeps and prays again, ending with faith that only the Lord, not idols, sends rain.",
+   "expect": [
+    "A vivid picture of drought: empty water jars, cracked ground, a deer leaving her fawn (verses 3 to 6).",
+    "A plea to God as the hope of Israel and its saviour in time of trouble (verse 8).",
+    "The Lord says the prophets promising peace prophesy lies in His name (verses 13 to 15).",
+    "A closing confession of faith: only the Lord can send rain (verse 22)."
+   ],
+   "key": [
+    7,
+    8,
+    9,
+    11,
+    14,
+    20,
+    21,
+    22
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Jeremiah 23:21",
+     "The Lord later says again that He did not send these prophets, yet they ran with their messages."
+    ],
+    [
+     12,
+     12,
+     "Isaiah 58:3-6",
+     "Isaiah teaches why some fasts go unheard and describes the fast the Lord truly chooses."
+    ],
+    [
+     22,
+     22,
+     "Helaman 11:17",
+     "In Nephi's day the Lord ended a famine and sent rain once the people repented, the hope Jeremiah expresses."
+    ],
+    [
+     7,
+     9,
+     "Exodus 32:11-14",
+     "Moses also pleaded for Israel by appealing to God's name and covenant, and the Lord relented."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The Lord and Jeremiah, in a frank exchange.",
+   "to": "Jeremiah, and about Judah and Jerusalem.",
+   "where": "Likely Jehoiakim's reign, about 605 BC or a little later. The Lord says that even if Moses and Samuel, Israel's great intercessors, pleaded for this people, He would not turn back the judgment, which the sins of King Manasseh had helped bring on. Jeremiah then pours out his loneliness: he is cursed by everyone and sits alone. Yet he says that God's words were found and he ate them, and they became his joy. The Lord calls him to repent of his despair and renews His promise to make him a bronze wall.",
+   "expect": [
+    "Moses and Samuel named as the greatest intercessors in Israel's memory (verse 1).",
+    "Thy words were found, and I did eat them (verse 16), a picture of taking God's word inside.",
+    "Jeremiah's raw complaint that God seems like a stream that dries up (verse 18).",
+    "If you separate the precious from the vile, you will be as my mouth (verse 19)."
+   ],
+   "key": [
+    1,
+    4,
+    10,
+    15,
+    16,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "2 Nephi 32:3",
+     "Nephi invites us to feast upon the words of Christ, who will tell us all things we should do."
+    ],
+    [
+     16,
+     16,
+     "Ezekiel 3:1-3",
+     "Ezekiel is told to eat a scroll of God's word, and it tastes as sweet as honey."
+    ],
+    [
+     1,
+     1,
+     "1 Samuel 12:23",
+     "Samuel said he would sin if he ever stopped praying for Israel, the kind of intercession the Lord mentions."
+    ],
+    [
+     4,
+     4,
+     "2 Kings 24:3-4",
+     "The historian also ties Judah's fall to the sins and innocent blood of Manasseh."
+    ],
+    [
+     20,
+     20,
+     "Jeremiah 1:18",
+     "The bronze wall repeats the Lord's promise from Jeremiah's call."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The Lord, speaking to Jeremiah, with Jeremiah's prayer near the end.",
+   "to": "Jeremiah, and through his life the people of Judah.",
+   "where": "Judah, likely in Jehoiakim's reign, about 605 to 598 BC. The Lord forbids Jeremiah to marry, to attend funerals or to join feasts, so that his lonely life becomes a living sign of what is coming: families lost, no one to mourn, and joy silenced. When people ask why, the answer is idolatry. Then the chapter turns to hope. A day will come when the gathering of Israel from the north and all lands will be spoken of as a greater wonder than the Exodus from Egypt.",
+   "expect": [
+    "Jeremiah told not to marry or have children, his very life a message (verse 2).",
+    "A new exodus from the land of the north, greater than the one from Egypt (verses 14 to 15).",
+    "Many fishers, then many hunters, sent to find scattered Israel (verse 16).",
+    "Gentiles from the ends of the earth admitting their fathers inherited lies (verse 19)."
+   ],
+   "key": [
+    2,
+    5,
+    11,
+    12,
+    14,
+    15,
+    16,
+    19
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Doctrine and Covenants 110:11",
+     "Moses restored the keys of gathering Israel from the four parts of the earth and leading the ten tribes from the north."
+    ],
+    [
+     16,
+     16,
+     "Matthew 4:19",
+     "Jesus called His first disciples to become fishers of men, an image Latter-day Saints often connect with the fishers of verse 16."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 123:7",
+     "From Liberty Jail Joseph Smith wrote of the creeds of fathers who inherited lies, echoing Jeremiah's words."
+    ],
+    [
+     9,
+     9,
+     "Jeremiah 7:34",
+     "The silencing of the bridegroom and bride repeats the warning given at the end of the temple sermon."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The Lord, and Jeremiah praying for healing.",
+   "to": "Judah, its kings and the people of Jerusalem.",
+   "where": "Jerusalem, likely in the reign of Jehoiakim, about 609 to 598 BC. Judah's sin is cut into the heart as with an iron pen. A wisdom poem contrasts the person who trusts in man, like a dry desert shrub, with the one who trusts the Lord, like a tree by a stream that stays green in drought. Jeremiah prays to be healed and kept. The chapter ends at the city gates with a call to keep the Sabbath holy, tying the city's future to that sign of the covenant.",
+   "expect": [
+    "Sin engraved on the heart with a pen of iron (verse 1), in contrast to the law God will later write there.",
+    "Cursed is the one who trusts in man and makes flesh his arm (verse 5).",
+    "The tree planted by the waters that bears fruit even in drought (verses 7 to 8).",
+    "Heal me, O LORD, and I shall be healed (verse 14), and a call to hallow the Sabbath (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    22
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "2 Nephi 4:34",
+     "In his psalm Nephi uses Jeremiah's words: cursed is he that trusts in man or makes flesh his arm."
+    ],
+    [
+     7,
+     8,
+     "Psalms 1:3",
+     "The first psalm uses the same picture of the righteous as a tree planted by rivers, its leaf never withering."
+    ],
+    [
+     21,
+     22,
+     "Doctrine and Covenants 59:9-10",
+     "Modern revelation also names the Sabbath a holy day for rest and devotion to the Most High."
+    ],
+    [
+     1,
+     1,
+     "Jeremiah 31:33",
+     "The sin engraved on the heart here is answered by the new covenant, with God's law written in the heart."
+    ],
+    [
+     10,
+     10,
+     "1 Samuel 16:7",
+     "The Lord told Samuel that He looks on the heart, the same truth stated in verse 10."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The Lord, teaching Jeremiah at a potter's workshop, and Jeremiah's prayer.",
+   "to": "The house of Israel, the men of Judah and Jerusalem.",
+   "where": "A potter's house in Jerusalem, likely in Jehoiakim's reign, about 605 BC. Jeremiah watches a potter rework a spoiled pot into a new vessel. The Lord teaches that Israel is clay in His hands, and that His words about nations are conditional: if a doomed nation repents, He relents, and if a blessed nation turns to evil, the blessing is withdrawn. Judah answers that it is hopeless and they will follow their own plans. Leaders then plot against Jeremiah, and he prays for justice.",
+   "expect": [
+    "The marred vessel made again into another (verse 4), a picture of God's power to reshape His people.",
+    "As the clay is in the potter's hand, so are you in mine (verse 6).",
+    "Prophecies of blessing or judgment depend on how people respond (verses 7 to 10).",
+    "The people's reply: it is hopeless, we will follow our own plans (verse 12)."
+   ],
+   "key": [
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    15,
+    20
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Isaiah 64:8",
+     "Isaiah prays: we are the clay and you are our potter, all the work of your hand."
+    ],
+    [
+     6,
+     6,
+     "Romans 9:20-21",
+     "Paul uses the potter and clay to teach that the creature should not quarrel with its Maker."
+    ],
+    [
+     7,
+     10,
+     "Doctrine and Covenants 82:10",
+     "The Lord is bound when we do what He says, but when we do not, there is no promise."
+    ],
+    [
+     8,
+     8,
+     "Jonah 3:10",
+     "Nineveh repented and God did not bring the evil He had spoken, a clear case of the rule in verse 8."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The Lord, through Jeremiah acting out a sign.",
+   "to": "The elders of the people and the priests, and through them the kings and people of Judah.",
+   "where": "The valley of Hinnom, just outside Jerusalem near the Potsherd Gate (rendered east gate in the King James text), likely in Jehoiakim's reign, about 605 BC. Topheth in this valley was where children had been burned as offerings. Jeremiah takes a clay jar and some elders there, announces disaster so terrible it will make ears tingle, then smashes the jar beyond repair. Unlike the reshaped clay of chapter 18, a fired pot cannot be remade. He then repeats the warning in the temple court, which leads directly to his arrest in chapter 20.",
+   "expect": [
+    "Ears that will tingle at the news (verse 3), a phrase first used in Samuel's day.",
+    "The Lord's strong statement that child sacrifice never entered His mind (verse 5).",
+    "The jar broken so it cannot be made whole (verses 10 to 11), unlike the soft clay of chapter 18.",
+    "Topheth renamed the valley of slaughter (verse 6)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    15
+   ],
+   "links": [
+    [
+     1,
+     11,
+     "Matthew 27:9-10",
+     "Matthew credits Jeremiah when the betrayal silver buys a potter's field for burials, likely drawing in part on this potter's sign in the valley of Hinnom."
+    ],
+    [
+     3,
+     3,
+     "1 Samuel 3:11",
+     "The Lord used the same words to young Samuel about judgment on Eli's house: every ear that hears it will tingle."
+    ],
+    [
+     9,
+     9,
+     "Lamentations 4:10",
+     "The book of Lamentations records the horror of the siege, when this dreadful warning came true."
+    ],
+    [
+     5,
+     6,
+     "2 Kings 23:10",
+     "King Josiah had earlier defiled Topheth so no one could sacrifice children there, yet the practice returned."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Jeremiah, telling of his arrest and pouring out his heart.",
+   "to": "Pashur the priest, then the Lord in prayer.",
+   "where": "The temple in Jerusalem, right after the sign of the broken jar, likely about 605 BC. Pashur, the priest in charge of temple order, has Jeremiah beaten and locked overnight in the stocks at the upper Benjamin gate. On release Jeremiah renames him Terror on Every Side and, for the first time in the book, names Babylon as the enemy. Then comes one of the most honest prayers in scripture. Jeremiah feels overpowered by God and mocked by all, yet cannot keep silent because God's word burns like fire in his bones. Praise and bitter despair stand side by side.",
+   "expect": [
+    "Pashur's new name, Magor-missabib, meaning terror on every side (verse 3).",
+    "Babylon named for the first time as the instrument of judgment (verse 4).",
+    "The word of God like a burning fire shut up in his bones (verse 9).",
+    "A song of praise (verse 13) followed at once by cursing the day of his birth (verses 14 to 18)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    7,
+    9,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Joseph Smith—History 1:25",
+     "Joseph Smith, hated for telling of his vision, said he knew it was true and dared not deny it, much as Jeremiah could not hold back God's word."
+    ],
+    [
+     9,
+     9,
+     "Acts 4:20",
+     "Peter and John told the council they could not stop speaking what they had seen and heard."
+    ],
+    [
+     14,
+     18,
+     "Job 3:3",
+     "Job, too, in deep anguish cursed the day he was born."
+    ],
+    [
+     1,
+     2,
+     "1 Nephi 1:20",
+     "Jerusalem's people also turned on Lehi in these same years, as they had on the prophets before him."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The Lord, through Jeremiah, answering King Zedekiah's messengers.",
+   "to": "King Zedekiah, the people of Jerusalem, and the royal house of David.",
+   "where": "Jerusalem in 588 BC, years after the events of chapters 19 and 20, when Nebuchadnezzar's army has begun the final siege. The book is arranged by topic more than by date. Zedekiah sends to ask whether the Lord will work a miracle as in the past and send the Babylonians away. The answer is no: the Lord Himself will fight against the city. Jeremiah offers the people a hard choice between the way of life and the way of death, and urges the royal house to do justice every morning.",
+   "expect": [
+    "Zedekiah hopes for a miracle like the past wonders that saved Jerusalem (verse 2).",
+    "The Lord Himself will fight against the city (verse 5).",
+    "The way of life and the way of death set before the people (verses 8 to 9).",
+    "A call to the house of David to execute justice in the morning (verse 12)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Deuteronomy 30:19",
+     "Moses set life and death before Israel and urged them to choose life, the same choice Jeremiah now offers."
+    ],
+    [
+     8,
+     8,
+     "2 Nephi 2:27",
+     "Lehi teaches that people are free to choose liberty and eternal life or captivity and death."
+    ],
+    [
+     7,
+     7,
+     "2 Kings 25:6-7",
+     "History records how Zedekiah was captured, saw his sons killed, was blinded and taken to Babylon."
+    ],
+    [
+     12,
+     12,
+     "Isaiah 1:17",
+     "Isaiah likewise urged Judah to seek justice and rescue the oppressed."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The Lord, speaking through Jeremiah at the royal palace.",
+   "to": "The kings of Judah: Shallum (Jehoahaz), Jehoiakim and Coniah (Jehoiachin).",
+   "where": "The king's palace in Jerusalem, a collection of messages to several kings from about 609 to 597 BC. Jeremiah calls the royal house to justice and mercy for the stranger, orphan and widow. Shallum, also called Jehoahaz, was taken to Egypt and will never return. Jehoiakim builds a grand cedar palace with unpaid labor, unlike his father Josiah, who cared for the poor. Coniah, also called Jehoiachin, will be thrown off like a signet ring and carried to Babylon, and no son of his will rule from David's throne.",
+   "expect": [
+    "The condition for the dynasty to last: justice, and no harm to the stranger, orphan or widow (verses 3 to 5).",
+    "A palace built by unrighteousness, with workers left unpaid (verse 13).",
+    "To judge the cause of the poor and needy, is this not to know me? (verse 16).",
+    "Coniah pulled off like a signet ring and written childless as to the throne (verses 24 and 30)."
+   ],
+   "key": [
+    3,
+    5,
+    13,
+    15,
+    16,
+    24,
+    29,
+    30
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "Mosiah 4:26",
+     "King Benjamin teaches that caring for the poor, hungry and sick is how we keep a remission of sins, much as Jeremiah ties knowing God to justice."
+    ],
+    [
+     13,
+     13,
+     "James 5:4",
+     "James warns that wages kept back from laborers cry out and reach the ears of the Lord."
+    ],
+    [
+     10,
+     12,
+     "2 Kings 23:31-34",
+     "Jehoahaz, called Shallum here, reigned three months before Pharaoh Necho took him to Egypt, where he died."
+    ],
+    [
+     24,
+     24,
+     "Haggai 2:23",
+     "The signet image is reversed for Coniah's grandson Zerubbabel, whom the Lord promises to make as a signet."
+    ],
+    [
+     30,
+     30,
+     "Matthew 1:12",
+     "Matthew's genealogy of Jesus still runs through Jechonias, though no son of his sat on David's throne."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The Lord, and Jeremiah heartbroken over the prophets.",
+   "to": "The shepherds and false prophets of Judah, and the people they mislead.",
+   "where": "Jerusalem, likely in Zedekiah's reign, about 597 to 587 BC. After judging the kings in chapter 22, the Lord condemns the shepherds who scattered His flock and promises to gather the remnant Himself. He will raise up for David a righteous Branch, a King called The LORD our Righteousness, a name that sounds like a reversal of Zedekiah's own. The rest of the chapter exposes false prophets who speak dreams of their own heart, promise peace, and were never sent. God's true word is like fire and like a hammer that breaks rock.",
+   "expect": [
+    "Woe to shepherds who scatter the flock, and a promise that the Lord will gather it (verses 1 to 4).",
+    "The righteous Branch of David, The LORD our Righteousness (verses 5 to 6), a messianic promise.",
+    "True prophets stand in the Lord's counsel; false ones ran without being sent (verses 18, 21 and 22).",
+    "Is not my word like a fire, and like a hammer that breaks the rock? (verse 29)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    16,
+    21,
+    22,
+    29
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 113:1-2",
+     "Modern revelation identifies the stem of Jesse in Isaiah 11 as Christ, the same royal Branch Jeremiah foresees."
+    ],
+    [
+     3,
+     4,
+     "1 Nephi 22:25",
+     "Nephi foresees the Lord gathering His sheep from the four quarters of the earth into one fold with one shepherd."
+    ],
+    [
+     1,
+     2,
+     "Ezekiel 34:2",
+     "Ezekiel also pronounces woe on shepherds who feed themselves instead of the flock."
+    ],
+    [
+     18,
+     22,
+     "Amos 3:7",
+     "The Lord reveals His secret to His servants the prophets, the council true prophets stand in."
+    ],
+    [
+     29,
+     29,
+     "Helaman 3:29",
+     "Mormon calls the word of God quick and powerful, able to cut through the snares of the devil."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The Lord, showing Jeremiah a vision.",
+   "to": "Jeremiah, about the exiles in Babylon and those left in Jerusalem.",
+   "where": "Jerusalem soon after 597 BC, when Nebuchadnezzar carried King Jeconiah (Jehoiachin), the leaders and the craftsmen to Babylon and set Zedekiah on the throne. Those left behind likely thought they were the favored ones. In a vision of two baskets of figs before the temple, the Lord reverses that idea. The exiles are the good figs, sent away for their good, whom He will bring back and give a new heart. Zedekiah and those who stayed or fled to Egypt are the bad figs, headed for ruin.",
+   "expect": [
+    "Two baskets of figs, one very good and one too bad to eat (verses 1 to 3).",
+    "Exile described as something sent for their good (verse 5).",
+    "I will give them a heart to know me (verse 7), a theme that grows into the new covenant of chapter 31."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Mosiah 5:2",
+     "King Benjamin's people felt a mighty change of heart, the kind of new heart the Lord promises the exiles."
+    ],
+    [
+     7,
+     7,
+     "Ezekiel 36:26",
+     "Ezekiel, himself among these exiles, records the promise of a new heart and a new spirit."
+    ],
+    [
+     1,
+     1,
+     "2 Kings 24:14",
+     "The history tells of the 597 BC deportation of princes, warriors, craftsmen and smiths that this vision describes."
+    ],
+    [
+     5,
+     6,
+     "Ezekiel 1:1-2",
+     "Ezekiel saw his visions among the captives in the fifth year of Jehoiachin's exile, one of the good figs."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The Lord, through Jeremiah.",
+   "to": "All the people of Judah, and then all the nations.",
+   "where": "Jerusalem in 605 BC, the fourth year of Jehoiakim and first of Nebuchadnezzar, the year Babylon defeated Egypt at Carchemish and became the great power. Jeremiah looks back on twenty-three years of warnings that went unheard. Now he names Nebuchadnezzar as the Lord's servant to punish Judah and her neighbors, and sets a limit: seventy years of serving Babylon, after which Babylon itself will fall. He is then given a cup of the wine of God's wrath to pass to every nation, ending with Sheshach, a coded name for Babylon.",
+   "expect": [
+    "Twenty-three years of preaching, early and often, without a hearing (verse 3).",
+    "Nebuchadnezzar called the Lord's servant (verse 9).",
+    "The seventy years of service to Babylon (verses 11 to 12), a prophecy later readers watched closely.",
+    "The cup of the wine of wrath passed to the nations, with Sheshach a cipher for Babel (verses 15 and 26)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    9,
+    11,
+    12,
+    15,
+    31
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Daniel 9:2",
+     "Daniel, reading Jeremiah's book in Babylon, understood that the desolation would last seventy years."
+    ],
+    [
+     11,
+     12,
+     "2 Chronicles 36:21-22",
+     "The Chronicler says Cyrus's decree came to fulfill the word spoken by Jeremiah."
+    ],
+    [
+     15,
+     16,
+     "Mosiah 3:26",
+     "King Benjamin speaks of those who drink from the cup of the wrath of God, the same image Jeremiah uses."
+    ],
+    [
+     15,
+     17,
+     "Revelation 14:10",
+     "John sees the wicked drinking the wine of God's wrath from the cup of His indignation."
+    ],
+    [
+     30,
+     30,
+     "Joel 3:16",
+     "Joel too says the Lord will roar and utter His voice, shaking heaven and earth."
+    ]
+   ]
+  },
+  "26": {
+   "who": "A narrator telling Jeremiah's story, with Jeremiah's own defense.",
+   "to": "The priests, prophets, princes and people at the temple.",
+   "where": "The temple court in Jerusalem at the start of Jehoiakim's reign, about 609 BC. This is the account of the temple sermon given in chapter 7. When Jeremiah warns the temple could become like Shiloh, priests and prophets seize him and demand his death. He calmly says he is in their hands but that killing him would bring innocent blood on the city. The princes and some elders defend him by recalling how Hezekiah heeded Micah. A contrasting story tells of the prophet Urijah, whom Jehoiakim hunted down in Egypt and killed. Ahikam protects Jeremiah.",
+   "expect": [
+    "Diminish not a word (verse 2): Jeremiah is to give the whole message.",
+    "His quiet defense: I am in your hands, but I was truly sent (verses 14 to 15).",
+    "Elders quote Micah's prophecy as a precedent (verse 18), a rare case of one prophet cited by name in another book.",
+    "Urijah, a faithful prophet killed by the king (verses 20 to 23), shows how real the danger was."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    8,
+    13,
+    15,
+    18,
+    24
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Mosiah 17:10",
+     "Abinadi told King Noah that if he were slain, innocent blood would stand against them, much as Jeremiah warned."
+    ],
+    [
+     18,
+     18,
+     "Micah 3:12",
+     "This is the very prophecy the elders quote: Zion plowed like a field and Jerusalem made heaps."
+    ],
+    [
+     20,
+     23,
+     "Matthew 23:37",
+     "Jesus mourns over Jerusalem as the city that kills the prophets sent to it, as it did Urijah."
+    ],
+    [
+     24,
+     24,
+     "2 Kings 22:12",
+     "Ahikam son of Shaphan had served King Josiah in the days when the book of the law was found."
+    ],
+    [
+     1,
+     6,
+     "Jeremiah 7:4",
+     "Chapter 7 gives the fuller text of this sermon against trusting in the temple."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The Lord, through Jeremiah wearing a yoke as a sign.",
+   "to": "Envoys of Edom, Moab, Ammon, Tyre and Sidon, King Zedekiah, and the priests and people.",
+   "where": "Jerusalem, about 594 BC. Verse 1 names Jehoiakim, but the rest of the chapter, verses 3 and 12 included, places it under Zedekiah, and many translations read his name there. Envoys from neighboring kingdoms have come to plan a revolt against Babylon. Jeremiah puts on a wooden yoke and tells them the Creator has given these lands to Nebuchadnezzar for a set time; whoever bows to the yoke will stay in their land, and whoever resists will perish. He warns that prophets promising the quick return of the temple vessels are lying.",
+   "expect": [
+    "Jeremiah wears straps and a yoke as a living sign (verse 2).",
+    "God as Creator gives the earth to whom He sees fit (verse 5).",
+    "Serve the king of Babylon, and live (verses 12 and 17), counsel that sounded like treason.",
+    "The temple vessels will go to Babylon and later be brought back (verse 22)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    7,
+    11,
+    12,
+    15,
+    22
+   ],
+   "links": [
+    [
+     22,
+     22,
+     "Ezra 1:7-8",
+     "Cyrus later sent back the temple vessels Nebuchadnezzar had taken, fulfilling the promise to restore them."
+    ],
+    [
+     6,
+     7,
+     "Daniel 2:37-38",
+     "Daniel tells Nebuchadnezzar that the God of heaven gave him his kingdom and even the beasts of the field."
+    ],
+    [
+     9,
+     9,
+     "Deuteronomy 18:10",
+     "The law of Moses forbids diviners, enchanters and the like, the very counselors Jeremiah warns against."
+    ],
+    [
+     12,
+     12,
+     "Jeremiah 38:17",
+     "On the eve of the city's fall Jeremiah gives Zedekiah the same counsel: surrender and live."
+    ]
+   ]
+  },
+  "28": {
+   "who": "A narrator telling of Jeremiah's clash with the prophet Hananiah.",
+   "to": "Hananiah, the priests and the people at the temple.",
+   "where": "The temple in Jerusalem, 594 BC, the fourth year of Zedekiah. Hananiah, a prophet from Gibeon, announces in the Lord's name that Babylon's yoke will be broken within two years and the exiles and vessels brought home. Jeremiah answers, Amen, he wishes it were so, but reminds all that a prophet of peace is proved only when his words come true. Hananiah breaks the wooden yoke off Jeremiah's neck. Later the Lord sends Jeremiah back: wood will be replaced with iron, and Hananiah will die that year. He dies two months later.",
+   "expect": [
+    "A false prophet speaking with all the right words, Thus saith the LORD (verse 2).",
+    "Jeremiah's gracious Amen, wishing good news were true (verse 6).",
+    "A test for prophets of peace: watch whether their word comes to pass (verse 9).",
+    "Wooden yokes broken, iron yokes coming (verse 13), and Hananiah's death (verse 17)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Deuteronomy 18:21-22",
+     "Moses taught that a prophecy that does not come to pass was not spoken by the Lord, the test Jeremiah applies."
+    ],
+    [
+     16,
+     17,
+     "Jacob 7:20",
+     "Sherem, who led people astray, also died soon after confronting a true prophet."
+    ],
+    [
+     13,
+     14,
+     "Deuteronomy 28:48",
+     "Moses warned that a disobedient Israel would wear a yoke of iron, the same image the Lord uses here."
+    ],
+    [
+     15,
+     15,
+     "Jeremiah 23:21",
+     "The Lord had already said such prophets ran though He never sent them."
+    ]
+   ]
+  },
+  "29": {
+   "who": "Jeremiah, writing a letter in the Lord's name.",
+   "to": "The elders, priests, prophets and people exiled in Babylon.",
+   "where": "Sent from Jerusalem to Babylon soon after 597 BC, carried by envoys of King Zedekiah. False prophets among the exiles promised a quick return, so Jeremiah tells them to settle in: build houses, plant gardens, marry, and pray for the peace of Babylon, for their welfare is tied to it. After seventy years the Lord will bring them home, for His thoughts toward them are of peace and a hopeful end. The letter names false prophets in Babylon, and a prophet named Shemaiah writes back trying to have Jeremiah silenced.",
+   "expect": [
+    "Build houses, plant gardens, and seek the peace of the city where you are (verses 5 to 7).",
+    "Thoughts of peace and not of evil, to give you an expected end (verse 11).",
+    "You will seek me and find me when you search with all your heart (verse 13).",
+    "The seventy years named again as the time of exile (verse 10)."
+   ],
+   "key": [
+    5,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Doctrine and Covenants 88:63",
+     "The Lord promises: seek me diligently and ye shall find me, draw near and I will draw near."
+    ],
+    [
+     7,
+     7,
+     "Articles of Faith 1:12",
+     "Latter-day Saints likewise believe in being subject to rulers and sustaining the law wherever they live."
+    ],
+    [
+     7,
+     7,
+     "1 Timothy 2:1-2",
+     "Paul asks the Saints to pray for kings and all in authority, so they may live in peace."
+    ],
+    [
+     10,
+     10,
+     "Ezra 1:1",
+     "Cyrus's decree to let the Jews return came to fulfill the word spoken through Jeremiah."
+    ],
+    [
+     13,
+     13,
+     "Deuteronomy 4:29",
+     "Moses promised scattered Israel they would find the Lord if they sought Him with all their heart."
+    ]
+   ]
+  },
+  "30": {
+   "who": "The Lord, speaking through Jeremiah.",
+   "to": "Israel and Judah, scattered and wounded.",
+   "where": "Chapters 30 to 33 are often called the Book of Consolation, likely gathered during the final siege of Jerusalem about 588 to 587 BC, when hope seemed gone. The Lord tells Jeremiah to write His words in a book. A day of terror is coming, the time of Jacob's trouble, but Jacob will be saved out of it. The wound that seemed incurable the Lord Himself will heal. The city will be rebuilt on its own ruins, and the people will serve the Lord and David their king. Some things, the chapter says, will be understood only in the latter days.",
+   "expect": [
+    "Write all these words in a book (verse 2), so the hope would outlast the disaster.",
+    "The time of Jacob's trouble, yet he shall be saved out of it (verse 7).",
+    "They shall serve the Lord and David their king (verse 9), a future king of David's line.",
+    "An incurable wound that the Lord promises to heal (verses 12 and 17)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    17,
+    22
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Hosea 3:5",
+     "Hosea also foresees Israel in the latter days seeking the Lord their God and David their king."
+    ],
+    [
+     7,
+     7,
+     "Joseph Smith—Matthew 1:18",
+     "Jesus foretells a tribulation on the Jews and Jerusalem unlike any before, the kind of trouble Jeremiah describes."
+    ],
+    [
+     2,
+     2,
+     "2 Nephi 29:12",
+     "The Lord says He speaks to many peoples and commands each to write His words, as Jeremiah was told to do."
+    ],
+    [
+     9,
+     9,
+     "Ezekiel 37:24",
+     "Ezekiel too promises that David the Lord's servant will be king over a united Israel with one shepherd."
+    ]
+   ]
+  },
+  "31": {
+   "who": "The Lord, speaking through Jeremiah.",
+   "to": "All the families of Israel, especially Ephraim, Rachel's children and Judah.",
+   "where": "Part of the Book of Consolation, likely given near the fall of Jerusalem, about 588 to 587 BC. It is the most hopeful chapter in Jeremiah. The Lord loves Israel with an everlasting love and will gather the scattered, even the blind and lame, from the north and the ends of the earth. Rachel, weeping for her lost children at Ramah, is told to dry her tears. The high point is the promise of a new covenant, with God's law written on the heart and sins remembered no more. Israel, the Lord says, will last as long as the sun and stars.",
+   "expect": [
+    "I have loved thee with an everlasting love (verse 3).",
+    "Ephraim my firstborn, and a gathering from the north country (verses 8 to 9).",
+    "Rachel weeping for her children (verse 15), which Matthew links to Herod's slaughter in Bethlehem.",
+    "The new covenant written in the heart, with sins remembered no more (verses 31 to 34)."
+   ],
+   "key": [
+    3,
+    9,
+    10,
+    15,
+    16,
+    31,
+    33,
+    34
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Matthew 2:17-18",
+     "Matthew sees Rachel's weeping fulfilled when Herod killed the young children of Bethlehem."
+    ],
+    [
+     31,
+     34,
+     "Hebrews 8:8-10",
+     "Hebrews quotes this new covenant at length and applies it to the covenant Christ brings."
+    ],
+    [
+     29,
+     30,
+     "Articles of Faith 1:2",
+     "Each person answers for their own sins, as Jeremiah says when he retires the proverb of sour grapes."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 133:34",
+     "Modern revelation speaks of a richer blessing on the head of Ephraim among the tribes of Israel."
+    ],
+    [
+     10,
+     10,
+     "3 Nephi 20:13",
+     "The risen Jesus promises the scattered remnants will be gathered from every direction and know their Redeemer."
+    ]
+   ]
+  },
+  "32": {
+   "who": "Jeremiah, telling of a land purchase and his prayer, and the Lord's reply.",
+   "to": "Baruch and witnesses in the prison court, then the Lord in prayer.",
+   "where": "The court of the guard in King Zedekiah's palace, 588 BC, the tenth year of Zedekiah, with Babylon's army camped around the walls. Jeremiah is held there for predicting the city's fall. His cousin offers him the family field at Anathoth, already in enemy hands, and he buys it by law, with signed deeds stored in a clay jar. It is an act of faith that fields will be bought again. Jeremiah then prays, half wondering why. The Lord answers that nothing is too hard for Him and promises an everlasting covenant.",
+   "expect": [
+    "Buying a field in occupied land during a siege (verses 7 to 9), a down payment on hope.",
+    "Deeds sealed and stored in a clay jar to last many days (verse 14).",
+    "Nothing is too hard for thee (verse 17), and the Lord's echo, Is there any thing too hard for me? (verse 27).",
+    "One heart and one way, and an everlasting covenant (verses 39 to 40)."
+   ],
+   "key": [
+    7,
+    9,
+    14,
+    15,
+    17,
+    27,
+    39,
+    40
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Genesis 18:14",
+     "The Lord asked Abraham the same question when promising Sarah a son: is any thing too hard for the LORD?"
+    ],
+    [
+     27,
+     27,
+     "Luke 1:37",
+     "Gabriel told Mary that with God nothing shall be impossible."
+    ],
+    [
+     7,
+     8,
+     "Leviticus 25:25",
+     "The law of Moses gave a near kinsman the right to redeem family land, the right Jeremiah used."
+    ],
+    [
+     39,
+     39,
+     "Moses 7:18",
+     "Enoch's people were called Zion because they were of one heart and one mind, the unity promised here."
+    ],
+    [
+     14,
+     14,
+     "2 Nephi 27:22",
+     "The Lord also tells of a sealed record kept and preserved until the time He chooses to bring it forth."
+    ]
+   ]
+  },
+  "33": {
+   "who": "The Lord, speaking to Jeremiah a second time in the prison court.",
+   "to": "Jeremiah, and through him Judah and Israel.",
+   "where": "Still the court of the guard during the siege of 588 to 587 BC, the last chapter of the Book of Consolation. Houses are being torn down to strengthen the walls, and the city fills with the dead. Into that darkness the Lord says, Call unto me, and promises healing, cleansing and pardon. The sounds of weddings and of thanksgiving at the temple will return. The righteous Branch of David will come, and the Lord's covenants with David and with the Levite priests are as sure as day and night.",
+   "expect": [
+    "Call unto me, and I will answer thee and show great and mighty things (verse 3).",
+    "Health, cure, cleansing and pardon for all iniquity (verses 6 to 8).",
+    "The voice of the bridegroom and bride heard again (verse 11), reversing earlier warnings.",
+    "Covenants with David and the Levites as firm as day and night (verses 17 to 21)."
+   ],
+   "key": [
+    3,
+    6,
+    8,
+    11,
+    15,
+    16,
+    17,
+    20
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 76:7",
+     "The Lord promises to reveal to the faithful the hidden mysteries of His kingdom, great things they do not yet know."
+    ],
+    [
+     17,
+     17,
+     "Luke 1:32-33",
+     "Gabriel announces that Jesus will receive the throne of David and reign forever."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 13:1",
+     "John the Baptist restored the Aaronic Priesthood until the sons of Levi again offer an offering in righteousness."
+    ],
+    [
+     15,
+     16,
+     "Jeremiah 23:5-6",
+     "The promise of the righteous Branch repeats the earlier prophecy almost word for word."
+    ],
+    [
+     22,
+     22,
+     "Genesis 22:17",
+     "The image of seed beyond counting, like stars and sand, goes back to the Lord's promise to Abraham."
+    ]
+   ]
+  },
+  "34": {
+   "who": "The Lord, through Jeremiah.",
+   "to": "King Zedekiah, and the princes and people of Jerusalem.",
+   "where": "Jerusalem in 588 BC, when only Lachish and Azekah still held out besides the capital. Jeremiah tells Zedekiah he will face Nebuchadnezzar and go to Babylon, though he will not die by the sword. In the crisis the leaders made a solemn covenant in the temple to free their Hebrew slaves, as the law required. When the Babylonian army briefly pulled back, they took the slaves back. The Lord answers with bitter irony: since they would not proclaim liberty, He proclaims a liberty for them, to sword, plague and famine.",
+   "expect": [
+    "Lachish and Azekah, the last fortified towns still standing besides Jerusalem (verse 7).",
+    "A covenant to free Hebrew slaves, kept briefly then broken (verses 8 to 11).",
+    "The Lord's ironic liberty for covenant breakers (verse 17).",
+    "Passing between the halves of a calf, a covenant ritual that invoked death on the breaker (verses 18 to 19)."
+   ],
+   "key": [
+    2,
+    3,
+    8,
+    11,
+    14,
+    15,
+    17,
+    18
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Deuteronomy 15:12",
+     "The law required that a Hebrew servant go free in the seventh year, the covenant Judah broke."
+    ],
+    [
+     18,
+     19,
+     "Genesis 15:9-10",
+     "God made His covenant with Abraham by passing between divided animals, the same solemn ritual."
+    ],
+    [
+     9,
+     11,
+     "Mosiah 2:13",
+     "King Benjamin did not let his people make slaves of one another, the standard Judah briefly kept and then abandoned."
+    ],
+    [
+     21,
+     22,
+     "Jeremiah 37:5-8",
+     "Chapter 37 explains why the army left for a time: Pharaoh's troops came, but the Babylonians would return."
+    ]
+   ]
+  },
+  "35": {
+   "who": "Jeremiah, telling of a test he gave the Rechabites.",
+   "to": "The Rechabite family, and through them the people of Judah.",
+   "where": "Jerusalem late in Jehoiakim's reign, about 600 to 598 BC, when Babylonian and Aramean raiders had driven country people into the city. The Rechabites were a family who, by the charge of their ancestor Jonadab some two hundred years before, drank no wine, built no houses and lived in tents. Jeremiah brings them into a temple room and sets wine before them, and they refuse. Their faithfulness to an ancestor's counsel becomes a rebuke to Judah, who ignored the Lord Himself. The Rechabites receive a lasting blessing.",
+   "expect": [
+    "Wine set before the Rechabites and their firm refusal (verses 5 to 6).",
+    "Obedience kept for generations to a father's counsel (verses 8 to 10).",
+    "The contrast: they obeyed a human father, but Judah would not obey God (verses 14 to 16).",
+    "A promise that Jonadab will never lack a man to stand before the Lord (verse 19)."
+   ],
+   "key": [
+    6,
+    8,
+    10,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "2 Kings 10:15",
+     "Jehonadab son of Rechab appears in the days of Jehu, a zealous ally against Baal worship."
+    ],
+    [
+     8,
+     10,
+     "Alma 56:47-48",
+     "The stripling warriors held fast to what their mothers taught them, as the Rechabites held to their father's counsel."
+    ],
+    [
+     18,
+     19,
+     "Doctrine and Covenants 89:18-21",
+     "Modern revelation promises blessings of health and wisdom to those who keep the Lord's counsel about strong drink and other things."
+    ],
+    [
+     14,
+     14,
+     "Jeremiah 7:13",
+     "The Lord again says He spoke to Judah, rising up early, but they would not hear."
+    ]
+   ]
+  },
+  "36": {
+   "who": "A narrator, likely Baruch, telling how Jeremiah's words were written, burned and written again.",
+   "to": "Baruch, the people at the temple, the princes and King Jehoiakim.",
+   "where": "Jerusalem in 605 to 604 BC, the fourth and fifth years of Jehoiakim. Barred from the temple, Jeremiah dictates his prophecies to the scribe Baruch, who reads the scroll aloud on a fast day. Shaken officials take it to the king. As it is read by the fire in his winter house, Jehoiakim cuts off each few columns and burns them, unmoved. The Lord hides Jeremiah and Baruch and has them write the whole scroll again, with more added. It is one of the clearest accounts in the Bible of how a prophet's book came to be.",
+   "expect": [
+    "Baruch writing at Jeremiah's dictation (verses 4 and 18).",
+    "The king cutting and burning the scroll piece by piece, showing no fear (verses 23 to 24).",
+    "The Lord hiding His servants (verse 26).",
+    "A new scroll with the former words and many more added (verse 32)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    23,
+    24,
+    28,
+    32
+   ],
+   "links": [
+    [
+     27,
+     32,
+     "Moses 1:41",
+     "The Lord told Moses that when people took His words from the book, He would raise up another to restore them."
+    ],
+    [
+     28,
+     28,
+     "Doctrine and Covenants 10:38-40",
+     "When the first Book of Mormon pages were lost, the Lord provided another record to replace what was taken."
+    ],
+    [
+     24,
+     24,
+     "2 Kings 22:11",
+     "Jehoiakim's father Josiah tore his clothes when the book of the law was read, the opposite of the son's response."
+    ],
+    [
+     30,
+     30,
+     "Jeremiah 22:19",
+     "An earlier prophecy also said Jehoiakim would not be mourned and his body would be cast out."
+    ]
+   ]
+  },
+  "37": {
+   "who": "A narrator telling of Jeremiah's arrest during the siege.",
+   "to": "King Zedekiah, his messengers and the princes of Judah.",
+   "where": "Jerusalem in 588 BC. Zedekiah, placed on the throne by Nebuchadnezzar, had rebelled and leaned on Egypt. When an Egyptian army marched north, the Babylonians lifted the siege for a time, and many hoped the danger was over. Jeremiah warns that the Babylonians will return and burn the city. Leaving to see to family land in Benjamin, he is seized at the gate as a deserter, beaten and thrown into a dungeon. The anxious king secretly asks him for a word from the Lord, receives the same hard answer, and moves him to the court of the guard with a daily loaf.",
+   "expect": [
+    "A king who asks for prayers but will not obey (verses 2 to 3).",
+    "Even a wounded Babylonian army would rise and burn the city (verse 10).",
+    "Jeremiah falsely accused of deserting to the enemy (verses 13 to 14).",
+    "Zedekiah's secret question, Is there any word from the LORD? (verse 17)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    8,
+    9,
+    14,
+    17,
+    21
+   ],
+   "links": [
+    [
+     15,
+     16,
+     "1 Nephi 7:14",
+     "Nephi reminds his brothers that the Jews had rejected the prophets and cast Jeremiah into prison, one of several confinements Jeremiah suffered."
+    ],
+    [
+     5,
+     7,
+     "Ezekiel 17:15",
+     "Ezekiel also condemns Zedekiah for breaking his oath to Babylon and seeking horses and troops from Egypt."
+    ],
+    [
+     15,
+     16,
+     "Alma 14:22",
+     "Alma and Amulek were likewise mocked, starved and bound in prison for their testimony."
+    ],
+    [
+     21,
+     21,
+     "Jeremiah 38:28",
+     "Jeremiah stayed in the court of the guard until the day Jerusalem was taken."
+    ]
+   ]
+  },
+  "38": {
+   "who": "A narrator telling how Jeremiah was cast into a cistern and rescued.",
+   "to": "The princes, Ebed-melech, and King Zedekiah.",
+   "where": "The court of the guard in Jerusalem, 588 to 587 BC, as famine took hold. Officials hear Jeremiah urging people to surrender and live, and accuse him of weakening the soldiers' morale. Weak King Zedekiah lets them take him, and they lower him by ropes into a muddy cistern to die. Ebed-melech, a Cushite official of the palace, pleads for him and lifts him out with ropes and old rags. In a last secret meeting the king asks for the truth; Jeremiah tells him surrender will save the city, but Zedekiah fears his own people more than God.",
+   "expect": [
+    "A king who says he can do nothing against his own officials (verse 5).",
+    "Jeremiah sinking into the mud of an empty cistern (verse 6).",
+    "Ebed-melech's courage and the tender detail of rags to cushion the ropes (verses 9 to 12).",
+    "Zedekiah's final choice: he fears people more than he trusts the Lord's word (verses 17 to 20)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    6,
+    9,
+    12,
+    17,
+    20
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Genesis 37:24",
+     "Joseph too was cast into an empty pit with no water by those who hated him."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 122:7",
+     "The Lord told Joseph Smith that even being cast into the pit would give him experience and be for his good."
+    ],
+    [
+     7,
+     13,
+     "Matthew 25:36",
+     "Jesus counts kindness to someone in prison as done to Him, the kindness Ebed-melech showed."
+    ],
+    [
+     17,
+     18,
+     "Jeremiah 27:12",
+     "Jeremiah had urged Zedekiah years earlier to bow to Babylon's yoke and live."
+    ]
+   ]
+  },
+  "39": {
+   "who": "A narrator telling of the fall of Jerusalem.",
+   "to": "Zedekiah, the people of Jerusalem, Jeremiah and Ebed-melech.",
+   "where": "Jerusalem in 587 BC (some date it 586 BC). After an eighteen-month siege the wall is breached. Zedekiah flees by night but is caught near Jericho and taken to Nebuchadnezzar at Riblah, where he sees his sons killed before he is blinded and taken to Babylon. The city is burned and most people deported, while the poorest are left with fields and vineyards. Nebuchadnezzar orders Jeremiah treated well, and he is placed with Gedaliah. Ebed-melech, who trusted the Lord, is promised his life.",
+   "expect": [
+    "Dates of the siege and the breach of the walls (verses 1 to 2).",
+    "Zedekiah's flight, capture and terrible punishment, as Jeremiah had warned (verses 4 to 7).",
+    "The poorest left to work the land (verse 10).",
+    "Ebed-melech spared because he put his trust in the Lord (verse 18)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14,
+    18
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Helaman 8:21",
+     "The Book of Mormon reveals that one son of Zedekiah, Mulek, was not slain, and his descendants lived among the Nephites."
+    ],
+    [
+     1,
+     9,
+     "Omni 1:15",
+     "The people of Zarahemla came from Jerusalem at the time Zedekiah was carried captive to Babylon."
+    ],
+    [
+     1,
+     7,
+     "2 Kings 25:1-4",
+     "Second Kings gives a parallel account of the siege and Zedekiah's flight by the gate between the walls."
+    ],
+    [
+     18,
+     18,
+     "Alma 36:3",
+     "Alma testifies that those who put their trust in God will be supported in their trials, as Ebed-melech was."
+    ]
+   ]
+  },
+  "40": {
+   "who": "A narrator telling what became of Jeremiah and the survivors after the fall.",
+   "to": "Jeremiah, Gedaliah the new governor, and the remnant left in Judah.",
+   "where": "Ramah and Mizpah, a few miles north of Jerusalem, in 587 BC just after the city fell. Jeremiah, found in chains among captives bound for Babylon, is freed by the Babylonian commander, who says plainly that Judah's God brought this because the people sinned. Given the choice to go to Babylon or stay, Jeremiah joins Gedaliah, the governor appointed over the remnant. Gedaliah urges the scattered soldiers and refugees to settle and serve Babylon, and a good harvest follows. Yet a warning of a murder plot goes unheeded.",
+   "expect": [
+    "A foreign commander acknowledging that the Lord did what He had said (verses 2 to 3).",
+    "Jeremiah freely chooses to stay with the poor in the land (verses 4 to 6).",
+    "Gedaliah's counsel to serve Babylon and live in peace (verse 9), echoing Jeremiah's own message.",
+    "A plot against Gedaliah that he refuses to believe (verses 14 to 16)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    12,
+    14,
+    16
+   ],
+   "links": [
+    [
+     7,
+     9,
+     "2 Kings 25:22-24",
+     "Second Kings briefly tells of Gedaliah's appointment and his oath that the people would be well if they served Babylon."
+    ],
+    [
+     1,
+     3,
+     "2 Nephi 6:8",
+     "Far away in the promised land, Jacob learned by revelation that those at Jerusalem had been slain and carried captive."
+    ],
+    [
+     4,
+     5,
+     "Jeremiah 39:11-12",
+     "Nebuchadnezzar had ordered his officers to look after Jeremiah and do him no harm."
+    ],
+    [
+     9,
+     9,
+     "Jeremiah 27:11",
+     "Jeremiah had long promised that those who served Babylon would remain in their own land."
+    ]
+   ]
+  },
+  "41": {
+   "who": "A narrator telling of Gedaliah's murder and its aftermath.",
+   "to": "Gedaliah, Ishmael, Johanan and the remnant at Mizpah.",
+   "where": "Mizpah in the seventh month, likely in 587 BC or a few years later. Ishmael, a man of the royal family backed by the Ammonite king, comes as a guest, eats with Gedaliah, and then kills him and those with him. He also kills most of a group of pilgrims bringing offerings to the ruined temple and throws their bodies into an old cistern built by King Asa. He carries off the rest of the people toward Ammon until Johanan rescues them at Gibeon. Fearing Babylon's revenge, the survivors gather near Bethlehem, ready to flee to Egypt.",
+   "expect": [
+    "Murder at a shared meal, a betrayal of hospitality (verses 1 to 2).",
+    "Mourning pilgrims still bringing offerings to the house of the Lord after its destruction (verse 5).",
+    "Ten men spared because they offered hidden food stores (verse 8).",
+    "Fear of Babylon drives the remnant toward Egypt (verses 17 to 18)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    7,
+    10,
+    14,
+    17,
+    18
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Kings 25:25",
+     "The history briefly records Ishmael of the royal line striking down Gedaliah at Mizpah in the seventh month."
+    ],
+    [
+     1,
+     2,
+     "Zechariah 7:5",
+     "Zechariah mentions a fast in the seventh month kept during the exile, traditionally tied to Gedaliah's murder."
+    ],
+    [
+     1,
+     2,
+     "Helaman 1:9",
+     "Kishkumen murdered the chief judge Pahoran in a plot, another political killing that threw a people into turmoil."
+    ],
+    [
+     9,
+     9,
+     "1 Kings 15:22",
+     "King Asa had fortified Mizpah generations earlier, likely when the great cistern was dug."
+    ]
+   ]
+  },
+  "42": {
+   "who": "A narrator telling how the remnant asked Jeremiah for guidance.",
+   "to": "Johanan, the captains and all the remnant of Judah.",
+   "where": "Near Bethlehem, soon after Gedaliah's murder, about 587 to 582 BC. The frightened survivors ask Jeremiah to pray and promise to obey whatever the Lord says, good or bad. After ten days the answer comes: stay in the land and the Lord will build and plant them, show them mercy, and save them from Babylon; go to Egypt and the sword and famine they fear will follow them there. Jeremiah senses that they had already decided and were not sincere when they asked. The chapter is a study in asking God for counsel with a closed heart.",
+   "expect": [
+    "A solemn promise to obey whether the answer is good or evil (verses 5 to 6).",
+    "Ten days of waiting for the Lord's answer (verse 7).",
+    "Stay and be built and planted, or flee and meet the very things they fear (verses 10 to 16).",
+    "Ye dissembled in your hearts (verse 20), asking for guidance they did not intend to follow."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    7,
+    10,
+    11,
+    16,
+    20
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "1 Nephi 3:7",
+     "Nephi shows the opposite heart: he will go and do what the Lord commands, trusting the Lord to prepare a way."
+    ],
+    [
+     20,
+     21,
+     "James 1:22",
+     "James warns against being hearers of the word only, deceiving yourselves, as the remnant did."
+    ],
+    [
+     20,
+     21,
+     "Doctrine and Covenants 3:4",
+     "The Lord warns that one who sets His counsel aside to follow his own will must fall."
+    ],
+    [
+     14,
+     15,
+     "Deuteronomy 17:16",
+     "The law had warned that the Lord's people should not return to Egypt that way again."
+    ],
+    [
+     13,
+     17,
+     "2 Kings 25:26",
+     "The history records that the people did rise up and go to Egypt for fear of the Babylonians."
+    ]
+   ]
+  },
+  "43": {
+   "who": "The narrator, with Jeremiah speaking the Lord's word at Tahpanhes; Azariah and Johanan answer him.",
+   "to": "The remnant of Judah who fled to Egypt after Gedaliah's murder.",
+   "where": "Judah and then Tahpanhes in the Nile delta, about 586 BC, soon after the fall of Jerusalem. Jeremiah has just told the survivors that the Lord wants them to stay in the land, but their leaders call him a liar and blame Baruch. They take the whole remnant, Jeremiah and Baruch included, down to Egypt. There Jeremiah buries large stones at the entrance of Pharaoh's house as a sign that Nebuchadnezzar will one day set his throne on that very spot. Running to Egypt for safety cannot outrun the Lord's word.",
+   "expect": [
+    "The leaders accuse Jeremiah of speaking falsely and blame Baruch for stirring him up (verses 2 to 3).",
+    "Jeremiah and Baruch are carried along to Egypt with everyone else (verse 6).",
+    "An acted sign: stones hidden in the brick pavement where Babylon's king will set his throne (verses 9 to 10).",
+    "The Lord again calls Nebuchadnezzar his servant, the tool of His judgment (verse 10)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    10,
+    12
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "Jeremiah 42:19",
+     "Just before, the Lord had plainly warned this remnant not to go into Egypt, the warning they now reject."
+    ],
+    [
+     5,
+     7,
+     "2 Kings 25:26",
+     "Kings records the same flight: small and great alike went to Egypt for fear of the Chaldeans."
+    ],
+    [
+     4,
+     7,
+     "Deuteronomy 17:16",
+     "Moses had said Israel should not return to Egypt, so going back reverses the Exodus."
+    ],
+    [
+     10,
+     10,
+     "Jeremiah 27:6",
+     "Earlier the Lord also named Nebuchadnezzar his servant, to whom He had given these lands."
+    ]
+   ]
+  },
+  "44": {
+   "who": "Jeremiah, speaking the Lord's word; the men and women of Judah living in Egypt answer him.",
+   "to": "The Jews scattered through Egypt at Migdol, Tahpanhes, Noph (Memphis) and Pathros.",
+   "where": "Egypt, a few years after 586 BC. In Jeremiah's last recorded message, the Lord reminds the refugees that Jerusalem lies empty because of idolatry, yet they are burning incense to other gods in Egypt too. The people answer boldly that life went well when they worshipped the queen of heaven and went badly when they stopped. Jeremiah answers that their incense is the very reason for the ruin, and that only a small number will return. Pharaoh Hophra's coming defeat is given as the sign.",
+   "expect": [
+    "The Lord sent prophets early and often, pleading with them not to do what He hates (verse 4).",
+    "The people flatly refuse and credit the queen of heaven with their past prosperity (verses 16 to 18).",
+    "Jeremiah turns their argument around: that same incense is why the land is desolate (verses 21 to 23).",
+    "A small remnant will escape and learn whose words stand, the Lord's or theirs (verse 28)."
+   ],
+   "key": [
+    4,
+    10,
+    16,
+    17,
+    23,
+    28
+   ],
+   "links": [
+    [
+     17,
+     19,
+     "Jeremiah 7:18",
+     "Years earlier Jeremiah described whole families making cakes for the queen of heaven in Jerusalem's streets."
+    ],
+    [
+     4,
+     5,
+     "1 Nephi 1:4",
+     "Nephi remembers that in Zedekiah's first year many prophets came calling Jerusalem to repent, the pattern this verse describes."
+    ],
+    [
+     4,
+     4,
+     "2 Chronicles 36:15",
+     "Chronicles also says the Lord kept sending messengers early because He had compassion on His people."
+    ],
+    [
+     30,
+     30,
+     "Jeremiah 39:5-7",
+     "The sign points back to Zedekiah, handed over to Nebuchadnezzar just as Pharaoh Hophra would be handed to his enemies."
+    ]
+   ]
+  },
+  "45": {
+   "who": "Jeremiah, giving the Lord's word to his scribe Baruch.",
+   "to": "Baruch son of Neriah, discouraged after writing down Jeremiah's prophecies.",
+   "where": "Jerusalem, in the fourth year of Jehoiakim, about 605 BC, the year Baruch first wrote Jeremiah's words on a scroll. This short personal message is placed here, after the stories of the fall, almost like a postscript. Baruch feels that the Lord has added grief to his sorrow. The Lord answers that He is tearing down what He built in the whole land, so Baruch should not seek great things for himself. Yet the Lord promises to spare Baruch's life wherever he goes, a promise the book has just shown being kept.",
+   "expect": [
+    "The date ties this message to the year Baruch wrote the scroll (verse 1).",
+    "Baruch's honest complaint of grief, weariness and no rest (verse 3).",
+    "The gentle rebuke not to seek great things for himself (verse 5).",
+    "The promise that his life will be given him as a prize of war (verse 5)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Jeremiah 36:4",
+     "This is the year Baruch wrote all the Lord's words from Jeremiah's mouth onto a scroll."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 121:35",
+     "The Lord warns against hearts set on worldly things and the honors of men, much like the counsel to Baruch."
+    ],
+    [
+     5,
+     5,
+     "Matthew 6:33",
+     "Instead of great things for oneself, Jesus teaches to seek first God's kingdom and trust Him for the rest."
+    ]
+   ]
+  },
+  "46": {
+   "who": "Jeremiah, speaking the Lord's word.",
+   "to": "Egypt and its army under Pharaoh Necho, with a closing word of comfort to Jacob.",
+   "where": "This chapter opens Jeremiah's oracles against the nations (chapters 46 to 51). The first poem celebrates Babylon's victory over Egypt at Carchemish on the Euphrates in 605 BC, a battle that shifted power in the region to Babylon. The second poem foresees Nebuchadnezzar striking Egypt's own land. Egypt rises like the Nile in flood but stumbles and falls. The chapter closes with tender words to Israel: fear not, the Lord will correct His people in measure but never make a full end of them.",
+   "expect": [
+    "Egypt rises like a flooding river, boasting it will cover the earth (verses 7 to 8).",
+    "Balm from Gilead cannot heal the daughter of Egypt (verse 11).",
+    "The Lord will punish Egypt's gods and kings, yet Egypt will be inhabited again (verses 25 to 26).",
+    "Comfort for Jacob: correction in measure, but no full end (verses 27 to 28)."
+   ],
+   "key": [
+    2,
+    8,
+    10,
+    11,
+    25,
+    26,
+    27,
+    28
+   ],
+   "links": [
+    [
+     27,
+     28,
+     "Jeremiah 30:10-11",
+     "Nearly the same promise appears in the Book of Consolation: Jacob saved from afar and corrected in measure."
+    ],
+    [
+     11,
+     11,
+     "Jeremiah 8:22",
+     "Jeremiah earlier asked if there was no balm in Gilead for his own people; now Egypt finds no cure there either."
+    ],
+    [
+     2,
+     2,
+     "2 Kings 24:7",
+     "After Carchemish, Kings says, Egypt's king never again came out of his land, for Babylon had taken all he held."
+    ],
+    [
+     13,
+     26,
+     "Ezekiel 29:19",
+     "Ezekiel also foretells that the Lord will give the land of Egypt to Nebuchadnezzar."
+    ]
+   ]
+  },
+  "47": {
+   "who": "Jeremiah, speaking the Lord's word.",
+   "to": "The Philistines of Gaza and Ashkelon on the coastal plain.",
+   "where": "This short oracle is dated before a Pharaoh struck Gaza, likely about 609 to 601 BC. Waters rise out of the north, a picture of the Babylonian army flooding the coastal plain. The noise of horses and chariots is so terrifying that fathers do not turn back for their children. Gaza shaves its head in mourning and Ashkelon is cut off. The chapter ends with a haunting question to the sword of the Lord: how long until you rest? It cannot rest while the Lord has given it a charge.",
+   "expect": [
+    "An enemy from the north pictured as an overflowing flood (verse 2).",
+    "Fathers too weak with fear to look back for their children (verse 3).",
+    "The Philistines called the remnant of Caphtor, their ancient homeland (verse 4).",
+    "A plea to the sword of the Lord to be quiet, and the answer that it cannot (verses 6 to 7)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Amos 1:6-8",
+     "Amos also announced judgment on Gaza, Ashdod, Ashkelon and the remnant of the Philistines."
+    ],
+    [
+     5,
+     5,
+     "Zephaniah 2:4-5",
+     "Zephaniah foretells the same desolation for Gaza and Ashkelon on the sea coast."
+    ],
+    [
+     0,
+     0,
+     "Ezekiel 25:16",
+     "Ezekiel too declares that the Lord will stretch out His hand on the Philistines."
+    ]
+   ]
+  },
+  "48": {
+   "who": "Jeremiah, speaking the Lord's word, with the Lord Himself mourning over Moab.",
+   "to": "Moab, Israel's neighbor east of the Dead Sea, and its god Chemosh.",
+   "where": "This long poem against Moab names city after city east of the Dead Sea as each falls to the invader, likely Babylon in the early 500s BC. Moab trusted its treasures and its god Chemosh, and it had laughed at Israel's troubles. The Lord exposes Moab's pride, yet He also weeps for it, and much of the poem echoes Isaiah's earlier lament over Moab. The chapter ends with a surprising promise that the Lord will restore Moab's fortunes in the latter days, showing mercy even toward an old enemy.",
+   "expect": [
+    "Moab compared to wine left too long on its dregs, never poured from vessel to vessel (verse 11).",
+    "The Lord's own heart mourns for Moab like a lament on the flute (verses 31 to 36).",
+    "Fear, the pit and the snare: no escape (verses 43 to 44).",
+    "A promise to restore Moab in the latter days (verse 47)."
+   ],
+   "key": [
+    7,
+    11,
+    13,
+    29,
+    36,
+    42,
+    44,
+    47
+   ],
+   "links": [
+    [
+     29,
+     36,
+     "Isaiah 16:6-11",
+     "Jeremiah reuses Isaiah's lament: the pride of Moab, the vine of Sibmah and a heart that sounds for Moab."
+    ],
+    [
+     43,
+     44,
+     "Isaiah 24:17-18",
+     "Isaiah uses the same picture of fear, pit and snare for the judgment of the whole earth."
+    ],
+    [
+     45,
+     46,
+     "Numbers 21:28-29",
+     "These lines echo the old Amorite victory song about fire from Heshbon and the people of Chemosh."
+    ],
+    [
+     47,
+     47,
+     "Jeremiah 49:6",
+     "The same promise of restoration is given to Ammon right after, part of a pattern of mercy for the nations."
+    ]
+   ]
+  },
+  "49": {
+   "who": "Jeremiah, speaking the Lord's word.",
+   "to": "Ammon, Edom, Damascus, Kedar and Hazor, and Elam.",
+   "where": "This chapter gathers five shorter oracles against Judah's neighbors, from Ammon and Edom across the Jordan to Damascus in Syria, the desert tribes of Kedar and Hazor, and distant Elam east of Babylon. The Elam oracle is dated to the start of Zedekiah's reign, about 597 BC. Each nation trusted its wealth, wisdom or high mountain strongholds, and each will be humbled. The Edom section closely parallels the prophet Obadiah. Yet mercy runs through the chapter too: the Lord promises to care for Edom's orphans and widows and to restore Ammon and Elam.",
+   "expect": [
+    "Edom, proud of its homes in the clefts of the rock, will be brought down like an eagle from its nest (verse 16).",
+    "Tender care even in judgment: the Lord will keep fatherless children alive and widows may trust in Him (verse 11).",
+    "A fire in the wall of Damascus that burns the palaces of Ben-hadad (verse 27).",
+    "The captivity of Ammon and of Elam will be brought back (verses 6 and 39)."
+   ],
+   "key": [
+    6,
+    11,
+    12,
+    16,
+    22,
+    27,
+    39
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Obadiah 1:1-4",
+     "Obadiah opens with almost the same words: a messenger to the nations and Edom brought down from its eagle's nest."
+    ],
+    [
+     9,
+     10,
+     "Obadiah 1:5-6",
+     "Both prophets contrast grape gatherers who leave gleanings with the full stripping of Esau."
+    ],
+    [
+     27,
+     27,
+     "Amos 1:4",
+     "Amos used the same image of fire devouring the palaces of Ben-hadad in Damascus."
+    ],
+    [
+     18,
+     18,
+     "Genesis 19:24-25",
+     "Edom's ruin is compared to the overthrow of Sodom and Gomorrah."
+    ],
+    [
+     1,
+     6,
+     "Amos 1:13",
+     "Amos also condemned Ammon for cruelty in seizing the land of Gilead, the same land dispute behind these verses."
+    ]
+   ]
+  },
+  "50": {
+   "who": "Jeremiah, speaking the Lord's word.",
+   "to": "Babylon and the Chaldeans, and the scattered people of Israel and Judah.",
+   "where": "The last and longest oracle against the nations (chapters 50 and 51) turns on Babylon itself, the empire that had destroyed Jerusalem. Written before Babylon's fall to the Medes and Persians in 539 BC, it foresees a nation from the north overthrowing the hammer of the whole earth and humbling its gods Bel and Merodach. Woven through the judgment is a message of return: Israel and Judah together will weep, seek the Lord and ask the way to Zion. Their Redeemer is strong and will plead their cause.",
+   "expect": [
+    "Israel and Judah return together in tears, binding themselves to the Lord in a lasting covenant (verses 4 to 5).",
+    "A call to flee out of Babylon (verse 8).",
+    "Israel's sin will be searched for and not found, because the Lord pardons (verse 20).",
+    "Their Redeemer is strong; the Lord of hosts is His name (verse 34)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    20,
+    23,
+    34
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Doctrine and Covenants 133:14",
+     "Modern revelation repeats the call to go out from Babylon, now spiritual Babylon, the wickedness of the world."
+    ],
+    [
+     4,
+     5,
+     "Jeremiah 31:31-33",
+     "The perpetual covenant echoes the new covenant the Lord promised to write in the hearts of Israel and Judah."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 58:42",
+     "Sins sought and not found matches the Lord's promise to remember repented sins no more."
+    ],
+    [
+     39,
+     40,
+     "Isaiah 13:19-20",
+     "Isaiah likewise foresaw Babylon overthrown like Sodom and never inhabited again."
+    ],
+    [
+     6,
+     6,
+     "Ezekiel 34:6",
+     "Ezekiel also mourns the Lord's sheep scattered on the mountains because of failed shepherds."
+    ]
+   ]
+  },
+  "51": {
+   "who": "Jeremiah, speaking the Lord's word; then the narrator tells of his charge to Seraiah.",
+   "to": "Babylon, and the exiles of Israel told to flee from it.",
+   "where": "The oracle against Babylon continues, foreseeing the kings of the Medes rising against it, a prophecy fulfilled when Cyrus took the city in 539 BC. Babylon had been a golden cup in the Lord's hand, making the nations drunk, but now it will fall suddenly and its gods will be shamed. The exiles are told again and again to flee and save their lives. The chapter ends in Zedekiah's fourth year, about 593 BC, as Jeremiah sends the scroll with Seraiah, Baruch's brother, to be read in Babylon and sunk in the Euphrates with a stone.",
+   "expect": [
+    "Babylon as a golden cup in the Lord's hand that made the nations drunk (verse 7).",
+    "The Lord names the kings of the Medes as the ones He stirs up (verses 11 and 28).",
+    "Repeated calls for God's people to go out of Babylon (verses 6, 45 and 50).",
+    "The scroll tied to a stone and thrown into the Euphrates: so Babylon will sink (verses 63 to 64)."
+   ],
+   "key": [
+    6,
+    7,
+    8,
+    11,
+    15,
+    45,
+    63,
+    64
+   ],
+   "links": [
+    [
+     63,
+     64,
+     "Revelation 18:21",
+     "John sees an angel throw a great millstone into the sea, the same sign of Babylon sinking never to rise."
+    ],
+    [
+     7,
+     7,
+     "Revelation 17:4",
+     "In Revelation the woman Babylon holds a golden cup full of abominations."
+    ],
+    [
+     45,
+     45,
+     "Doctrine and Covenants 133:5",
+     "The Lord's modern call is the same: go out from Babylon and be clean."
+    ],
+    [
+     15,
+     19,
+     "Jeremiah 10:12-16",
+     "Jeremiah repeats his earlier hymn contrasting the Creator with lifeless idols."
+    ],
+    [
+     11,
+     11,
+     "Daniel 5:28",
+     "Daniel's reading of the writing on the wall announces Babylon given to the Medes and Persians."
+    ]
+   ]
+  },
+  "52": {
+   "who": "The narrator, an editor closing the book with a historical record.",
+   "to": "About Zedekiah, the fall of Jerusalem, the exiles and King Jehoiachin.",
+   "where": "This appendix, nearly the same as 2 Kings 24 and 25, retells the fall of Jerusalem in 587 or 586 BC to show that Jeremiah's words came true. Zedekiah flees, is caught near Jericho, sees his sons killed and is blinded. The temple is burned and its bronze pillars and vessels carried to Babylon, and the numbers of exiles are counted. The book ends with a quiet ray of hope about 560 BC: King Jehoiachin is released from prison and eats at the king of Babylon's table. David's line still lives.",
+   "expect": [
+    "The siege begins on a date Jews still remember with fasting (verse 4).",
+    "Zedekiah's sons are killed before his eyes, then he is blinded and taken to Babylon (verses 10 to 11).",
+    "The temple's great bronze pillars and sea are broken up and hauled away (verses 17 to 23).",
+    "Jehoiachin freed and given a place of honor, a hint that the Lord has not forgotten David's house (verses 31 to 34)."
+   ],
+   "key": [
+    3,
+    7,
+    10,
+    11,
+    13,
+    27,
+    31,
+    34
+   ],
+   "links": [
+    [
+     10,
+     11,
+     "Helaman 8:21",
+     "Nephi son of Helaman testifies that all Zedekiah's sons were slain except Mulek, whose descendants reached the promised land."
+    ],
+    [
+     8,
+     11,
+     "Omni 1:15",
+     "The people of Zarahemla came out of Jerusalem when Zedekiah was carried captive to Babylon."
+    ],
+    [
+     31,
+     34,
+     "2 Kings 25:27-30",
+     "Kings ends with the same release of Jehoiachin and his daily portion at the king's table."
+    ],
+    [
+     12,
+     13,
+     "Zechariah 7:5",
+     "Zechariah mentions years of fasting in the fifth month, likely mourning the temple burned in that month."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

@@ -1,0 +1,586 @@
+{
+ "schema": 1,
+ "book": "Ecclesiastes",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A wise teacher's honest search for what lasts in a life that passes like a breath, ending in the counsel to fear God and keep His commandments.",
+  "facts": [
+   [
+    "Written by",
+    "The Preacher (Hebrew Qoheleth), a son of David and king in Jerusalem (1:1); traditionally Solomon"
+   ],
+   [
+    "When",
+    "Traditionally Solomon's later years, about 950 BC; many scholars date the book later"
+   ],
+   [
+    "Where",
+    "Jerusalem"
+   ],
+   [
+    "Length",
+    "12 chapters"
+   ]
+  ],
+  "setting": "Ecclesiastes belongs to the Old Testament's wisdom books, beside Job and Proverbs. Its speaker calls himself Qoheleth, a Hebrew word for one who gathers or addresses an assembly, translated the Preacher. He presents himself as a king in Jerusalem with great wealth and wisdom, which is why tradition links the book to Solomon, though many scholars think a later teacher wrote in Solomon's voice. The book looks at life under the sun, meaning life as it appears from the earth alone, and keeps finding it vanity, a Hebrew word for a vapor or breath. Pleasure, work, wealth and even wisdom do not last. Yet the Preacher also commends gratitude for food, work and family as gifts of God, and he ends with judgment and the duty to fear God. For Latter-day Saints, the book's questions about death and meaning invite the answers of the restored gospel about the spirit, the plan of salvation and the life to come.",
+  "themes": [
+   "All is vanity, a passing breath, when life is seen only under the sun (1:2; 12:8).",
+   "There is a time for every purpose, set by God (3:1 to 8).",
+   "Simple joys such as food, work and love are gifts from God's hand (2:24; 9:7 to 9).",
+   "Wisdom is better than folly, yet wisdom alone cannot answer death (2:13 to 16).",
+   "God will bring every work into judgment (11:9; 12:14).",
+   "The whole duty of man is to fear God and keep His commandments (12:13)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "The search for meaning",
+    "The Preacher tests wisdom, pleasure, building and wealth and finds them all a passing breath."
+   ],
+   [
+    3,
+    6,
+    "Time, toil and their limits",
+    "A season for everything, the injustice and loneliness of life, and the emptiness of riches."
+   ],
+   [
+    7,
+    10,
+    "Proverbs of practical wisdom",
+    "Short sayings on sorrow, patience, rulers, speech and the worth of wisdom."
+   ],
+   [
+    11,
+    12,
+    "Remember your Creator",
+    "Counsel to act and rejoice while young, a picture of old age, and the conclusion of the whole matter."
+   ]
+  ],
+  "expect": [
+   "The repeated words vanity and under the sun, which frame the Preacher's whole search.",
+   "Statements that seem to contradict each other; the book thinks out loud and weighs both sides.",
+   "Lines about death that modern revelation fills out, such as the spirit returning to God (12:7; Alma 40:11)."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Preacher, who calls himself a son of David and king in Jerusalem.",
+   "to": "Any reader asking what lasting gain comes from human labor.",
+   "where": "Jerusalem, traditionally about 950 BC in Solomon's later years, though the date is debated. The Preacher opens with his theme: everything is a passing vapor. Sun, wind and rivers run in endless circles, generations come and go, and nothing truly new appears. He then tells how he set his heart to search out all things by wisdom, only to find that great knowledge brings great sorrow. The chapter sets the tone for a book that looks honestly at life seen only from below.",
+   "expect": [
+    "The theme word vanity, a Hebrew word for breath or vapor, repeated five times in verse 2.",
+    "The endless cycles of sun, wind and rivers that never fill the sea (verses 5 to 7).",
+    "The claim that there is no new thing under the sun (verse 9).",
+    "The sad discovery that more wisdom can bring more grief (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    9,
+    14,
+    18
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "1 Kings 4:29-31",
+     "Solomon was given wisdom beyond all the wise men of his day, the background for the Preacher's claim."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 88:25-26",
+     "Modern revelation explains why the earth abides: it keeps its law and will be quickened and sanctified."
+    ],
+    [
+     16,
+     18,
+     "2 Nephi 9:28-29",
+     "Jacob warns that learning without God's counsel is foolishness, yet to be learned is good when one hearkens to Him."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Preacher, speaking of his own experiments.",
+   "to": "Readers who seek happiness in pleasure, possessions and work.",
+   "where": "The Preacher continues his royal search in Jerusalem. He tries laughter and wine, builds houses, vineyards, gardens and pools, gathers servants, gold and singers, and denies himself nothing. When he looks back on it all, he finds no lasting profit. Wisdom is better than folly as light is better than darkness, yet the wise man dies like the fool, and his work passes to someone who may squander it. He ends by seeing that the simple ability to eat, drink and find good in work comes from God's hand.",
+   "expect": [
+    "A long list of royal building projects and treasures, all judged empty (verses 4 to 11).",
+    "Wisdom excels folly as light excels darkness, yet both the wise and the fool die (verses 13 to 16).",
+    "His grief that his labor must be left to someone after him (verses 18 to 21).",
+    "The turn to gratitude: enjoying the good of one's work is a gift from God (verse 24)."
+   ],
+   "key": [
+    1,
+    11,
+    13,
+    16,
+    18,
+    24,
+    26
+   ],
+   "links": [
+    [
+     4,
+     9,
+     "1 Kings 10:21-23",
+     "Solomon's gold, ships and riches beyond all other kings match the Preacher's list of possessions."
+    ],
+    [
+     18,
+     21,
+     "Luke 12:19-21",
+     "Jesus' rich fool asks the same question: whose will these things be when your soul is required?"
+    ],
+    [
+     24,
+     24,
+     "2 Nephi 28:7-8",
+     "Nephi warns against the careless motto to eat, drink and be merry, which differs from receiving food and work as God's gifts."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Preacher.",
+   "to": "Anyone trying to understand the seasons and limits of human life.",
+   "where": "This is the book's most famous chapter. A poem of fourteen pairs names a time for birth and death, weeping and laughing, war and peace. The Preacher concludes that God makes everything beautiful in its time and has placed a longing for the eternal in human hearts, though people cannot see His whole work from beginning to end. He then notes wickedness in the place of justice and trusts that God will judge. Seen from the grave alone, people seem no better than beasts, and he asks who knows whether the human spirit goes upward.",
+   "expect": [
+    "The poem of opposites, a time for every purpose under heaven (verses 1 to 8).",
+    "God has made everything beautiful in its time and set eternity in the heart (verse 11).",
+    "Whatever God does lasts forever, and nothing can be added to it (verse 14).",
+    "The question of whether the spirit of man goes upward, which later revelation answers (verse 21)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    11,
+    14,
+    17,
+    20,
+    21
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Doctrine and Covenants 3:2",
+     "The Lord's course is one eternal round and He does not vary from what He has said."
+    ],
+    [
+     20,
+     20,
+     "Genesis 3:19",
+     "The body returning to dust echoes the Lord's words to Adam after the Fall."
+    ],
+    [
+     21,
+     21,
+     "Alma 40:11",
+     "Alma learned from an angel that all spirits at death are taken home to the God who gave them life."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Preacher.",
+   "to": "Those who suffer oppression, envy their neighbors or labor alone.",
+   "where": "The Preacher looks at the oppressed, whose tears find no comforter while power lies with their oppressors. He sees that much work springs from rivalry with a neighbor, and that a lonely man with no child or brother labors endlessly without asking whom it is for. Against this he praises companionship: two are better than one, and a threefold cord is hard to break. He ends with a short tale of a poor but wise youth who rises to replace a foolish old king, only to be forgotten in turn.",
+   "expect": [
+    "Tears of the oppressed with no one to comfort them, stated twice (verse 1).",
+    "A handful with quietness is better than two hands full of striving (verse 6).",
+    "Two are better than one, for one can lift the other up (verses 9 to 12).",
+    "A poor and wise child is better than an old king who will not be taught (verse 13)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "Mosiah 18:8-9",
+     "Alma's baptismal covenant asks members to bear one another's burdens and comfort those who need comfort."
+    ],
+    [
+     6,
+     6,
+     "Proverbs 15:16",
+     "A little with the fear of the Lord is better than great treasure with trouble."
+    ],
+    [
+     8,
+     8,
+     "Luke 12:15",
+     "Jesus warns that life does not consist in the abundance of possessions."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Preacher.",
+   "to": "Worshippers at the house of God and those who love wealth.",
+   "where": "The Preacher turns to counsel. At the house of God, listen more than you speak, let your words be few, and keep any vow you make, for it is better not to vow than to vow and fail to pay. He warns that injustice in a province rises up a chain of officials. Then he examines wealth: the lover of money is never satisfied, riches bring more mouths to feed and sleepless nights, and every person leaves the world as naked as he came. The chapter ends by calling the power to enjoy one's portion a gift of God.",
+   "expect": [
+    "Reverence in the house of God: be more ready to hear, and let your words be few (verses 1 to 2).",
+    "Keep the vows you make to God (verses 4 to 5).",
+    "The one who loves silver is never satisfied with silver (verse 10).",
+    "Naked we come and naked we return, taking nothing of our labor (verse 15)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    12,
+    15,
+    19
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Numbers 30:2",
+     "The law of Moses required a person who made a vow to the Lord to keep every word of it."
+    ],
+    [
+     2,
+     2,
+     "Matthew 6:7",
+     "Jesus taught that prayer is not heard for its many words or vain repetitions."
+    ],
+    [
+     10,
+     11,
+     "2 Nephi 9:51",
+     "Jacob urges us not to spend money or labor on what cannot satisfy, but to feast on what does not perish."
+    ],
+    [
+     15,
+     15,
+     "Job 1:21",
+     "Job also said he came naked from the womb and would return naked, yet he blessed the Lord."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Preacher.",
+   "to": "Those who have much yet find no satisfaction in it.",
+   "where": "A short chapter that continues the theme of wealth. The Preacher describes a common evil: a man given riches, honor and many children who never gets to enjoy them, so that a stillborn child seems better off than he. Human labor feeds the mouth, yet appetite is never filled. He closes with questions no one under the sun can answer: what is truly good for a person in a short life that passes like a shadow, and what will come after him.",
+   "expect": [
+    "Riches without the power to enjoy them, called an evil disease (verse 2).",
+    "All human labor is for the mouth, yet the appetite is never filled (verse 7).",
+    "Life spent as a shadow, and the closing question of what is good for man (verse 12)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    9,
+    12
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Luke 12:15",
+     "Jesus taught that a life does not consist in the things one possesses."
+    ],
+    [
+     7,
+     7,
+     "2 Nephi 9:51",
+     "Jacob invites us to come to the Holy One and feast on what cannot perish, food that does satisfy."
+    ],
+    [
+     12,
+     12,
+     "Job 14:2",
+     "Job likens human life to a flower cut down and a shadow that does not continue."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Preacher.",
+   "to": "Readers seeking practical wisdom for sorrow, anger and righteousness.",
+   "where": "This chapter gathers short proverbs, many in a better than form. A good name is better than fine ointment, the house of mourning teaches more than the house of feasting, and patience is better than pride. The Preacher urges calm acceptance of both prosperity and adversity, since God has set one beside the other. He admits that the righteous sometimes perish while the wicked live long, that no one on earth is without sin, and that his own search for wisdom fell short. He ends with one finding: God made people upright, but they have sought out many schemes.",
+   "expect": [
+    "A string of better than sayings, starting with a good name (verses 1 to 8).",
+    "Do not be quick to anger, for anger rests in the heart of fools (verse 9).",
+    "There is no just man on earth who does good and never sins (verse 20).",
+    "God made man upright, but people have sought many inventions (verse 29)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    9,
+    14,
+    20,
+    29
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Proverbs 22:1",
+     "Proverbs also says a good name is to be chosen over great riches."
+    ],
+    [
+     9,
+     9,
+     "3 Nephi 12:22",
+     "The Savior taught the Nephites that whoever is angry with his brother is in danger of judgment."
+    ],
+    [
+     20,
+     20,
+     "1 John 1:8",
+     "John agrees that anyone who says he has no sin deceives himself."
+    ],
+    [
+     29,
+     29,
+     "Moses 5:13",
+     "After the Fall, many chose to follow Satan and became carnal, sensual and devilish."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Preacher.",
+   "to": "Subjects of a king, and anyone troubled that justice seems slow.",
+   "where": "The Preacher advises loyalty and caution before a king whose word holds power, while noting that no one controls the day of his death. He laments that when judgment on evil is delayed, people grow bold in wrongdoing, and that the righteous sometimes receive what the wicked deserve. Still he holds that it will be well with those who fear God. He commends enjoying life's gifts and confesses that even the wisest cannot fully find out the work of God.",
+   "expect": [
+    "Wisdom makes a person's face shine (verse 1).",
+    "No one has power over the day of death (verse 8).",
+    "Delayed judgment emboldens evildoers, yet it will be well with those who fear God (verses 11 to 13).",
+    "No one, however wise, can find out all the work of God (verse 17)."
+   ],
+   "key": [
+    1,
+    5,
+    8,
+    11,
+    12,
+    13,
+    15,
+    17
+   ],
+   "links": [
+    [
+     12,
+     13,
+     "Mosiah 2:41",
+     "King Benjamin describes the blessed and happy state of those who keep the commandments of God."
+    ],
+    [
+     17,
+     17,
+     "Jacob 4:8",
+     "Jacob teaches that the Lord's ways are unsearchable, and none can know them except by revelation."
+    ],
+    [
+     17,
+     17,
+     "Isaiah 55:8-9",
+     "The Lord's thoughts and ways are higher than ours as the heavens are higher than the earth."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The Preacher.",
+   "to": "The living, who still have time to act and to rejoice.",
+   "where": "The Preacher notes that the same end, death, comes to the righteous and the wicked alike, and that a living dog is better than a dead lion. Because life is short, he urges joy: eat your bread gladly, keep your garments white, and live joyfully with the wife you love. Whatever your hand finds to do, do it with all your might. He observes that the race is not always to the swift, and tells of a poor wise man who saved a besieged city yet was forgotten. Wisdom is better than weapons, though one sinner can destroy much good.",
+   "expect": [
+    "One event, death, comes to all, so the living still have hope (verses 2 to 4).",
+    "Live joyfully with the wife you love all the days of your life (verse 9).",
+    "Whatever your hand finds to do, do it with your might (verse 10).",
+    "The poor wise man who saved a city and was forgotten (verses 14 to 16)."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    16,
+    18
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Alma 34:32-34",
+     "Amulek teaches that this life is the time to prepare to meet God and to perform our labors."
+    ],
+    [
+     5,
+     6,
+     "Doctrine and Covenants 138:57",
+     "Modern revelation adds that the faithful continue to labor among the spirits of the dead after this life."
+    ],
+    [
+     9,
+     9,
+     "Proverbs 5:18-19",
+     "Proverbs likewise counsels a man to rejoice with the wife of his youth."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The Preacher.",
+   "to": "Those who would live and speak wisely, especially around rulers.",
+   "where": "A chapter of proverbs about wisdom and folly. A little foolishness spoils a good reputation as dead flies spoil perfume. The Preacher notes rulers who promote fools while the worthy walk, and warns that those who dig pits fall into them. A wise man's words win favor, while a fool's talk ends in madness. He contrasts a land whose king is a child and whose princes feast in the morning with one whose leaders eat for strength. He ends with a warning not to curse the king even in private, for a bird may carry the word.",
+   "expect": [
+    "Dead flies in the perfume, a picture of how a little folly spoils wisdom (verse 1).",
+    "Whoever digs a pit will fall into it (verse 8).",
+    "Wise words are gracious, but a fool is swallowed by his own lips (verse 12).",
+    "A bird of the air will carry what you say in secret (verse 20)."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    10,
+    12,
+    16,
+    17,
+    20
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Proverbs 26:27",
+     "Proverbs gives the same saying: the one who digs a pit will fall into it."
+    ],
+    [
+     8,
+     8,
+     "1 Nephi 22:14",
+     "Nephi foresees the enemies of Israel falling into the pit they dug for the Lord's people."
+    ],
+    [
+     12,
+     12,
+     "Colossians 4:6",
+     "Paul asks that our speech always be gracious and seasoned with salt."
+    ],
+    [
+     16,
+     16,
+     "Isaiah 3:4",
+     "Isaiah warns of a time when children would be princes and babes would rule, a sign of judgment."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Preacher.",
+   "to": "Readers, especially the young, deciding how to use their days.",
+   "where": "The Preacher urges generous, steady action in a world we cannot predict. Cast your bread on the waters and give to seven or eight, for you do not know what disaster may come. The farmer who waits for perfect weather will never sow, so sow morning and evening and trust God, whose works are as hidden as a child forming in the womb. He then tells the young to rejoice in their youth and follow their hearts, but to remember that God will bring all these things into judgment.",
+   "expect": [
+    "Cast your bread on the waters, for you will find it after many days (verse 1).",
+    "The one who watches the wind will never sow (verse 4).",
+    "We cannot know the way of the spirit or the works of God (verse 5).",
+    "Rejoice in youth, but know that God will bring you into judgment (verse 9)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Doctrine and Covenants 64:33",
+     "The Lord asks us not to be weary in well-doing, for great things come from small ones."
+    ],
+    [
+     6,
+     6,
+     "Galatians 6:7-9",
+     "Paul teaches that we reap what we sow and will reap in due season if we do not faint."
+    ],
+    [
+     5,
+     5,
+     "John 3:8",
+     "Jesus compares those born of the Spirit to the wind, whose coming and going cannot be traced."
+    ],
+    [
+     9,
+     9,
+     "Alma 41:3",
+     "Alma teaches that justice requires each person to be judged by their works and desires."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Preacher, and at the end an editor who describes his work.",
+   "to": "The young reader, called my son, and all who will hear the conclusion.",
+   "where": "The book closes with a call to remember your Creator while young, before the evil days come. A poem pictures old age as a house in decline: trembling keepers, few grinders, darkened windows and silenced songs, until the silver cord is loosed and the golden bowl broken. Then the dust returns to the earth and the spirit to God who gave it. After a final cry of vanity, the Preacher is praised as a wise teacher, and the book gives its conclusion: fear God, keep His commandments, and know that every work will be judged.",
+   "expect": [
+    "Remember your Creator in the days of your youth (verse 1).",
+    "Old age pictured as a failing house, ending with the silver cord and golden bowl (verses 3 to 6).",
+    "The spirit returns to God who gave it (verse 7).",
+    "The conclusion of the whole matter: fear God and keep His commandments (verse 13)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    8,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Alma 37:35",
+     "Alma counsels his son Helaman to learn wisdom in his youth and keep the commandments."
+    ],
+    [
+     7,
+     7,
+     "Alma 40:11",
+     "Alma confirms that at death every spirit is taken home to the God who gave it life."
+    ],
+    [
+     13,
+     13,
+     "Deuteronomy 10:12",
+     "Moses likewise sums up what the Lord requires: to fear Him, walk in His ways, love and serve Him."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 88:108",
+     "Modern revelation says the secret acts of men will be revealed at the Lord's coming."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

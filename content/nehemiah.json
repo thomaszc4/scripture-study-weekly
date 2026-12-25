@@ -1,0 +1,623 @@
+{
+ "schema": 1,
+ "book": "Nehemiah",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A Jewish cupbearer in the Persian court becomes governor of Judah, rebuilds Jerusalem's walls in 52 days, and leads the people back into covenant with God.",
+  "facts": [
+   [
+    "Written by",
+    "Nehemiah, in the first person for much of the book; traditionally joined with Ezra as one work"
+   ],
+   [
+    "Covers",
+    "About 445 to 430 BC, under Artaxerxes I of Persia (2:1; 13:6)"
+   ],
+   [
+    "Where",
+    "Shushan (Susa) in Persia, then Jerusalem and Judah"
+   ],
+   [
+    "Length",
+    "13 chapters"
+   ]
+  ],
+  "setting": "About ninety years after the first Jews returned from Babylon, Jerusalem still lay open, its walls broken and its gates burned. Nehemiah served Artaxerxes I as cupbearer, a trusted post close to the king. Hearing of the city's shame, he fasted and prayed, then asked the king for leave to rebuild. He arrived as governor about 445 BC and, despite mockery, threats and plots from Sanballat of Samaria, Tobiah the Ammonite and Geshem the Arabian, finished the wall in 52 days. Ezra the priest-scribe then read the law to the people, who wept, kept the Feast of Tabernacles and signed a written covenant. The book closes about a dozen years later, when Nehemiah returns from Persia to find the covenant slipping and sets things in order again. In the Hebrew Bible, Ezra and Nehemiah were long counted as one book.",
+  "themes": [
+   "Prayer that leads to action: Nehemiah prays, plans and works (1:4 to 11; 2:4 to 5; 4:9).",
+   "Faith under opposition: mockery, threats and false prophets cannot stop a work God is in (4:1 to 6; 6:3; 6:16).",
+   "Care for the poor: Nehemiah ends lending at interest and refuses the governor's allowance (5:10 to 18).",
+   "The word of God read and understood brings mourning, then joy (8:8 to 12).",
+   "Covenant renewal: Sabbath, tithes and the temple's support written and sealed (9:38; 10:29 to 39).",
+   "Remember me, O my God: a servant who asks God, not people, to weigh his work (5:19; 13:14; 13:31)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "The call to rebuild",
+    "Nehemiah hears of Jerusalem's ruin, prays, and wins the king's leave and letters."
+   ],
+   [
+    3,
+    7,
+    "The wall built",
+    "Families build side by side, stand guard against enemies, relieve the poor and finish the wall in 52 days."
+   ],
+   [
+    8,
+    10,
+    "The law read and the covenant sealed",
+    "Ezra reads the law, the people keep the feast, confess their history and sign a covenant."
+   ],
+   [
+    11,
+    12,
+    "Jerusalem peopled and dedicated",
+    "One in ten moves into the city, priests and Levites are listed, and the wall is dedicated with song."
+   ],
+   [
+    13,
+    13,
+    "Reforms on return",
+    "Nehemiah cleans the temple chambers and restores tithes, the Sabbath and the covenant."
+   ]
+  ],
+  "expect": [
+   "Much of the book is Nehemiah's own memoir, told in the first person, with short prayers dropped in mid-story.",
+   "Long lists of names (chapters 3, 7, 10, 11 and 12) that honor the families who built, returned and covenanted.",
+   "The same Persian setting as Ezra and Esther, and a strong link to Ezra, who reappears in chapter 8."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "Nehemiah son of Hachaliah, telling his own story.",
+   "to": "The Lord, in prayer for Israel; the chapter is about Jerusalem's sad state.",
+   "where": "In Shushan, the Persian winter capital, about 445 BC, Nehemiah's brother Hanani brings news that the Jews in Judah are in great trouble and that Jerusalem's wall is broken and its gates burned. Nehemiah weeps, mourns, fasts and prays for days. His prayer praises God's covenant faithfulness, confesses Israel's sins and his own, and pleads the promise made to Moses that a scattered people who return will be gathered. Only at the end do we learn he is the king's cupbearer, the one man placed to ask the king for help.",
+   "expect": [
+    "Nehemiah's first response to bad news is to fast and pray, and to keep praying day and night (verses 4 and 6).",
+    "He confesses sins as his own, not only his fathers' (verses 6 to 7).",
+    "He pleads God's own words back to Him, the promise to scatter and then gather (verses 8 to 9).",
+    "The closing line reveals his position as the king's cupbearer (verse 11)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "links": [
+    [
+     8,
+     9,
+     "Deuteronomy 30:3-4",
+     "The promise Nehemiah quotes: if scattered Israel returns, the Lord will gather them even from the farthest parts of heaven."
+    ],
+    [
+     8,
+     9,
+     "1 Nephi 10:12-14",
+     "Lehi likewise saw Israel scattered over all the earth and then gathered again."
+    ],
+    [
+     5,
+     7,
+     "Daniel 9:4-5",
+     "Daniel's prayer opens with nearly the same praise of a great God who keeps covenant, then confesses Israel's sins."
+    ],
+    [
+     4,
+     6,
+     "Enos 1:4",
+     "Like Nehemiah praying day and night, Enos cried to God all day and still raised his voice when night came."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Nehemiah, the king's cupbearer.",
+   "to": "King Artaxerxes, then the Jews of Jerusalem and their enemies.",
+   "where": "About four months later, in the month Nisan of Artaxerxes' twentieth year (about 445 BC), the king notices Nehemiah's sad face. Afraid, Nehemiah breathes a silent prayer and asks to be sent to rebuild his fathers' city. The king grants letters for safe passage and timber, with an armed escort. In Jerusalem Nehemiah inspects the ruined walls secretly by night, then calls the leaders to build. Sanballat, Tobiah and Geshem mock the plan, and Nehemiah answers that the God of heaven will prosper His servants.",
+   "expect": [
+    "A quick, silent prayer between the king's question and Nehemiah's answer (verse 4).",
+    "Careful planning: letters, timber, and a quiet night survey before announcing anything (verses 7 to 8 and 12 to 16).",
+    "Nehemiah credits the good hand of God for the king's favor (verses 8 and 18).",
+    "The first appearance of the three opponents who will trouble the whole work (verses 10 and 19 to 20)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    17,
+    18,
+    20
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Alma 34:26-27",
+     "Amulek teaches that when we cannot cry aloud, our hearts can be drawn out in prayer continually, as Nehemiah's was before the king."
+    ],
+    [
+     8,
+     8,
+     "Ezra 7:6",
+     "Ezra too received all he asked from a Persian king because the hand of the Lord was upon him."
+    ],
+    [
+     17,
+     20,
+     "1 Nephi 17:17-18",
+     "Nephi's brothers mocked him for thinking he could build a ship; Nehemiah's enemies scorn the builders in the same spirit."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, recording who built each section of the wall.",
+   "to": "The families, priests, rulers and craftsmen who rebuilt Jerusalem's wall and gates.",
+   "where": "Starting with the high priest Eliashib at the Sheep Gate, the chapter walks counterclockwise around Jerusalem's wall, naming who repaired each gate and stretch. Priests, Levites, goldsmiths, perfume makers, merchants, district rulers and men from nearby towns all take a part, and one ruler works with his daughters. Many repair the section in front of their own houses. Only the nobles of Tekoa hold back. The list is a roll of honor showing how a great task was done by many people working side by side.",
+   "expect": [
+    "The phrase next unto him, repeated again and again, as each group builds beside the next (verses 2, 4 and 8).",
+    "Shallum builds with his daughters (verse 12).",
+    "The Tekoite nobles refuse to stoop to the work, while their common people repair two sections (verses 5 and 27).",
+    "Many build the part of the wall near their own homes (verses 10, 23 and 28)."
+   ],
+   "key": [
+    1,
+    5,
+    12,
+    15,
+    20,
+    28
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "John 5:2",
+     "The Sheep Gate the priests rebuilt stood near the pool of Bethesda, where Jesus later healed a lame man."
+    ],
+    [
+     15,
+     15,
+     "John 9:7",
+     "The pool of Siloah repaired here is the pool of Siloam where Jesus sent a blind man to wash and see."
+    ],
+    [
+     1,
+     32,
+     "Mosiah 18:21",
+     "Alma's people were taught to have hearts knit together in unity, the spirit that let so many families build one wall."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Nehemiah.",
+   "to": "The builders of Jerusalem, facing Sanballat, Tobiah and their allies.",
+   "where": "As the wall rises to half its height, Sanballat and Tobiah mock the feeble Jews and then plot a surprise attack with Arabians, Ammonites and Ashdodites. The workers grow tired and frightened. Nehemiah prays, sets a guard day and night, stations families with weapons at weak points, and reminds the people to remember the Lord and fight for their families. From then on half work while half stand guard, the builders carry swords, and a trumpeter stands ready. No one even changes clothes except to wash.",
+   "expect": [
+    "The people had a mind to work, and the wall reached half its height (verse 6).",
+    "Prayer and a watch together, faith joined with sensible action (verse 9).",
+    "Remember the Lord, and fight for your families and homes (verse 14).",
+    "Builders working with one hand and holding a weapon with the other (verses 17 to 18)."
+   ],
+   "key": [
+    6,
+    9,
+    14,
+    17,
+    20
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Alma 46:12",
+     "Moroni's title of liberty rallied the Nephites in memory of God, freedom, peace, wives and children, much as Nehemiah rallied the builders."
+    ],
+    [
+     13,
+     23,
+     "Alma 48:7-8",
+     "Moroni also prepared the people's minds to be faithful while he built walls and forts around their cities."
+    ],
+    [
+     9,
+     9,
+     "3 Nephi 18:18",
+     "Jesus taught the Nephites to watch and pray always, the same pairing Nehemiah used against his enemies."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Nehemiah.",
+   "to": "The wealthy nobles and rulers who were lending to their poorer brethren at interest.",
+   "where": "During the building, a cry rises from the poor. Famine and the Persian tax have forced families to mortgage fields and houses, and some have sold children into servitude to fellow Jews. Nehemiah is angry, calls an assembly, and rebukes the nobles for charging interest to their own brethren. They agree to return the land and the interest, and he binds them with an oath. He adds that in twelve years as governor he never took the governor's food allowance, but fed many at his own cost because the people's burden was already heavy.",
+   "expect": [
+    "Three kinds of hardship: hunger, mortgaged land, and children sold into bondage (verses 2 to 5).",
+    "Nehemiah thinks before he acts, then rebukes the nobles openly (verse 7).",
+    "He shakes out his garment as a sign of what happens to those who break the promise (verse 13).",
+    "Nehemiah's own example of not taking the governor's bread (verses 14 to 18)."
+   ],
+   "key": [
+    5,
+    7,
+    9,
+    11,
+    15,
+    19
+   ],
+   "links": [
+    [
+     7,
+     11,
+     "Leviticus 25:35-37",
+     "The law forbade taking interest from a poor brother, so that he could live alongside you."
+    ],
+    [
+     14,
+     18,
+     "Mosiah 2:14",
+     "King Benjamin labored with his own hands so his people would not be laden with taxes, as Nehemiah refused the governor's allowance."
+    ],
+    [
+     1,
+     13,
+     "4 Nephi 1:3",
+     "After Christ's visit the Nephites had all things in common, with no rich and poor, bond and free, the ideal Nehemiah's reform reached toward."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Nehemiah.",
+   "to": "His enemies Sanballat, Tobiah and Geshem, and a hired false prophet.",
+   "where": "With the wall nearly done, the enemies switch from force to tricks. Four times they invite Nehemiah to a meeting in the plain of Ono, meaning to harm him, and four times he says he is doing a great work and cannot come down. Then an open letter accuses him of planning rebellion. Next a hired prophet urges him to hide in the temple to save his life, a move that would have discredited him. Nehemiah refuses every trap, and the wall is finished in 52 days. Even the surrounding nations see that God did this work.",
+   "expect": [
+    "I am doing a great work, so that I cannot come down (verse 3).",
+    "A short prayer in the middle of danger: strengthen my hands (verse 9).",
+    "Discernment: Nehemiah sees that God had not sent Shemaiah (verses 10 to 13).",
+    "The wall finished in fifty-two days, and the enemies lose heart (verses 15 to 16)."
+   ],
+   "key": [
+    3,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Doctrine and Covenants 64:33",
+     "The Lord tells the Saints not to weary in well-doing because they are laying the foundation of a great work."
+    ],
+    [
+     10,
+     14,
+     "Jeremiah 23:21",
+     "The Lord spoke of prophets He had not sent who ran anyway, the kind Nehemiah recognized in Shemaiah."
+    ],
+    [
+     15,
+     16,
+     "Psalms 127:1",
+     "Unless the Lord builds the house and keeps the city, the builders and watchmen labor in vain."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Nehemiah, who then copies an older register of returned exiles.",
+   "to": "The people of Jerusalem and Judah, and the families who first came back from Babylon.",
+   "where": "With the wall and gates in place, Nehemiah appoints his brother Hanani and the faithful Hananiah over the city and sets rules for the gates and guards. The city is large but nearly empty. Moved by God, he gathers the people to be counted and finds the genealogy of those who returned with Zerubbabel about ninety years earlier. He copies it here, nearly matching Ezra 2. Priests who cannot prove their descent are kept from the holy things until a priest with Urim and Thummim can decide. The chapter closes with gifts for the work and the people settled in their towns.",
+   "expect": [
+    "Hananiah chosen because he was faithful and feared God above many (verse 2).",
+    "Gates opened only when the sun was hot, with guards near their own homes (verse 3).",
+    "A great city with few people (verse 4), which sets up chapter 11.",
+    "Priests without a record are set aside until a priest with Urim and Thummim arises (verses 64 to 65)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    64,
+    65,
+    73
+   ],
+   "links": [
+    [
+     6,
+     73,
+     "Ezra 2:62-63",
+     "Ezra 2 holds nearly the same list, including the priests put from office for lack of a record."
+    ],
+    [
+     64,
+     64,
+     "Doctrine and Covenants 85:11-12",
+     "The Lord cites this same case of priests without a record when warning of names not found in the book of the law."
+    ],
+    [
+     65,
+     65,
+     "Joseph Smith—History 1:35",
+     "Moroni told Joseph Smith of the Urim and Thummim, the seer's instrument this verse says Israel was waiting for."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, with Ezra the scribe, Nehemiah and the Levites.",
+   "to": "All the people of Jerusalem, men, women and all who could understand.",
+   "where": "On the first day of the seventh month, about 445 BC, the people gather at the Water Gate and ask Ezra to bring the law of Moses. From a wooden pulpit he reads from morning to midday while Levites help the people understand. The people weep, but their leaders tell them the day is holy and the joy of the Lord is their strength, so they feast and share with those who have nothing. The next day they find the command to dwell in booths and keep the Feast of Tabernacles with a gladness not seen since Joshua's day.",
+   "expect": [
+    "The people stand when the book is opened and answer Amen, Amen (verses 5 to 6).",
+    "The Levites read distinctly and give the sense so the people understand (verse 8).",
+    "Weeping turned to feasting: the joy of the Lord is your strength (verses 9 to 10).",
+    "A rediscovered feast, kept with great gladness (verses 14 to 17)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    8,
+    10,
+    12,
+    17
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Mosiah 2:7",
+     "King Benjamin had a tower built so a great multitude could hear him, as Ezra stood on a raised wooden pulpit."
+    ],
+    [
+     9,
+     9,
+     "2 Kings 22:11",
+     "When King Josiah heard the rediscovered book of the law, he too was grieved and tore his clothes."
+    ],
+    [
+     14,
+     17,
+     "Leviticus 23:40-43",
+     "The law of the feast: branches of trees, seven days of rejoicing, and booths to remember the Exodus."
+    ],
+    [
+     10,
+     12,
+     "Alma 26:12",
+     "Ammon knew his own strength was weak but that in God's strength he could do all things, a fruit of the joy Ezra's people felt."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The Levites, praying on behalf of the people.",
+   "to": "The Lord, in confession and praise.",
+   "where": "Later the same month the people gather again, this time fasting in sackcloth, separate from foreigners, read the law and confess. The Levites lead one of the longest prayers in the Bible. It retells Israel's history from creation and Abraham through the Exodus, Sinai, the wilderness, the conquest, the judges and the prophets. Over and over Israel rebels, and over and over God shows mercy. The prayer admits that the people are now servants in their own land under foreign kings, and ends with a promise to make a sure written covenant.",
+   "expect": [
+    "The prayer opens with God as Creator, whom the host of heaven worships (verse 6).",
+    "A God ready to pardon, gracious and merciful, slow to anger (verse 17).",
+    "The pattern of rebellion, punishment, crying out and deliverance (verses 26 to 28).",
+    "We are servants this day in the land given to our fathers (verse 36)."
+   ],
+   "key": [
+    6,
+    7,
+    17,
+    20,
+    27,
+    31,
+    33,
+    38
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Exodus 34:6",
+     "The words describing God here echo how the Lord proclaimed His own name to Moses: merciful, gracious and longsuffering."
+    ],
+    [
+     9,
+     21,
+     "1 Nephi 17:23-30",
+     "Nephi likewise retold the Exodus, the Red Sea, manna and water from the rock to call his brothers back to faith."
+    ],
+    [
+     15,
+     15,
+     "John 6:31-32",
+     "Jesus pointed from the manna, the bread from heaven, to Himself as the true bread from heaven."
+    ],
+    [
+     26,
+     26,
+     "Matthew 23:37",
+     "Jesus lamented over Jerusalem as the city that killed the prophets, the same sin this prayer confesses."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Nehemiah, the priests, the Levites and the leaders who sealed the covenant.",
+   "to": "All the people who bound themselves by oath to keep God's law.",
+   "where": "This chapter is the written covenant promised at the end of chapter 9. Nehemiah heads a list of priests, Levites and chiefs who set their seal to it, and the rest of the people join by oath. They promise not to intermarry with the surrounding peoples, not to buy and sell on the Sabbath, to let the land rest in the seventh year and forgive debts, and to support the temple with a yearly offering, wood for the altar, firstfruits, firstborn and tithes. Their last words sum it up: they will not forsake the house of their God.",
+   "expect": [
+    "The covenant is signed by leaders and joined by whole families who could understand (verses 1 and 28 to 29).",
+    "Specific promises, not general ones: marriage, Sabbath, the seventh year and debts (verses 30 to 31).",
+    "A tithe of the tithe passed from the Levites to the priests (verses 37 to 38).",
+    "We will not forsake the house of our God (verse 39)."
+   ],
+   "key": [
+    1,
+    28,
+    29,
+    31,
+    35,
+    37,
+    39
+   ],
+   "links": [
+    [
+     28,
+     29,
+     "Mosiah 6:1-2",
+     "King Benjamin likewise recorded the names of all who entered a covenant with God to keep His commandments."
+    ],
+    [
+     31,
+     31,
+     "Doctrine and Covenants 59:9-10",
+     "The Lord calls the Sabbath a day to rest from labors and pay devotions to the Most High."
+    ],
+    [
+     37,
+     39,
+     "Malachi 3:10",
+     "Malachi, prophesying in this same era, calls the people to bring all the tithes into the storehouse."
+    ],
+    [
+     38,
+     38,
+     "Numbers 18:26",
+     "The law that the Levites give a tenth of the tithes they receive, the tithe of the tithes."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator, listing families.",
+   "to": "Those who moved into Jerusalem and those who lived in the towns of Judah and Benjamin.",
+   "where": "Jerusalem had walls but few people (7:4). The leaders already live there, and the rest cast lots so that one family in ten will move into the holy city while nine stay in the towns. The people bless those who volunteer. The chapter then lists the families of Judah and Benjamin, the priests, Levites and gatekeepers who settled in Jerusalem, and the towns, from Beersheba to the valley of Hinnom, where others lived. It shows a scattered people becoming a living community again around a holy center.",
+   "expect": [
+    "One in ten chosen by lot to live in Jerusalem (verse 1).",
+    "Those who offered themselves willingly are blessed by the people (verse 2).",
+    "Jerusalem is called the holy city (verse 1).",
+    "Singers supported by the king's command (verses 22 to 23)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    22,
+    30
+   ],
+   "links": [
+    [
+     3,
+     19,
+     "1 Chronicles 9:2-3",
+     "Chronicles gives a closely related list of those who lived in Jerusalem after the return."
+    ],
+    [
+     1,
+     1,
+     "Isaiah 52:1",
+     "Isaiah called Jerusalem the holy city and invited her to put on her beautiful garments."
+    ],
+    [
+     1,
+     2,
+     "Doctrine and Covenants 101:21",
+     "In the latter days the Lord appointed stakes as other places of gathering around Zion, much as towns surrounded Jerusalem."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The narrator, then Nehemiah in the first person.",
+   "to": "The priests and Levites, and all who gathered to dedicate the wall.",
+   "where": "The chapter first lists the priests and Levites from Zerubbabel's return down to Nehemiah's day. Then comes the climax of the wall story. Levites and singers are gathered from the villages, everyone is purified, and Nehemiah sends two great thanksgiving choirs walking in opposite directions on top of the wall. They meet at the temple, where they sing, offer sacrifices and rejoice so loudly that Jerusalem's joy is heard far away. Officers are then appointed over the storerooms so that priests, Levites, singers and gatekeepers receive their portions.",
+   "expect": [
+    "Praise and thanks arranged by the commandment of David the man of God (verse 24).",
+    "Two choirs walking the wall in opposite directions and meeting at the temple (verses 31, 38 and 40).",
+    "Women and children rejoicing too, with joy heard far away (verse 43).",
+    "Faithful support for temple workers so they could serve (verses 44 and 47)."
+   ],
+   "key": [
+    24,
+    27,
+    30,
+    31,
+    40,
+    43
+   ],
+   "links": [
+    [
+     27,
+     43,
+     "2 Chronicles 5:12-13",
+     "At Solomon's temple dedication, Levite singers and trumpeters praised the Lord as one, and the house was filled with a cloud."
+    ],
+    [
+     43,
+     43,
+     "Ezra 3:12-13",
+     "When the temple foundation was laid, the people's shouting was also heard afar off."
+    ],
+    [
+     27,
+     27,
+     "Doctrine and Covenants 25:12",
+     "The Lord says the song of the righteous is a prayer to Him, answered with blessings."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Nehemiah.",
+   "to": "The priests, nobles, traders and families of Judah who had drifted from the covenant.",
+   "where": "After a reading of the law, the people separate from the mixed multitude. Then Nehemiah reports what he found when he returned from the Persian court after his twelve years as governor, about 432 BC. The priest Eliashib had given Tobiah a temple storeroom, the Levites were unpaid, merchants sold on the Sabbath, and Jews had married foreign wives whose children could not speak Hebrew. Nehemiah throws out Tobiah's goods, restores the tithes, shuts the gates on the Sabbath and confronts the mixed marriages. Four times he asks God to remember him.",
+   "expect": [
+    "A temple storeroom turned into a guest room for an enemy (verses 4 to 9).",
+    "Why is the house of God forsaken? (verses 10 to 11).",
+    "Gates shut at dusk before the Sabbath and Levites set to guard them (verses 19 to 22).",
+    "Remember me, O my God, repeated through the chapter and as the book's last words (verses 14, 22 and 31)."
+   ],
+   "key": [
+    2,
+    11,
+    14,
+    17,
+    22,
+    26,
+    31
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Deuteronomy 23:3-5",
+     "The passage read aloud: Ammonites and Moabites barred because they hired Balaam, whose curse God turned into a blessing."
+    ],
+    [
+     15,
+     22,
+     "Jeremiah 17:21-22",
+     "Jeremiah warned against carrying burdens through Jerusalem's gates on the Sabbath, the very sin Nehemiah stopped."
+    ],
+    [
+     26,
+     26,
+     "1 Kings 11:1-4",
+     "Solomon's foreign wives turned his heart to other gods, the example Nehemiah cites."
+    ],
+    [
+     23,
+     24,
+     "Omni 1:17",
+     "The people of Zarahemla lost their language and their faith without records, a warning like children who could not speak the Jews' language."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

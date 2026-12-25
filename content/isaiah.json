@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "book": "Isaiah",
+ "updated": "2026-12-25",
  "overview": {
   "tagline": "The prophet Jesus and the Nephites quote most: judgment and hope for Israel, a suffering Servant, and a Redeemer who gathers His people.",
   "facts": [
@@ -82,6 +83,1075 @@
   "sources": []
  },
  "chapters": {
+  "1": {
+   "who": "Isaiah son of Amoz, speaking the Lord's words.",
+   "to": "Judah and Jerusalem, whom the Lord calls rebellious children.",
+   "where": "Jerusalem, during the reigns of Uzziah, Jotham, Ahaz and Hezekiah, about 740 to 700 BC. The book opens like a courtroom: heaven and earth are called to hear the Lord's case against His children, who know Him less than an ox knows its owner. The land lies wounded and nearly desolate, and only a small remnant has kept Judah from Sodom's fate. The Lord rejects empty sacrifices and feasts from hands full of blood, and calls the people to wash, do good and care for the widow and fatherless. He offers to make scarlet sins white as snow, and promises to purge and restore Zion.",
+   "expect": [
+    "The ox knows its owner, but Israel does not know the Lord (verse 3).",
+    "Worship without righteousness is a burden to the Lord (verses 11 to 15).",
+    "Come, let us reason together: sins as scarlet made white as snow (verse 18).",
+    "Zion redeemed with judgment and the faithful city restored (verses 26 to 27)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    16,
+    17,
+    18,
+    19,
+    27
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "2 Chronicles 26:22",
+     "Chronicles notes that Isaiah son of Amoz also wrote the acts of King Uzziah."
+    ],
+    [
+     11,
+     17,
+     "Micah 6:6-8",
+     "Micah, Isaiah's contemporary, also says the Lord wants justice, mercy and humility more than sacrifices."
+    ],
+    [
+     18,
+     18,
+     "Alma 13:11-12",
+     "Alma describes priests whose garments were washed white through the blood of the Lamb."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 50:10-12",
+     "The Lord again invites His servants to reason together with Him so they may understand."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 64:34",
+     "Modern revelation repeats that the willing and obedient will eat the good of the land of Zion."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Isaiah.",
+   "to": "Judah and Jerusalem, and the house of Jacob.",
+   "where": "Jerusalem, about 740 BC. Isaiah sees the last days, when the mountain of the Lord's house will be established in the top of the mountains and all nations will stream to it to learn His ways. The law will go forth from Zion, and nations will beat swords into plowshares. He then turns to his own people, who are full of foreign customs, wealth and idols, and warns that in the day of the Lord every proud and lofty thing will be brought low. Nephi copied this chapter onto the plates as 2 Nephi 12.",
+   "expect": [
+    "The mountain of the Lord's house in the top of the mountains, often linked to temples (verses 2 to 3).",
+    "Swords beaten into plowshares (verse 4).",
+    "The proud brought low and the Lord alone exalted, said twice (verses 11 and 17).",
+    "The Book of Mormon version adds the ships of the sea (verse 16; 2 Nephi 12:16)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    11,
+    12,
+    17,
+    22
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Micah 4:1-2",
+     "Micah gives almost the same prophecy of the mountain of the Lord's house and the law going forth from Zion."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 133:12-13",
+     "In the last days the Lord calls Judah to flee to Jerusalem, unto the mountains of the Lord's house."
+    ],
+    [
+     16,
+     16,
+     "2 Nephi 12:16",
+     "Nephi's copy includes the ships of the sea as well as the ships of Tarshish."
+    ],
+    [
+     0,
+     0,
+     "2 Nephi 25:4",
+     "Nephi explains that Isaiah's words are plain to those filled with the spirit of prophecy."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Isaiah, speaking for the Lord of hosts.",
+   "to": "Judah and Jerusalem, their leaders and the proud daughters of Zion.",
+   "where": "Jerusalem, about 740 to 730 BC. The Lord warns that He will remove Judah's supports: food, water, soldiers, judges, prophets and skilled leaders. Children and the unfit will rule, and people will oppress one another until no one wants to lead. The Lord stands to judge the elders and princes who have eaten up His vineyard and ground the faces of the poor. He then describes the haughty daughters of Zion and their long list of finery, all to be replaced by mourning when the city falls. Nephi recorded this chapter as 2 Nephi 13.",
+   "expect": [
+    "Leaders removed and children ruling as a sign of collapse (verses 1 to 5).",
+    "Say to the righteous that it shall be well with them (verse 10).",
+    "Grinding the faces of the poor (verse 15).",
+    "The pride of the daughters of Zion and their ornaments (verses 16 to 24)."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    10,
+    11,
+    12,
+    15,
+    16
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Ecclesiastes 10:16",
+     "The Preacher also laments a land whose king is a child and whose princes feast in the morning."
+    ],
+    [
+     14,
+     15,
+     "2 Nephi 28:13",
+     "Nephi foresees churches in the last days that rob the poor because of their pride and fine clothing."
+    ],
+    [
+     0,
+     0,
+     "2 Nephi 13:1",
+     "Nephi's copy of this chapter begins in 2 Nephi 13, with small differences in wording."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Isaiah.",
+   "to": "The remnant of Zion and Jerusalem.",
+   "where": "A short chapter that turns from judgment to hope. After war leaves few men, seven women seek one husband to remove their shame. Then the branch of the Lord will be beautiful, and those left in Zion will be called holy, once the Lord has washed away the filth of the daughters of Zion. The Lord will place a cloud by day and flaming fire by night over Mount Zion, as He did for Israel in the wilderness, and a tabernacle will be a shelter from heat and storm. Nephi copied it as 2 Nephi 14.",
+   "expect": [
+    "Seven women and one man, a picture of the toll of war (verse 1).",
+    "The branch of the Lord, beautiful and glorious (verse 2).",
+    "A cloud by day and fire by night over every dwelling of Zion (verse 5).",
+    "A tabernacle as a refuge from storm and rain (verse 6)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Jeremiah 23:5",
+     "Jeremiah also prophesies a righteous Branch raised up to David who will reign as King."
+    ],
+    [
+     5,
+     5,
+     "Exodus 13:21",
+     "The Lord led Israel out of Egypt in a pillar of cloud by day and of fire by night."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 84:5",
+     "Modern revelation speaks of a cloud, the glory of the Lord, resting on His latter-day house."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 45:66",
+     "The New Jerusalem will be a land of peace and a city of refuge for the Saints."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Isaiah, beginning with a song about his beloved's vineyard.",
+   "to": "The inhabitants of Jerusalem and the men of Judah.",
+   "where": "Jerusalem, about 740 to 730 BC. Isaiah sings of a vineyard lovingly prepared that brings forth only wild grapes, then explains that the vineyard is the house of Israel. Six woes follow against greed for land, drunkenness, mocking God, calling evil good, pride in one's own wisdom, and bribery. Because they reject the Lord's law, His hand is stretched out still. Yet the chapter ends with the Lord lifting an ensign to the nations far away, who come swiftly. Nephi recorded it as 2 Nephi 15.",
+   "expect": [
+    "The song of the vineyard and its wild grapes (verses 1 to 7).",
+    "What more could have been done for my vineyard (verse 4).",
+    "Woe to those who call evil good and good evil (verse 20).",
+    "An ensign lifted to the nations, who gather swiftly (verses 26 to 27)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    20,
+    21,
+    25,
+    26
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Jacob 5:47",
+     "In Zenos's allegory the Lord of the vineyard asks the same question: what more could I have done?"
+    ],
+    [
+     20,
+     20,
+     "Moroni 7:14",
+     "Mormon warns not to judge evil to be of God or good to be of the devil."
+    ],
+    [
+     26,
+     26,
+     "2 Nephi 29:2",
+     "The Lord says His words will hiss forth to the ends of the earth as a standard to Israel."
+    ],
+    [
+     26,
+     26,
+     "Doctrine and Covenants 115:5",
+     "The Lord calls His Church to arise and shine, that its light may be a standard for the nations."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Isaiah, telling of his call as a prophet.",
+   "to": "Isaiah himself, and through him a people who will not listen.",
+   "where": "Jerusalem, in the year King Uzziah died, about 740 BC. Isaiah sees the Lord on a high throne in the temple, with seraphim crying Holy, holy, holy. Overwhelmed by his own unworthiness, he is cleansed by a live coal touched to his lips. When the Lord asks whom He should send, Isaiah answers, Here am I; send me. He is told that the people will hear but not understand, and that the land will be emptied until only a holy seed remains, like the stump of a felled tree. Nephi recorded it as 2 Nephi 16.",
+   "expect": [
+    "Isaiah sees the Lord on His throne in the temple (verse 1).",
+    "The seraphim cry Holy, holy, holy (verse 3).",
+    "A live coal cleanses his lips and takes away his sin (verses 6 to 7).",
+    "Here am I; send me (verse 8)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "John 12:41",
+     "John says that Isaiah saw the glory of Jesus and spoke of Him."
+    ],
+    [
+     1,
+     3,
+     "1 Nephi 1:8",
+     "Lehi also saw God sitting on His throne surrounded by praising angels."
+    ],
+    [
+     3,
+     3,
+     "Revelation 4:8",
+     "John heard heavenly beings with six wings crying Holy, holy, holy, Lord God Almighty."
+    ],
+    [
+     8,
+     8,
+     "Abraham 3:27",
+     "In the premortal council the Son answered the same words: Here am I, send me."
+    ],
+    [
+     9,
+     10,
+     "Matthew 13:14-15",
+     "Jesus quotes these verses to explain why many heard His parables without understanding."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Isaiah, sent by the Lord with his son Shear-jashub.",
+   "to": "King Ahaz of Judah and the house of David.",
+   "where": "Jerusalem, about 734 BC. The kings of Syria and northern Israel march against Judah to force it into their alliance against Assyria, and King Ahaz is shaken. Isaiah meets him at the upper pool and tells him not to fear, for their plan will fail. When Ahaz refuses to ask for a sign, the Lord gives one anyway: a virgin will conceive and bear a son named Immanuel, God with us. Before the child grows, the two threatening kings will be gone, but Assyria, the power Ahaz trusts, will sweep over Judah. Nephi recorded it as 2 Nephi 17.",
+   "expect": [
+    "Ahaz and his people tremble like trees in the wind (verse 2).",
+    "If you will not believe, you will not be established (verse 9).",
+    "The sign of Immanuel, born of a virgin (verse 14).",
+    "Assyria pictured as a hired razor and swarming insects (verses 18 to 20)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "2 Kings 16:5",
+     "The historical books record Rezin and Pekah besieging Jerusalem in the days of Ahaz."
+    ],
+    [
+     14,
+     14,
+     "Matthew 1:22-23",
+     "Matthew says Jesus' birth fulfilled this prophecy of a virgin and a son called Emmanuel."
+    ],
+    [
+     14,
+     14,
+     "1 Nephi 11:18-21",
+     "Nephi saw the virgin who would be the mother of the Son of God, bearing a child in her arms."
+    ],
+    [
+     14,
+     14,
+     "Alma 7:10",
+     "Alma prophesied that the Son of God would be born of Mary, a virgin."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Isaiah, recording the Lord's words to him.",
+   "to": "Judah, and Isaiah's own disciples.",
+   "where": "Jerusalem, about 734 to 732 BC. Isaiah writes a name meaning quick to the plunder, swift to the spoil, and gives it to his newborn son as a sign that Assyria will soon strip Damascus and Samaria. Because Judah refused the gentle waters of Shiloah, the flood of Assyria will rise to its neck. Isaiah is told not to fear what the people fear, but to sanctify the Lord, who will be a sanctuary to some and a stone of stumbling to others. He seals the testimony among his disciples and warns against seeking mediums instead of God. Nephi recorded it as 2 Nephi 18.",
+   "expect": [
+    "The sign name Maher-shalal-hash-baz (verses 1 to 4).",
+    "Soft waters of Shiloah rejected for the flood of Assyria (verses 6 to 8).",
+    "A sanctuary, and a stone of stumbling (verses 13 to 14).",
+    "To the law and to the testimony, not to wizards (verses 19 to 20)."
+   ],
+   "key": [
+    6,
+    10,
+    13,
+    14,
+    16,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "John 9:7",
+     "Jesus sent a blind man to wash in the pool of Siloam, fed by the same waters, and he came back seeing."
+    ],
+    [
+     14,
+     14,
+     "1 Peter 2:7-8",
+     "Peter applies the stone of stumbling and rock of offense to Christ."
+    ],
+    [
+     14,
+     15,
+     "Jacob 4:15",
+     "Jacob foresaw that by stumbling the Jews would reject the stone on which they could build."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 88:84",
+     "Latter-day elders are sent to bind up the law and seal up the testimony."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Isaiah.",
+   "to": "Judah and the northern kingdom of Israel, called Ephraim.",
+   "where": "About 732 BC, after Assyria had taken Galilee, the lands of Zebulun and Naphtali. Isaiah promises that the people who walked in darkness will see a great light, and that a child will be born with names such as Wonderful, Counsellor, the mighty God and the Prince of Peace, who will reign on David's throne forever. The chapter then turns to proud Ephraim, whose leaders mislead the people and whose wickedness burns like fire. Each stanza ends with the refrain that the Lord's hand is stretched out still. Nephi recorded it as 2 Nephi 19.",
+   "expect": [
+    "A great light in Galilee, where Jesus later lived and taught (verses 1 to 2).",
+    "Unto us a child is born, with His royal names (verse 6).",
+    "His government and peace will have no end (verse 7).",
+    "The refrain his hand is stretched out still (verses 12, 17 and 21)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    7,
+    12,
+    13,
+    16,
+    17
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Matthew 4:13-16",
+     "Matthew sees Jesus' ministry in Galilee as the fulfillment of this great light."
+    ],
+    [
+     6,
+     6,
+     "Mosiah 3:8",
+     "King Benjamin's angel gives the Messiah titles such as the Son of God and the Father of heaven and earth."
+    ],
+    [
+     7,
+     7,
+     "Luke 1:32-33",
+     "Gabriel tells Mary her son will receive David's throne and His kingdom will have no end."
+    ],
+    [
+     12,
+     12,
+     "2 Nephi 28:32",
+     "The Lord's arm is lengthened out all the day long, offering mercy to all who repent."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Isaiah, speaking the Lord's words.",
+   "to": "Unjust leaders in Israel, the king of Assyria and the remnant of Jacob.",
+   "where": "About 730 to 701 BC. Isaiah first condemns rulers who write unjust laws to rob widows and orphans. The Lord then names Assyria as the rod of His anger, sent to punish a godless nation, but Assyria's proud king thinks his victories are his own doing, like an axe boasting against the one who swings it. The Lord will burn his forest down in a day. A remnant of Jacob will return to the mighty God, and Zion is told not to fear. The chapter ends with Assyria's march toward Jerusalem halted as the Lord fells the forest. Nephi recorded it as 2 Nephi 20.",
+   "expect": [
+    "Woe to those who make unrighteous decrees against the poor (verses 1 to 2).",
+    "Assyria, the rod of the Lord's anger, and its boasting king (verses 5 to 15).",
+    "The remnant shall return to the mighty God (verses 20 to 22).",
+    "The enemy's march halted at the edge of Jerusalem (verses 28 to 34)."
+   ],
+   "key": [
+    1,
+    5,
+    12,
+    15,
+    20,
+    21,
+    22,
+    27
+   ],
+   "links": [
+    [
+     20,
+     22,
+     "Romans 9:27",
+     "Paul quotes Isaiah: though Israel be as the sand of the sea, a remnant will be saved."
+    ],
+    [
+     21,
+     22,
+     "1 Nephi 15:14",
+     "Nephi foresees the remnant of his seed coming to know their Redeemer and their place in Israel."
+    ],
+    [
+     33,
+     34,
+     "2 Kings 19:35",
+     "In Hezekiah's day the angel of the Lord struck down the Assyrian army outside Jerusalem."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Isaiah.",
+   "to": "Israel and Judah, and through them all nations in the last days.",
+   "where": "Likely about 730 to 700 BC, though the vision reaches to the last days. After the forest of Assyria is cut down in chapter 10, a shoot rises from the stump of Jesse, David's father. The Spirit of the Lord rests on Him, and He judges the poor with righteousness. The wolf dwells with the lamb, and the earth is full of the knowledge of the Lord. Then the Lord sets His hand a second time to gather Israel from the four corners of the earth under an ensign, healing the rivalry of Ephraim and Judah. Moroni quoted this chapter to Joseph Smith, and Nephi recorded it as 2 Nephi 21.",
+   "expect": [
+    "A rod from the stem of Jesse and a Branch from his roots (verse 1).",
+    "The wolf and the lamb together in the Lord's holy mountain (verses 6 to 9).",
+    "The Lord's hand set a second time to recover His people (verse 11).",
+    "An ensign for the nations and the outcasts of Israel gathered (verse 12)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     1,
+     5,
+     "Doctrine and Covenants 113:1-6",
+     "The Lord explains that the Stem of Jesse is Christ and identifies the rod and the root of Jesse."
+    ],
+    [
+     0,
+     0,
+     "Joseph Smith—History 1:40",
+     "Moroni quoted this chapter to Joseph Smith in 1823 and said it was about to be fulfilled."
+    ],
+    [
+     4,
+     9,
+     "2 Nephi 30:9-15",
+     "Nephi quotes these verses to describe the Millennium after the Lord divides the righteous from the wicked."
+    ],
+    [
+     6,
+     9,
+     "Doctrine and Covenants 101:26",
+     "In the Millennium the enmity of man and beast will cease."
+    ],
+    [
+     11,
+     11,
+     "2 Nephi 25:17",
+     "Nephi says the Lord's second gathering will be a marvelous work and a wonder."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Isaiah, writing a song for the redeemed.",
+   "to": "The Lord, sung by the gathered people of Zion.",
+   "where": "A short hymn closes the first section of Isaiah. In the day when the Lord gathers His people, they will thank Him that His anger has turned to comfort. They declare that God is their salvation and that the Lord Jehovah is their strength and song, echoing the song Moses and Israel sang at the Red Sea. With joy they draw water from the wells of salvation and tell all nations what He has done, for the Holy One of Israel is great in their midst. Nephi recorded it as 2 Nephi 22.",
+   "expect": [
+    "Thine anger is turned away, and thou comfortedst me (verse 1).",
+    "The Lord Jehovah is my strength and my song (verse 2).",
+    "Drawing water with joy from the wells of salvation (verse 3).",
+    "The Holy One of Israel in the midst of Zion (verse 6)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Exodus 15:2",
+     "Moses' song at the Red Sea first calls the Lord my strength and song and my salvation."
+    ],
+    [
+     3,
+     3,
+     "John 4:14",
+     "Jesus offers water that becomes a well springing up into everlasting life."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 45:59",
+     "In the Millennium the Lord will be in the midst of His people as their king and lawgiver."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Isaiah, delivering a burden, or heavy message, from the Lord.",
+   "to": "Babylon, and the wicked world it stands for.",
+   "where": "This chapter begins a series of burdens against the nations. In Isaiah's day, about 730 to 700 BC, Babylon was a city under Assyrian rule, but it later became the empire that destroyed Jerusalem. Isaiah sees the Lord mustering an army from far away against it. The day of the Lord darkens sun, moon and stars, and the Medes overthrow Babylon, which becomes a home for wild beasts. Babylon fell to the Medes and Persians in 539 BC, and scripture also uses it as a type of worldly wickedness in the last days. Nephi recorded it as 2 Nephi 23.",
+   "expect": [
+    "A banner raised on the mountain and the Lord's host gathered (verses 2 to 5).",
+    "The day of the Lord, with sun, moon and stars darkened (verses 9 to 10).",
+    "The Medes stirred up against Babylon (verse 17).",
+    "Babylon left empty like Sodom and Gomorrah (verses 19 to 22)."
+   ],
+   "key": [
+    1,
+    6,
+    9,
+    10,
+    11,
+    17,
+    19
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Doctrine and Covenants 29:14",
+     "Before the great day of the Lord, the sun will be darkened and the stars fall from heaven."
+    ],
+    [
+     10,
+     10,
+     "Matthew 24:29",
+     "Jesus foretold the sun darkened and the moon withholding its light after the tribulation."
+    ],
+    [
+     17,
+     19,
+     "Daniel 5:28-31",
+     "Daniel records Babylon's kingdom given to the Medes and Persians on the night Belshazzar died."
+    ],
+    [
+     19,
+     22,
+     "Doctrine and Covenants 133:14",
+     "The Lord calls His people to go out from Babylon, which He names spiritual Babylon."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Isaiah, including a taunt song Israel will sing.",
+   "to": "Israel, the king of Babylon, Assyria and Philistia.",
+   "where": "The Lord promises mercy to Jacob and a return to their land. Israel will then mock the fallen king of Babylon: the earth rests, the trees rejoice, and the dead kings greet him in the grave. The song turns to Lucifer, son of the morning, who sought to exalt his throne above the stars and was cast down to the pit, a passage that modern revelation applies to Satan's fall. The chapter ends with the Lord's oath to break Assyria and a warning to Philistia in the year King Ahaz died. Nephi recorded it as 2 Nephi 24.",
+   "expect": [
+    "The Lord will have mercy on Jacob and set Israel in its land (verse 1).",
+    "The proud king greeted by the dead in the grave (verses 9 to 11).",
+    "How art thou fallen from heaven, O Lucifer (verses 12 to 15).",
+    "The Lord hath founded Zion, and the poor shall trust in it (verse 32)."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    12,
+    13,
+    14,
+    24,
+    32
+   ],
+   "links": [
+    [
+     12,
+     12,
+     "Doctrine and Covenants 76:25-27",
+     "Joseph Smith and Sidney Rigdon saw that Lucifer, a son of the morning, fell after rebelling against the Son."
+    ],
+    [
+     13,
+     15,
+     "Moses 4:1-4",
+     "Satan sought the Father's honor and power and was cast down for rebelling."
+    ],
+    [
+     24,
+     25,
+     "2 Kings 19:35",
+     "The Lord broke the Assyrian army in His land when the angel struck its camp."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Isaiah, delivering the burden of Moab.",
+   "to": "Moab, Israel's neighbor east of the Dead Sea.",
+   "where": "Moab descended from Lot and lay east of the Dead Sea; Ruth was a Moabite. In the late 700s BC Moab suffered from Assyrian armies and raids. Isaiah describes its cities, Ar, Kir, Dibon, Nebo and Heshbon, struck in a single night. People shave their heads, wear sackcloth and weep on the rooftops while refugees flee south and the waters run with blood. Unusually, the prophet himself grieves for Moab, showing that the Lord's judgments do not cancel His compassion.",
+   "expect": [
+    "Ar and Kir of Moab laid waste in a night (verse 1).",
+    "Signs of mourning: baldness, cut beards and sackcloth (verses 2 to 3).",
+    "The prophet's own heart cries out for Moab (verse 5)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    9
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Genesis 19:37",
+     "Moab, the father of the Moabites, was a son of Lot, Abraham's nephew."
+    ],
+    [
+     1,
+     4,
+     "Jeremiah 48:1",
+     "Jeremiah later gave his own long prophecy against Moab and its cities."
+    ],
+    [
+     0,
+     0,
+     "Amos 2:1",
+     "Amos also pronounced judgment on Moab for its cruelty."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Isaiah, continuing the burden of Moab.",
+   "to": "Moab, and the ruler of Judah to whom Moab sends tribute.",
+   "where": "Moab is urged to send a lamb as tribute to Mount Zion and to shelter Judah's outcasts from the spoiler. Isaiah looks ahead to a throne established in mercy in the tabernacle of David, where a judge seeks justice and righteousness. But Moab's pride brings ruin: its vineyards of Sibmah and Heshbon wither and the harvest shouts fall silent. The prophet weeps for Moab again, and the chapter ends with a set time, three years, before Moab's glory is brought low.",
+   "expect": [
+    "Moab asked to hide and protect the outcasts (verses 3 to 4).",
+    "A throne established in mercy in the tabernacle of David (verse 5).",
+    "The pride of Moab (verse 6).",
+    "The prophet's inner grief, like the sound of a harp (verse 11)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    9,
+    11,
+    14
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "1 Samuel 22:3-4",
+     "Long before, David had asked the king of Moab to shelter his parents, and Moab did."
+    ],
+    [
+     5,
+     5,
+     "Amos 9:11",
+     "Amos also foresees the Lord raising up the fallen tabernacle of David."
+    ],
+    [
+     6,
+     10,
+     "Jeremiah 48:29-33",
+     "Jeremiah repeats much of this lament over Moab's pride and the vine of Sibmah."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Isaiah, delivering the burden of Damascus.",
+   "to": "Damascus in Syria, and Ephraim, its ally in northern Israel.",
+   "where": "About 734 to 732 BC. Syria and the northern kingdom had joined against Judah, and Isaiah foretells that both will fall. Damascus will become a heap of ruins, and Ephraim's glory will waste away until only a few olives remain at the top of the tree. In that day people will turn from the idols they made to their Maker. The chapter closes with the roaring nations rebuked by God and blown away like chaff. Assyria took Damascus in 732 BC and Samaria ten years later.",
+   "expect": [
+    "Damascus becomes a ruinous heap (verse 1).",
+    "A few olives left on the top branch, a picture of a remnant (verse 6).",
+    "Forgetting the God of salvation and the rock of strength (verse 10).",
+    "The nations rushing like waters, then chased away like chaff (verses 12 to 14)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    10,
+    13,
+    14
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Kings 16:9",
+     "The king of Assyria took Damascus, carried its people captive and killed Rezin."
+    ],
+    [
+     10,
+     10,
+     "Helaman 5:12",
+     "Helaman teaches his sons to build on the rock of their Redeemer, a foundation that cannot fail."
+    ],
+    [
+     13,
+     13,
+     "Psalms 1:4",
+     "The ungodly are like the chaff that the wind drives away."
+    ],
+    [
+     6,
+     6,
+     "Isaiah 24:13",
+     "Isaiah uses the same image of a few olives left after the shaking of the tree."
+    ]
+   ]
+  },
+  "18": {
+   "who": "Isaiah.",
+   "to": "A distant land beyond the rivers of Ethiopia, and all the inhabitants of the earth.",
+   "where": "Likely about 715 to 701 BC, when rulers from Cush, south of Egypt, controlled Egypt and sent envoys seeking allies against Assyria. Isaiah answers their messengers in papyrus boats: the whole world should watch for the Lord's ensign on the mountains and listen for His trumpet. The Lord waits calmly, then prunes the enemy before harvest. In time this tall and distant people will bring a gift to the Lord at Mount Zion. The chapter's wording is hard to translate, and readers have applied it in several ways.",
+   "expect": [
+    "Messengers sent in vessels of bulrushes on the waters (verse 2).",
+    "An ensign on the mountains and a trumpet for all the world (verse 3).",
+    "A present brought to the Lord at Mount Zion (verse 7)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "2 Kings 19:9",
+     "Tirhakah king of Ethiopia marched out against Assyria in the days of Hezekiah."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 45:9",
+     "The Lord sent His everlasting covenant to be a standard for His people that the Gentiles seek."
+    ],
+    [
+     7,
+     7,
+     "Zephaniah 3:10",
+     "Zephaniah sees worshippers from beyond the rivers of Ethiopia bringing the Lord an offering."
+    ]
+   ]
+  },
+  "19": {
+   "who": "Isaiah, delivering the burden of Egypt.",
+   "to": "Egypt, Judah's powerful neighbor and hoped-for ally.",
+   "where": "Likely the late 700s BC, when Judah was tempted to trust Egypt against Assyria. Isaiah sees the Lord riding a swift cloud into Egypt. Civil war breaks out, a harsh ruler takes over, the Nile dries up, and the famed wise men of Pharaoh are shown to be fools. Then the tone changes: Egypt will cry to the Lord, He will send a saviour, and they will know Him. A highway will join Egypt and Assyria in worship, and Israel will be a blessing in the midst of the earth. It is one of the Old Testament's broadest visions of the nations coming to God.",
+   "expect": [
+    "The Lord rides a swift cloud into Egypt, and its idols tremble (verse 1).",
+    "The wise counsellors of Pharaoh made foolish (verses 11 to 14).",
+    "An altar to the Lord in Egypt and a saviour sent to deliver (verses 19 to 20).",
+    "Egypt my people, Assyria the work of my hands, Israel mine inheritance (verse 25)."
+   ],
+   "key": [
+    1,
+    2,
+    11,
+    20,
+    21,
+    22,
+    24,
+    25
+   ],
+   "links": [
+    [
+     22,
+     22,
+     "Hosea 6:1",
+     "Hosea also says the Lord tears and then heals, smites and then binds up."
+    ],
+    [
+     24,
+     25,
+     "Abraham 2:11",
+     "The Lord promised Abraham that through his seed all families of the earth would be blessed."
+    ],
+    [
+     23,
+     23,
+     "Isaiah 11:16",
+     "Isaiah also foresees a highway from Assyria for the returning remnant of the Lord's people."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Isaiah, acting out a sign at the Lord's command.",
+   "to": "Judah and the coastland peoples who looked to Egypt and Ethiopia for help.",
+   "where": "About 711 BC, when the Assyrian commander sent by Sargon captured the Philistine city of Ashdod after it rebelled. The Lord tells Isaiah to remove his sackcloth and sandals, and for three years he goes about stripped and barefoot as a living sign. Just so, Assyria will lead away captives from Egypt and Ethiopia, the very powers Judah and its neighbors hoped would save them. The short chapter teaches that trusting in Egypt instead of the Lord brings only shame.",
+   "expect": [
+    "Ashdod taken by the Assyrian commander under Sargon (verse 1).",
+    "Isaiah walks stripped and barefoot for three years as a sign (verses 2 to 3).",
+    "The hope placed in Egypt and Ethiopia turned to shame (verses 5 to 6)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Ezekiel 12:3-7",
+     "Ezekiel also acted out a sign before the people, packing his belongings as if going into exile."
+    ],
+    [
+     5,
+     6,
+     "2 Kings 18:21",
+     "The Assyrian envoy later mocked Egypt as a bruised reed that pierces the hand of whoever leans on it."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Isaiah, recording visions and a watchman's report.",
+   "to": "Babylon, Dumah in Edom, and the tribes of Arabia.",
+   "where": "Three short burdens. In the first, Isaiah is shaken by a hard vision of Elam and Media attacking Babylon. He sets a watchman on the tower, who finally cries that Babylon is fallen and its idols are broken. In the second, someone calls from Seir, asking the watchman how much of the night is left, and receives a guarded answer. In the third, Arabian caravans flee from the sword, and the glory of Kedar is given a year before it fails. Babylon rebelled against Assyria several times in Isaiah's day before its final fall in 539 BC.",
+   "expect": [
+    "Isaiah's distress at the vision he sees (verses 3 to 4).",
+    "Babylon is fallen, is fallen (verse 9).",
+    "Watchman, what of the night (verses 11 to 12)."
+   ],
+   "key": [
+    2,
+    6,
+    8,
+    9,
+    11,
+    12,
+    16
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Revelation 14:8",
+     "John hears an angel announce that Babylon, the great city, is fallen."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 1:16",
+     "Modern revelation says worldly idols will perish in Babylon the great, which shall fall."
+    ],
+    [
+     6,
+     8,
+     "Ezekiel 33:7",
+     "The Lord sets His prophet as a watchman to warn the house of Israel."
+    ],
+    [
+     6,
+     8,
+     "Doctrine and Covenants 101:45",
+     "In a parable the Lord asks for a watchman on the tower to guard His vineyard."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Isaiah, delivering the burden of the valley of vision.",
+   "to": "Jerusalem, and the royal steward Shebna.",
+   "where": "Jerusalem, likely around 701 BC when Assyria threatened the city. While the people celebrate on the rooftops, Isaiah weeps. They prepare for siege by tearing down houses to strengthen the wall and channeling water, but they never look to the Lord who made it all. When He calls them to mourn, they feast, saying they will eat and drink for tomorrow they die. Isaiah then rebukes Shebna, a proud official carving his own tomb, and foretells that Eliakim will receive the key of the house of David and be fastened like a nail in a sure place.",
+   "expect": [
+    "Siege preparations without looking to the Maker (verses 8 to 11).",
+    "Let us eat and drink, for tomorrow we shall die (verse 13).",
+    "The key of the house of David laid on Eliakim's shoulder (verse 22).",
+    "A nail fastened in a sure place (verse 23)."
+   ],
+   "key": [
+    4,
+    11,
+    12,
+    13,
+    20,
+    22,
+    23
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "2 Chronicles 32:3-5",
+     "Hezekiah stopped the springs outside the city and rebuilt the broken wall against Assyria."
+    ],
+    [
+     13,
+     13,
+     "1 Corinthians 15:32",
+     "Paul quotes this careless motto as the outlook of those who deny the resurrection."
+    ],
+    [
+     15,
+     21,
+     "2 Kings 18:18",
+     "Eliakim over the household and Shebna the scribe went out to meet the Assyrian envoys."
+    ],
+    [
+     22,
+     22,
+     "Revelation 3:7",
+     "The risen Christ holds the key of David; what He opens, no one shuts."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Isaiah, in a burden (a heavy prophetic message) against the city of Tyre.",
+   "to": "Tyre and Sidon, the rich sea-trading cities of Phoenicia, and the ships and merchants who depend on them.",
+   "where": "Written about 700 BC, this is the last of Isaiah's oracles against the nations that began in chapter 13. Tyre was an island fortress north of Israel whose merchant fleets reached Tarshish in the far west and Egypt in the south. Isaiah pictures sailors coming home to find their port gone and calls them to wail. The Lord of hosts, not any human king, has planned this fall to humble pride in wealth. After seventy years Tyre will trade again, but in the end her profits will be set apart as holy to the Lord.",
+   "expect": [
+    "The cry to the ships of Tarshish to howl opens and closes the poem (verses 1 and 14).",
+    "The question of who planned Tyre's fall is answered plainly: the Lord, to humble the pride of glory (verses 8 and 9).",
+    "Seventy years of forgetting, then Tyre singing again like a forgotten harlot (verses 15 to 17).",
+    "A surprising ending where Tyre's wealth becomes holiness to the Lord and feeds those who serve Him (verse 18)."
+   ],
+   "key": [
+    1,
+    8,
+    9,
+    11,
+    15,
+    18
+   ],
+   "links": [
+    [
+     1,
+     14,
+     "Ezekiel 27:2-4",
+     "Ezekiel later raises a lament over Tyre, the proud merchant city at the entry of the sea, echoing Isaiah's dirge."
+    ],
+    [
+     8,
+     11,
+     "Ezekiel 26:3-5",
+     "Ezekiel also foretells Tyre's walls broken and the site left a bare rock for spreading fishing nets."
+    ],
+    [
+     8,
+     9,
+     "Revelation 18:11-15",
+     "John's vision of Babylon's fall has the merchants of the earth weeping over lost trade, much as Tyre's traders wail here."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 1:16",
+     "The Lord warns of worldly idols that perish with Babylon; Tyre's wealth is redeemed only when made holy to the Lord."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Isaiah, beginning what scholars often call the Isaiah Apocalypse (chapters 24 to 27).",
+   "to": "All the inhabitants of the earth, priests and people, masters and servants alike.",
+   "where": "After oracles against single nations, Isaiah widens his view to the whole earth, likely written about 700 BC but looking far ahead. The earth is emptied and turned upside down because its people have broken the everlasting covenant. Joyful feasting stops and a city of confusion falls, while a remnant, like the few olives left after a harvest, sings the Lord's glory from the ends of the earth. The chapter ends with the earth reeling like a drunkard, the powers above and below judged, and the Lord reigning in Zion with a glory that outshines sun and moon.",
+   "expect": [
+    "Judgment falls on everyone equally, with no rank or wealth as protection (verse 2).",
+    "The reason given: changed ordinances and a broken everlasting covenant (verse 5).",
+    "A remnant like gleanings after the harvest, singing from the isles of the sea (verses 13 to 16).",
+    "Prisoners gathered into a pit and visited after many days, then the Lord reigning in Zion (verses 21 to 23)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    13,
+    15,
+    20,
+    22,
+    23
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 1:15",
+     "In the Lord's preface to the Doctrine and Covenants He uses Isaiah's very charge: the people have strayed from ordinances and broken the everlasting covenant."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 88:87",
+     "Modern revelation repeats the image of the earth reeling to and fro like a drunken man before the Lord comes."
+    ],
+    [
+     21,
+     22,
+     "Doctrine and Covenants 76:73",
+     "Prisoners visited after many days fit the latter-day teaching that the Son visited the spirits in prison and the gospel was preached to them."
+    ],
+    [
+     22,
+     22,
+     "1 Peter 3:18-20",
+     "Peter says Christ went and preached to the spirits in prison who had been disobedient in Noah's day."
+    ],
+    [
+     23,
+     23,
+     "Doctrine and Covenants 133:49",
+     "The sun hides its face in shame at the glory of the Lord's presence, echoing the sun ashamed and moon confounded here."
+    ]
+   ]
+  },
   "25": {
    "who": "Isaiah.",
    "to": "The Lord, then all peoples.",
@@ -99,15 +1169,1975 @@
     9
    ]
   },
+  "26": {
+   "who": "Isaiah, writing a song the redeemed will sing.",
+   "to": "The faithful people of Judah and all who trust in the Lord in a day of judgment.",
+   "where": "Part of the Isaiah Apocalypse (chapters 24 to 27), likely written about 700 BC. Here the righteous sing of a strong city whose walls are salvation, in contrast to the lofty city the Lord brings to the dust. The singers confess that they have waited for the Lord through the night, that their own efforts brought forth only wind, and that peace comes from Him. Then comes one of the clearest Old Testament promises of resurrection: the dead will live and rise. The chapter closes with the Lord's people hiding in their rooms until His wrath passes by.",
+   "expect": [
+    "Perfect peace for the one whose mind is stayed on the Lord (verse 3).",
+    "Seeking the Lord early and longing for Him in the night (verse 9).",
+    "Birth pains that produce only wind, then the promise that the dead shall rise (verses 17 to 19).",
+    "The people told to shut their doors for a little moment until the indignation is past (verse 20)."
+   ],
+   "key": [
+    3,
+    4,
+    8,
+    9,
+    12,
+    19,
+    20
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Mosiah 15:20-22",
+     "Abinadi teaches that the Son breaks the bands of death and brings forth the prophets and faithful in the first resurrection."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 88:97",
+     "Modern revelation describes the graves opened and the sleeping saints coming forth at the Lord's coming."
+    ],
+    [
+     19,
+     19,
+     "Matthew 27:52-53",
+     "After Christ's resurrection the graves opened and bodies of the saints arose, a first fulfillment of the dead living again."
+    ],
+    [
+     20,
+     21,
+     "Exodus 12:22-23",
+     "Like Israel staying inside on Passover night while the destroyer passed over, the Lord's people hide until wrath is past."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 115:6",
+     "The Lord speaks of the gathering to Zion and her stakes as a refuge from the storm and from wrath poured out."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Isaiah, closing the Isaiah Apocalypse (chapters 24 to 27).",
+   "to": "Israel, pictured as the Lord's vineyard, and her enemies.",
+   "where": "Likely written about 700 BC, this chapter ends the long vision of world judgment. It opens with the Lord slaying Leviathan, the sea serpent that stood in the ancient Near East for chaos and evil. Then Isaiah sings a new vineyard song that reverses the sad song of chapter 5: now the Lord guards and waters His vine, and Israel will blossom and fill the world with fruit. Israel's sins will be purged as idols are broken, and in the end a great trumpet will gather the scattered from Assyria and Egypt to worship at Jerusalem.",
+   "expect": [
+    "The Lord's sword against Leviathan, the crooked serpent and dragon of the sea (verse 1).",
+    "A vineyard the Lord keeps night and day, unlike the ruined vineyard of chapter 5 (verses 2 and 3).",
+    "Israel taking root and filling the face of the world with fruit (verse 6).",
+    "Gathering one by one, and a great trumpet calling the outcasts home (verses 12 and 13)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    9,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Revelation 12:9",
+     "John names the great dragon, that old serpent, as the devil, whom the Lord overcomes like Leviathan here."
+    ],
+    [
+     2,
+     6,
+     "Isaiah 5:1-2",
+     "The earlier vineyard song ended in wild grapes and ruin; this one ends with Israel blossoming under the Lord's care."
+    ],
+    [
+     2,
+     6,
+     "Jacob 5:74-75",
+     "Zenos's allegory ends with the Lord of the vineyard rejoicing that His trees again bear good natural fruit."
+    ],
+    [
+     12,
+     13,
+     "2 Nephi 21:11-12",
+     "Isaiah's earlier promise, quoted by Nephi, also gathers the remnant from Assyria and Egypt to the Lord."
+    ],
+    [
+     13,
+     13,
+     "Matthew 24:31",
+     "Jesus says His angels will gather the elect with the great sound of a trumpet, like the trumpet that gathers Israel here."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Isaiah, speaking the Lord's warning.",
+   "to": "The proud, drunken leaders of Ephraim (northern Israel) and then the scoffing rulers of Jerusalem.",
+   "where": "This chapter likely dates to about 725 to 705 BC, just before Assyria destroyed Samaria and while Judah's leaders were seeking safety in alliances. Isaiah compares Ephraim's capital to a fading flower crown on drunken heads, then turns on Jerusalem's priests and prophets, who mock his simple, repeated teaching. Because they boast of a covenant with death, the Lord will sweep away their refuge of lies, yet He lays in Zion a tried and precious cornerstone for all who believe. A closing farm parable shows that God, like a wise farmer, fits His work to each season and crop.",
+   "expect": [
+    "The Lord Himself becomes a crown of glory for the remnant, in place of Ephraim's fading crown (verses 1 and 5).",
+    "Line upon line, precept upon precept, here a little and there a little (verses 10 and 13).",
+    "A tried, precious cornerstone laid in Zion as a sure foundation (verse 16).",
+    "The Lord's strange work and strange act (verse 21), and the farmer parable of wise timing (verses 24 to 29)."
+   ],
+   "key": [
+    5,
+    10,
+    15,
+    16,
+    17,
+    21,
+    29
+   ],
+   "links": [
+    [
+     9,
+     13,
+     "2 Nephi 28:30",
+     "Nephi echoes this phrase: the Lord gives line upon line, precept upon precept, and more to those who receive."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 98:12",
+     "The Lord promises to give the faithful line upon line, precept upon precept, and to prove them with it."
+    ],
+    [
+     11,
+     12,
+     "1 Corinthians 14:21",
+     "Paul quotes the promise of speaking to this people with other tongues and lips, yet they still will not hear."
+    ],
+    [
+     16,
+     16,
+     "1 Peter 2:6",
+     "Peter quotes this verse and names Jesus Christ as the precious chief cornerstone laid in Zion."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 101:95",
+     "The Lord uses Isaiah's words, my strange act and my strange work, for His latter-day dealings with the wicked and the righteous."
+    ]
+   ]
+  },
+  "29": {
+   "who": "Isaiah, speaking the Lord's word.",
+   "to": "Ariel (Jerusalem, the city of David) and, in Latter-day Saint reading, a people whose voice would speak from the dust.",
+   "where": "Likely given about 701 BC as Assyria threatened Jerusalem, called here Ariel. The Lord will besiege the city and bring it low until its voice whispers from the dust, yet the enemy armies will vanish like a dream. Isaiah then describes a people spiritually asleep, a sealed book the learned cannot read, and worship that honors God with lips while hearts are far away. In answer the Lord promises a marvelous work and a wonder, when the deaf hear the words of a book. Nephi quotes and expands this chapter in 2 Nephi 27, applying it to the coming forth of the Book of Mormon.",
+   "expect": [
+    "A voice speaking low out of the dust (verse 4), which Nephi applies to his own fallen people.",
+    "A sealed book handed to the learned and then to one who is not learned (verses 11 and 12).",
+    "Lips that honor God while hearts are far away, and the promised marvelous work and a wonder (verses 13 and 14).",
+    "The deaf hearing the words of the book, and those who erred coming to understanding (verses 18 and 24)."
+   ],
+   "key": [
+    4,
+    10,
+    11,
+    12,
+    13,
+    14,
+    18,
+    24
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "2 Nephi 27:6-11",
+     "Nephi quotes and expands this chapter, adding a fuller description of the sealed book and the man who delivers its words."
+    ],
+    [
+     4,
+     4,
+     "2 Nephi 26:16",
+     "Nephi says the destroyed among his people will speak from the ground with a voice low out of the dust, applying Isaiah's image."
+    ],
+    [
+     11,
+     12,
+     "Joseph Smith—History 1:64-65",
+     "Martin Harris reports Professor Anthon saying he could not read a sealed book, a striking fulfillment of these verses."
+    ],
+    [
+     13,
+     13,
+     "Joseph Smith—History 1:19",
+     "In the First Vision the Lord echoes this verse: people draw near with their lips while their hearts are far from Him."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 4:1",
+     "In an 1829 revelation the Lord announces that a marvelous work is about to come forth, recalling Isaiah's promise."
+    ]
+   ]
+  },
+  "30": {
+   "who": "Isaiah, speaking for the Holy One of Israel.",
+   "to": "The rebellious leaders of Judah who were seeking help from Egypt instead of from the Lord.",
+   "where": "Likely about 703 to 701 BC, when King Hezekiah's court sent envoys and treasure south to Egypt hoping for help against Assyria. The Lord calls it rebellion: taking counsel, but not His, and trusting Pharaoh's shadow. Isaiah is told to write the warning down for a later time, because the people tell seers to stop seeing and prophets to speak smooth things. Their true strength would have been returning, rest and quiet trust. Yet the Lord waits to be gracious, promises to guide His people with a voice behind them, and will break Assyria with His own glorious voice.",
+   "expect": [
+    "Seeking help from Egypt without asking at the Lord's mouth (verses 1 and 2).",
+    "People asking prophets for smooth things instead of right things (verse 10).",
+    "Returning and rest, quietness and confidence, as the true strength (verse 15).",
+    "A word behind you saying, this is the way, walk in it (verse 21)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    10,
+    15,
+    18,
+    21,
+    26
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Kings 18:21",
+     "The Assyrian envoy mocks Judah's trust in Egypt as leaning on a bruised reed, confirming Isaiah's warning."
+    ],
+    [
+     9,
+     11,
+     "Helaman 13:26-27",
+     "Samuel the Lamanite describes the same pattern: true prophets cast out and flatterers who say all is well received as prophets."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 101:16",
+     "The Lord counsels the troubled Saints to be still and know that He is God, the same quiet trust Isaiah urges."
+    ],
+    [
+     21,
+     21,
+     "2 Nephi 31:21",
+     "Nephi testifies that faith, repentance, baptism and the Holy Ghost are the way, and there is none other way."
+    ]
+   ]
+  },
+  "31": {
+   "who": "Isaiah, speaking the Lord's word.",
+   "to": "Judah's leaders who trusted in Egypt's horses and chariots, and the people of Jerusalem.",
+   "where": "A companion to chapter 30, likely from about 701 BC as Sennacherib's Assyrian army approached. Isaiah again condemns going down to Egypt for help, reminding Judah that Egyptians are only men and their horses only flesh. Then he gives two pictures of the Lord's care: a lion that will not be frightened off its prey, and birds hovering over their nest. The Lord will defend and pass over Jerusalem. Isaiah calls the people to turn back and cast away their idols, and promises that Assyria will fall by a sword not wielded by any man, which came true when the Assyrian army was struck down (Isaiah 37).",
+   "expect": [
+    "Trust in chariots and horsemen instead of the Holy One of Israel (verse 1).",
+    "Egyptians are men and not God, their horses flesh and not spirit (verse 3).",
+    "The Lord defending Jerusalem like hovering birds, passing over to preserve it (verse 5).",
+    "Assyria falling by a sword not of man (verse 8)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Doctrine and Covenants 1:19",
+     "The Lord warns that man should not trust in the arm of flesh, the same lesson Isaiah draws from Egypt's horses."
+    ],
+    [
+     5,
+     6,
+     "3 Nephi 10:4-6",
+     "The risen Lord speaks of gathering Israel as a hen gathers chicks under her wings, a tender picture like the hovering birds here."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 37:36",
+     "The angel of the Lord strikes the Assyrian camp, fulfilling the promise of a sword not of man."
+    ]
+   ]
+  },
+  "32": {
+   "who": "Isaiah, speaking of a coming righteous reign.",
+   "to": "Judah, its leaders, and the complacent women of Jerusalem.",
+   "where": "Likely from the years of Assyrian threat, about 705 to 701 BC. Isaiah opens with a picture of a king who reigns in righteousness and leaders who become a shelter from storm and shade in a desert, a picture many readers see fulfilled fully in the Messiah. In that day fools will no longer be called noble. Then he warns the carefree women of Jerusalem that the harvest will fail and the city will be deserted. The desolation lasts until the Spirit is poured out from on high, when the wilderness becomes fruitful and righteousness brings lasting peace.",
+   "expect": [
+    "A king reigning in righteousness, and a man like the shadow of a great rock in a weary land (verses 1 and 2).",
+    "Fools and scoundrels no longer called generous or noble (verse 5).",
+    "A warning to women at ease, who will mourn for lost fields and vines (verses 9 to 12).",
+    "The Spirit poured from on high, and righteousness producing peace and quiet assurance forever (verses 15 to 17)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    15,
+    17,
+    18
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 45:59",
+     "In the latter days the Lord Himself will be in the midst of His people as their king and lawgiver."
+    ],
+    [
+     2,
+     2,
+     "Helaman 5:12",
+     "Helaman teaches his sons to build on the rock of the Redeemer, a sure shelter when the devil's storms beat upon them."
+    ],
+    [
+     15,
+     15,
+     "Joel 2:28",
+     "Joel also foretells the Lord pouring out His Spirit, bringing new life to His people."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 59:23",
+     "The Lord promises that those who do works of righteousness receive peace in this world and eternal life to come."
+    ]
+   ]
+  },
+  "33": {
+   "who": "Isaiah, voicing both the people's prayer and the Lord's answer.",
+   "to": "Jerusalem in a time of siege, the treacherous destroyer (likely Assyria), and the sinners in Zion.",
+   "where": "Probably set about 701 BC, when Sennacherib broke his agreements with Hezekiah and besieged Judah's cities. The chapter moves like a temple liturgy: a woe to the destroyer, a prayer for grace, a lament for broken covenants and wasted land, then the Lord's declaration that now He will rise. The sinners in Zion tremble and ask who can live with the devouring fire. The answer describes the honest and pure, who will see the King in His beauty and dwell in a Jerusalem that is a tent never taken down, where the Lord is judge, lawgiver and king.",
+   "expect": [
+    "A prayer that the Lord be His people's arm every morning (verse 2).",
+    "Who can dwell with everlasting burnings, and the description of the upright who can (verses 14 to 16).",
+    "Seeing the King in His beauty (verse 17).",
+    "Zion as a tent whose stakes are never removed, with the Lord as judge, lawgiver and king (verses 20 and 22)."
+   ],
+   "key": [
+    2,
+    6,
+    14,
+    15,
+    17,
+    20,
+    22,
+    24
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "Psalms 24:3-4",
+     "The psalm asks the same temple question, who may ascend the Lord's hill, and answers with clean hands and a pure heart."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 133:41",
+     "Modern revelation describes the Lord's presence at His coming as a melting fire, the fire the sinners in Zion fear here."
+    ],
+    [
+     20,
+     20,
+     "Moroni 10:31",
+     "Moroni calls on the daughter of Zion to strengthen her stakes and enlarge her borders forever, building on Isaiah's tent image."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 38:21-22",
+     "The Lord tells the early Saints that He will be their king and their lawgiver, as Isaiah promised."
+    ]
+   ]
+  },
+  "34": {
+   "who": "Isaiah, announcing the day of the Lord's vengeance.",
+   "to": "All nations, with Edom (Idumea) singled out as the example of the world under judgment.",
+   "where": "Likely written about 700 BC, this chapter and chapter 35 form a pair: judgment on the world, then joy for the redeemed. Isaiah summons all nations to hear that the Lord's wrath is against their armies. The heavens roll up like a scroll and the stars fall like leaves. Edom, Israel's old rival to the southeast, stands for the proud world; its land becomes burning pitch and a home for owls and wild creatures. Isaiah invites readers to search the book of the Lord and see that none of His words fail.",
+   "expect": [
+    "The heavens rolled together as a scroll and the host falling like figs (verse 4).",
+    "The Lord's sword bathed in heaven, coming down on Idumea (verse 5).",
+    "The day of vengeance and the year of recompense for Zion's cause (verse 8).",
+    "An invitation to seek out of the book of the Lord and read (verse 16)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    8,
+    16
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Revelation 6:13-14",
+     "John sees the stars fall like unripe figs and the heaven depart as a scroll rolled up."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 88:95",
+     "Modern revelation says the curtain of heaven will be unfolded like a scroll before the Lord's face is unveiled."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 1:36",
+     "The Lord's preface explains Idumea as the world, upon which He will come down in judgment."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 1:13",
+     "The Lord says His sword is bathed in heaven and will fall on the inhabitants of the earth, using Isaiah's image."
+    ],
+    [
+     6,
+     8,
+     "Isaiah 63:1-4",
+     "The one coming from Edom and Bozrah in red garments returns to the same day of vengeance and year of the redeemed."
+    ]
+   ]
+  },
+  "35": {
+   "who": "Isaiah, singing of the redemption that follows judgment.",
+   "to": "The weak, the fearful and the scattered people of the Lord who will return to Zion.",
+   "where": "Likely written about 700 BC as the joyful answer to chapter 34. The desert that was a place of judgment now blossoms like the rose, sharing the beauty of Lebanon, Carmel and Sharon. Isaiah tells his hearers to strengthen weak hands and fearful hearts, for God will come to save. When He comes, the blind see, the deaf hear, the lame leap and streams break out in the wilderness. A highway called the way of holiness leads the redeemed home to Zion with singing and everlasting joy. Latter-day Saints have often seen this chapter in the gathering to the desert valleys of the West and in the Savior's healings.",
+   "expect": [
+    "The desert blossoming as the rose (verses 1 and 2).",
+    "Strengthen the weak hands and confirm the feeble knees (verse 3).",
+    "The blind, deaf, lame and mute healed when God comes (verses 5 and 6).",
+    "The highway called the way of holiness, and the ransomed returning to Zion with everlasting joy (verses 8 and 10)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Doctrine and Covenants 133:29",
+     "The Lord promises pools of living water in barren deserts and a thirsty land no longer parched."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 81:5",
+     "The Lord charges a new counselor to lift up the hands that hang down and strengthen the feeble knees."
+    ],
+    [
+     5,
+     6,
+     "3 Nephi 17:7-9",
+     "The risen Christ heals the blind, deaf, lame and mute among the Nephites, as this chapter foresees."
+    ],
+    [
+     8,
+     8,
+     "Doctrine and Covenants 133:27",
+     "Modern revelation foretells a highway cast up for the returning tribes, like Isaiah's way of holiness."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 101:18",
+     "The Lord promises the pure in heart will return to Zion with songs of everlasting joy, echoing this verse."
+    ]
+   ]
+  },
+  "36": {
+   "who": "A historical narrative about King Hezekiah, his officials, and the Assyrian field commander called the Rabshakeh.",
+   "to": "Hezekiah's officials and the people of Jerusalem listening from the city wall.",
+   "where": "Chapters 36 to 39 are a history interlude, closely matching 2 Kings 18 to 20. In 701 BC, the fourteenth year of Hezekiah, Sennacherib of Assyria had taken Judah's fortified cities and sent his officer from Lachish to Jerusalem. Standing at the same upper pool where Isaiah once met King Ahaz (Isaiah 7:3), the Rabshakeh mocks every source of Judah's trust: Egypt, Hezekiah, and even the Lord. He shouts in Hebrew so the people on the wall will lose heart. The people keep silent as the king commanded, and the officials bring the report to Hezekiah with torn clothes.",
+   "expect": [
+    "The repeated question of what Judah is trusting in (verses 4 to 7).",
+    "Egypt as a broken reed that pierces the hand of anyone who leans on it (verse 6).",
+    "The Rabshakeh speaking in the Jews' language to frighten the people on the wall (verses 11 to 13).",
+    "The people's obedient silence (verse 21)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    15,
+    18,
+    21
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "2 Kings 18:13-17",
+     "The same events are told in 2 Kings, which adds that Hezekiah first paid Assyria silver and gold from the temple."
+    ],
+    [
+     6,
+     6,
+     "Isaiah 31:1-3",
+     "Isaiah had already warned that Egypt's help would fail; now the enemy himself says the same."
+    ],
+    [
+     4,
+     7,
+     "Doctrine and Covenants 1:19",
+     "The Lord warns against trusting in the arm of flesh, the very question the Rabshakeh raises in mockery."
+    ]
+   ]
+  },
+  "37": {
+   "who": "A historical narrative featuring King Hezekiah, the prophet Isaiah, and Sennacherib of Assyria.",
+   "to": "Hezekiah and Jerusalem, and, in Isaiah's oracle, the proud king of Assyria.",
+   "where": "Continuing the events of 701 BC, Hezekiah tears his clothes and goes to the temple, and sends to Isaiah for prayer. Isaiah answers that the Lord will send a rumor that turns Sennacherib home. When a threatening letter arrives, Hezekiah spreads it before the Lord and offers a model prayer that God would save the city so all kingdoms would know He alone is God. Isaiah replies with a poem mocking Assyria's pride and promising that a remnant will take root again. That night the angel of the Lord strikes the Assyrian camp, and Sennacherib later dies at the hands of his own sons.",
+   "expect": [
+    "Hezekiah taking his crisis straight to the house of the Lord (verses 1 and 14).",
+    "Hezekiah's prayer that all the kingdoms of the earth may know the Lord alone is God (verses 16 to 20).",
+    "The remnant taking root downward and bearing fruit upward (verses 31 and 32).",
+    "The angel of the Lord striking the Assyrian camp (verse 36)."
+   ],
+   "key": [
+    1,
+    6,
+    14,
+    16,
+    20,
+    31,
+    35,
+    36
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "2 Kings 19:35",
+     "The parallel account in 2 Kings records the same deliverance by the angel of the Lord in one night."
+    ],
+    [
+     14,
+     21,
+     "2 Chronicles 32:20-22",
+     "Chronicles says Hezekiah and Isaiah prayed together and the Lord sent an angel to save Jerusalem."
+    ],
+    [
+     33,
+     36,
+     "Doctrine and Covenants 105:14",
+     "The Lord tells the Saints that He will fight the battles of Zion, as He fought for Jerusalem here."
+    ],
+    [
+     31,
+     32,
+     "Isaiah 27:6",
+     "Isaiah elsewhere promises that Jacob will take root and Israel blossom, the same hope for the remnant."
+    ]
+   ]
+  },
+  "38": {
+   "who": "King Hezekiah of Judah, with the prophet Isaiah bringing the Lord's word.",
+   "to": "The Lord, in Hezekiah's prayer and in his psalm of thanksgiving.",
+   "where": "Around the time of the Assyrian crisis, about 701 BC or shortly before, Hezekiah falls deathly ill and Isaiah tells him to set his house in order. Hezekiah turns to the wall, weeps and prays, and the Lord promises fifteen more years and deliverance from Assyria. As a sign, the shadow on the stairway of Ahaz goes back ten steps. The chapter then preserves Hezekiah's own psalm, written after he recovered, describing his fear of death, his bitterness, and his joy that the Lord saved him and cast his sins behind His back. A poultice of figs is applied to his boil.",
+   "expect": [
+    "Hezekiah turning his face to the wall to pray (verses 2 and 3).",
+    "The Lord's tender answer: I have heard your prayer and seen your tears (verse 5).",
+    "The shadow going back ten steps as a sign (verse 8).",
+    "Sins cast behind the Lord's back, and parents teaching children His truth (verses 17 and 19)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    8,
+    17,
+    19,
+    20
+   ],
+   "links": [
+    [
+     1,
+     8,
+     "2 Kings 20:1-6",
+     "Second Kings tells the same healing and adds that Hezekiah would go up to the temple on the third day."
+    ],
+    [
+     8,
+     8,
+     "Helaman 12:13-15",
+     "Mormon writes that at God's word the earth can go back to lengthen the day, a reflection on signs like this one."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 58:42",
+     "The Lord promises that He remembers repented sins no more, like Hezekiah's sins cast behind His back."
+    ],
+    [
+     2,
+     5,
+     "James 5:15",
+     "James teaches that the prayer of faith will save the sick and the Lord will raise him up."
+    ]
+   ]
+  },
+  "39": {
+   "who": "A historical narrative of King Hezekiah and the prophet Isaiah.",
+   "to": "Hezekiah, after he shows his treasures to envoys from Babylon.",
+   "where": "Likely set shortly before 701 BC, when Merodach-baladan of Babylon was seeking allies against Assyria. Hearing of Hezekiah's recovery, he sends letters and a gift, and Hezekiah proudly shows the envoys everything in his storehouses and armory. Isaiah asks who they were and what they saw, then announces that all these treasures and some of Hezekiah's own descendants will one day be carried to Babylon. This short chapter is the hinge of the book: after it, from chapter 40 on, Isaiah speaks to the exiles in Babylon. Its prophecy was fulfilled about a century later under Nebuchadnezzar.",
+   "expect": [
+    "Hezekiah showing the envoys everything, with nothing held back (verses 2 and 4).",
+    "Isaiah's searching questions about who came and what they saw (verses 3 and 4).",
+    "The first clear prophecy that Judah's treasures and princes will go to Babylon (verses 6 and 7).",
+    "Hezekiah's response, relieved there will be peace in his own days (verse 8)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "links": [
+    [
+     1,
+     8,
+     "2 Chronicles 32:31",
+     "Chronicles explains that God left Hezekiah to himself in this visit to try him and know his heart."
+    ],
+    [
+     6,
+     6,
+     "2 Kings 24:13",
+     "Nebuchadnezzar later carries off the treasures of the temple and the king's house, fulfilling Isaiah's word."
+    ],
+    [
+     7,
+     7,
+     "Daniel 1:3-6",
+     "Young men of Judah's royal line, including Daniel, are taken to serve in the Babylonian king's palace."
+    ],
+    [
+     6,
+     7,
+     "2 Nephi 6:8",
+     "Jacob learns by revelation that those at Jerusalem had been slain and carried captive, the fall Isaiah foresaw."
+    ]
+   ]
+  },
+  "40": {
+   "who": "The Lord, through Isaiah, opening the great message of comfort that fills chapters 40 to 66.",
+   "to": "Jerusalem and the exiled people of Judah, who feel forgotten by God.",
+   "where": "Chapter 39 ended with the warning of exile to Babylon; chapter 40 speaks as if that exile has already happened, about 550 BC, and announces that Jerusalem's hard service is over. Many scholars think these later chapters come from a later prophet or disciple writing in Isaiah's name, while Latter-day Saints, following the Savior and Book of Mormon prophets who quote them as Isaiah's, generally receive them as his. A voice calls for a highway in the desert for the Lord's return. Human life is as brief as grass, but God's word stands forever. The chapter then celebrates the Creator's greatness, mocks handmade idols, and ends with a promise of renewed strength.",
+   "expect": [
+    "Comfort ye my people, the theme of the rest of the book (verse 1).",
+    "The voice in the wilderness preparing the way of the Lord (verses 3 to 5).",
+    "The Lord feeding His flock like a shepherd and carrying the lambs (verse 11).",
+    "Those who wait upon the Lord mounting up with wings as eagles (verse 31)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    8,
+    11,
+    18,
+    29,
+    31
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Matthew 3:3",
+     "Matthew names John the Baptist as the voice crying in the wilderness to prepare the Lord's way."
+    ],
+    [
+     3,
+     3,
+     "1 Nephi 10:7-8",
+     "Lehi foretold a prophet who would cry in the wilderness, prepare the way of the Lord and baptize the Messiah."
+    ],
+    [
+     3,
+     5,
+     "Doctrine and Covenants 65:1",
+     "In 1831 the Lord applies Isaiah's call, prepare ye the way of the Lord, to the latter-day work."
+    ],
+    [
+     6,
+     8,
+     "1 Peter 1:24-25",
+     "Peter quotes these verses: all flesh is grass, but the word of the Lord endures forever."
+    ],
+    [
+     31,
+     31,
+     "Doctrine and Covenants 89:20",
+     "The Word of Wisdom borrows this verse, promising the obedient will run and not be weary, and walk and not faint."
+    ]
+   ]
+  },
+  "41": {
+   "who": "The Lord, speaking through Isaiah as if in a courtroom.",
+   "to": "The nations and their idols, and Israel, the Lord's chosen servant.",
+   "where": "Likely addressed to Judah's exiles in Babylon about 550 BC, when a conqueror from the east (Cyrus of Persia, named in chapter 45) was rising. The Lord summons the islands to a trial: who stirred up this conqueror? Only the Lord, the first and the last. While the nations nail their idols down so they will not fall, the Lord tenderly reassures Israel, the seed of Abraham His friend, that He will hold their right hand. He promises water in the desert and trees in the wilderness, then challenges the idols to predict anything at all, and declares them nothing.",
+   "expect": [
+    "The Lord as the first and with the last (verse 4).",
+    "Idol makers encouraging one another and nailing their gods in place (verses 6 and 7).",
+    "Fear not, I am with thee, and I will hold your right hand (verses 10 and 13).",
+    "The idols challenged to foretell the future, and found to be nothing (verses 21 to 24)."
+   ],
+   "key": [
+    4,
+    8,
+    10,
+    13,
+    14,
+    17,
+    18,
+    24
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Doctrine and Covenants 110:4",
+     "In the Kirtland Temple the Savior declares, I am the first and the last, the same title used here."
+    ],
+    [
+     8,
+     8,
+     "James 2:23",
+     "James recalls that Abraham was called the Friend of God, as the Lord calls him here."
+    ],
+    [
+     10,
+     13,
+     "Doctrine and Covenants 68:6",
+     "The Lord tells His servants to be of good cheer and not fear, for He is with them and will stand by them."
+    ],
+    [
+     2,
+     2,
+     "Ezra 1:1-2",
+     "Cyrus of Persia, likely the one raised up from the east, proclaims that the Lord has charged him to rebuild the temple."
+    ],
+    [
+     17,
+     18,
+     "John 4:14",
+     "Jesus offers water that becomes a well springing up to everlasting life, the deepest answer to the thirsty here."
+    ]
+   ]
+  },
+  "42": {
+   "who": "The Lord, through Isaiah, introducing His chosen Servant.",
+   "to": "Israel in exile, the Gentiles and the islands, and the Servant himself.",
+   "where": "Likely addressed to the exiles about 550 BC, this chapter holds the first of the four Servant Songs (with 49, 50 and 53). The Lord presents a chosen Servant filled with His Spirit who will bring justice to the nations quietly and gently, not breaking a bruised reed. He will be a covenant for the people, a light to the Gentiles, and will free prisoners. The whole earth is invited to sing a new song as the Lord goes forth like a warrior and leads the blind on new paths. The chapter ends by admitting that Israel, also called the Lord's servant, has been blind and deaf, and was given to the spoilers because of disobedience.",
+   "expect": [
+    "The Servant who will not break a bruised reed or quench smoking flax (verses 1 to 4).",
+    "A light of the Gentiles who opens blind eyes and frees prisoners (verses 6 and 7).",
+    "A new song from the ends of the earth (verse 10).",
+    "Israel as a blind and deaf servant (verses 18 to 20); the Joseph Smith Translation recasts verses 19 to 23 so the Lord sends His servant to the blind."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    16
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Matthew 12:17-21",
+     "Matthew quotes this Servant Song and says Jesus fulfilled it by healing quietly and not striving."
+    ],
+    [
+     6,
+     6,
+     "Luke 2:32",
+     "Simeon holds the infant Jesus and calls Him a light to lighten the Gentiles."
+    ],
+    [
+     6,
+     6,
+     "1 Nephi 21:6",
+     "In the second Servant Song, quoted by Nephi, the Servant is again given as a light to the Gentiles."
+    ],
+    [
+     7,
+     7,
+     "Doctrine and Covenants 128:22",
+     "Joseph Smith rejoices that through work for the dead, the prisoners shall go free."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 84:98",
+     "Modern revelation foretells a day when all will know the Lord and sing a new song together."
+    ]
+   ]
+  },
+  "43": {
+   "who": "The Lord, the Holy One of Israel, speaking through Isaiah.",
+   "to": "Israel (Jacob), the people He created, redeemed and called by name.",
+   "where": "Likely addressed to the exiles in Babylon about 550 BC. Right after chapter 42 described Israel as blind and deaf, the Lord answers with some of the tenderest words in scripture: fear not, I have redeemed you, you are mine. He promises to be with them through water and fire and to gather His sons and daughters from every direction. In a courtroom scene He calls Israel His witnesses that He alone is God and Savior. He promises a new exodus, a way in the wilderness, and though Israel has wearied Him with sins, He blots out their transgressions for His own sake.",
+   "expect": [
+    "I have called thee by thy name; thou art mine (verse 1).",
+    "Passing through waters and fire without being overcome (verse 2).",
+    "Ye are my witnesses, and beside me there is no saviour (verses 10 and 11).",
+    "A new thing: a way in the wilderness, and sins blotted out and not remembered (verses 19 and 25)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    10,
+    11,
+    19,
+    25
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Daniel 3:25-27",
+     "Three Hebrews walk through Nebuchadnezzar's furnace unharmed, a vivid case of walking through fire without being burned."
+    ],
+    [
+     7,
+     7,
+     "Mosiah 5:7-8",
+     "King Benjamin's people take upon them the name of Christ and become His sons and daughters by covenant."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 18:9",
+     "At the waters of Mormon, the covenant includes standing as witnesses of God at all times and in all places."
+    ],
+    [
+     11,
+     11,
+     "Mosiah 3:17",
+     "King Benjamin teaches there is no other name or way of salvation, only through Christ, the Lord Omnipotent."
+    ],
+    [
+     25,
+     25,
+     "Hebrews 8:12",
+     "The new covenant promises that the Lord will remember sins and iniquities no more."
+    ]
+   ]
+  },
+  "44": {
+   "who": "The Lord, the King and Redeemer of Israel, speaking through Isaiah.",
+   "to": "Jacob and Israel (also called Jeshurun, the upright one), and those who make idols.",
+   "where": "Likely addressed to the exiles about 550 BC. The Lord promises to pour His Spirit on Israel's children so that they spring up like willows and proudly take His name. He is the first and the last, and there is no other God. Then Isaiah offers his sharpest satire of idolatry: a carpenter cuts a tree, burns half of it to bake bread and warm himself, and bows down to the other half as a god. In contrast the Lord blots out Israel's sins like a cloud, and closes by naming Cyrus as His shepherd, who will order Jerusalem and the temple rebuilt.",
+   "expect": [
+    "The Spirit poured on Israel's offspring, who take the Lord's name upon them (verses 3 to 5).",
+    "The satire of the man who warms himself with half a log and worships the rest (verses 14 to 17).",
+    "Sins blotted out as a thick cloud, and the call to return (verse 22).",
+    "Cyrus named as the Lord's shepherd, long before his rise (verse 28)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    8,
+    17,
+    20,
+    22,
+    28
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Acts 2:17-18",
+     "On the day of Pentecost Peter announces the promised outpouring of the Spirit on sons, daughters and servants."
+    ],
+    [
+     6,
+     6,
+     "3 Nephi 9:18",
+     "The voice of the risen Christ declares to the Nephites, I am Alpha and Omega, the beginning and the end."
+    ],
+    [
+     22,
+     22,
+     "Acts 3:19",
+     "Peter calls the people to repent so their sins may be blotted out, the same picture of complete forgiveness."
+    ],
+    [
+     28,
+     28,
+     "2 Chronicles 36:22-23",
+     "Cyrus of Persia proclaims that the Lord charged him to build His house at Jerusalem, fulfilling this verse."
+    ]
+   ]
+  },
+  "45": {
+   "who": "The Lord, speaking through Isaiah.",
+   "to": "Cyrus of Persia, called the Lord's anointed, and then Israel and all the ends of the earth.",
+   "where": "Likely addressed to the exiles about 550 to 539 BC, as Cyrus of Persia rose to conquer Babylon. Astonishingly, the Lord calls a foreign king His anointed and promises to open gates of brass before him for Israel's sake, though Cyrus does not know Him. The Lord alone forms light and darkness, peace and calamity. Those who quarrel with their Maker are like clay arguing with the potter. The Lord created the earth to be inhabited and spoke openly, not in secret. The chapter ends with a worldwide invitation to look to Him and be saved, and the oath that every knee will bow to Him.",
+   "expect": [
+    "Cyrus called by name and called the Lord's anointed (verses 1 to 4).",
+    "The Lord forming light and darkness, peace and evil, where evil means calamity, not sin (verse 7).",
+    "Clay arguing with the potter (verse 9), and an earth created to be inhabited (verse 18).",
+    "Look unto me and be saved, and every knee shall bow (verses 22 and 23)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    9,
+    18,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Ezra 1:1-2",
+     "Cyrus proclaims that the Lord God of heaven has charged him to build a house at Jerusalem."
+    ],
+    [
+     9,
+     9,
+     "Romans 9:20-21",
+     "Paul uses the same image: the thing formed should not say to its maker, why have you made me this way."
+    ],
+    [
+     18,
+     18,
+     "1 Nephi 17:36",
+     "Nephi teaches his brothers that the Lord created the earth that it should be inhabited by His children."
+    ],
+    [
+     23,
+     23,
+     "Mosiah 27:31",
+     "Alma the Younger testifies that every knee shall bow and every tongue confess before God at the last day."
+    ],
+    [
+     23,
+     23,
+     "Romans 14:11",
+     "Paul quotes this oath to teach that every one of us will give account to God."
+    ]
+   ]
+  },
+  "46": {
+   "who": "The Lord, speaking through Isaiah.",
+   "to": "The house of Jacob in exile, contrasted with the gods of Babylon.",
+   "where": "Likely addressed to the exiles about 540 BC, as Babylon was about to fall to Cyrus. Isaiah pictures Bel and Nebo, Babylon's chief gods, loaded onto weary pack animals and hauled off into captivity, unable even to save themselves. The contrast is the heart of the chapter: idols must be carried, but the Lord has carried Israel from birth and will carry them to old age. He alone declares the end from the beginning. He calls a bird of prey from the east, likely Cyrus, to carry out His plan, and promises that His salvation will not be delayed.",
+   "expect": [
+    "Babylon's gods Bel and Nebo as heavy loads on tired animals (verses 1 and 2).",
+    "The Lord carrying His people from the womb to gray hairs (verses 3 and 4).",
+    "Declaring the end from the beginning (verses 9 and 10).",
+    "A ravenous bird from the east carrying out the Lord's counsel (verse 11)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    9,
+    10,
+    13
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Jeremiah 50:2",
+     "Jeremiah also foretells Babylon's fall with Bel confounded and Merodach broken in pieces."
+    ],
+    [
+     3,
+     4,
+     "Mosiah 24:14",
+     "The Lord eases the burdens of Alma's people so they cannot feel them, a living picture of a God who carries His people."
+    ],
+    [
+     9,
+     10,
+     "Moses 1:6",
+     "The Lord tells Moses that there is no God beside Him and all things are present with Him, for He knows them all."
+    ],
+    [
+     10,
+     10,
+     "2 Nephi 9:20",
+     "Jacob marvels that God knows all things and there is nothing He does not know."
+    ]
+   ]
+  },
+  "47": {
+   "who": "The Lord, through Isaiah, in a taunt song.",
+   "to": "Babylon, pictured as a pampered queen, the virgin daughter of the Chaldeans.",
+   "where": "Likely addressed to the exiles about 540 BC, shortly before Babylon fell to Cyrus in 539 BC. The proud empire that called itself the lady of kingdoms is told to step down from her throne, sit in the dust and grind grain like a slave. The Lord had given His people into her hand as discipline, but she showed them no mercy. She boasted that she was secure and that no one saw her, echoing God's own claim that there is none beside Him. Her sorceries, astrologers and stargazers cannot save her, and her trading partners will scatter. Later scripture uses Babylon as the name for the proud, worldly power of every age.",
+   "expect": [
+    "Babylon made to come down and sit in the dust (verse 1).",
+    "No mercy shown to Israel, even the aged (verse 6).",
+    "The boast, I am, and none else beside me, and I shall not sit as a widow (verses 8 and 10).",
+    "Astrologers and stargazers who will burn like stubble (verses 13 and 14)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    8,
+    10,
+    13,
+    14
+   ],
+   "links": [
+    [
+     7,
+     9,
+     "Revelation 18:7-8",
+     "John's Babylon boasts that she sits as a queen and is no widow, and her plagues come in one day, as here."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 64:24",
+     "The Lord warns that the proud will be as stubble and He will not spare any that remain in Babylon."
+    ],
+    [
+     12,
+     13,
+     "Daniel 2:27-28",
+     "Daniel tells Nebuchadnezzar that astrologers cannot reveal secrets, but the God of heaven can."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 1:16",
+     "The Lord uses Babylon the great as the name of a worldly, idolatrous order that will fall."
+    ]
+   ]
+  },
+  "48": {
+   "who": "The Lord, the Holy One of Israel, speaking through Isaiah.",
+   "to": "The house of Jacob, who use the Lord's name but not in truth and righteousness.",
+   "where": "Likely addressed to the exiles about 540 BC. This is the first chapter Nephi read to his brothers from the brass plates, recorded as 1 Nephi 20, about 590 BC in the wilderness. The Lord rebukes Israel for being obstinate, with an iron neck and brass brow, and explains that He told them things ahead of time so they could not credit idols. Yet for His name's sake He holds back His anger, refining them in the furnace of affliction. He laments that if they had obeyed, their peace would have flowed like a river. He then calls them to flee Babylon singing, and warns there is no peace for the wicked.",
+   "expect": [
+    "Swearing by the Lord's name but not in truth; Nephi's version adds the waters of baptism (verse 1).",
+    "Chosen in the furnace of affliction (verse 10).",
+    "Peace as a river and righteousness as the waves of the sea (verse 18).",
+    "Flee from Babylon, and no peace to the wicked (verses 20 and 22)."
+   ],
+   "key": [
+    1,
+    4,
+    9,
+    10,
+    17,
+    18,
+    20,
+    22
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "1 Nephi 20:1",
+     "Nephi quotes this whole chapter from the brass plates, adding that Israel came out of the waters of baptism."
+    ],
+    [
+     0,
+     0,
+     "1 Nephi 19:23-24",
+     "Nephi explains that he read Isaiah to his brothers to liken it to themselves as a broken branch of Israel."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 133:14",
+     "The Lord again calls His people to go out from Babylon, which He calls spiritual Babylon, the midst of wickedness."
+    ],
+    [
+     22,
+     22,
+     "Alma 41:10",
+     "Alma tells Corianton that wickedness never was happiness, the same truth as no peace for the wicked."
+    ],
+    [
+     21,
+     21,
+     "1 Nephi 17:29",
+     "Nephi reminds his brothers that Moses smote the rock and water came out for thirsty Israel."
+    ]
+   ]
+  },
+  "49": {
+   "who": "The Lord's Servant speaking, then the Lord answering, through Isaiah.",
+   "to": "The isles and peoples far off, scattered Israel, and Zion, who feels forsaken.",
+   "where": "Likely addressed to the exiles about 540 BC, this chapter holds the second Servant Song. Nephi read it to his brothers about 590 BC, recorded as 1 Nephi 21, and the Book of Mormon text opens with added lines addressed to the scattered branches of Israel. The Servant, called from the womb, feels he has labored in vain, but the Lord answers that restoring Israel is too small a task; he will also be a light to the Gentiles. When Zion cries that the Lord has forgotten her, He answers that a mother may forget her nursing child, but He will not, for He has engraved her on His palms. The Gentiles will carry Israel's children home.",
+   "expect": [
+    "The Servant called from the womb and hidden like an arrow in the Lord's quiver (verses 1 and 2).",
+    "Restoring Israel is a light thing; the Servant will also be a light to the Gentiles (verse 6).",
+    "Graven upon the palms of the Lord's hands (verses 15 and 16).",
+    "Gentile kings and queens as nursing fathers and mothers to Israel (verses 22 and 23)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    13,
+    15,
+    16,
+    22,
+    23
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "1 Nephi 21:1",
+     "Nephi quotes this chapter, which in his text begins with words to the house of Israel broken off and driven out."
+    ],
+    [
+     16,
+     16,
+     "3 Nephi 11:14-15",
+     "The risen Christ invites the Nephites to feel the prints of the nails in His hands, one by one."
+    ],
+    [
+     16,
+     16,
+     "Doctrine and Covenants 45:52",
+     "At His coming the Lord will show the wounds in His hands and say they were received in the house of His friends."
+    ],
+    [
+     22,
+     23,
+     "1 Nephi 22:6-8",
+     "Nephi explains that Israel being carried by the Gentiles means a marvelous work brought forth among the Gentiles in the last days."
+    ],
+    [
+     8,
+     8,
+     "2 Corinthians 6:2",
+     "Paul quotes the acceptable time and day of salvation, and declares that now is that day."
+    ]
+   ]
+  },
+  "50": {
+   "who": "The Lord, then His obedient Servant, speaking through Isaiah.",
+   "to": "Israel, who feels cast off by the Lord, and all who fear Him and walk in darkness.",
+   "where": "Likely addressed to the exiles about 540 BC. Jacob read this chapter to the Nephites about 559 to 545 BC, recorded as 2 Nephi 7, which begins with the added question whether the Lord has cast Israel off forever. The Lord answers that He never divorced Israel or sold her to a creditor; her sins separated her, and His arm is not too short to redeem. Then the third Servant Song begins. The Servant, taught morning by morning, speaks a word in season to the weary, gives his back to the smiters and his cheeks to those who pluck the beard, and sets his face like flint. The chapter closes by contrasting trust in the Lord with walking by the light of one's own sparks.",
+   "expect": [
+    "No bill of divorce: Israel was separated by her own sins (verse 1).",
+    "Is my hand shortened at all, that it cannot redeem? (verse 2).",
+    "The Servant who gives his back to the smiters and hides not his face from spitting (verse 6).",
+    "A face set like a flint (verse 7), and the warning against walking by the light of one's own fire (verse 11)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "2 Nephi 7:1",
+     "Jacob reads this chapter to the Nephites; his text opens by asking whether the Lord has cast Israel off forever."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 133:66-69",
+     "The Lord quotes these verses in a revelation about His Second Coming, speaking of those who did not receive Him."
+    ],
+    [
+     6,
+     6,
+     "Matthew 26:67",
+     "At His trial Jesus is spit upon and struck, fulfilling the Servant's words about shame and spitting."
+    ],
+    [
+     7,
+     7,
+     "Luke 9:51",
+     "Jesus steadfastly set His face to go to Jerusalem, knowing what awaited Him there."
+    ],
+    [
+     11,
+     11,
+     "2 Nephi 28:31",
+     "Nephi warns against trusting in man or making flesh one's arm, like those who walk by their own sparks."
+    ]
+   ]
+  },
+  "51": {
+   "who": "The Lord, speaking through Isaiah, with Isaiah's cry to the arm of the Lord.",
+   "to": "Those who seek righteousness, Zion and Jerusalem, and the arm of the Lord.",
+   "where": "Likely addressed to the exiles about 540 BC. Jacob read this chapter to the Nephites, recorded as 2 Nephi 8, with the opening verses of Isaiah 52 added at its end. The Lord invites the faithful to look to Abraham and Sarah, the rock they were cut from, and promises to make Zion's desert like Eden. Earth and heavens will wear out, but His salvation lasts forever, so they should not fear human scorn. Isaiah calls on the arm of the Lord to awake as at the Red Sea, and the redeemed return singing. Finally Jerusalem, who drank the cup of the Lord's fury, is told that the cup is taken from her hand and given to her oppressors.",
+   "expect": [
+    "Look unto the rock whence ye are hewn, to Abraham and Sarah (verses 1 and 2).",
+    "Fear not the reproach of men (verse 7).",
+    "Awake, awake, O arm of the Lord, and the redeemed returning to Zion with singing (verses 9 to 11).",
+    "The cup of trembling taken out of Jerusalem's hand (verses 17 and 22)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    11,
+    12,
+    22
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "2 Nephi 8:24-25",
+     "Jacob's reading of this chapter flows straight on into Isaiah 52:1 to 2, calling Zion to awake and put on her strength."
+    ],
+    [
+     1,
+     2,
+     "Abraham 2:9-11",
+     "The Lord promises Abraham that all who receive the gospel will be counted his seed and bless him as their father."
+    ],
+    [
+     7,
+     8,
+     "1 Nephi 8:33",
+     "In Lehi's dream the faithful who ate the fruit heeded not the scorn from the great and spacious building."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 45:71",
+     "The righteous gathered from all nations will come to Zion singing songs of everlasting joy."
+    ],
+    [
+     17,
+     22,
+     "Doctrine and Covenants 19:18",
+     "The Savior speaks of the bitter cup He drank, the deepest meaning of a cup of fury taken from His people."
+    ]
+   ]
+  },
   "52": {
    "who": "Isaiah, speaking for the Lord.",
    "to": "Zion and Jerusalem, and scattered Israel.",
    "where": "Awake, Zion. How beautiful upon the mountains are the feet of him that bringeth good tidings. Jesus quotes it in 3 Nephi 16 and 20."
   },
+  "53": {
+   "who": "Isaiah, speaking for a people who come to recognize the suffering Servant.",
+   "to": "All who need redemption; Latter-day Saints, with Abinadi and the New Testament, read it as a prophecy of Jesus Christ.",
+   "where": "Likely addressed to the exiles about 540 BC, this is the fourth and greatest Servant Song, which begins at Isaiah 52:13. The speakers confess that they misjudged the Servant: he grew up like a fragile shoot in dry ground, was despised and rejected, and they thought God was punishing him. In truth he carried their griefs, was wounded for their sins, and went silently like a lamb to the slaughter. He died among the wicked and was buried with the rich, yet he will see his seed and justify many. Abinadi quoted the whole chapter to King Noah's priests (Mosiah 14) and explained it as the Atonement of Christ.",
+   "expect": [
+    "Despised and rejected of men, a man of sorrows, acquainted with grief (verse 3).",
+    "Wounded for our transgressions, and with his stripes we are healed (verses 4 and 5).",
+    "A lamb brought to the slaughter, silent before his shearers (verse 7).",
+    "He shall see his seed, which Abinadi explains as all who believe the prophets (verse 10)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     0,
+     0,
+     "Mosiah 14:1",
+     "Abinadi quotes this entire chapter to King Noah's priests as a prophecy that God Himself would come and redeem His people."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 15:10-12",
+     "Abinadi explains that the Servant's seed are all who believed the prophets and looked to Him for redemption."
+    ],
+    [
+     4,
+     4,
+     "Alma 7:11-12",
+     "Alma teaches that Christ would take on our pains, sicknesses and infirmities so He would know how to succor His people."
+    ],
+    [
+     7,
+     8,
+     "Acts 8:32-35",
+     "Philip finds an Ethiopian official reading these verses and, starting from them, preaches Jesus to him."
+    ],
+    [
+     12,
+     12,
+     "Mark 15:27-28",
+     "Mark says Jesus' crucifixion between two thieves fulfilled the words, he was numbered with the transgressors."
+    ]
+   ]
+  },
   "54": {
    "who": "Isaiah, speaking for the Lord.",
    "to": "Israel, pictured as a barren and forsaken wife.",
    "where": "The Lord promises to enlarge her tents and gather her children with everlasting kindness. Jesus quotes it in 3 Nephi 22."
+  },
+  "55": {
+   "who": "The Lord, speaking through Isaiah.",
+   "to": "Everyone who thirsts, Israel and the nations, and the wicked who need to return to God.",
+   "where": "Likely addressed to the exiles about 540 BC, this chapter closes the great section of comfort that began in chapter 40 with an open invitation. Like a merchant calling in the market, the Lord offers water, wine and milk without money and without price, and asks why people spend their wages on what does not satisfy. He offers an everlasting covenant, the sure mercies promised to David. The wicked are urged to seek the Lord while He is near, for He abundantly pardons. His thoughts and ways are higher than ours, and His word, like rain and snow, always accomplishes its purpose. The exiles will go out with joy as the trees clap their hands.",
+   "expect": [
+    "Come, buy without money and without price (verse 1).",
+    "Spending money for that which is not bread (verse 2).",
+    "Seek the Lord while He may be found, for He will abundantly pardon (verses 6 and 7).",
+    "My thoughts are not your thoughts (verses 8 and 9), and the word that will not return void (verse 11)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "2 Nephi 9:50-51",
+     "Jacob borrows these verses to invite his people to come to the Holy One of Israel and feast on what never perishes."
+    ],
+    [
+     1,
+     1,
+     "2 Nephi 26:25",
+     "Nephi testifies that the Lord invites all the ends of the earth to buy milk and honey without money and without price."
+    ],
+    [
+     3,
+     3,
+     "Acts 13:34",
+     "Paul quotes the sure mercies of David as fulfilled when God raised Jesus from the dead."
+    ],
+    [
+     6,
+     7,
+     "Alma 34:31",
+     "Amulek urges his hearers that now is the time and the day of salvation, if they will repent."
+    ],
+    [
+     10,
+     11,
+     "Doctrine and Covenants 1:38",
+     "The Lord declares that His word will not pass away but will all be fulfilled, by His voice or His servants'."
+    ]
+   ]
+  },
+  "56": {
+   "who": "The Lord, speaking through Isaiah.",
+   "to": "Foreigners and eunuchs who join themselves to the Lord, and then Israel's careless leaders.",
+   "where": "Chapters 56 to 66 likely address the community back in Judah after the return from Babylon, about 530 to 500 BC, though Latter-day Saints generally read them as Isaiah's prophecy of that time. The law of Moses had kept some foreigners and eunuchs out of the assembly, and they feared they would always be outsiders. The Lord promises that anyone who keeps His Sabbath and holds fast to His covenant will have a place and a name in His house better than sons and daughters, for His house will be a house of prayer for all people. The chapter then turns to Israel's watchmen, who are blind, sleepy and greedy like dogs that cannot bark.",
+   "expect": [
+    "The stranger and the eunuch no longer cut off from the Lord's people (verse 3).",
+    "A place and a name better than sons and daughters, an everlasting name (verse 5).",
+    "A house of prayer for all people (verse 7).",
+    "Watchmen who are blind, dumb dogs who cannot bark, and greedy shepherds (verses 10 and 11)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+   ],
+   "links": [
+    [
+     2,
+     6,
+     "Doctrine and Covenants 59:9-10",
+     "The Lord explains that His holy day is for going to the house of prayer and resting from labor to worship Him."
+    ],
+    [
+     7,
+     7,
+     "Mark 11:17",
+     "Jesus quotes this verse when He cleanses the temple, rebuking those who made it a den of thieves."
+    ],
+    [
+     3,
+     7,
+     "Acts 10:34-35",
+     "Peter learns that God is no respecter of persons; anyone in any nation who fears Him is accepted."
+    ],
+    [
+     8,
+     8,
+     "3 Nephi 15:21",
+     "The risen Lord tells the Nephites they are the other sheep He would gather, beside those already gathered."
+    ],
+    [
+     10,
+     11,
+     "Ezekiel 34:2-3",
+     "Ezekiel likewise condemns shepherds who feed themselves instead of the flock."
+    ]
+   ]
+  },
+  "57": {
+   "who": "The Lord, the high and lofty One, speaking through Isaiah.",
+   "to": "The righteous who die unnoticed, the idol worshippers among the people, and the contrite and humble.",
+   "where": "Likely addressed to the people of Judah in the years after the return from exile, about 530 to 500 BC, though it also fits the idolatry of Isaiah's own day. It opens by noting that the righteous die and no one takes it to heart, not seeing that they are spared from coming evil and enter peace. Then the Lord sharply exposes idolatry pictured as adultery: worship under green trees, child sacrifice in the valleys, and alliances with foreign kings. Yet He who dwells in eternity also dwells with the contrite and humble to revive them. He promises healing and peace to those far and near, but no peace for the wicked, who are like a restless sea.",
+   "expect": [
+    "The righteous taken away from the evil to come, to rest in peace (verses 1 and 2).",
+    "Idolatry described as spiritual adultery (verses 3 to 9).",
+    "The Lord dwelling in the high and holy place and also with the contrite and humble (verse 15).",
+    "Peace to him that is far off and near, and the wicked like the troubled sea (verses 19 to 21)."
+   ],
+   "key": [
+    1,
+    2,
+    13,
+    15,
+    16,
+    18,
+    19,
+    21
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Alma 40:12",
+     "Alma teaches that the spirits of the righteous go to paradise, a state of rest and peace free from trouble."
+    ],
+    [
+     1,
+     2,
+     "Doctrine and Covenants 42:46",
+     "The Lord promises that those who die in Him will not taste of death, for it will be sweet to them."
+    ],
+    [
+     15,
+     15,
+     "3 Nephi 9:20",
+     "The Lord asks for the sacrifice of a broken heart and a contrite spirit, the very people He dwells with here."
+    ],
+    [
+     19,
+     19,
+     "Ephesians 2:17",
+     "Paul says Christ came and preached peace to those afar off and to those near, echoing this verse."
+    ],
+    [
+     20,
+     21,
+     "Jude 1:13",
+     "Jude compares the ungodly to raging waves of the sea foaming out their own shame."
+    ]
+   ]
+  },
+  "58": {
+   "who": "The Lord, speaking through Isaiah, who is told to cry aloud like a trumpet.",
+   "to": "The house of Jacob, outwardly religious but unkind and selfish.",
+   "where": "Likely addressed to the people of Judah after the return from exile, about 530 to 500 BC, when fasting was a common public practice. The people complain that they fast and God does not notice. The Lord answers that they fast while pursuing their own business, exploiting workers and quarreling. The fast He chooses is to loose bands of wickedness, free the oppressed, feed the hungry, house the poor and clothe the naked. Then their light will break forth like the morning, the Lord will answer when they call, and they will be like a watered garden. The chapter ends with the promise of delight in the Lord for those who honor the Sabbath.",
+   "expect": [
+    "A prophet told to lift up his voice like a trumpet (verse 1).",
+    "Fasting for strife and debate, not to please God (verses 3 and 4).",
+    "The fast the Lord has chosen: feed the hungry, free the oppressed, clothe the naked (verses 6 and 7).",
+    "Promises to those who fast this way, and calling the Sabbath a delight (verses 8 to 11 and 13)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 34:6",
+     "Orson Pratt is called to lift up his voice as with the sound of a trump and cry repentance."
+    ],
+    [
+     6,
+     7,
+     "Mosiah 4:26",
+     "King Benjamin teaches that we retain a remission of sins by feeding the hungry, clothing the naked and visiting the sick."
+    ],
+    [
+     6,
+     7,
+     "Alma 34:28-29",
+     "Amulek warns that prayer is vain if we turn away the needy, the naked, the sick and the afflicted."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 59:13-16",
+     "The Lord promises that keeping His day with fasting, prayer and glad hearts brings the fulness of the earth."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 101:18",
+     "The pure in heart will return and build up the waste places of Zion, like the repairers of the breach here."
+    ]
+   ]
+  },
+  "59": {
+   "who": "Isaiah, speaking for the Lord and then for the people in confession.",
+   "to": "Israel, whose sins have separated them from God.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC, when the people wondered why the Lord's promised salvation was slow in coming. Isaiah answers that the Lord's hand is not too short to save; their sins have hidden His face. He describes a society of lies, violence and webs of deceit where truth has fallen in the street. The people then confess that they grope like the blind at noonday. Seeing that there was no one to intervene, the Lord Himself puts on righteousness as a breastplate and salvation as a helmet, comes as Redeemer to Zion, and makes a covenant that His Spirit and words will stay with their children forever.",
+   "expect": [
+    "The Lord's hand not shortened; sins are what separate us from God (verses 1 and 2).",
+    "Truth fallen in the street and equity unable to enter (verse 14).",
+    "No intercessor, so the Lord's own arm brings salvation, clothed in the armor of righteousness (verses 16 and 17).",
+    "The Redeemer coming to Zion, and the covenant of the Spirit and words for all generations (verses 20 and 21)."
+   ],
+   "key": [
+    1,
+    2,
+    9,
+    14,
+    16,
+    17,
+    20,
+    21
+   ],
+   "links": [
+    [
+     7,
+     8,
+     "Romans 3:15-17",
+     "Paul quotes these lines on feet swift to shed blood and not knowing the way of peace."
+    ],
+    [
+     16,
+     16,
+     "2 Nephi 2:9",
+     "Lehi teaches that the Messiah will make intercession for all, the intercessor this chapter finds missing among men."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 27:15-18",
+     "The Lord invites the Saints to put on His whole armor, including the breastplate of righteousness and helmet of salvation."
+    ],
+    [
+     20,
+     20,
+     "Romans 11:26",
+     "Paul quotes this verse: the Deliverer will come out of Zion and turn ungodliness from Jacob."
+    ]
+   ]
+  },
+  "60": {
+   "who": "The Lord, speaking through Isaiah.",
+   "to": "Zion, pictured as a city on whom the Lord's glory rises.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC, when Jerusalem was still small and poor; the vision reaches far beyond that day. While darkness covers the earth, the Lord's glory dawns on Zion like the sunrise, and nations and kings come to her light. Her scattered sons and daughters return, ships and caravans bring wealth to beautify the Lord's house, and her gates stay open day and night. Former enemies call her the city of the Lord. In the end the Lord Himself is her everlasting light, her walls are called Salvation and her gates Praise, and a little one becomes a strong nation.",
+   "expect": [
+    "Arise, shine; for thy light is come (verse 1).",
+    "Darkness covering the earth while the Gentiles come to Zion's light (verses 2 and 3).",
+    "Walls called Salvation and gates called Praise (verse 18).",
+    "The Lord as everlasting light, and a little one becoming a thousand (verses 19, 20 and 22)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    18,
+    19,
+    22
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 115:5",
+     "The Lord commands the Saints to arise and shine forth so their light will be a standard for the nations."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 112:23",
+     "Modern revelation repeats that darkness covers the earth and gross darkness the minds of the people."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 64:41-42",
+     "Zion will flourish with the Lord's glory on her and become an ensign that people from every nation come to."
+    ],
+    [
+     11,
+     11,
+     "Revelation 21:24-25",
+     "In John's holy city the nations walk in its light and its gates are never shut."
+    ],
+    [
+     19,
+     20,
+     "Revelation 21:23",
+     "The holy city needs no sun or moon, for the glory of God lightens it and the Lamb is its light."
+    ]
+   ]
+  },
+  "61": {
+   "who": "The anointed Servant of the Lord, speaking through Isaiah; Jesus applied these words to Himself.",
+   "to": "The meek, the brokenhearted, the captives and those who mourn in Zion.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC. An anointed speaker announces that the Spirit of the Lord is upon him to bring good news to the meek, bind up broken hearts, free captives and open prisons, proclaiming the year of the Lord's favor. Mourners receive beauty for ashes, oil of joy and a garment of praise. The restored people rebuild old ruins, are called priests of the Lord, and receive an everlasting covenant. Centuries later Jesus read these verses in the synagogue at Nazareth and declared them fulfilled that day. Latter-day Saints also see in them the Savior's work for the dead.",
+   "expect": [
+    "The Spirit of the Lord upon the anointed one, to heal the brokenhearted and free the captives (verse 1).",
+    "Beauty for ashes and the oil of joy for mourning (verse 3).",
+    "The people named priests of the Lord and ministers of God (verse 6).",
+    "Garments of salvation and the robe of righteousness, like a bride and bridegroom (verse 10)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Luke 4:18-21",
+     "Jesus reads these verses in the synagogue at Nazareth and says, this day is this scripture fulfilled."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 138:42",
+     "In the vision of the redemption of the dead, Isaiah is seen among the spirits, noted for prophesying this liberty to captives."
+    ],
+    [
+     6,
+     6,
+     "Revelation 1:6",
+     "John praises Christ who has made His people kings and priests to God."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 109:76",
+     "The Kirtland Temple prayer asks that the Saints be clothed with robes of righteousness."
+    ]
+   ]
+  },
+  "62": {
+   "who": "Isaiah, or the Lord's Servant, speaking for the Lord.",
+   "to": "Zion and Jerusalem, and the watchmen set on her walls.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC, when Jerusalem was still poor and partly ruined. The speaker vows not to keep silent until Zion's righteousness shines like a burning lamp. She will receive a new name from the Lord's own mouth: no longer Forsaken and Desolate, but Hephzibah, meaning my delight is in her, and her land Beulah, meaning married. As a bridegroom rejoices over his bride, God will rejoice over her. Watchmen are set on her walls who must never rest or let the Lord rest. The people are called to prepare the highway and lift a standard, for their salvation is coming.",
+   "expect": [
+    "A new name which the mouth of the Lord shall name (verse 2).",
+    "Hephzibah and Beulah: the Lord delighting in Zion as a bridegroom in his bride (verses 4 and 5).",
+    "Watchmen on the walls who never hold their peace (verses 6 and 7).",
+    "Cast up the highway and lift up a standard, for thy salvation cometh (verses 10 to 12)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Doctrine and Covenants 130:11",
+     "Joseph Smith taught that those who enter the celestial kingdom receive a white stone with a new name written on it."
+    ],
+    [
+     2,
+     2,
+     "Revelation 2:17",
+     "Christ promises the one who overcomes a white stone with a new name that only the receiver knows."
+    ],
+    [
+     5,
+     5,
+     "Revelation 19:7-8",
+     "John sees the marriage of the Lamb, with His bride clothed in the righteousness of the saints."
+    ],
+    [
+     6,
+     7,
+     "Ezekiel 3:17",
+     "The Lord makes Ezekiel a watchman to the house of Israel, to hear His word and give warning."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 45:9",
+     "The Lord sends His everlasting covenant into the world as a light and a standard for His people and the Gentiles."
+    ]
+   ]
+  },
+  "63": {
+   "who": "A watchman's dialogue with the Lord coming in red garments, then Isaiah's prayer for the people.",
+   "to": "The Lord, the Father and Redeemer of Israel, on behalf of His wandering people.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC. The chapter opens with a dramatic question: who is this coming from Edom in red garments? The answer is the Lord, who has trodden the winepress alone in the day of vengeance. Modern revelation (Doctrine and Covenants 133) applies this scene to the Second Coming. The mood then turns to a moving prayer recalling the Lord's past kindness: in all Israel's affliction He was afflicted, and He carried them through the sea in Moses' day. Yet they rebelled and grieved His Spirit. The people plead with Him as their Father to look down and return for His servants' sake.",
+   "expect": [
+    "The Lord in red apparel, having trodden the winepress alone (verses 1 to 3).",
+    "In all their affliction he was afflicted (verse 9).",
+    "The Lord as Israel's Father and Redeemer, even when Abraham does not know them (verse 16).",
+    "The plea of why the Lord made them err (verse 17), which the Joseph Smith Translation reads as allowing them to err."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    7,
+    9,
+    10,
+    16,
+    17
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Doctrine and Covenants 133:46-51",
+     "Modern revelation quotes and expands these verses as a description of the Savior's Second Coming in red apparel."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 76:107",
+     "Christ is described as having overcome and trodden the winepress alone, the winepress of the wrath of God."
+    ],
+    [
+     3,
+     3,
+     "Revelation 19:13-15",
+     "John sees the Word of God in a garment dipped in blood, treading the winepress of God's wrath."
+    ],
+    [
+     7,
+     9,
+     "Doctrine and Covenants 133:52-53",
+     "The same revelation continues with the year of the redeemed and the Lord who was afflicted in all their afflictions."
+    ],
+    [
+     5,
+     5,
+     "Isaiah 59:16",
+     "The same picture appears earlier: no one could help, so the Lord's own arm brought salvation."
+    ]
+   ]
+  },
+  "64": {
+   "who": "Isaiah, praying on behalf of the people.",
+   "to": "The Lord, the Father and Potter of Israel.",
+   "where": "This chapter continues the prayer that began in Isaiah 63:7, likely from Judah after the return from exile, about 530 to 500 BC, when the temple lay in ruins. The people plead for the Lord to tear open the heavens and come down so the mountains melt and the nations tremble. They recall that no eye has seen what God prepares for those who wait for Him. Then they confess that their righteous deeds are like filthy rags and they fade like leaves. Yet they appeal to Him as Father and Potter, and ask Him not to stay angry forever, for their holy cities are a wilderness and their beautiful house is burned.",
+   "expect": [
+    "Oh that thou wouldest rend the heavens and come down (verse 1).",
+    "Eye has not seen what God has prepared for those who wait for Him (verse 4).",
+    "All our righteousnesses as filthy rags, and fading as a leaf (verse 6).",
+    "We are the clay and thou our potter (verse 8)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "links": [
+    [
+     1,
+     5,
+     "Doctrine and Covenants 133:40-45",
+     "Modern revelation quotes this prayer as the cry of the Saints before the Second Coming, and promises the Lord will meet the righteous."
+    ],
+    [
+     4,
+     4,
+     "1 Corinthians 2:9",
+     "Paul adapts this verse: eye has not seen nor ear heard what God has prepared for those who love Him."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 76:10",
+     "The Lord promises to reveal to the faithful by His Spirit things eye has not seen nor ear heard."
+    ],
+    [
+     6,
+     6,
+     "Mosiah 2:21",
+     "King Benjamin teaches that even if we served God with all our souls we would still be unprofitable servants."
+    ],
+    [
+     8,
+     8,
+     "Jeremiah 18:6",
+     "Jeremiah watches a potter and hears the Lord say that Israel is as clay in His hand."
+    ]
+   ]
+  },
+  "65": {
+   "who": "The Lord, speaking through Isaiah, answering the prayer of chapters 63 and 64.",
+   "to": "A rebellious people who are self-righteous, and the Lord's faithful servants and elect.",
+   "where": "Likely addressed to Judah after the return from exile, about 530 to 500 BC. The Lord answers the people's plea: He has held out His hands all day long to a rebellious people who sacrificed in gardens and said, I am holier than thou. Yet like a cluster with good juice still in it, He will not destroy all, but will preserve His servants. The two groups are sharply contrasted: His servants will eat, drink and rejoice, while the rebels hunger and howl. Then comes one of scripture's great visions: new heavens and a new earth, long lives, homes and vineyards enjoyed by those who built them, prayers answered before they are spoken, and the wolf and lamb feeding together.",
+   "expect": [
+    "The Lord found by those who did not seek Him, while holding out His hands to a rebellious people (verses 1 and 2).",
+    "The self-righteous who say, I am holier than thou (verse 5).",
+    "New heavens and a new earth where former troubles are forgotten (verse 17).",
+    "Long lives, answers before they call, and the wolf and lamb feeding together (verses 20, 24 and 25)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    8,
+    17,
+    19,
+    24,
+    25
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Romans 10:20-21",
+     "Paul quotes these verses: God found by those who did not seek Him, and stretching out His hands to a disobedient Israel."
+    ],
+    [
+     17,
+     17,
+     "Ether 13:9",
+     "Moroni records Ether's prophecy of a new heaven and a new earth, where all things become new."
+    ],
+    [
+     19,
+     19,
+     "Revelation 21:1-4",
+     "John sees the new heaven and earth where God wipes away all tears and there is no more crying."
+    ],
+    [
+     20,
+     24,
+     "Doctrine and Covenants 101:27-31",
+     "The Lord describes the Millennium: whatever is asked is given, and an infant will not die until old, living the age of a tree."
+    ],
+    [
+     25,
+     25,
+     "2 Nephi 30:12-15",
+     "Nephi foresees the same peace: wolf and lamb together, and none hurting or destroying in the Lord's holy mountain."
+    ]
+   ]
+  },
+  "66": {
+   "who": "The Lord, speaking through Isaiah in the closing chapter of the book.",
+   "to": "The humble who tremble at His word, those who worship hypocritically, and all nations.",
+   "where": "Likely addressed to Judah after the return from exile, about 520 to 500 BC, perhaps while the second temple was being rebuilt. The Lord, whose throne is heaven and footstool the earth, asks what house could hold Him; He looks instead to the poor and contrite who tremble at His word. Empty sacrifice is no better than sin. Zion gives birth to a nation in a single day, and the Lord comforts His people as a mother comforts her child. He comes with fire to judge, gathers all nations to see His glory, and sends messengers to distant isles. The book closes with new heavens and earth that endure, all flesh worshipping, and a final warning about the fate of rebels.",
+   "expect": [
+    "Heaven as the Lord's throne and earth as His footstool (verse 1).",
+    "The Lord looking to the poor and contrite who tremble at His word (verse 2).",
+    "A nation born at once, and the Lord comforting like a mother (verses 8 and 13).",
+    "Messengers sent to the isles, and all flesh coming to worship (verses 19 and 23)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    12,
+    13,
+    15,
+    18,
+    22
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Acts 7:49-50",
+     "Stephen quotes these verses to show that the Most High does not dwell in temples made with hands."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 59:8",
+     "The Lord asks for the sacrifice of a broken heart and a contrite spirit, the offering He values above any building."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 133:8",
+     "The Lord sends His elders to nations afar off and the islands of the sea to gather His people."
+    ],
+    [
+     22,
+     22,
+     "Revelation 21:1",
+     "John sees the new heaven and new earth that Isaiah promises will remain before the Lord."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 76:44",
+     "The vision of the degrees of glory uses Isaiah's words, where their worm dieth not, for the fate of the sons of perdition."
+    ]
+   ]
   }
  },
  "insights": {
@@ -165,6 +3195,5 @@
     ]
    ]
   }
- },
- "updated": "2026-12-02"
+ }
 }
