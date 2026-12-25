@@ -1,0 +1,1234 @@
+{
+ "schema": 1,
+ "book": "Revelation",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The revelation of Jesus Christ given to the apostle John, showing that Christ and His Church will triumph over evil and that God will make all things new.",
+  "facts": [
+   [
+    "Written by",
+    "John the apostle, the beloved disciple (1:1, 4, 9; 1 Nephi 14:27)"
+   ],
+   [
+    "Written",
+    "Traditionally about AD 95, near the end of the first century"
+   ],
+   [
+    "Where",
+    "On the island of Patmos in the Aegean Sea, to seven churches in the Roman province of Asia"
+   ],
+   [
+    "Covers",
+    "From John's day to the Second Coming, the Millennium, the final judgment and the celestial earth"
+   ],
+   [
+    "Length",
+    "22 chapters"
+   ]
+  ],
+  "setting": "Near the end of the first century, likely during the reign of the emperor Domitian, Christians in Asia Minor faced pressure to honor Rome and its emperor, and some had already died for their faith. John, traditionally the last of the original Twelve still living in the flesh, was on the island of Patmos for his testimony of Jesus. There he received this vision and sent it to seven congregations on the mainland. The book is apocalyptic writing, a style full of symbols, numbers, beasts and heavenly scenes, much like parts of Daniel, Ezekiel and Zechariah. Nephi saw that John would write these things (1 Nephi 14:18 to 27), and in 1832 the Lord answered Joseph Smith's questions about the book in Doctrine and Covenants 77, which explains many of its symbols. Joseph Smith taught that the book is one of the plainest ever written, because its main message is clear: God reigns, Christ has overcome, and the faithful will share His victory.",
+  "themes": [
+   "Jesus Christ is the Lamb who was slain and who alone is worthy to unfold God's plan (5:5 to 9).",
+   "God reigns from His throne even when the earth is in turmoil (4:2 to 11).",
+   "The faithful overcome by the blood of the Lamb and the word of their testimony (12:11).",
+   "The everlasting gospel will be restored and preached to every nation before the end (14:6 to 7).",
+   "Babylon, the world's pride and wickedness, will fall, and God's people are called out of her (18:2 to 4).",
+   "God will dwell with His people on a renewed earth and wipe away every tear (21:3 to 5)."
+  ],
+  "structure": [
+   [
+    1,
+    3,
+    "The risen Christ and the seven churches",
+    "John sees the glorified Savior, who sends letters of praise and warning to seven congregations."
+   ],
+   [
+    4,
+    5,
+    "The throne and the Lamb",
+    "John sees God's throne in heaven and the slain Lamb who is worthy to open the sealed book."
+   ],
+   [
+    6,
+    7,
+    "The first six seals",
+    "Horsemen, martyrs and cosmic signs appear, and God's servants are sealed before the end."
+   ],
+   [
+    8,
+    11,
+    "The seventh seal and seven trumpets",
+    "Trumpet judgments fall, John receives a little book, and two witnesses prophesy."
+   ],
+   [
+    12,
+    14,
+    "The dragon, the beasts and the Lamb",
+    "Satan's war against the Church, the beasts that serve him, and the Lamb's faithful on Mount Zion."
+   ],
+   [
+    15,
+    16,
+    "The seven last plagues",
+    "Angels pour out bowls of wrath, and the nations gather to Armageddon."
+   ],
+   [
+    17,
+    18,
+    "The fall of Babylon",
+    "The great harlot is revealed and destroyed, and the world mourns her riches."
+   ],
+   [
+    19,
+    20,
+    "The Second Coming and the Millennium",
+    "Christ rides out as King of kings, Satan is bound a thousand years, and the dead are judged."
+   ],
+   [
+    21,
+    22,
+    "All things made new",
+    "The new heaven and earth, the holy city, the tree of life and the closing invitation to come."
+   ]
+  ],
+  "expect": [
+   "Many symbols and numbers, especially seven and twelve, that are often explained within the book itself or in Doctrine and Covenants 77.",
+   "Heavy use of Old Testament imagery from Daniel, Ezekiel, Isaiah, Zechariah and the Exodus.",
+   "Scenes that move back and forth between heavenly worship and judgments on earth.",
+   "A clear ending of hope: the Bible that began with a garden and the tree of life closes with them restored."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "John the apostle, writing what the risen Jesus Christ showed him through an angel.",
+   "to": "The seven branches of the Church in the Roman province of Asia, and every reader who will hear and keep the prophecy.",
+   "where": "On the small island of Patmos in the Aegean Sea, likely about AD 95, John is in exile for his witness of Christ. On the Lord's day he hears a voice like a trumpet and turns to see the glorified Savior standing among seven golden lampstands, holding seven stars. John falls at His feet, and the Lord lifts him, declares that He was dead and is alive forever, and commands him to write. This opening vision of Christ sets the tone for the whole book: whatever trials come, the living Lord holds His Church in His hand.",
+   "expect": [
+    "A blessing promised to those who read, hear and keep the prophecy (verse 3), one of seven blessings in the book.",
+    "Titles of the Savior that come back later: faithful witness, firstborn from the dead, Alpha and Omega (verses 5 and 8).",
+    "The glorified Christ described with white hair, eyes like fire and a voice like many waters (verses 13 to 16), much as Joseph Smith and Oliver Cowdery saw Him in the Kirtland Temple.",
+    "The Lord Himself explains two symbols: the stars are the angels, or leaders, of the churches and the lampstands are the churches (verse 20)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    8,
+    17,
+    18,
+    20
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "1 Nephi 14:27",
+     "Nephi saw in vision that an apostle named John would write the rest of the things Nephi was forbidden to record."
+    ],
+    [
+     13,
+     16,
+     "Doctrine and Covenants 110:3",
+     "In the Kirtland Temple the Lord appears with eyes like fire, white hair and a voice like rushing waters, the same glory John saw."
+    ],
+    [
+     14,
+     14,
+     "Daniel 7:9",
+     "Daniel saw the Ancient of Days with hair white as pure wool, imagery John now sees in the risen Christ."
+    ],
+    [
+     7,
+     7,
+     "Zechariah 12:10",
+     "Zechariah foretold that the people would look on the one they had pierced and mourn, which John applies to the Second Coming."
+    ],
+    [
+     17,
+     18,
+     "Isaiah 44:6",
+     "The Lord of Israel calls Himself the first and the last, the same title the risen Jesus claims here."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The risen Jesus Christ, speaking through John.",
+   "to": "The congregations at Ephesus, Smyrna, Pergamos and Thyatira, four cities in western Asia Minor.",
+   "where": "The Savior dictates letters to four of the seven churches, each a real city in what is now western Turkey, about AD 95. Each letter follows a pattern: a title of Christ from the first chapter, I know thy works, praise, correction, a call to repent, and a promise to him that overcometh. Ephesus has worked hard but left its first love; Smyrna is poor and persecuted but rich before God; Pergamos lives near Satan's seat yet tolerates false teaching; Thyatira grows in charity but allows a false prophetess. These letters show the Lord's close knowledge of each congregation and what He asks of disciples in a hostile world.",
+   "expect": [
+    "The repeated pattern in each letter, ending with he that hath an ear (verses 7, 11, 17 and 29).",
+    "Promises to the faithful: the tree of life, a crown of life, hidden manna, a white stone with a new name, and the morning star (verses 7, 10, 17 and 28).",
+    "Old Testament names used as warnings: Balaam and Jezebel stand for false teachers who led Israel into idolatry (verses 14 and 20).",
+    "The Joseph Smith Translation reads that the faithful will rule the nations with the word of God rather than with a rod of iron (verse 27)."
+   ],
+   "key": [
+    4,
+    5,
+    7,
+    10,
+    17,
+    23,
+    26
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Doctrine and Covenants 130:10-11",
+     "Joseph Smith taught that the white stone with a new name becomes a Urim and Thummim to each person who enters the celestial kingdom."
+    ],
+    [
+     7,
+     7,
+     "1 Nephi 11:25",
+     "Nephi learned that the tree of life represents the love of God, the reward promised here to those who overcome."
+    ],
+    [
+     14,
+     14,
+     "Numbers 31:16",
+     "Balaam's counsel led Israel into sin at Peor, the background for the warning to Pergamos."
+    ],
+    [
+     20,
+     20,
+     "1 Kings 16:31",
+     "Queen Jezebel brought Baal worship into Israel; her name becomes a symbol for a false teacher in Thyatira."
+    ],
+    [
+     26,
+     27,
+     "Psalms 2:9",
+     "The promise of ruling with a rod of iron echoes the Psalm about the Lord's anointed King."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The risen Jesus Christ, speaking through John.",
+   "to": "The congregations at Sardis, Philadelphia and Laodicea in western Asia Minor.",
+   "where": "The last three letters finish the Savior's message to the seven churches, about AD 95. Sardis has a reputation for being alive but is spiritually dying, though a few have kept their garments clean. Philadelphia, weak in strength but faithful, receives only praise and an open door no one can shut. Laodicea, a wealthy city, is lukewarm and blind to its own poverty, yet the Lord counsels it with love and stands at the door knocking. The chapter closes with the greatest promise in the letters: the one who overcomes will sit with Christ on His throne.",
+   "expect": [
+    "Christ as the holder of the key of David, who opens and shuts (verse 7), a title drawn from Isaiah.",
+    "Promises tied to the book of life, a pillar in God's temple, and the name of the New Jerusalem (verses 5 and 12).",
+    "The lukewarm church that thinks it is rich (verses 15 to 17), and the Lord's tender correction that follows (verses 18 and 19).",
+    "The Savior knocking at the door and waiting to be invited in to share a meal (verse 20)."
+   ],
+   "key": [
+    5,
+    7,
+    8,
+    11,
+    16,
+    19,
+    20,
+    21
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Isaiah 22:22",
+     "Isaiah spoke of the key of the house of David that opens and none shuts, a title the Savior now claims."
+    ],
+    [
+     5,
+     5,
+     "Alma 5:58",
+     "Alma taught that the names of the righteous will be written in the book of life, the same promise given to Sardis."
+    ],
+    [
+     12,
+     12,
+     "Ether 13:10",
+     "Ether saw the New Jerusalem and the blessed who dwell there, whose garments are made white through the blood of the Lamb."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 88:63",
+     "The Lord promises to draw near to those who draw near to Him and to open to those who knock."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 76:94-95",
+     "Those of the Church of the Firstborn receive of the Father's fulness and are made equal in power and dominion."
+    ]
+   ]
+  },
+  "4": {
+   "who": "John, describing his vision of the throne room of heaven.",
+   "to": "The reader, who is invited to see God's throne before the judgments unfold.",
+   "where": "After the letters to the churches, John sees a door opened in heaven and is called up to see what must come hereafter. At the center is a throne, with One seated on it shining like precious stones and circled by a rainbow. Around Him sit twenty-four elders in white with crowns of gold, and four living creatures full of eyes cry holy, holy, holy without rest. The elders cast their crowns before the throne and praise God as Creator. Before any troubles on earth are shown, John sees that God reigns, and this vision anchors everything that follows.",
+   "expect": [
+    "The scene shifts from earth to heaven through an open door (verse 1).",
+    "The sea of glass, the four beasts and the twenty-four elders (verses 4 to 6), all explained in Doctrine and Covenants 77.",
+    "The threefold holy of the living creatures (verse 8), which echoes Isaiah's temple vision.",
+    "The elders casting their crowns before the throne and praising God as Creator (verses 10 and 11)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    11
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Doctrine and Covenants 77:1",
+     "The sea of glass is the earth in its sanctified, immortal and eternal state."
+    ],
+    [
+     6,
+     8,
+     "Doctrine and Covenants 77:2-4",
+     "The four beasts are figures of the glory of God's creatures; their eyes mean knowledge and their wings mean power."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 77:5",
+     "The twenty-four elders were faithful elders of the seven churches, then in the paradise of God."
+    ],
+    [
+     8,
+     8,
+     "Isaiah 6:2-3",
+     "Isaiah saw seraphim with six wings crying holy, holy, holy, much like the creatures John sees."
+    ],
+    [
+     7,
+     7,
+     "Ezekiel 1:10",
+     "Ezekiel's living creatures had faces of a man, a lion, an ox and an eagle, close to the four beasts here."
+    ]
+   ]
+  },
+  "5": {
+   "who": "John, continuing his vision of the throne of God.",
+   "to": "The reader, shown who alone is worthy to open God's sealed book.",
+   "where": "In the right hand of the One on the throne, John sees a book sealed with seven seals, and no one in heaven or earth is worthy to open it. John weeps until an elder tells him the Lion of the tribe of Judah has prevailed. When John looks, he sees not a lion but a Lamb that had been slain, standing in the midst of the throne. The Lamb takes the book, and the elders, the creatures, countless angels and finally every creature sing a new song of praise. The chapter shows that Christ's Atonement is what makes Him worthy to unfold God's plan for the earth.",
+   "expect": [
+    "The sealed book (verse 1), which Doctrine and Covenants 77 explains as God's will and works for the earth's seven thousand years.",
+    "The surprise of a Lion announced and a slain Lamb seen (verses 5 and 6).",
+    "The prayers of the saints pictured as golden bowls of incense (verse 8).",
+    "Praise widening in rings, from the elders to myriads of angels to every creature (verses 9 to 13)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    9,
+    10,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 77:6-7",
+     "The book holds the hidden things of God concerning the earth, and each seal covers one thousand years."
+    ],
+    [
+     5,
+     5,
+     "Genesis 49:9-10",
+     "Jacob blessed Judah as a lion's whelp from whom the scepter would not depart, the root of the title Lion of Judah."
+    ],
+    [
+     6,
+     6,
+     "Moses 7:47",
+     "Enoch rejoiced to see that the Lamb is slain from the foundation of the world."
+    ],
+    [
+     6,
+     6,
+     "Isaiah 53:7",
+     "Isaiah foresaw the Messiah led as a lamb to the slaughter."
+    ],
+    [
+     11,
+     11,
+     "Daniel 7:10",
+     "Daniel also saw thousands of thousands and ten thousand times ten thousand before God's throne."
+    ]
+   ]
+  },
+  "6": {
+   "who": "John, describing what he sees as the Lamb opens the first six seals.",
+   "to": "The reader, and the people of the earth whose history the seals unfold.",
+   "where": "Back in the throne room, the Lamb begins to open the sealed book. With the first four seals come four horsemen on white, red, black and pale horses, bringing conquest, war, famine and death. The fifth seal shows the souls of martyrs under the altar asking how long until God judges, and they are given white robes and told to wait a little longer. The sixth seal brings a great earthquake, a darkened sun, a blood red moon and falling stars, and the proud of the earth hide in the rocks. Latter-day Saints read the seals through Doctrine and Covenants 77, which ties each seal to one thousand years of the earth's history.",
+   "expect": [
+    "Each of the four living creatures calling Come and see as a horseman rides out (verses 1 to 8).",
+    "The martyrs under the altar, comforted with white robes while they wait (verses 9 to 11).",
+    "Signs in sun, moon and stars that other prophets also connect with the last days (verses 12 to 14).",
+    "The closing question, who shall be able to stand (verse 17), which chapter 7 answers."
+   ],
+   "key": [
+    2,
+    8,
+    9,
+    11,
+    12,
+    16,
+    17
+   ],
+   "links": [
+    [
+     1,
+     17,
+     "Doctrine and Covenants 77:7",
+     "The Lord explained that the first seal holds the first thousand years, the second the next, and so on to the seventh."
+    ],
+    [
+     12,
+     13,
+     "Doctrine and Covenants 88:87",
+     "Modern revelation repeats the signs: a hidden sun, a moon bathed in blood and stars falling like figs."
+    ],
+    [
+     12,
+     13,
+     "Joel 2:31",
+     "Joel foretold the sun turned to darkness and the moon to blood before the great day of the Lord."
+    ],
+    [
+     14,
+     14,
+     "Isaiah 34:4",
+     "Isaiah also saw the heavens rolled together as a scroll and their host falling like figs."
+    ],
+    [
+     16,
+     16,
+     "Luke 23:30",
+     "On the way to the cross Jesus warned of a time when people would ask the mountains to fall on them."
+    ]
+   ]
+  },
+  "7": {
+   "who": "John, describing an interlude between the sixth and seventh seals.",
+   "to": "The servants of God who are sealed, and the great multitude who stand before the throne.",
+   "where": "Before the next judgments fall, John sees four angels holding back the winds and another angel rising from the east with the seal of the living God. No harm may come until God's servants are sealed in their foreheads, and John hears that 144,000 are sealed, twelve thousand from each tribe of Israel. Then he sees a multitude no one can number from every nation, dressed in white robes and holding palms. An elder explains that they came out of great tribulation and washed their robes in the blood of the Lamb. The chapter answers the question at the end of chapter 6: those sealed to God are the ones able to stand.",
+   "expect": [
+    "Destruction held back until the servants of God are sealed (verses 1 to 3).",
+    "The list of the tribes of Israel (verses 5 to 8); Dan is not named and Joseph and Manasses both appear.",
+    "Robes made white in the blood of the Lamb, a striking image of the Atonement (verse 14).",
+    "Promises of no more hunger, thirst or tears (verses 16 and 17)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    9,
+    14,
+    15,
+    17
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Doctrine and Covenants 77:8",
+     "The four angels have power over the four parts of the earth and hold the everlasting gospel for every nation."
+    ],
+    [
+     2,
+     3,
+     "Doctrine and Covenants 77:9",
+     "The angel from the east holds the seal of God over the tribes of Israel; this is Elias, who comes to gather Israel."
+    ],
+    [
+     4,
+     8,
+     "Doctrine and Covenants 77:11",
+     "The 144,000 are high priests ordained to administer the gospel and bring many to the Church of the Firstborn."
+    ],
+    [
+     3,
+     3,
+     "Ezekiel 9:4",
+     "Ezekiel saw a mark set on the foreheads of the faithful in Jerusalem before judgment came."
+    ],
+    [
+     16,
+     17,
+     "Isaiah 49:10",
+     "Isaiah promised that the Lord's people would not hunger or thirst and would be led by springs of water."
+    ]
+   ]
+  },
+  "8": {
+   "who": "John, describing the opening of the seventh seal and the first four trumpets.",
+   "to": "The reader, and the inhabitants of the earth on whom the judgments fall.",
+   "where": "When the Lamb opens the seventh seal there is silence in heaven for about half an hour. Seven angels receive trumpets, and another angel offers incense with the prayers of all the saints on the golden altar, then casts fire from the altar to the earth. The first four trumpets bring hail and fire, a burning mountain falling into the sea, a star called Wormwood poisoning the waters, and darkness over a third of the sun, moon and stars. An eagle, or angel, then warns of three woes still to come. Doctrine and Covenants 77 explains that these trumpets prepare the earth for the Lord's coming at the start of the seventh thousand years.",
+   "expect": [
+    "The half hour of silence (verse 1), which Doctrine and Covenants 88 also mentions before the Lord's face is unveiled.",
+    "The prayers of the saints rising with incense before God (verses 3 and 4).",
+    "Plagues that echo those of Egypt, such as hail with fire and water turned to blood (verses 7 and 8).",
+    "The repeated phrase the third part (verses 7 to 12), showing judgment that is serious but still limited."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    11,
+    13
+   ],
+   "links": [
+    [
+     2,
+     6,
+     "Doctrine and Covenants 77:12",
+     "The trumpets of the seven angels are the preparing and finishing of God's work at the start of the seventh thousand years."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 88:95",
+     "Modern revelation also speaks of silence in heaven for half an hour before the curtain of heaven is unfolded."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 88:2",
+     "The Lord tells the Saints that the alms of their prayers have come up into His ears and are recorded."
+    ],
+    [
+     7,
+     7,
+     "Exodus 9:23-24",
+     "The seventh plague on Egypt was hail with fire running along the ground, much like the first trumpet."
+    ]
+   ]
+  },
+  "9": {
+   "who": "John, describing the fifth and sixth trumpets.",
+   "to": "The reader, and those on earth who do not have the seal of God.",
+   "where": "The fifth angel sounds, and a fallen star receives the key to the bottomless pit. Smoke darkens the sky and out come strange locusts like armored horses with human faces, sent to torment for five months only those without God's seal. Their king is the angel of the pit, called Abaddon in Hebrew and Apollyon in Greek, both meaning destroyer. The sixth trumpet releases four angels at the Euphrates and a vast army of horsemen that kills a third of mankind. Yet the survivors still refuse to repent of idols, murder, sorcery, immorality and theft, a sobering note about the hardness of the human heart.",
+   "expect": [
+    "Those sealed in chapter 7 are protected from the locusts (verse 4).",
+    "The names Abaddon and Apollyon, which both mean destroyer (verse 11).",
+    "An army of two hundred million (verse 16), described in terrifying imagery.",
+    "The refusal to repent even after these plagues (verses 20 and 21)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    11,
+    16,
+    20,
+    21
+   ],
+   "links": [
+    [
+     1,
+     21,
+     "Doctrine and Covenants 77:13",
+     "The things in this chapter are to happen after the seventh seal is opened and before the coming of Christ."
+    ],
+    [
+     3,
+     3,
+     "Exodus 10:14-15",
+     "The locust plague on Egypt darkened the land and left no green thing, background for John's locusts."
+    ],
+    [
+     7,
+     9,
+     "Joel 2:4-5",
+     "Joel described a locust army that looked like horses and sounded like chariots, imagery John repeats."
+    ],
+    [
+     4,
+     4,
+     "Ezekiel 9:4",
+     "As in Ezekiel's vision, those marked on their foreheads are spared from the destroyers."
+    ]
+   ]
+  },
+  "10": {
+   "who": "John, describing a mighty angel and the little book.",
+   "to": "John himself, who receives a renewed call to prophesy.",
+   "where": "Between the sixth and seventh trumpets, a mighty angel clothed in a cloud, with a rainbow on his head, sets one foot on the sea and one on land. Seven thunders speak, but John is told to seal up what they said. The angel swears that there will be no more delay and that God's mystery will be finished when the seventh trumpet sounds. John is told to eat a little open book, sweet in his mouth but bitter in his stomach, and is told he must prophesy again to many peoples and kings. Latter-day revelation explains this as John's mission to help gather Israel, a work he continues as a translated being.",
+   "expect": [
+    "Something John hears but is told not to write (verse 4).",
+    "The oath that there should be time no longer (verse 6), which modern revelation links to the binding of Satan.",
+    "The little book, sweet to taste but bitter to digest (verses 9 and 10), like the scroll Ezekiel ate.",
+    "John's renewed commission to prophesy to nations (verse 11)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "Doctrine and Covenants 77:14",
+     "The little book was a mission and an ordinance for John to gather the tribes of Israel."
+    ],
+    [
+     11,
+     11,
+     "Doctrine and Covenants 7:3",
+     "Because John desired to bring souls to Christ, he would tarry and prophesy before nations, kindreds, tongues and people."
+    ],
+    [
+     9,
+     10,
+     "Ezekiel 3:1-3",
+     "Ezekiel was told to eat a roll that tasted as sweet as honey before going to speak to Israel."
+    ],
+    [
+     5,
+     6,
+     "Doctrine and Covenants 88:110",
+     "An angel stands on land and sea and swears there shall be time no longer, and Satan is bound."
+    ]
+   ]
+  },
+  "11": {
+   "who": "John, describing the measuring of the temple, the two witnesses and the seventh trumpet.",
+   "to": "The reader, and the holy city where the two witnesses prophesy.",
+   "where": "John is given a measuring reed and told to measure the temple and its worshippers, while the outer court is left to the Gentiles. Two witnesses, called olive trees and lampstands, prophesy for 1,260 days with power to shut the heavens and turn waters to blood. When their testimony is finished, the beast kills them in the great city, and their bodies lie in the street three and a half days while the world celebrates. Then God's spirit enters them, they rise and ascend to heaven, and an earthquake follows. The seventh trumpet sounds, and heaven proclaims that the kingdoms of this world have become the kingdom of our Lord and His Christ.",
+   "expect": [
+    "The two witnesses (verses 3 to 6), whom Doctrine and Covenants 77 calls two prophets raised up to the Jewish nation in the last days.",
+    "Powers like those of Elijah and Moses: shutting heaven and turning water to blood (verse 6).",
+    "Their death, resurrection and ascension after three and a half days (verses 7 to 12).",
+    "The joyful announcement that Christ will reign forever (verse 15)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    7,
+    11,
+    12,
+    15,
+    18
+   ],
+   "links": [
+    [
+     3,
+     12,
+     "Doctrine and Covenants 77:15",
+     "The two witnesses are two prophets raised up to the Jews in the last days, after Jerusalem is rebuilt."
+    ],
+    [
+     4,
+     4,
+     "Zechariah 4:11-14",
+     "Zechariah saw two olive trees beside a lampstand, explained as two anointed ones standing by the Lord."
+    ],
+    [
+     6,
+     6,
+     "1 Kings 17:1",
+     "Elijah shut the heavens so that no rain fell, the same power the two witnesses hold."
+    ],
+    [
+     6,
+     6,
+     "Exodus 7:20",
+     "Moses and Aaron turned the river to blood, another power given to the two witnesses."
+    ]
+   ]
+  },
+  "12": {
+   "who": "John, describing a great sign in heaven.",
+   "to": "The reader, shown the war between Satan and God's people from the premortal world to the last days.",
+   "where": "John sees a woman clothed with the sun, crowned with twelve stars and about to give birth, and a great red dragon with seven heads waiting to devour her child. The child is caught up to God's throne, and the woman flees into the wilderness. John then sees war in heaven: Michael and his angels cast out the dragon, identified as the devil and Satan, along with his angels. On earth the dragon persecutes the woman and makes war with those who keep God's commandments and hold the testimony of Jesus. The Joseph Smith Translation explains the woman as the Church of God and the child as the kingdom of God and His Christ.",
+   "expect": [
+    "A third of the stars drawn down by the dragon (verse 4), which modern scripture connects to the third part of the hosts of heaven who followed Satan.",
+    "War in heaven and Michael's victory (verses 7 to 9), a key Restoration teaching about premortal life.",
+    "How the faithful overcome: by the blood of the Lamb and the word of their testimony (verse 11).",
+    "The woman fleeing into the wilderness (verses 6 and 14), which latter-day revelation ties to the Church's apostasy and later return."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    7,
+    9,
+    11,
+    17
+   ],
+   "links": [
+    [
+     7,
+     9,
+     "Moses 4:3-4",
+     "Because Satan rebelled and sought to destroy agency, he was cast down and became the devil."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 29:36-37",
+     "The devil turned away a third part of the hosts of heaven, and they were thrust down."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 76:28",
+     "Joseph Smith and Sidney Rigdon saw Satan, that old serpent, who sought to take the kingdom of God and His Christ."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 86:3",
+     "After the apostles slept, Babylon and Satan drove the Church into the wilderness."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 5:14",
+     "In 1829 the Lord spoke of His Church coming forth out of the wilderness in the last days."
+    ]
+   ]
+  },
+  "13": {
+   "who": "John, describing two beasts that serve the dragon.",
+   "to": "The reader, and especially the saints who must endure the beasts' power.",
+   "where": "Standing by the sea, John sees a beast rise with seven heads and ten horns, like a leopard with the feet of a bear and the mouth of a lion. The dragon gives it his power, the world marvels at it, and it blasphemes God and makes war with the saints for forty-two months. A second beast rises from the earth with horns like a lamb but speaking like a dragon. It works false miracles, makes people worship an image of the first beast, and requires a mark on the hand or forehead to buy or sell. The chapter warns that evil often imitates holy things, and it calls the saints to patience and faith.",
+   "expect": [
+    "Features borrowed from the four beasts of Daniel 7: leopard, bear, lion and ten horns (verses 1 and 2).",
+    "The deadly wound that is healed, a counterfeit of resurrection (verse 3).",
+    "A beast that looks like a lamb but speaks like a dragon (verse 11).",
+    "The mark of the beast and the number 666 (verses 16 to 18), set against God's seal in chapter 7."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    8,
+    10,
+    11,
+    16,
+    18
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Daniel 7:4-7",
+     "Daniel saw beasts like a lion, a bear and a leopard, and a fourth beast with ten horns, which John's beast combines."
+    ],
+    [
+     7,
+     7,
+     "Daniel 7:21",
+     "Daniel saw a horn that made war with the saints and prevailed against them for a time."
+    ],
+    [
+     5,
+     5,
+     "Daniel 7:25",
+     "Daniel's oppressor speaks great words against the Most High for a time, times and a half, the same span as forty-two months."
+    ],
+    [
+     8,
+     8,
+     "Moses 7:47",
+     "Enoch saw that the Lamb is slain from the foundation of the world, the title used here."
+    ],
+    [
+     7,
+     7,
+     "1 Nephi 14:13",
+     "Nephi saw the great mother of abominations gather multitudes to fight against the Lamb of God."
+    ]
+   ]
+  },
+  "14": {
+   "who": "John, describing the Lamb on Mount Zion, three angels and the harvest of the earth.",
+   "to": "The reader, and all who dwell on the earth and must choose whom to worship.",
+   "where": "After the dark picture of the beasts, John sees the Lamb standing on Mount Zion with the 144,000 who bear the Father's name on their foreheads and sing a new song. Then three angels fly through heaven: one with the everlasting gospel for every nation, one announcing that Babylon is fallen, and one warning those who worship the beast. A voice blesses the dead who die in the Lord. Finally, one like the Son of Man reaps the earth with a sickle, and an angel gathers the grapes of the earth into the winepress of God's wrath. Latter-day Saints see the first angel as a prophecy of the Restoration of the gospel.",
+   "expect": [
+    "The Father's name on the foreheads of the 144,000 (verse 1), in contrast to the mark of the beast.",
+    "The angel with the everlasting gospel for every nation (verses 6 and 7), often linked with Moroni and the Restoration.",
+    "Blessed are the dead which die in the Lord, whose works follow them (verse 13).",
+    "Two harvests at the end: grain and grapes (verses 14 to 20)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    13,
+    15
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Doctrine and Covenants 133:36-38",
+     "The Lord declares He has sent His angel flying through heaven with the everlasting gospel, now committed to man."
+    ],
+    [
+     6,
+     8,
+     "Doctrine and Covenants 88:103-105",
+     "Modern revelation also speaks of an angel with the everlasting gospel and another crying that Babylon is fallen."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 63:49",
+     "Blessed are the dead that die in the Lord; they will rise and inherit the holy city."
+    ],
+    [
+     15,
+     15,
+     "Joel 3:13",
+     "Joel called for the sickle to be put in because the harvest is ripe and the winepress is full."
+    ],
+    [
+     19,
+     20,
+     "Isaiah 63:3",
+     "The Lord says He has trodden the winepress alone, imagery John uses for the final judgment."
+    ]
+   ]
+  },
+  "15": {
+   "who": "John, describing the preparation of the seven last plagues.",
+   "to": "The reader, and the faithful who have overcome the beast.",
+   "where": "This short chapter prepares for the final series of judgments. John sees seven angels with the seven last plagues, and beside a sea of glass mingled with fire stand those who have gained victory over the beast. Holding harps, they sing the song of Moses and the song of the Lamb, praising God's just and true ways. Then the temple of the tabernacle of testimony in heaven opens, and the seven angels come out dressed in white linen and receive golden bowls full of God's wrath. Smoke from God's glory fills the temple until the plagues are finished, much as the cloud once filled the tabernacle and Solomon's temple.",
+   "expect": [
+    "A new Exodus: the faithful stand by a sea and sing the song of Moses (verses 2 and 3).",
+    "Praise that all nations will come and worship God (verse 4).",
+    "The angels dressed in white linen with golden girdles, like temple priests (verse 6).",
+    "The temple filled with smoke so that no one can enter (verse 8)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Exodus 15:1-2",
+     "After crossing the Red Sea, Moses and Israel sang of the Lord's triumph, the first song of Moses."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 130:7",
+     "Angels dwell in God's presence on a globe like a sea of glass and fire."
+    ],
+    [
+     8,
+     8,
+     "Exodus 40:34-35",
+     "When the tabernacle was finished, God's glory filled it so that Moses could not enter."
+    ],
+    [
+     8,
+     8,
+     "1 Kings 8:10-11",
+     "At the dedication of Solomon's temple the cloud of God's glory filled the house so the priests could not stand to minister."
+    ]
+   ]
+  },
+  "16": {
+   "who": "John, describing the seven angels pouring out the bowls of God's wrath.",
+   "to": "The reader, and those on earth who have the mark of the beast.",
+   "where": "A voice from the temple sends the seven angels to pour out their bowls on the earth. Sores, seas and rivers turned to blood, scorching sun, darkness on the beast's throne, the drying of the Euphrates, and finally a great earthquake and huge hail follow in quick order. Angels affirm that God's judgments are true and righteous, yet the people blaspheme and refuse to repent. Unclean spirits like frogs gather the kings of the earth to battle at a place called Armageddon. When the seventh bowl is poured, a voice declares It is done, and Babylon is remembered for judgment. In the middle of it all, the Lord pauses to promise a blessing to those who watch.",
+   "expect": [
+    "Plagues that recall those on Egypt: sores, water turned to blood and darkness (verses 2 to 4 and 10).",
+    "Praise of God's righteous judgments even in wrath (verses 5 to 7).",
+    "The Lord's warning that He comes as a thief, with a blessing for the watchful (verse 15).",
+    "Armageddon (verse 16), named for the hill or valley of Megiddo in Israel."
+   ],
+   "key": [
+    1,
+    5,
+    7,
+    9,
+    13,
+    15,
+    16,
+    17
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Exodus 9:9-10",
+     "Moses brought boils on the people of Egypt, much as the first bowl brings sores."
+    ],
+    [
+     10,
+     10,
+     "Exodus 10:21-22",
+     "Darkness that could be felt covered Egypt, like the darkness on the beast's kingdom."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 106:4-5",
+     "The Lord's coming overtakes the world as a thief, but those who gird up their loins will not be overtaken."
+    ],
+    [
+     16,
+     16,
+     "Zechariah 12:11",
+     "Zechariah spoke of great mourning in the valley of Megiddon, the place behind the name Armageddon."
+    ],
+    [
+     21,
+     21,
+     "Doctrine and Covenants 29:16",
+     "Modern revelation also foretells a great hailstorm sent forth to destroy the crops of the earth."
+    ]
+   ]
+  },
+  "17": {
+   "who": "One of the seven angels, explaining to John the vision of the great whore.",
+   "to": "John and the reader, who are shown Babylon the great and her end.",
+   "where": "An angel carries John into the wilderness to see a woman dressed in purple and scarlet, decked with gold and pearls, riding a scarlet beast with seven heads and ten horns. On her forehead is written Babylon the great, mother of harlots, and she is drunk with the blood of the saints. The angel explains that the heads are mountains and kings, the horns are ten kings who serve the beast, and the waters she sits on are peoples and nations. These powers make war with the Lamb, but the Lamb overcomes them, for He is Lord of lords and King of kings. In a final twist, the beast and the kings turn on the woman and destroy her.",
+   "expect": [
+    "Babylon pictured as a richly dressed woman holding a golden cup (verse 4), in contrast to the bride of the Lamb later in the book.",
+    "The angel's interpretations of the heads, horns and waters (verses 9 to 15).",
+    "The Lamb's victory and the faithful described as called, chosen and faithful (verse 14).",
+    "Evil turning on itself as the beast destroys the woman (verse 16)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    14,
+    15,
+    16,
+    18
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Nephi 14:11",
+     "Nephi saw the whore of all the earth sitting upon many waters, with dominion among all nations."
+    ],
+    [
+     4,
+     4,
+     "1 Nephi 13:7-8",
+     "Nephi saw gold, silver, silks, scarlets and fine linen as the desires of the great and abominable church."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 86:3",
+     "The Lord names the whore, even Babylon, who makes all nations drink of her cup."
+    ],
+    [
+     4,
+     4,
+     "Jeremiah 51:7",
+     "Babylon is called a golden cup that made all the earth drunk."
+    ],
+    [
+     12,
+     12,
+     "Daniel 7:24",
+     "Daniel learned that the ten horns of his fourth beast were ten kings."
+    ]
+   ]
+  },
+  "18": {
+   "who": "John, recording an angel's announcement and the laments over fallen Babylon.",
+   "to": "The reader, and God's people who are called to come out of Babylon.",
+   "where": "A bright angel cries that Babylon the great is fallen and has become a home for unclean spirits. Another voice calls God's people to come out of her so they will not share her sins or her plagues. Then the kings, the merchants and the sailors who grew rich from her stand far off and mourn, for in one hour her wealth and splendor are gone. A long list of luxury goods, ending with the souls of men, shows what she traded in. A mighty angel throws a great millstone into the sea as a sign that she will be found no more, while heaven, apostles and prophets are told to rejoice. The chapter draws on the Old Testament laments over Babylon and Tyre.",
+   "expect": [
+    "The call to come out of her, my people (verse 4), repeated in latter-day revelation.",
+    "Babylon's proud boast that she sits as a queen and will see no sorrow (verse 7).",
+    "Three groups mourning from afar: kings, merchants and seafarers (verses 9 to 19).",
+    "The millstone thrown into the sea as a sign of final ruin (verse 21)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    21,
+    24
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Doctrine and Covenants 133:14",
+     "The Lord calls the Saints to go out from among the nations, from the midst of wickedness, which is spiritual Babylon."
+    ],
+    [
+     2,
+     2,
+     "Doctrine and Covenants 1:16",
+     "The Lord's preface warns that worldly idols will perish in Babylon the great, which shall fall."
+    ],
+    [
+     4,
+     4,
+     "Jeremiah 51:6",
+     "Jeremiah urged the Lord's people to flee from Babylon so they would not be cut off in her iniquity."
+    ],
+    [
+     7,
+     7,
+     "Isaiah 47:7-8",
+     "Isaiah's Babylon boasted it would never sit as a widow or know loss, the same pride condemned here."
+    ],
+    [
+     21,
+     21,
+     "Jeremiah 51:63-64",
+     "Jeremiah had a stone tied to his scroll and thrown into the Euphrates, saying Babylon would sink and not rise."
+    ]
+   ]
+  },
+  "19": {
+   "who": "John, describing heaven's praise and the coming of Christ on a white horse.",
+   "to": "The reader, the bride of the Lamb, and the nations who fight against Christ.",
+   "where": "After Babylon's fall, a great multitude in heaven sings Alleluia, praising God for His true judgments. They announce that the marriage of the Lamb has come and that His bride is clothed in fine linen, which is the righteousness of the saints. When John falls to worship the angel, he is told to worship God only, for the testimony of Jesus is the spirit of prophecy. Then heaven opens and Christ rides out on a white horse, called Faithful and True and the Word of God, His robe dipped in blood and His title King of kings and Lord of lords. The beast and false prophet are captured and cast into a lake of fire, and their armies fall.",
+   "expect": [
+    "The only use of Alleluia in the New Testament (verses 1, 3, 4 and 6).",
+    "The marriage supper of the Lamb and the bride's clean white linen (verses 7 to 9).",
+    "The testimony of Jesus is the spirit of prophecy (verse 10).",
+    "Christ's names: Faithful and True, the Word of God, King of kings and Lord of lords (verses 11, 13 and 16)."
+   ],
+   "key": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16
+   ],
+   "links": [
+    [
+     13,
+     15,
+     "Doctrine and Covenants 133:48-51",
+     "At His coming the Lord will be red in His apparel, having trodden the winepress alone."
+    ],
+    [
+     7,
+     8,
+     "Doctrine and Covenants 109:73-74",
+     "At the Kirtland Temple dedication Joseph Smith prayed that the Church would be adorned as a bride for the Lord's coming."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 58:11",
+     "The poor, lame, blind and deaf will come in to the marriage of the Lamb and partake of the supper of the Lord."
+    ],
+    [
+     15,
+     15,
+     "Doctrine and Covenants 76:107",
+     "Christ will say He has trodden the winepress of the fierceness of the wrath of Almighty God."
+    ],
+    [
+     17,
+     18,
+     "Ezekiel 39:17-20",
+     "Ezekiel also called the birds to a great feast on the flesh of the mighty and their horses."
+    ]
+   ]
+  },
+  "20": {
+   "who": "John, describing the binding of Satan, the Millennium and the final judgment.",
+   "to": "The reader, and all the dead, small and great, who will stand before God.",
+   "where": "An angel binds the dragon with a great chain and shuts him in the bottomless pit for a thousand years. The faithful, including those slain for their witness of Jesus, live and reign with Christ during that time in what John calls the first resurrection. When the thousand years end, Satan is loosed for a little season and gathers the nations, called Gog and Magog, against the camp of the saints, but fire from heaven consumes them and the devil is cast into the lake of fire. Then John sees a great white throne, the books opened, and the dead judged according to their works. This is the Bible's clearest picture of the Millennium.",
+   "expect": [
+    "Satan bound for a thousand years and loosed a little season afterward (verses 2 and 3).",
+    "The first resurrection and the blessing on those who share in it (verses 5 and 6).",
+    "The last battle against Gog and Magog (verses 8 and 9), which modern revelation ties to Michael's final victory.",
+    "The books opened and the dead judged by their works (verse 12), a verse Joseph Smith used in teaching about temple records."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    10,
+    12,
+    13,
+    15
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "1 Nephi 22:26",
+     "Because of the righteousness of His people, Satan has no power and cannot be loosed for many years."
+    ],
+    [
+     7,
+     10,
+     "Doctrine and Covenants 88:111-115",
+     "After the thousand years Satan is loosed a little season, and Michael and his armies defeat him in the battle of the great God."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 88:101",
+     "The rest of the dead live not again until the thousand years are ended."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 128:7",
+     "Joseph Smith explained that the books opened are records of the dead's works, which is why records kept on earth matter."
+    ],
+    [
+     12,
+     13,
+     "Alma 11:41",
+     "Amulek taught that all will rise from the dead and stand before God to be judged according to their works."
+    ]
+   ]
+  },
+  "21": {
+   "who": "John, describing the new heaven, the new earth and the holy city.",
+   "to": "The reader, and all who overcome and will dwell with God.",
+   "where": "After the judgment, John sees a new heaven and a new earth, and the holy city, New Jerusalem, coming down from God like a bride adorned for her husband. A voice announces that God will dwell with His people and wipe away every tear, with no more death, sorrow or pain. The One on the throne declares that He makes all things new and offers the water of life freely. An angel then shows John the city in detail: twelve gates bearing the names of Israel's tribes, twelve foundations bearing the names of the apostles, walls of jasper, gates of pearl and streets of gold. There is no temple and no sun, for God and the Lamb are its temple and its light.",
+   "expect": [
+    "Behold, I make all things new (verse 5), the promise behind the whole chapter.",
+    "The city as a bride, the opposite of the harlot Babylon in chapters 17 and 18 (verses 2 and 9).",
+    "Numbers of twelve everywhere: gates, angels, tribes, foundations, apostles and the 144 cubit wall (verses 12 to 17).",
+    "No temple and no sun, because God and the Lamb fill the city (verses 22 and 23)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    22,
+    27
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Ether 13:9-10",
+     "Ether foresaw a new heaven and a new earth and then the New Jerusalem, where the blessed have garments made white."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 29:23-24",
+     "The Lord confirms that there shall be a new heaven and a new earth, and all old things will become new."
+    ],
+    [
+     2,
+     3,
+     "Moses 7:62-64",
+     "The Lord told Enoch that Zion would come forth and be His abode, and Enoch's city would meet it."
+    ],
+    [
+     4,
+     4,
+     "Isaiah 25:8",
+     "Isaiah promised that the Lord will swallow up death and wipe away tears from all faces."
+    ],
+    [
+     23,
+     23,
+     "Isaiah 60:19-20",
+     "Isaiah saw a day when sun and moon are not needed, because the Lord is an everlasting light."
+    ]
+   ]
+  },
+  "22": {
+   "who": "John, and the angel and the Savior who speak in the book's closing words.",
+   "to": "The seven churches and every reader of the prophecy.",
+   "where": "The final chapter shows the river of the water of life flowing from God's throne and the tree of life on either side, bearing fruit every month, its leaves for the healing of the nations. The curse from Eden is gone, and God's servants see His face. Then the book turns to its closing words: the sayings are faithful and true, Jesus is coming quickly, and blessed are those who keep this prophecy. Jesus calls Himself the root and offspring of David and the bright morning star. The Spirit and the bride invite all who thirst to come, and the book ends with John's prayer, Even so, come, Lord Jesus.",
+   "expect": [
+    "The return of the tree of life (verse 2), closing the story that began in the Garden of Eden.",
+    "The promise that the faithful will see God's face (verse 4).",
+    "The repeated words I come quickly (verses 7, 12 and 20).",
+    "A warning not to add to or take away from this book (verses 18 and 19), which applies to this prophecy and not to the idea of further revelation."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    7,
+    14,
+    16,
+    17,
+    20
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "1 Nephi 11:25",
+     "Nephi learned that the fountain of living waters and the tree of life both represent the love of God."
+    ],
+    [
+     2,
+     2,
+     "Ezekiel 47:12",
+     "Ezekiel saw trees by the river from the temple, bearing fruit every month, with leaves for healing."
+    ],
+    [
+     4,
+     4,
+     "Doctrine and Covenants 93:1",
+     "Every soul who forsakes sin, comes to Christ and obeys Him shall see His face."
+    ],
+    [
+     17,
+     17,
+     "Alma 5:34",
+     "Christ invites all to come and partake of the tree of life and to drink of the waters of life freely."
+    ],
+    [
+     18,
+     19,
+     "2 Nephi 29:10",
+     "The Lord warns against supposing the Bible contains all His words, for He has caused more to be written."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

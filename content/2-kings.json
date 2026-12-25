@@ -1,0 +1,1075 @@
+{
+ "schema": 1,
+ "book": "2 Kings",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of the divided kingdoms to their end: Elisha's miracles, Israel's exile to Assyria, Judah's good and evil kings, and Jerusalem's fall to Babylon.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; compiled from royal chronicles, traditionally credited to Jeremiah, likely finished during the exile"
+   ],
+   [
+    "Covers",
+    "About 852 to 561 BC, from Elijah's translation to Jehoiachin's release in Babylon"
+   ],
+   [
+    "Where",
+    "Israel and Judah, with Syria, Assyria and Babylon"
+   ],
+   [
+    "Length",
+    "25 chapters"
+   ]
+  ],
+  "setting": "Second Kings continues without a break from First Kings. It opens with Elijah taken into heaven and his mantle passing to Elisha, whose miracles show the Lord's care for the faithful in a faithless time. Jehu wipes out Ahab's house, yet the northern kingdom keeps Jeroboam's calves, and after a string of murdered kings Assyria takes Samaria in 722 BC and scatters the ten tribes. Judah lasts more than a century longer. Hezekiah trusts the Lord and Jerusalem is spared from Sennacherib in 701 BC, but Manasseh fills the city with idols and innocent blood. Josiah finds the book of the law and leads a great reform, yet judgment comes: Babylon carries Judah away, and Jerusalem and the temple are burned about 587 BC. Lehi left Jerusalem near the start of Zedekiah's reign, during these final chapters.",
+  "themes": [
+   "Prophetic power passed on and the Lord's care for ordinary people through Elisha (2:9 to 15; 4:1 to 7; 5:14).",
+   "Unseen help: those with us are more than those with them (6:16 to 17).",
+   "Exile as the fruit of ignoring the prophets the Lord sent (17:13 to 18).",
+   "Trust in the Lord rather than the arm of flesh, shown in Hezekiah (18:5; 19:14 to 19).",
+   "Rediscovering scripture brings repentance and covenant renewal under Josiah (22:8; 23:25).",
+   "Even in exile the Lord keeps David's line alive (25:27)."
+  ],
+  "structure": [
+   [
+    1,
+    8,
+    "Elisha's ministry",
+    "Elijah taken up, the double portion, and Elisha's many miracles among Israel and its enemies."
+   ],
+   [
+    9,
+    17,
+    "From Jehu to the fall of Samaria",
+    "Jehu's purge, Joash rescued in Judah, a run of kings, and Israel carried to Assyria."
+   ],
+   [
+    18,
+    21,
+    "Hezekiah and Manasseh",
+    "A righteous king delivered from Assyria, then the darkest reign in Judah."
+   ],
+   [
+    22,
+    25,
+    "Josiah, and the fall of Jerusalem",
+    "The book of the law found, great reforms, then Babylon's conquest and exile."
+   ]
+  ],
+  "expect": [
+   "Many kings share names, such as Joram, Jehoram, Joash and Jehoash, so watch which kingdom each belongs to.",
+   "Elisha's miracles echo Elijah's and look ahead to the miracles of Jesus.",
+   "Chapters 18 to 20 are repeated almost word for word in Isaiah 36 to 39."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator; King Ahaziah of Israel, his messengers and captains, and Elijah.",
+   "to": "Ahaziah, son of Ahab, and the soldiers he sends.",
+   "where": "Samaria, about 852 BC, just after Ahab's death. Moab rebels, and Ahaziah, injured in a fall through a lattice, sends to ask Baal-zebub, god of the Philistine city Ekron, whether he will recover. Elijah intercepts the messengers: is there no God in Israel? The king will die. Ahaziah sends two captains with fifty men each to seize the prophet, and fire from heaven consumes them. The third captain kneels and pleads, and Elijah goes with him and delivers the same message to the king's face. Ahaziah dies as foretold.",
+   "expect": [
+    "The pointed question: is it because there is no God in Israel? (verses 3, 6 and 16).",
+    "Elijah recognized by his hairy garment and leather belt (verse 8).",
+    "Two proud captains meet fire from heaven, while the humble third is spared (verses 9 to 15).",
+    "The name Baal-zebub, later used in the Gospels as a name for the prince of devils (verse 2)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    8,
+    10,
+    13,
+    15,
+    17
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "Luke 9:54-56",
+     "James and John wanted to call down fire as Elijah did, but Jesus said He came to save lives, not destroy them."
+    ],
+    [
+     8,
+     8,
+     "Matthew 3:4",
+     "John the Baptist wore a leather belt like Elijah, whose spirit and power he came in."
+    ],
+    [
+     2,
+     3,
+     "Matthew 12:24",
+     "The Pharisees used the name Beelzebub, from the god of Ekron, for the prince of devils."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator; Elijah, Elisha and the sons of the prophets.",
+   "to": "Elisha, who receives Elijah's mantle, and the people of Jericho and Bethel.",
+   "where": "Gilgal, Bethel, Jericho and the Jordan, about 850 BC. Knowing Elijah will be taken, Elisha refuses three times to leave him. Elijah parts the Jordan with his mantle and asks what Elisha wants; Elisha asks for a double portion of his spirit, the firstborn's share. A chariot and horses of fire part them, and Elijah goes up by a whirlwind into heaven. Elisha takes up the fallen mantle, parts the Jordan himself, and the prophets see that Elijah's spirit rests on him. He heals Jericho's spring with salt, and youths who mock him at Bethel are mauled by bears.",
+   "expect": [
+    "Elisha's loyal refrain: as the Lord lives, I will not leave you (verses 2, 4 and 6).",
+    "A double portion, the inheritance of a firstborn son (verse 9).",
+    "Elijah taken into heaven by a whirlwind, without death (verse 11), which Latter-day Saints understand as translation.",
+    "The mantle passes and the waters part again: where is the Lord God of Elijah? (verse 14)."
+   ],
+   "key": [
+    2,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Doctrine and Covenants 110:13-15",
+     "Elijah, taken to heaven without tasting death, returned in the Kirtland Temple to restore the keys of turning hearts."
+    ],
+    [
+     11,
+     11,
+     "Malachi 4:5-6",
+     "Malachi promised that Elijah would be sent before the great and dreadful day of the Lord."
+    ],
+    [
+     9,
+     9,
+     "Deuteronomy 21:17",
+     "A double portion was the firstborn's inheritance, the share Elisha asks of Elijah's spirit."
+    ],
+    [
+     8,
+     14,
+     "Joshua 3:17",
+     "Israel first crossed the Jordan on dry ground near this same place under Joshua."
+    ],
+    [
+     11,
+     11,
+     "Matthew 17:3",
+     "Elijah, taken up alive, appears with Moses to Jesus on the Mount of Transfiguration."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator; Jehoram of Israel, Jehoshaphat of Judah, the king of Edom and Elisha.",
+   "to": "The three allied kings, and Mesha king of Moab.",
+   "where": "The wilderness of Edom and Moab, about 850 BC. Mesha of Moab stops paying tribute, so Jehoram of Israel, Jehoshaphat of Judah and the king of Edom march around the Dead Sea and run out of water. At Jehoshaphat's request they seek Elisha, who agrees to help only for Jehoshaphat's sake. While a minstrel plays, the Lord's hand comes on Elisha and he promises water without wind or rain, and victory. The water comes, the Moabites mistake its red glow for blood and are routed. In despair Mesha sacrifices his eldest son on the wall, and the allies withdraw.",
+   "expect": [
+    "Jehoram removed Baal's pillar but still kept Jeroboam's calves (verses 2 to 3).",
+    "Jehoshaphat again asks for a prophet of the Lord (verse 11), as he did with Ahab.",
+    "Elisha prophesies while a minstrel plays (verse 15).",
+    "Water arrives at the hour of the morning offering, and looks like blood to Moab (verses 20 to 23)."
+   ],
+   "key": [
+    3,
+    11,
+    12,
+    14,
+    15,
+    17,
+    20,
+    27
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "1 Kings 22:7",
+     "Jehoshaphat made the same request for a true prophet before Ahab's battle at Ramoth-gilead."
+    ],
+    [
+     15,
+     15,
+     "1 Samuel 10:5-6",
+     "Prophets with harp and pipe prophesied as the Spirit came on Saul, as music preceded Elisha's word."
+    ],
+    [
+     27,
+     27,
+     "Jeremiah 19:5",
+     "The Lord says burning sons as offerings was something He never commanded nor even thought of."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator; Elisha, his servant Gehazi, a prophet's widow and a woman of Shunem.",
+   "to": "Families in need and the sons of the prophets.",
+   "where": "Various towns of Israel, about 850 to 840 BC. A string of miracles shows the Lord's care through Elisha. A prophet's widow, about to lose her sons to a creditor, fills borrowed jars from one small pot of oil. A generous woman of Shunem builds Elisha a room, and he promises her a son; years later the boy dies, and she rides to Elisha in faith, refusing to leave him until he comes. Elisha prays and stretches himself on the child, who sneezes seven times and wakes. He also makes a poisoned stew safe and feeds a hundred men from twenty loaves, with food left over.",
+   "expect": [
+    "The oil keeps flowing as long as there are empty vessels (verses 3 to 6).",
+    "The Shunammite's hospitality: a small room with a bed, table, stool and lamp (verse 10).",
+    "Her steady answer, it is well, even as she carries her grief to the prophet (verse 26).",
+    "Twenty loaves feed a hundred, and some is left (verses 42 to 44)."
+   ],
+   "key": [
+    2,
+    6,
+    10,
+    16,
+    26,
+    30,
+    35,
+    44
+   ],
+   "links": [
+    [
+     42,
+     44,
+     "John 6:9-13",
+     "Jesus fed five thousand from five barley loaves, with fragments left over, a greater echo of this miracle."
+    ],
+    [
+     32,
+     35,
+     "Mark 5:40-42",
+     "Jesus also shut out the crowd and raised a child, the daughter of Jairus."
+    ],
+    [
+     1,
+     7,
+     "1 Kings 17:14-16",
+     "Elijah's widow at Zarephath was also sustained by oil that did not run out."
+    ],
+    [
+     18,
+     37,
+     "Hebrews 11:35",
+     "Hebrews remembers that by faith women received their dead raised to life again."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator; Naaman, a captive Israelite girl, Elisha and his servant Gehazi.",
+   "to": "Naaman the Syrian commander, and then Gehazi.",
+   "where": "Damascus, Samaria and the Jordan, about 850 to 840 BC. Naaman, Syria's great general, has leprosy. A captive Israelite girl tells her mistress that the prophet in Samaria could heal him, and the king of Israel panics at the letter he receives. Elisha sends word to wash seven times in the Jordan. Naaman is offended by the simple command, but his servants reason with him, and his flesh becomes like a little child's. He confesses there is no God in all the earth but in Israel. Elisha refuses payment, but Gehazi lies to get silver and clothing, and Naaman's leprosy clings to him.",
+   "expect": [
+    "A young captive girl's faith opens the way for a foreign general's healing (verses 2 to 3).",
+    "Naaman expected something impressive and almost missed the blessing (verses 11 to 12).",
+    "His servants' wise question: if he had asked some great thing, would you not have done it? (verse 13).",
+    "Elisha refuses any reward, while Gehazi grasps for one (verses 16 and 20 to 27)."
+   ],
+   "key": [
+    3,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    27
+   ],
+   "links": [
+    [
+     1,
+     14,
+     "Luke 4:27",
+     "Jesus notes that of all the lepers in Elisha's day, only Naaman the Syrian was cleansed."
+    ],
+    [
+     10,
+     13,
+     "1 Nephi 17:41",
+     "Many Israelites perished because the way to be healed was so simple, just as Naaman nearly refused."
+    ],
+    [
+     10,
+     14,
+     "Alma 37:44-46",
+     "Alma warns not to be slothful because of the easiness of the way, since if we look we may live."
+    ],
+    [
+     15,
+     16,
+     "Matthew 10:8",
+     "Jesus told His servants to heal and cleanse lepers, freely giving what they had freely received."
+    ],
+    [
+     20,
+     27,
+     "Acts 8:18-20",
+     "Simon tried to buy the gift of God with money, a sin close to Gehazi's greed."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator; Elisha, his young servant, the kings of Syria and Israel, and a desperate mother.",
+   "to": "The sons of the prophets, the Syrian army, and the starving city of Samaria.",
+   "where": "The Jordan, Dothan and Samaria, about 850 to 840 BC. Elisha makes a borrowed axe head float. He warns Israel's king of every Syrian ambush, so the Syrian king sends an army to seize him at Dothan. Elisha's frightened servant has his eyes opened to see hills full of horses and chariots of fire, and the Syrians are struck blind and led into Samaria, where Elisha has them fed and sent home. Later Ben-hadad besieges Samaria, famine drives a mother to eat her child, and the king blames Elisha and vows to kill him.",
+   "expect": [
+    "A small miracle for a worried student who had borrowed the axe (verses 5 to 7).",
+    "Fear not: those with us are more than those with them (verse 16).",
+    "The prayer that a young man's eyes be opened to see the hosts of heaven (verse 17).",
+    "Mercy to captured enemies brings a pause in the raids (verses 22 to 23)."
+   ],
+   "key": [
+    6,
+    12,
+    16,
+    17,
+    18,
+    22,
+    23,
+    33
+   ],
+   "links": [
+    [
+     16,
+     17,
+     "Doctrine and Covenants 84:88",
+     "The Lord promises His servants that His angels will be round about them to bear them up."
+    ],
+    [
+     16,
+     17,
+     "Psalms 34:7",
+     "The angel of the Lord encamps around those who fear Him and delivers them."
+    ],
+    [
+     22,
+     23,
+     "Romans 12:20",
+     "Paul teaches that if your enemy hungers you should feed him, as Elisha did the Syrians."
+    ],
+    [
+     28,
+     29,
+     "Deuteronomy 28:53",
+     "Moses had warned that in siege a disobedient people would be driven to eat their own children."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator; Elisha, a doubting royal officer, and four lepers.",
+   "to": "The starving people of Samaria and their king.",
+   "where": "Samaria under Syrian siege, about 850 to 840 BC. Elisha announces that by tomorrow food will sell cheaply at the city gate. The king's officer scoffs that even windows in heaven could not bring that, and Elisha tells him he will see it but not eat. That night the Lord makes the Syrian army hear the sound of a great host, and they flee, leaving their camp full. Four lepers outside the gate find it empty, feast, then realize this is a day of good tidings they must not keep to themselves. The city plunders the camp, prices fall as foretold, and the officer is trampled in the gate.",
+   "expect": [
+    "The officer's scoffing question about windows in heaven (verse 2).",
+    "The Lord routs an army with nothing but a sound (verses 6 to 7).",
+    "The lepers' conscience: this is a day of good tidings, and we hold our peace (verse 9).",
+    "Every detail of Elisha's word fulfilled, including the doubter's fate (verses 16 to 20)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    9,
+    16,
+    17,
+    20
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Malachi 3:10",
+     "Malachi uses the same image: the Lord opening the windows of heaven to pour out blessings."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 24:10",
+     "The Savior gave the Nephites Malachi's promise of windows of heaven opened to the faithful."
+    ],
+    [
+     9,
+     9,
+     "Isaiah 52:7",
+     "Isaiah praises those who bring good tidings, a duty the lepers felt they could not ignore."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 31:3",
+     "Modern missionaries are told to declare glad tidings of great joy, not hold their peace."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator; the Shunammite woman, Gehazi, Elisha and Hazael of Syria.",
+   "to": "The Shunammite and the king of Israel, then Hazael, and about Judah's kings Jehoram and Ahaziah.",
+   "where": "Israel, Damascus and Judah, about 845 to 841 BC. Warned by Elisha of a seven year famine, the Shunammite lives among the Philistines; when she returns to claim her land, Gehazi happens to be telling the king about her son's raising, and the king restores everything. In Damascus, the sick Ben-hadad sends Hazael to ask Elisha whether he will recover. Elisha stares at Hazael and weeps, foreseeing the cruelty he will bring on Israel; the next day Hazael smothers the king and takes the throne. In Judah, Jehoram marries Ahab's daughter and follows Ahab's ways, yet the Lord keeps His lamp for David.",
+   "expect": [
+    "The Lord's timing: the woman arrives just as her story is being told to the king (verse 5).",
+    "Elisha weeps because he sees the evil Hazael will do (verses 11 to 12).",
+    "Hazael's protest, is your servant a dog? and his murder of his master the next day (verses 13 to 15).",
+    "Judah spared for David's sake, a light promised always (verse 19)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    11,
+    12,
+    13,
+    15,
+    19
+   ],
+   "links": [
+    [
+     7,
+     15,
+     "1 Kings 19:15-17",
+     "The Lord had told Elijah at Horeb that Hazael would become king over Syria."
+    ],
+    [
+     11,
+     12,
+     "Luke 19:41-44",
+     "Jesus also wept over Jerusalem as He foresaw the destruction that would come on it."
+    ],
+    [
+     11,
+     12,
+     "Moses 7:41",
+     "Enoch wept when the Lord showed him the wickedness and misery to come on the children of men."
+    ],
+    [
+     12,
+     12,
+     "2 Kings 10:32",
+     "Hazael began cutting Israel short, as Elisha had foreseen."
+    ],
+    [
+     18,
+     19,
+     "2 Chronicles 21:6-7",
+     "Chronicles adds that the Lord spared David's house because of His covenant to give him a light."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator; a young prophet sent by Elisha, Jehu, and Jezebel.",
+   "to": "Jehu and the house of Ahab.",
+   "where": "Ramoth-gilead and Jezreel, about 841 BC. Elisha sends a young prophet to anoint the army commander Jehu as king and charge him to wipe out Ahab's house for the blood of the Lord's prophets. Jehu's officers proclaim him king, and he drives furiously to Jezreel, where Joram of Israel lies wounded and Ahaziah of Judah is visiting. Jehu shoots Joram and has his body thrown onto Naboth's field, and Ahaziah is also killed. Jezebel, painted and defiant at her window, is thrown down by her own servants, and dogs leave almost nothing of her, just as Elijah had said.",
+   "expect": [
+    "Jehu anointed in an inner room by a prophet who then runs (verses 1 to 10).",
+    "He drives furiously, a phrase that became a proverb (verse 20).",
+    "Joram's body cast on Naboth's field to fulfill the Lord's word (verses 25 to 26).",
+    "Elijah's prophecy about Jezebel and the dogs of Jezreel fulfilled (verses 35 to 37)."
+   ],
+   "key": [
+    3,
+    6,
+    7,
+    20,
+    22,
+    26,
+    33,
+    36
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "1 Kings 19:16",
+     "Jehu's anointing carries out the charge the Lord gave Elijah at Horeb."
+    ],
+    [
+     30,
+     37,
+     "1 Kings 21:23",
+     "The Lord had said through Elijah that dogs would eat Jezebel by the wall of Jezreel."
+    ],
+    [
+     24,
+     26,
+     "1 Kings 21:19",
+     "Joram's death on Naboth's land fulfills the judgment pronounced at Naboth's vineyard."
+    ],
+    [
+     0,
+     0,
+     "Hosea 1:4",
+     "Hosea later says the Lord would avenge the blood of Jezreel on Jehu's own house, a sign Jehu went too far."
+    ],
+    [
+     22,
+     22,
+     "Revelation 2:20",
+     "Jezebel's name became a byword, used in Revelation for a false teacher leading saints into idolatry."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator; Jehu, the leaders of Samaria and Jehonadab son of Rechab.",
+   "to": "About Jehu's purge of Ahab's house and of Baal worship.",
+   "where": "Jezreel and Samaria, about 841 BC. Jehu writes to the guardians of Ahab's seventy sons, and in fear they send him their heads. He kills Ahab's officials and priests, and also forty two relatives of Ahaziah of Judah. Joined by Jehonadab son of Rechab, he calls every worshipper of Baal to a great feast, then has them slain and the temple of Baal torn down. The Lord promises his sons the throne for four generations, but Jehu keeps Jeroboam's golden calves and does not walk in the law with all his heart, and Hazael begins to cut away Israel's land.",
+   "expect": [
+    "Jehu insists nothing of the Lord's word against Ahab's house falls to the earth (verse 10).",
+    "Come and see my zeal for the LORD, he tells Jehonadab (verse 16).",
+    "Baal worship wiped out of Israel by a trick (verses 18 to 28).",
+    "Yet he keeps the golden calves and does not serve with all his heart (verses 29 to 31)."
+   ],
+   "key": [
+    10,
+    16,
+    28,
+    29,
+    30,
+    31,
+    32
+   ],
+   "links": [
+    [
+     30,
+     30,
+     "2 Kings 15:12",
+     "The promise of four generations on the throne came to pass, ending with Zechariah."
+    ],
+    [
+     15,
+     15,
+     "Jeremiah 35:6-8",
+     "Jehonadab's descendants, the Rechabites, later became an example of faithful obedience."
+    ],
+    [
+     11,
+     14,
+     "Hosea 1:4",
+     "Hosea's word that the Lord would avenge the blood of Jezreel on Jehu's house suggests Jehu's bloodshed went beyond the Lord's will."
+    ],
+    [
+     16,
+     16,
+     "Matthew 6:1",
+     "Jesus warns against religious deeds done to be seen by others, a caution fitting Jehu's display of zeal."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator; Queen Athaliah, Jehosheba, and Jehoiada the priest.",
+   "to": "About the rescue of the boy Joash and the fall of Athaliah in Judah.",
+   "where": "Jerusalem, about 841 to 835 BC. When her son Ahaziah dies, Athaliah, daughter of Ahab and Jezebel, kills the royal family of Judah and seizes the throne. But Jehosheba hides the infant Joash, and he grows up secretly in the temple for six years. In the seventh year Jehoiada the priest arms the guards with King David's weapons, brings out the boy, crowns him, gives him the testimony and anoints him. Athaliah cries treason and is executed outside the temple. Jehoiada leads king and people in a covenant to be the Lord's people, and Baal's temple is torn down.",
+   "expect": [
+    "David's royal line hangs on one hidden baby (verses 1 to 3).",
+    "The boy king receives the crown and the testimony, the book of the law (verse 12).",
+    "Athaliah's cry of treason, though she was the usurper (verse 14).",
+    "A covenant that king and people will be the Lord's people (verse 17)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    12,
+    14,
+    17,
+    18
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "2 Chronicles 22:10-12",
+     "Chronicles adds that Jehosheba, who hid Joash, was the wife of Jehoiada the priest."
+    ],
+    [
+     1,
+     3,
+     "Matthew 2:13-16",
+     "Another child of David's line, Jesus, was hidden from a ruler who killed children to protect his throne."
+    ],
+    [
+     17,
+     17,
+     "Mosiah 6:1-2",
+     "King Benjamin's people also made a covenant together to keep God's commandments."
+    ],
+    [
+     17,
+     17,
+     "2 Chronicles 23:16",
+     "Chronicles records the same covenant that the people would be the Lord's people."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The narrator; King Jehoash (Joash) of Judah and Jehoiada the priest.",
+   "to": "About Joash's reign in Judah and his repair of the temple.",
+   "where": "Jerusalem, about 835 to 796 BC. Joash, crowned as a boy, does right all the days Jehoiada the priest teaches him, though the high places remain. He orders the priests to use offerings to repair the temple, but years pass and nothing is fixed, so Jehoiada sets a chest with a hole in its lid by the altar. The money goes straight to carpenters and masons, who handle it so faithfully that no one checks their accounts. Later Joash strips the temple treasures to pay off Hazael of Syria, and his own servants assassinate him.",
+   "expect": [
+    "He did right as long as Jehoiada instructed him (verse 2), a hint of what happens after the priest dies.",
+    "A simple chest by the altar solves a long delay (verses 9 to 10).",
+    "Workers trusted without an audit because they dealt faithfully (verse 15).",
+    "Sacred treasures handed to a foreign king to buy peace (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    9,
+    11,
+    15,
+    18,
+    20
+   ],
+   "links": [
+    [
+     9,
+     10,
+     "2 Chronicles 24:8-10",
+     "Chronicles tells of the same chest and of the people rejoicing as they filled it."
+    ],
+    [
+     2,
+     2,
+     "2 Chronicles 24:17-22",
+     "After Jehoiada died, Joash turned to idols and had Jehoiada's son Zechariah stoned, which explains his murder."
+    ],
+    [
+     9,
+     10,
+     "Mark 12:41-42",
+     "Jesus watched people give at the temple treasury and honored a poor widow's two mites."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The narrator; kings Jehoahaz and Jehoash of Israel, and the dying Elisha.",
+   "to": "About Israel under Syrian oppression and the last acts of Elisha.",
+   "where": "Samaria, about 814 to 782 BC. Jehoahaz son of Jehu keeps the sins of Jeroboam, and Syria under Hazael crushes Israel until only a small force remains. When Jehoahaz pleads with the Lord, He sends a deliverer. Under his son Jehoash, the aged Elisha falls sick; the king weeps over him with the same cry Elisha once raised over Elijah. Elisha has him shoot an arrow of the Lord's deliverance and strike the ground, but he strikes only three times, so he will win only three victories. After Elisha's death, a dead man touching his bones revives. The Lord spares Israel for the covenant with Abraham, Isaac and Jacob.",
+   "expect": [
+    "Even a wicked king's plea is heard, and the Lord sends a saviour (verses 4 to 5).",
+    "The king's cry over Elisha, the chariot of Israel and its horsemen (verse 14).",
+    "The arrow of the Lord's deliverance, and a half-hearted response that limits the blessing (verses 17 to 19).",
+    "A dead man revives on touching Elisha's bones (verse 21)."
+   ],
+   "key": [
+    4,
+    5,
+    14,
+    17,
+    18,
+    19,
+    21,
+    23
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "2 Kings 2:12",
+     "Elisha had cried the very same words as Elijah was taken up."
+    ],
+    [
+     23,
+     23,
+     "1 Nephi 17:40",
+     "Nephi also says the Lord remembered His covenants with Abraham, Isaac and Jacob and delivered their children."
+    ],
+    [
+     23,
+     23,
+     "Exodus 2:24",
+     "The Lord remembered His covenant with the patriarchs when Israel groaned in Egypt as well."
+    ],
+    [
+     21,
+     21,
+     "Ezekiel 37:5",
+     "Ezekiel sees the Lord give breath and life to dry bones, a fuller picture of life from the dead."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator; King Amaziah of Judah, King Jehoash of Israel, and Jeroboam II.",
+   "to": "About Amaziah's reign, his foolish war with Israel, and Jeroboam II's restoration of Israel's borders.",
+   "where": "Judah and Israel, about 796 to 753 BC. Amaziah of Judah does right, though not like David. He punishes his father's murderers but spares their children, following the law of Moses. Proud after beating Edom, he challenges Jehoash of Israel, who answers with a fable of a thistle and a cedar. Amaziah will not listen, is captured, and Jerusalem's wall is broken and its temple treasure taken; he is later assassinated. In Israel, Jeroboam II, though evil, restores the northern borders as the prophet Jonah had foretold, because the Lord saw Israel's bitter affliction.",
+   "expect": [
+    "Children not punished for their fathers' sins, quoting the law (verse 6).",
+    "The thistle and the cedar: a parable warning against pride (verses 9 to 10).",
+    "Jonah son of Amittai, the same prophet of the book of Jonah, named here in history (verse 25).",
+    "The Lord saves Israel out of compassion, though its king is wicked (verses 26 to 27)."
+   ],
+   "key": [
+    3,
+    6,
+    9,
+    10,
+    25,
+    26,
+    27
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Deuteronomy 24:16",
+     "Amaziah follows this law: fathers and children each die only for their own sin."
+    ],
+    [
+     6,
+     6,
+     "Articles of Faith 1:2",
+     "Latter-day Saints likewise affirm that people are punished for their own sins, not another's."
+    ],
+    [
+     25,
+     25,
+     "Jonah 1:1",
+     "The prophet who foretold Jeroboam's victories is the same Jonah son of Amittai later sent to Nineveh."
+    ],
+    [
+     9,
+     11,
+     "Proverbs 16:18",
+     "Pride goes before destruction, as Amaziah's swollen heart led to his defeat."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, summarizing the royal chronicles.",
+   "to": "About Azariah (Uzziah) and Jotham of Judah, and five kings of Israel: Zachariah, Shallum, Menahem, Pekahiah and Pekah.",
+   "where": "Judah and Israel, about 792 to 732 BC. In Judah, Azariah, also called Uzziah, reigns fifty two years and does right, but the Lord strikes him with leprosy and his son Jotham governs for him; Jotham also does right. Israel, meanwhile, spirals downward after Jeroboam II: Zachariah, the last of Jehu's line, reigns six months before being murdered, Shallum lasts a month, and Menahem pays a huge tribute to Assyria. Pekahiah is killed by Pekah, and in Pekah's days Tiglath-pileser of Assyria takes Galilee and carries its people captive, the first great deportation.",
+   "expect": [
+    "King Azariah struck with leprosy and living in a separate house (verse 5); Chronicles explains why.",
+    "The end of Jehu's dynasty in the fourth generation, as the Lord had said (verse 12).",
+    "Kings in Israel rise and fall by murder, one after another (verses 10, 14, 25 and 30).",
+    "Assyria arrives: first tribute to Pul, then captives taken from Galilee and Naphtali (verses 19 and 29)."
+   ],
+   "key": [
+    3,
+    5,
+    12,
+    19,
+    29,
+    34,
+    37
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "2 Chronicles 26:16-21",
+     "Chronicles explains that Uzziah's leprosy came when he proudly burned incense in the temple, a priest's duty."
+    ],
+    [
+     7,
+     7,
+     "2 Nephi 16:1",
+     "Isaiah's great vision of the Lord came in the year King Uzziah died, as the Book of Mormon also records."
+    ],
+    [
+     8,
+     30,
+     "Hosea 8:4",
+     "Hosea, prophesying in these years, says Israel set up kings, but not by the Lord."
+    ],
+    [
+     29,
+     29,
+     "Matthew 4:15-16",
+     "The land of Naphtali and Galilee, the first taken captive, is where Jesus later brought great light."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, describing King Ahaz of Judah.",
+   "to": "About Ahaz, his alliance with Assyria and his changes to the temple.",
+   "where": "Jerusalem and Damascus, about 735 to 715 BC. Ahaz does not do right like David; he even makes his son pass through the fire, as the nations did. When Rezin of Syria and Pekah of Israel besiege Jerusalem, Ahaz calls himself the servant and son of Tiglath-pileser of Assyria and pays him with temple silver and gold. Assyria takes Damascus. Visiting there, Ahaz copies a pagan altar, has the priest Urijah build it in the temple, pushes aside the bronze altar, and strips the bronze stands and sea to please Assyria. Isaiah 7 tells how the prophet urged Ahaz to trust the Lord instead.",
+   "expect": [
+    "Ahaz makes his son pass through the fire (verse 3), a practice the law forbade.",
+    "Ahaz calls himself Assyria's servant and son rather than turning to the Lord (verse 7).",
+    "A foreign altar copied from Damascus replaces the Lord's bronze altar (verses 10 to 15).",
+    "The bronze sea taken off the twelve oxen (verse 17)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    14,
+    17
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "2 Nephi 17:1-4",
+     "Isaiah went out to tell Ahaz not to fear these two kings, a chapter Nephi copied onto the plates."
+    ],
+    [
+     5,
+     7,
+     "2 Nephi 17:14",
+     "In this crisis Isaiah offered Ahaz the sign of a virgin's son named Immanuel."
+    ],
+    [
+     3,
+     3,
+     "Leviticus 18:21",
+     "The law forbade letting children pass through the fire to Molech."
+    ],
+    [
+     10,
+     16,
+     "2 Chronicles 28:22-24",
+     "Chronicles adds that Ahaz sacrificed to the gods of Damascus and shut the doors of the temple."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, explaining why the northern kingdom fell.",
+   "to": "About Hoshea, the last king of Israel, the Assyrian conquest, and the people resettled in Samaria.",
+   "where": "Samaria, 722 to 721 BC. Hoshea, Israel's last king, stops paying tribute and seeks help from Egypt, so Assyria besieges Samaria for three years, takes it, and carries the people away to distant lands; these become the scattered ten tribes. The narrator pauses to explain why: Israel feared other gods, ignored the prophets and seers the Lord sent, made the calves, served Baal and sacrificed children, following Jeroboam's sin to the end. Assyria then settles foreign peoples in Samaria who fear the Lord while still serving their own gods, the roots of the later Samaritans.",
+   "expect": [
+    "Israel carried away to Assyria and the cities of the Medes (verse 6).",
+    "The Lord warned by all the prophets and seers, but they hardened their necks (verses 13 to 14).",
+    "Jeroboam's great sin traced to its end (verses 21 to 23).",
+    "New settlers fear the Lord yet serve their own gods (verses 33 and 41)."
+   ],
+   "key": [
+    6,
+    7,
+    13,
+    14,
+    18,
+    23,
+    33,
+    38
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "3 Nephi 17:4",
+     "The risen Lord said the lost tribes are not lost to the Father, who knows where He has taken them."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 110:11",
+     "Moses restored the keys for leading the ten tribes from the land of the north."
+    ],
+    [
+     6,
+     6,
+     "Articles of Faith 1:10",
+     "Latter-day Saints believe in the literal gathering of Israel and the restoration of the Ten Tribes."
+    ],
+    [
+     24,
+     33,
+     "John 4:9",
+     "The mixed people settled here became the Samaritans, with whom Jews of Jesus' day had no dealings."
+    ],
+    [
+     33,
+     33,
+     "Matthew 6:24",
+     "No one can serve two masters, yet these settlers tried to fear the Lord while serving their own gods."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator; King Hezekiah, and Rabshakeh, the Assyrian king's spokesman.",
+   "to": "About Hezekiah's reforms, and the Assyrian threat to Jerusalem.",
+   "where": "Judah, from about 715 BC to Sennacherib's invasion in 701 BC. Hezekiah does right like David: he removes the high places and even breaks up the bronze serpent of Moses, which people had begun to worship. No king of Judah trusted the Lord like him. The fall of Samaria is retold as a warning. When Sennacherib takes Judah's fortified cities, Hezekiah pays heavy tribute, but Assyria's officers still come to Jerusalem's wall. Rabshakeh mocks Hezekiah's trust in Egypt and in the Lord, shouting in Hebrew so the people will hear, and promising them a new land if they surrender.",
+   "expect": [
+    "The bronze serpent destroyed because it had become an idol named Nehushtan (verse 4).",
+    "He trusted in the Lord, with none like him before or after among Judah's kings (verse 5).",
+    "Rabshakeh's taunting question: what confidence is this in which you trust? (verse 19).",
+    "The people keep silent as their king commanded (verse 36)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    19,
+    30
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Numbers 21:8-9",
+     "Moses made the bronze serpent so the bitten could look and live; by Hezekiah's day it had become an idol."
+    ],
+    [
+     4,
+     4,
+     "Helaman 8:14-15",
+     "Nephi taught that the serpent Moses lifted up was a type of the Son of God, to whom we look and live."
+    ],
+    [
+     19,
+     24,
+     "2 Nephi 4:34",
+     "Nephi vows to trust the Lord, not the arm of flesh, the very choice Rabshakeh mocks."
+    ],
+    [
+     17,
+     25,
+     "Isaiah 36:4-6",
+     "Isaiah records Rabshakeh's speech almost word for word."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The narrator; Hezekiah in prayer, the prophet Isaiah, and Sennacherib's messengers.",
+   "to": "Hezekiah and Jerusalem, and through Isaiah's oracle, Sennacherib of Assyria.",
+   "where": "Jerusalem, 701 BC. Hezekiah tears his clothes, goes to the temple and sends to the prophet Isaiah, who tells him not to fear. When Sennacherib sends a threatening letter, Hezekiah spreads it before the Lord and prays that all kingdoms may know He alone is God. Isaiah answers with a poem: the virgin daughter of Zion laughs at Assyria, whose pride the Lord will turn back with a hook in its nose; a remnant will take root and bear fruit. That night the angel of the Lord strikes the Assyrian camp, Sennacherib goes home, and he is later killed by his own sons.",
+   "expect": [
+    "Hezekiah spreads the threatening letter before the Lord in the temple (verse 14).",
+    "His prayer asks deliverance so all the kingdoms of the earth may know the Lord (verse 19).",
+    "A remnant of Judah will take root downward and bear fruit upward (verses 30 to 31).",
+    "The Lord defends the city for His own sake and for David's (verses 34 to 35)."
+   ],
+   "key": [
+    6,
+    14,
+    15,
+    19,
+    20,
+    30,
+    34,
+    35
+   ],
+   "links": [
+    [
+     35,
+     36,
+     "Isaiah 37:35-36",
+     "Isaiah's book tells the same deliverance: the angel of the Lord strikes the Assyrian camp."
+    ],
+    [
+     21,
+     28,
+     "2 Nephi 20:12-13",
+     "Isaiah, quoted by Nephi, foretold that the Lord would punish the proud boasting of the king of Assyria."
+    ],
+    [
+     14,
+     20,
+     "2 Chronicles 32:20-21",
+     "Chronicles says Hezekiah and Isaiah prayed together, and the Lord sent an angel."
+    ],
+    [
+     30,
+     31,
+     "2 Kings 17:6",
+     "The northern tribes had been carried away; Judah's remnant is promised to take root again."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The narrator; King Hezekiah, the prophet Isaiah, and envoys from Babylon.",
+   "to": "Hezekiah, in his illness and in his pride.",
+   "where": "Jerusalem, about 702 BC, near the time of the Assyrian crisis. Isaiah tells the sick Hezekiah to set his house in order, for he will die. Hezekiah turns to the wall, prays and weeps, and before Isaiah leaves the court the Lord sends him back: fifteen more years and deliverance from Assyria. As a sign the shadow goes back ten steps on the stairway of Ahaz. Later, envoys from Babylon visit, and Hezekiah proudly shows them all his treasures. Isaiah foretells that everything will one day be carried to Babylon, and some of his descendants will serve in its palace.",
+   "expect": [
+    "The Lord's tender answer: I have heard your prayer, I have seen your tears (verse 5).",
+    "The shadow moves back ten steps as a sign (verses 9 to 11).",
+    "Hezekiah shows the Babylonians everything he owns (verses 13 to 15).",
+    "The first clear prophecy of exile to Babylon (verses 17 to 18), and Hezekiah's relief that peace will last in his own days (verse 19)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    11,
+    13,
+    17,
+    19
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Isaiah 38:1-5",
+     "Isaiah records the same illness, prayer and tears, with Hezekiah's song of thanks."
+    ],
+    [
+     9,
+     11,
+     "Helaman 12:14-15",
+     "Mormon writes that when the Lord lengthens the day it is the earth that moves, not the sun."
+    ],
+    [
+     17,
+     17,
+     "2 Kings 24:13",
+     "The treasures of the Lord's house and the king's house were carried to Babylon, as Isaiah said."
+    ],
+    [
+     18,
+     18,
+     "Daniel 1:3-4",
+     "Young men of Judah's royal line were taken to serve in the palace of Babylon's king."
+    ],
+    [
+     20,
+     20,
+     "2 Chronicles 32:30",
+     "Chronicles describes Hezekiah's channel bringing the Gihon spring's water into the city."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator; the Lord speaks through unnamed prophets.",
+   "to": "About Manasseh and his son Amon, kings of Judah.",
+   "where": "Jerusalem, about 697 to 640 BC. Manasseh, Hezekiah's son, reigns fifty five years and undoes his father's reforms: he rebuilds the high places, raises altars to Baal and the host of heaven inside the temple courts, sets up an Asherah image in the Lord's house, makes his son pass through the fire, and fills Jerusalem with innocent blood. He leads Judah to do worse than the nations the Lord drove out. Through His prophets the Lord declares He will wipe Jerusalem like a dish, as He did Samaria. Manasseh's son Amon continues the same way and is murdered by his servants, and young Josiah becomes king.",
+   "expect": [
+    "Altars to the host of heaven built inside the temple courts (verses 4 to 5).",
+    "An idol placed in the house where the Lord said He would put His name forever (verse 7).",
+    "The judgment: Jerusalem wiped as a man wipes a dish (verse 13).",
+    "Innocent blood filling Jerusalem from end to end (verse 16)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    7,
+    9,
+    12,
+    13,
+    16
+   ],
+   "links": [
+    [
+     1,
+     18,
+     "2 Chronicles 33:11-13",
+     "Chronicles adds that Manasseh, taken captive to Babylon, humbled himself, prayed and was restored."
+    ],
+    [
+     11,
+     15,
+     "2 Kings 24:3-4",
+     "Judah's later exile is traced to Manasseh's sins and the innocent blood he shed."
+    ],
+    [
+     11,
+     12,
+     "Jeremiah 15:4",
+     "Jeremiah also says the people would be scattered because of what Manasseh did in Jerusalem."
+    ],
+    [
+     12,
+     12,
+     "1 Samuel 3:11",
+     "The Lord used the same image of tingling ears for His judgment on Eli's house."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

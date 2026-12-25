@@ -1,0 +1,1293 @@
+{
+ "schema": 1,
+ "book": "2 Samuel",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of David's forty year reign: his rise to rule all Israel, the Lord's covenant with his house, his grievous sins, and the sorrows that followed in his family.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; drawn from records that 1 Chronicles 29:29 credits to Samuel, Nathan and Gad"
+   ],
+   [
+    "Covers",
+    "About 1010 to 970 BC, the reign of King David (5:4 to 5)"
+   ],
+   [
+    "Where",
+    "Hebron, then Jerusalem, with wars from Philistia to the Euphrates"
+   ],
+   [
+    "Length",
+    "24 chapters"
+   ]
+  ],
+  "setting": "In the Hebrew Bible, 1 and 2 Samuel were a single book; the Greek translators split it in two. Second Samuel opens just after Saul's death on Mount Gilboa. David is first anointed king over Judah at Hebron while Saul's son rules the north, and after seven years of civil war all the tribes make him king. He captures Jerusalem, brings the ark there, and receives the Lord's promise that his house and throne will last forever. Israel reaches its widest borders. Then, at the height of his power, David sins with Bathsheba and arranges Uriah's death. From that point the book traces the consequences Nathan foretold: rape and murder among his children, Absalom's revolt, and further rebellion. The closing chapters gather songs, lists of heroes and other episodes from across his reign. Much of this history is retold in 1 Chronicles 11 to 21, which leaves out most of David's failings.",
+  "themes": [
+   "The Lord's covenant with David's house, the root of the hope for a Messiah, the Son of David (7:12 to 16).",
+   "Covenant kindness kept across generations, as David honors his oath to Jonathan (9:1 to 7).",
+   "Sin and its lasting consequences, even for a man after God's own heart (12:9 to 12).",
+   "Real repentance and the mercy of God (12:13; 24:10 to 14).",
+   "Trusting the Lord to give the kingdom in His own way rather than seizing it by violence (1:14 to 16; 4:9 to 11).",
+   "The Lord as rock and deliverer of all who call on Him (22:2 to 3)."
+  ],
+  "structure": [
+   [
+    1,
+    4,
+    "David king in Hebron",
+    "David mourns Saul and Jonathan, is anointed over Judah, and the house of Saul weakens."
+   ],
+   [
+    5,
+    10,
+    "The kingdom established",
+    "David rules all Israel from Jerusalem, brings up the ark, receives the Lord's covenant and wins his wars."
+   ],
+   [
+    11,
+    12,
+    "David's great sin",
+    "Adultery with Bathsheba, the death of Uriah, Nathan's rebuke and David's repentance."
+   ],
+   [
+    13,
+    20,
+    "Trouble in David's house",
+    "Amnon and Tamar, Absalom's revenge and revolt, David's flight and return, and Sheba's rebellion."
+   ],
+   [
+    21,
+    24,
+    "Appendix: songs, heroes and a census",
+    "Episodes from across the reign, David's psalm and last words, his mighty men, and the threshing floor."
+   ]
+  ],
+  "expect": [
+   "An honest portrait: the book shows David's faith and greatness and his sins without hiding either.",
+   "Many passages have parallels in 1 Chronicles and the Psalms, worth reading side by side.",
+   "The Doctrine and Covenants adds that David's sin against Uriah cost him his exaltation (Doctrine and Covenants 132:39).",
+   "The last four chapters are not in time order; they collect material from different points in David's life."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator of 2 Samuel, with David's own lament for Saul and Jonathan.",
+   "to": "David and his men at Ziklag, an Amalekite messenger, and all Judah, who are taught the lament.",
+   "where": "Two days after returning to Ziklag, about 1010 BC, David hears that Saul and Jonathan have died on Mount Gilboa. An Amalekite claims he finished Saul off and hands David the crown, expecting a reward. Instead David mourns, fasts, and has the man executed for raising his hand against the Lord's anointed. Then David sings the Song of the Bow, one of the great laments of the Bible, honoring Saul as a fallen hero and Jonathan as a beloved brother. David's grief, not glee, marks the start of his reign.",
+   "expect": [
+    "The Amalekite's story, which differs from the account in 1 Samuel 31 and seems made up to win favor (verses 6 to 10).",
+    "David's mourning and fasting for Saul, Jonathan and the people of the Lord (verses 11 to 12).",
+    "The refrain How are the mighty fallen in David's lament (verses 19, 25 and 27).",
+    "David's tender words for Jonathan, whose love was wonderful to him (verse 26)."
+   ],
+   "key": [
+    4,
+    11,
+    12,
+    14,
+    19,
+    23,
+    26,
+    27
+   ],
+   "links": [
+    [
+     6,
+     10,
+     "1 Samuel 31:3-5",
+     "The narrator's account says Saul fell on his own sword, which suggests the Amalekite invented his part to gain a reward."
+    ],
+    [
+     14,
+     16,
+     "1 Samuel 24:6",
+     "David refused to harm the Lord's anointed even when Saul hunted him, so he will not reward anyone who did."
+    ],
+    [
+     18,
+     18,
+     "Joshua 10:13",
+     "The lost book of Jasher is cited for both Joshua's long day and David's Song of the Bow."
+    ],
+    [
+     11,
+     12,
+     "Mosiah 18:9",
+     "David and his men mourn with those that mourn, even for a king who had hunted them."
+    ],
+    [
+     26,
+     26,
+     "1 Samuel 18:1-3",
+     "David's lament remembers the covenant love that began when Jonathan's soul was knit with his."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, telling how David became king of Judah while Saul's house held the north.",
+   "to": "David and the men of Judah, the men of Jabesh-gilead, Abner and Ish-bosheth, and Joab, Abishai and Asahel.",
+   "where": "David asks the Lord where to go and is sent to Hebron, where the men of Judah anoint him king. He thanks the men of Jabesh-gilead for burying Saul. Meanwhile Abner, Saul's general, makes Saul's son Ish-bosheth king over the other tribes from Mahanaim across the Jordan. Civil war begins at the pool of Gibeon. In the chase, Abner reluctantly kills Joab's swift younger brother Asahel, which plants a blood feud. At dusk Abner asks whether the sword must devour forever, and Joab calls off the pursuit.",
+   "expect": [
+    "David inquiring of the Lord before moving to Hebron (verse 1).",
+    "Judah anointing David king, the second of his three anointings (verse 4).",
+    "Asahel's fatal pursuit of Abner, the seed of a later revenge (verses 18 to 23).",
+    "Abner's plea that the sword not devour forever between brothers (verse 26)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    11,
+    23,
+    26
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "1 Samuel 16:13",
+     "Samuel had anointed David privately years before; now Judah anoints him publicly as king."
+    ],
+    [
+     4,
+     7,
+     "1 Samuel 31:11-13",
+     "David honors the men of Jabesh-gilead for their brave recovery and burial of Saul's body."
+    ],
+    [
+     18,
+     23,
+     "2 Samuel 3:27",
+     "Joab later kills Abner in Hebron to avenge his brother Asahel."
+    ],
+    [
+     26,
+     28,
+     "Mormon 7:4",
+     "Abner's call to stop the killing echoes Mormon's last plea to lay down weapons and delight no more in bloodshed."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, telling how Abner turned to David and how Joab murdered him.",
+   "to": "David, his sons born in Hebron, Abner, Ish-bosheth, Michal and Phaltiel, and Joab.",
+   "where": "During a long war, David's house grows stronger while Saul's weakens. When Ish-bosheth accuses Abner over Saul's concubine, Abner angrily switches sides and offers to bring all Israel to David. David first demands the return of his wife Michal, and her second husband follows her weeping. Abner persuades the elders and is sent away from Hebron in peace. But Joab, still burning over Asahel, lures Abner back and kills him at the gate. David publicly mourns and fasts, declares his innocence, and admits that the sons of Zeruiah are too hard for him.",
+   "expect": [
+    "The house of David growing stronger and stronger (verse 1).",
+    "Abner recalling the Lord's promise to save Israel by David's hand (verses 9 to 10 and 17 to 18).",
+    "Joab's revenge killing at the gate of Hebron (verses 26 to 27).",
+    "David's lament and fasting that convince the people he had no part in it (verses 31 to 37)."
+   ],
+   "key": [
+    1,
+    10,
+    18,
+    21,
+    27,
+    28,
+    37,
+    39
+   ],
+   "links": [
+    [
+     27,
+     30,
+     "1 Kings 2:5-6",
+     "On his deathbed David charges Solomon to deal with Joab for shedding the blood of Abner in time of peace."
+    ],
+    [
+     13,
+     16,
+     "1 Samuel 25:44",
+     "Saul had given Michal to another man; David now demands her back, and her new husband follows her weeping."
+    ],
+    [
+     14,
+     14,
+     "1 Samuel 18:27",
+     "David reminds Ish-bosheth of the dangerous bride price he paid to marry Michal."
+    ],
+    [
+     2,
+     5,
+     "1 Chronicles 3:1-4",
+     "Chronicles also lists the six sons born to David in Hebron."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, telling of the murder of Ish-bosheth and David's response.",
+   "to": "Ish-bosheth, his captains Rechab and Baanah, Jonathan's lame son Mephibosheth, and David.",
+   "where": "With Abner dead, Ish-bosheth loses heart and all Israel is troubled. The narrator pauses to introduce Mephibosheth, Jonathan's son, lamed as a child when his nurse fled with him after the news from Jezreel. Two of Ish-bosheth's own captains then slip into his house at midday, kill him on his bed, and carry his head to David in Hebron expecting a reward. David, who has trusted the Lord to redeem him from every trouble, has them executed and gives Ish-bosheth's head an honorable burial. The way to the full kingdom is now open, but not by David's hand.",
+   "expect": [
+    "Mephibosheth's injury, explained here so his later story makes sense (verse 4).",
+    "The murderers calling their crime the Lord's vengeance (verse 8).",
+    "David's testimony that the Lord has redeemed his soul out of all adversity (verse 9).",
+    "David's refusal to profit from violence against Saul's house (verses 10 to 12)."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "2 Samuel 9:3",
+     "The lame son of Jonathan introduced here becomes the object of David's covenant kindness."
+    ],
+    [
+     9,
+     11,
+     "2 Samuel 1:14-16",
+     "David had already punished the Amalekite who claimed to kill Saul; he treats these killers the same way."
+    ],
+    [
+     11,
+     12,
+     "Alma 1:13-15",
+     "Like David, Alma refuses to let the murder of a righteous man go unpunished, lest that blood rest on the people."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator, telling of David's anointing over all Israel and the founding of Jerusalem as his capital.",
+   "to": "David, the elders of all the tribes, the Jebusites of Jerusalem, Hiram of Tyre, and the Philistines.",
+   "where": "About 1003 BC the elders of all Israel come to Hebron, make a covenant with David, and anoint him king over the whole nation. He then captures the stronghold of Zion from the Jebusites and makes Jerusalem, on the border between north and south, the City of David. Hiram king of Tyre sends cedar and builders for his palace, and David understands that the Lord has established him for Israel's sake. Twice the Philistines attack in the valley of Rephaim, and twice David asks the Lord, who gives victory, once by a sound of marching in the treetops.",
+   "expect": [
+    "The Lord's charge to David to feed my people Israel as a shepherd (verse 2).",
+    "The capture of the stronghold of Zion, now called the city of David (verses 7 to 9).",
+    "David seeing that the Lord exalted his kingdom for his people's sake, not his own (verse 12).",
+    "The sound of marching in the mulberry trees as the signal that the Lord goes before him (verses 23 to 24)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    7,
+    10,
+    12,
+    19,
+    24
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "1 Chronicles 11:1-3",
+     "Chronicles retells the covenant at Hebron and adds that it fulfilled the word of the Lord by Samuel."
+    ],
+    [
+     2,
+     2,
+     "John 21:16",
+     "The shepherd charge given to David is echoed when the risen Lord tells Peter to feed His sheep."
+    ],
+    [
+     7,
+     9,
+     "Moses 7:18-19",
+     "David's Zion becomes the city of God's people; Enoch's earlier Zion was a people of one heart and a City of Holiness."
+    ],
+    [
+     22,
+     25,
+     "1 Chronicles 14:13-16",
+     "Chronicles records the same second battle and the signal of a sound in the treetops."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 84:88",
+     "The Lord goes out before David's army, as He promises to go before the faces of His servants today."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator, telling how David brought the ark of the covenant to Jerusalem.",
+   "to": "David, Uzzah and Ahio, Obed-edom, the people of Israel, and Michal.",
+   "where": "David gathers Israel to bring the ark of God from Kiriath-jearim, here called Baale of Judah, to his new capital. They carry it on a new cart, as the Philistines once had, rather than on the shoulders of Levites as the law required. When the oxen stumble, Uzzah grabs the ark and dies, and a shaken David leaves it with Obed-edom, whose house is then blessed. Three months later David brings it up properly, with sacrifices, music and whole-hearted dancing. Michal despises him for it, and the chapter closes with that rift.",
+   "expect": [
+    "The new cart and Uzzah's death when he steadies the ark (verses 3 and 6 to 7).",
+    "The blessing on Obed-edom's household while the ark stays with him (verses 11 to 12).",
+    "David dancing before the Lord with all his might in a linen ephod (verse 14).",
+    "Michal despising David's worship, and his answer that it was before the Lord (verses 16 and 20 to 22)."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    11,
+    12,
+    14,
+    17,
+    21
+   ],
+   "links": [
+    [
+     6,
+     7,
+     "Doctrine and Covenants 85:8",
+     "The Lord uses Uzzah's act as a warning against anyone who reaches out to steady the ark of God."
+    ],
+    [
+     3,
+     3,
+     "Numbers 4:15",
+     "The law said the Kohathite Levites must carry the holy things and not touch them, lest they die."
+    ],
+    [
+     12,
+     15,
+     "1 Chronicles 15:13-15",
+     "Chronicles explains the second attempt succeeded because Levites carried the ark on poles as Moses commanded."
+    ],
+    [
+     6,
+     10,
+     "1 Chronicles 13:9-10",
+     "Chronicles gives a parallel account of Uzzah's death at the threshing floor."
+    ],
+    [
+     15,
+     17,
+     "Psalms 24:7-8",
+     "Many readers connect this psalm, calling the gates to open for the King of glory, with the ark's entry into Jerusalem."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Lord, speaking through the prophet Nathan, and David in his prayer of thanks.",
+   "to": "King David and his house, with a promise reaching to his descendants forever.",
+   "where": "Settled in his cedar palace in Jerusalem, about 1000 BC, David wants to build a house for the ark. Nathan first agrees, but that night the Lord turns the idea around: David will not build the Lord a house; the Lord will build David a house, a dynasty. A son of David will build the temple, and his throne will be established forever, with fatherly correction but never withdrawn mercy. David sits before the Lord and pours out a humble prayer of wonder. This covenant becomes the root of Israel's hope for a Messiah, the Son of David.",
+   "expect": [
+    "The play on the word house: a temple for God and a royal line for David (verses 5, 11 and 13).",
+    "The promise of a son whose throne is established forever, and of mercy that will not be removed (verses 12 to 16).",
+    "The words I will be his father, and he shall be my son, later applied to Jesus Christ (verse 14).",
+    "David's humble question Who am I, O Lord God, at the start of his prayer (verse 18)."
+   ],
+   "key": [
+    2,
+    8,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18
+   ],
+   "links": [
+    [
+     12,
+     16,
+     "Luke 1:32-33",
+     "Gabriel tells Mary that God will give Jesus the throne of His father David and His kingdom will have no end."
+    ],
+    [
+     14,
+     14,
+     "Hebrews 1:5",
+     "Hebrews applies I will be to him a Father, and he shall be to me a Son to Jesus Christ."
+    ],
+    [
+     16,
+     16,
+     "2 Nephi 19:7",
+     "Isaiah, quoted by Nephi, foresees a Messiah on David's throne whose peace and government never end."
+    ],
+    [
+     12,
+     13,
+     "1 Kings 8:20",
+     "Solomon, dedicating the temple, says the Lord has kept this promise to set David's son on the throne to build the house."
+    ],
+    [
+     12,
+     16,
+     "Acts 2:29-30",
+     "Peter teaches that David, as a prophet, knew God had sworn to raise up Christ from his line to sit on his throne."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, summarizing David's wars and the officers of his kingdom.",
+   "to": "David and the nations around Israel: Philistines, Moab, Zobah, Damascus, Hamath, Ammon, Amalek and Edom.",
+   "where": "This chapter gathers David's victories into one summary, likely covering many years. He subdues the Philistines, Moab and Edom, defeats the Aramean king Hadadezer as far as the Euphrates, and receives tribute from Hamath. Israel reaches the widest borders it will ever hold, close to the land promised to Abraham. David dedicates the captured gold, silver and bronze to the Lord, much of which will later go into the temple. Twice the refrain says the Lord preserved David wherever he went, and the chapter ends with David ruling with justice and a list of his officials.",
+   "expect": [
+    "The refrain that the Lord preserved David wherever he went (verses 6 and 14).",
+    "Captured treasure dedicated to the Lord rather than kept (verses 11 to 12).",
+    "David executing judgment and justice for all his people (verse 15).",
+    "The first list of David's royal officers, including Joab, Zadok and Benaiah (verses 16 to 18)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    11,
+    14,
+    15,
+    17
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Genesis 15:18",
+     "David's reach to the Euphrates echoes the borders the Lord promised to Abraham's seed."
+    ],
+    [
+     2,
+     14,
+     "Numbers 24:17-18",
+     "Balaam foresaw a scepter from Israel that would strike Moab and possess Edom, fulfilled in part in David's day."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 17:16",
+     "David disables most of the chariot horses, in keeping with the law that a king should not multiply horses."
+    ],
+    [
+     15,
+     15,
+     "Jeremiah 23:5",
+     "David's just rule becomes the pattern for the promised righteous Branch who will execute judgment and justice."
+    ],
+    [
+     1,
+     4,
+     "1 Chronicles 18:1-4",
+     "Chronicles gives a parallel summary of David's wars, with some differences in numbers."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, telling how David kept his covenant with Jonathan.",
+   "to": "David, Saul's former servant Ziba, and Jonathan's lame son Mephibosheth.",
+   "where": "Now secure in Jerusalem, David asks if anyone of Saul's house is left to whom he can show kindness for Jonathan's sake. Ziba points him to Mephibosheth, lame in both feet, living quietly in Lo-debar across the Jordan. Kings often wiped out rival families, so Mephibosheth comes in fear and calls himself a dead dog. Instead David restores Saul's lands to him, assigns Ziba's household to farm them, and seats Mephibosheth at the royal table like one of the king's own sons. The scene is a warm picture of covenant faithfulness and grace.",
+   "expect": [
+    "David seeking someone to receive the kindness of God for Jonathan's sake (verses 1 and 3).",
+    "Mephibosheth's fear and humility before the king (verses 6 to 8).",
+    "A place at the king's table continually, as one of his sons (verses 7, 11 and 13)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    7,
+    8,
+    11,
+    13
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "1 Samuel 20:14-15",
+     "Jonathan had asked David never to cut off his kindness from Jonathan's house; David now keeps that promise."
+    ],
+    [
+     9,
+     10,
+     "2 Samuel 16:1-4",
+     "Ziba later accuses Mephibosheth of disloyalty during Absalom's revolt in order to win the land for himself."
+    ],
+    [
+     11,
+     13,
+     "2 Samuel 19:24-30",
+     "Mephibosheth's own account later shows his gratitude for a seat at the king's table."
+    ],
+    [
+     7,
+     13,
+     "Luke 14:13-14",
+     "Jesus counsels inviting the lame to the feast without hope of repayment, as David does for Mephibosheth."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator, telling of the war with Ammon and its Aramean allies.",
+   "to": "David, Hanun king of Ammon, Joab and Abishai, and the Syrian armies of Hadarezer.",
+   "where": "When the Ammonite king Nahash dies, David sends envoys to comfort his son Hanun. Hanun's princes suspect spying, so he humiliates the envoys by shaving half their beards and cutting their robes. Knowing David will respond, Ammon hires Aramean armies. Joab, caught between two forces outside Rabbah, splits his troops with Abishai and urges courage for the people and the cities of God. Both enemy armies flee, and when Hadarezer brings more troops, David himself defeats them at Helam. This war sets the scene for the next chapter.",
+   "expect": [
+    "Kindness misread as spying, and the insult to David's envoys (verses 2 to 4).",
+    "David's care for his shamed men, letting them wait at Jericho until their beards grow (verse 5).",
+    "Joab's charge to be of good courage and leave the outcome to the Lord (verse 12)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    9,
+    11,
+    12,
+    18,
+    19
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "1 Samuel 11:1-2",
+     "Hanun's father Nahash was the cruel Ammonite king Saul defeated, though he apparently later treated David kindly."
+    ],
+    [
+     1,
+     5,
+     "1 Chronicles 19:1-5",
+     "Chronicles tells the same story of the insult to David's envoys."
+    ],
+    [
+     12,
+     12,
+     "Alma 46:12",
+     "Joab rallies his men for their people and the cities of their God, much as Moroni rallies the Nephites with the title of liberty."
+    ],
+    [
+     16,
+     19,
+     "2 Samuel 8:3-5",
+     "Hadarezer of Zobah, defeated earlier, is beaten again and his allies make peace with Israel."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator, telling without softening of David's sins with Bathsheba and against Uriah.",
+   "to": "David, Bathsheba, her husband Uriah the Hittite, and Joab.",
+   "where": "In spring, when kings go out to war, David stays home in Jerusalem while Joab besieges Rabbah of Ammon. From his roof David sees Bathsheba, sends for her, and lies with her, and she conceives. He calls her husband Uriah home from the front to cover the sin, but Uriah, loyal to the army and the ark, will not go home to his wife. David then sends Uriah back carrying his own death order, and Joab places him where he will be killed. David marries the widow. The chapter's last line is the turning point of his life: what David did displeased the Lord.",
+   "expect": [
+    "David staying behind when kings go out to battle (verse 1).",
+    "One sin leading to another: adultery, deception and then murder (verses 4, 8 and 15).",
+    "Uriah's integrity, refusing comfort while the ark and army are in tents (verse 11).",
+    "The quiet verdict that the thing David had done displeased the Lord (verse 27)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    11,
+    15,
+    17,
+    25,
+    27
+   ],
+   "links": [
+    [
+     14,
+     17,
+     "Doctrine and Covenants 132:39",
+     "The Lord reveals that in the case of Uriah and his wife David sinned and fell from his exaltation."
+    ],
+    [
+     2,
+     4,
+     "Matthew 5:27-28",
+     "David's fall began with a look; Jesus teaches that adultery begins in the heart."
+    ],
+    [
+     4,
+     17,
+     "Alma 39:5",
+     "Alma ranks sexual sin as most serious next to shedding innocent blood; David committed both."
+    ],
+    [
+     20,
+     21,
+     "Judges 9:53",
+     "Joab expects David to recall how Abimelech died when a woman dropped a millstone from a wall."
+    ],
+    [
+     27,
+     27,
+     "Matthew 1:6",
+     "Matthew's genealogy of Jesus names Solomon's mother as the one who had been Uriah's wife."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The prophet Nathan, sent by the Lord, and David in his repentance and grief.",
+   "to": "King David, Bathsheba and their children, and the people of Rabbah.",
+   "where": "The Lord sends Nathan to David with a parable about a rich man who takes a poor man's only lamb. David angrily condemns the man, and Nathan answers, Thou art the man. The Lord declares that the sword will never leave David's house and that evil will rise from his own family. David confesses at once, and Nathan says he will not die, but the child born of the sin falls sick. David fasts and pleads, and when the child dies he worships and accepts it. Solomon is born, loved by the Lord. Meanwhile Rabbah falls to Joab and David.",
+   "expect": [
+    "Nathan's parable of the ewe lamb, which leads David to pass judgment on himself (verses 1 to 7).",
+    "The consequences announced: the sword never departing from his house and evil from his own family (verses 10 to 12).",
+    "David's simple confession, I have sinned against the Lord (verse 13).",
+    "David's hope that he will go to the child, though the child will not return to him (verses 22 to 23)."
+   ],
+   "key": [
+    5,
+    7,
+    9,
+    10,
+    13,
+    20,
+    23,
+    24
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Psalms 51:1-4",
+     "Tradition ties this psalm to Nathan's visit; it is David's plea for mercy and cleansing after his sin."
+    ],
+    [
+     11,
+     12,
+     "2 Samuel 16:21-22",
+     "Nathan's warning about David's wives being taken in the sight of all Israel is fulfilled by Absalom on the palace roof."
+    ],
+    [
+     6,
+     6,
+     "Exodus 22:1",
+     "David's demand for fourfold repayment follows the law for a stolen sheep."
+    ],
+    [
+     22,
+     23,
+     "Doctrine and Covenants 137:10",
+     "David's hope to go to his child is answered by the revelation that children who die before accountability are saved."
+    ],
+    [
+     9,
+     13,
+     "Doctrine and Covenants 132:39",
+     "The Lord later explains that David's sin against Uriah cost him his exaltation, showing the lasting weight of these acts."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The narrator, telling how sin and violence entered David's own family.",
+   "to": "David's children Amnon, Tamar and Absalom, their cousin Jonadab, and the king himself.",
+   "where": "Nathan's warning begins to unfold. David's eldest son Amnon, advised by his crafty cousin Jonadab, pretends to be sick and forces his half sister Tamar, then hates her and throws her out. Tamar tears her royal robe and lives desolate in Absalom's house. David is angry but does nothing. Two years later Absalom invites the king's sons to a sheepshearing feast and has Amnon killed. A false report says all the princes are dead, and David grieves. Absalom flees to his grandfather's kingdom of Geshur for three years while David longs for him.",
+   "expect": [
+    "Tamar's courageous pleas, which Amnon refuses to hear (verses 12 to 13 and 16).",
+    "Amnon's lust turning to hatred once he has done the wrong (verse 15).",
+    "David's anger without action, which leaves Absalom to take revenge (verses 21 to 22).",
+    "The king's grief and longing for Absalom in exile (verses 37 to 39)."
+   ],
+   "key": [
+    1,
+    12,
+    14,
+    15,
+    19,
+    21,
+    22,
+    28
+   ],
+   "links": [
+    [
+     10,
+     22,
+     "2 Samuel 12:10",
+     "This is the first fulfillment of Nathan's word that the sword would not depart from David's house."
+    ],
+    [
+     11,
+     14,
+     "Leviticus 18:9",
+     "The law of Moses forbade relations with a half sister, the folly Tamar begs Amnon not to commit in Israel."
+    ],
+    [
+     19,
+     20,
+     "Jacob 2:31",
+     "The Lord hears the sorrow of daughters wronged by men's wickedness, as Tamar's cries are heard here."
+    ],
+    [
+     14,
+     29,
+     "Genesis 34:2",
+     "Like Dinah's story, a violated sister leads to a brother's violent revenge."
+    ],
+    [
+     18,
+     18,
+     "Genesis 37:3",
+     "Tamar's robe of many colors, worn by the king's virgin daughters, recalls the coat Jacob gave Joseph."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator, telling how Joab arranged Absalom's return.",
+   "to": "David, Joab, a wise woman from Tekoa, and Absalom.",
+   "where": "Joab sees that David's heart is turned toward his exiled son, so he sends a wise woman from Tekoa with a made up case. She claims her family wants to execute her only surviving son for killing his brother, which would wipe out her husband's name. David promises protection, and she turns his ruling back on him: why will the king not bring home his own banished son? David sees Joab's hand in it but allows Absalom to return, though not to see his face. After two years Absalom forces the issue by burning Joab's field, and David finally receives and kisses him.",
+   "expect": [
+    "The second time in two chapters that a story leads David to judge his own case (verses 4 to 13).",
+    "The woman's line that God devises means so that His banished are not cast out from Him (verse 14).",
+    "Absalom's striking beauty and heavy hair, details that matter later (verses 25 to 26).",
+    "A half reconciliation: home but not seen, then a formal kiss (verses 24, 28 and 33)."
+   ],
+   "key": [
+    1,
+    11,
+    13,
+    14,
+    21,
+    24,
+    25,
+    33
+   ],
+   "links": [
+    [
+     4,
+     13,
+     "2 Samuel 12:1-7",
+     "Like Nathan's parable, the woman's story leads David to rule on a case that turns out to be his own."
+    ],
+    [
+     14,
+     14,
+     "Alma 42:14-15",
+     "The woman's words about God bringing back the banished point to the plan of mercy that rescues those cut off."
+    ],
+    [
+     33,
+     33,
+     "Luke 15:20",
+     "The father's kiss for a returning son recalls the prodigal, though here the welcome is guarded and late."
+    ],
+    [
+     7,
+     11,
+     "Numbers 35:19",
+     "The woman appeals against the avenger of blood, whose duty under the law of Moses was to slay a killer."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, telling of Absalom's rebellion and David's flight from Jerusalem.",
+   "to": "Absalom, David and his household, Ittai the Gittite, Zadok and Abiathar with the ark, Ahithophel, and Hushai.",
+   "where": "For years Absalom stands at the city gate, promising justice to everyone with a complaint and kissing them instead of letting them bow. He steals the hearts of Israel, then goes to Hebron and has himself proclaimed king, joined by David's wise counselor Ahithophel. David flees Jerusalem rather than fight in the city. Loyal friends follow, including the foreigner Ittai. David sends the ark back with Zadok, trusting the Lord to restore him if He wills, and climbs the Mount of Olives barefoot and weeping. He sends Hushai back to undo Ahithophel's counsel.",
+   "expect": [
+    "Absalom stealing the hearts of the men of Israel with flattery at the gate (verses 2 to 6).",
+    "The loyalty of Ittai, a foreigner who vows to stay with David in life or death (verses 19 to 21).",
+    "David sending the ark back and placing himself in the Lord's hands (verses 25 to 26).",
+    "David weeping as he climbs the Mount of Olives (verse 30)."
+   ],
+   "key": [
+    6,
+    12,
+    14,
+    21,
+    25,
+    26,
+    30,
+    31
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Mosiah 27:9",
+     "Like Absalom, the young Alma worked against the kingdom by stealing away the hearts of the people."
+    ],
+    [
+     23,
+     30,
+     "John 18:1",
+     "David crosses the brook Kidron and climbs Olivet in sorrow; Jesus later crosses the same brook to Gethsemane."
+    ],
+    [
+     25,
+     26,
+     "Matthew 26:39",
+     "David accepts whatever the Lord wills, a faint foreshadowing of the Savior's not as I will, but as thou wilt."
+    ],
+    [
+     19,
+     21,
+     "Ruth 1:16",
+     "Ittai's pledge to stay with David wherever he goes echoes Ruth's loyalty to Naomi."
+    ],
+    [
+     13,
+     14,
+     "Psalms 3:1-2",
+     "Tradition ties this psalm to David's flight from Absalom, when many rose against him."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, following David in flight and Absalom taking Jerusalem.",
+   "to": "David, Ziba, Shimei of Saul's family, Abishai, Hushai, Absalom and Ahithophel.",
+   "where": "Just past the top of the Mount of Olives, Ziba meets the fleeing king with supplies and claims Mephibosheth is hoping to regain Saul's throne, and David hastily gives Ziba all his master's land. At Bahurim, Shimei of Saul's family curses David as a man of blood and throws stones. Abishai wants to behead him, but David accepts the cursing as possibly from the Lord and hopes for mercy. In Jerusalem, Hushai wins Absalom's trust, and Ahithophel advises Absalom to take David's concubines publicly on the palace roof, a deliberate break that fulfills Nathan's warning.",
+   "expect": [
+    "Ziba's claim against Mephibosheth, later shown to be false (verses 1 to 4).",
+    "David's meekness under Shimei's curses, hoping the Lord will requite him good (verses 10 to 12).",
+    "Hushai's careful words of loyalty to Absalom (verses 16 to 19).",
+    "Ahithophel's counsel, so trusted it was treated like an answer from God (verses 21 to 23)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    10,
+    11,
+    12,
+    22,
+    23
+   ],
+   "links": [
+    [
+     21,
+     22,
+     "2 Samuel 12:11-12",
+     "Absalom's act on the roof fulfills Nathan's word that David's wives would be taken in the sight of all."
+    ],
+    [
+     10,
+     12,
+     "Doctrine and Covenants 121:7-8",
+     "David bears insult hoping God will turn it to good, as the Lord promised Joseph Smith in Liberty Jail."
+    ],
+    [
+     5,
+     13,
+     "2 Samuel 19:18-23",
+     "When David returns, Shimei begs forgiveness and David spares him."
+    ],
+    [
+     5,
+     8,
+     "1 Kings 2:8-9",
+     "On his deathbed David reminds Solomon of Shimei's grievous curse on this day."
+    ],
+    [
+     1,
+     4,
+     "2 Samuel 9:9-10",
+     "David once made Ziba a servant to Mephibosheth; now Ziba turns that arrangement to his own advantage."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, telling how the Lord defeated Ahithophel's counsel.",
+   "to": "Absalom, Ahithophel, Hushai, the priests' sons Jonathan and Ahimaaz, David, and friends who feed him at Mahanaim.",
+   "where": "Ahithophel advises Absalom to strike that very night with twelve thousand men while David is tired, killing only the king. It is sound advice, but Hushai, David's secret friend, persuades Absalom to wait and gather all Israel instead. The narrator explains that the Lord had appointed this to bring evil on Absalom, an answer to David's prayer. Messengers hide in a well to carry the warning, and David crosses the Jordan to Mahanaim. Ahithophel, his counsel rejected, goes home and hangs himself. Generous friends from Gilead bring food to the weary king.",
+   "expect": [
+    "Two counsels set side by side: Ahithophel's swift strike and Hushai's grand delay (verses 1 to 13).",
+    "The key verse explaining that the Lord defeated the good counsel of Ahithophel (verse 14).",
+    "A woman hiding the messengers in a well under spread grain (verses 18 to 20).",
+    "Barzillai and others meeting David's hungry, weary people with food and beds (verses 27 to 29)."
+   ],
+   "key": [
+    2,
+    7,
+    11,
+    14,
+    16,
+    22,
+    23,
+    29
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "2 Samuel 15:31",
+     "David had prayed for Ahithophel's counsel to be turned to foolishness; this verse shows the Lord answering."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 3:1",
+     "Ahithophel's skill cannot overturn the Lord's purpose, for the designs of God cannot be frustrated."
+    ],
+    [
+     23,
+     23,
+     "Matthew 27:5",
+     "Like Ahithophel, the betrayer Judas later went out and hanged himself."
+    ],
+    [
+     27,
+     29,
+     "Matthew 25:35",
+     "Barzillai and others feed the hungry, thirsty king and his people, the service Jesus counts as done to Him."
+    ],
+    [
+     18,
+     20,
+     "Joshua 2:6",
+     "As Rahab hid Joshua's spies on her roof, a woman of Bahurim hides David's messengers in a well."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator, telling of the battle in the forest and the death of Absalom.",
+   "to": "David, his commanders Joab, Abishai and Ittai, Absalom, and the runners Ahimaaz and Cushi.",
+   "where": "At Mahanaim, David organizes his army in three companies, but his men insist he stay behind in the city. As they march out, he publicly charges his commanders to deal gently with Absalom. The battle in the forest of Ephraim crushes Absalom's army, and the rough woods kill more than the sword. Absalom's head catches in an oak as his mule runs on, and Joab, ignoring the king's order, drives darts into his heart. Two runners race back with news. When David learns his son is dead, he climbs to the room over the gate and weeps, wishing he had died in Absalom's place.",
+   "expect": [
+    "David's charge to deal gently with the young man Absalom (verse 5).",
+    "Absalom caught between heaven and earth in the oak (verse 9).",
+    "Joab disobeying the king and killing Absalom (verse 14).",
+    "David's lament, O my son Absalom, wishing he had died for him (verse 33)."
+   ],
+   "key": [
+    3,
+    5,
+    8,
+    9,
+    14,
+    18,
+    32,
+    33
+   ],
+   "links": [
+    [
+     33,
+     33,
+     "Romans 5:8",
+     "David wishes he could have died for a rebellious son; Christ did die for us while we were yet sinners."
+    ],
+    [
+     33,
+     33,
+     "Doctrine and Covenants 18:11",
+     "What David could only long to do, the Redeemer did: He suffered death so that all might repent and come to Him."
+    ],
+    [
+     9,
+     9,
+     "2 Samuel 14:26",
+     "Absalom was famous for his heavy hair; here his head catches in the branches of an oak."
+    ],
+    [
+     33,
+     33,
+     "2 Samuel 19:1-6",
+     "David's grief turns the victory into mourning until Joab sternly rebukes him."
+    ],
+    [
+     18,
+     18,
+     "2 Samuel 14:27",
+     "Absalom set up a pillar because he had no son to keep his name, though an earlier verse lists three sons, who perhaps died young."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The narrator, telling of David's return to Jerusalem after Absalom's death.",
+   "to": "David, Joab, the tribes of Judah and Israel, Shimei, Ziba, Mephibosheth and Barzillai.",
+   "where": "David's grief turns the victory into shame until Joab bluntly warns him that he will lose his army, and the king takes his seat at the gate. The tribes debate bringing him back, and David woos Judah, even promising Absalom's general Amasa the command in place of Joab. At the Jordan he meets three men from his flight: Shimei begs forgiveness and is spared, Mephibosheth explains Ziba's deceit and humbly gives up the land, and aged Barzillai declines a place at court and sends his son instead. The chapter ends with Israel and Judah quarreling over who has more right to the king.",
+   "expect": [
+    "Joab's hard rebuke that David loves his enemies and hates his friends (verses 5 to 7).",
+    "David sparing Shimei on the day of his return (verses 18 to 23).",
+    "Mephibosheth's unwashed loyalty and grateful humility (verses 24 to 30).",
+    "Barzillai's gracious refusal of reward at eighty years old (verses 32 to 37)."
+   ],
+   "key": [
+    4,
+    6,
+    7,
+    14,
+    22,
+    23,
+    28,
+    30
+   ],
+   "links": [
+    [
+     18,
+     23,
+     "Doctrine and Covenants 64:9-10",
+     "David forgives the man who cursed him, as the Lord requires His people to forgive all men."
+    ],
+    [
+     31,
+     39,
+     "1 Kings 2:7",
+     "On his deathbed David asks Solomon to keep showing kindness to Barzillai's sons for helping him in his flight."
+    ],
+    [
+     24,
+     30,
+     "2 Samuel 16:1-4",
+     "Mephibosheth's account here answers Ziba's earlier accusation against him."
+    ],
+    [
+     41,
+     43,
+     "1 Kings 12:16",
+     "The quarrel between Judah and the other tribes foreshadows the later split of the kingdom."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The narrator, telling of Sheba's revolt and Joab's return to power.",
+   "to": "Sheba son of Bichri, David's concubines, Amasa, Joab and Abishai, and a wise woman of Abel.",
+   "where": "Building on the tribal quarrel, Sheba, a Benjamite, sounds the trumpet and calls Israel to abandon David, and the northern tribes follow him while Judah stays loyal. Back in Jerusalem David provides for the concubines Absalom had shamed but lives apart from them. He sends Amasa to muster Judah, but Amasa is slow, and when they meet at Gibeon Joab greets him with a kiss and kills him with a hidden sword. Joab corners Sheba in the town of Abel, where a wise woman negotiates peace: Sheba's head is thrown over the wall and the city is spared.",
+   "expect": [
+    "Sheba's cry that Israel has no part in David, a phrase that will return (verse 1).",
+    "Joab's treacherous greeting and murder of Amasa (verses 9 to 10).",
+    "The wise woman of Abel, a peacemaker who saves her city (verses 16 to 22).",
+    "A second list of David's officials, with Joab again over the army (verses 23 to 26)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    16,
+    19,
+    22
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "1 Kings 12:16",
+     "Sheba's words are echoed almost exactly when the northern tribes break away from Rehoboam."
+    ],
+    [
+     9,
+     10,
+     "1 Kings 2:32",
+     "Solomon later names Abner and Amasa as two men better than Joab whom he killed with the sword."
+    ],
+    [
+     9,
+     10,
+     "Matthew 26:49",
+     "Joab kills Amasa under cover of a brotherly kiss, as Judas later betrays Jesus with a kiss."
+    ],
+    [
+     16,
+     22,
+     "Matthew 5:9",
+     "The wise woman of Abel makes peace and saves a city in Israel, blessed work Jesus later praises."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator, beginning an appendix of episodes from across David's reign.",
+   "to": "David, the Gibeonites, Saul's descendants, Rizpah, and David's warriors who fought Philistine giants.",
+   "where": "The last four chapters of 2 Samuel collect stories not in time order. First, a three year famine is traced to Saul's breaking of Israel's ancient oath to the Gibeonites. At the Gibeonites' demand David hands over seven of Saul's descendants, sparing Jonathan's son because of his own oath. Rizpah, mother of two of them, guards their bodies for months, and her devotion moves David to give Saul and Jonathan an honorable family burial, after which the land is healed. The chapter closes with David's men killing four Philistine giants of Gath.",
+   "expect": [
+    "A famine linked to a broken oath from Joshua's day (verses 1 to 2).",
+    "Mephibosheth spared because of David's oath to Jonathan (verse 7).",
+    "Rizpah's long, silent vigil over her sons (verse 10).",
+    "This is a hard passage; the text reports what was done to end the famine without fully explaining it (verses 6 to 9)."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    10,
+    12,
+    14,
+    17
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Joshua 9:19-20",
+     "Israel's leaders had sworn by the Lord to let the Gibeonites live; Saul's attack broke that oath."
+    ],
+    [
+     7,
+     7,
+     "1 Samuel 20:42",
+     "David spares Mephibosheth because of the covenant sworn before the Lord with Jonathan."
+    ],
+    [
+     12,
+     14,
+     "1 Samuel 31:11-13",
+     "The men of Jabesh-gilead had rescued and buried Saul's bones; David now gives them a family tomb."
+    ],
+    [
+     19,
+     19,
+     "1 Chronicles 20:5",
+     "Chronicles clarifies that Elhanan killed Lahmi, the brother of Goliath."
+    ],
+    [
+     1,
+     1,
+     "Helaman 11:4-5",
+     "In the Book of Mormon too, a famine turns people back to the Lord and stops greater destruction."
+    ]
+   ]
+  },
+  "22": {
+   "who": "David, singing a psalm of thanks to the Lord.",
+   "to": "The Lord, his rock and deliverer, praised before all Israel and the nations.",
+   "where": "This song, nearly the same as Psalm 18, is set on the day the Lord delivered David from all his enemies and from Saul. It looks back over his whole life. David pictures himself drowning in waves of death until the Lord comes down in storm, thunder and lightning to draw him out of many waters. He speaks of keeping the Lord's ways and of a God who shows Himself merciful to the merciful. He ends praising the Lord as the rock of his salvation who shows mercy to His anointed and to David's seed forever, tying back to the covenant of chapter 7.",
+   "expect": [
+    "A string of titles for God: rock, fortress, deliverer, shield, high tower (verses 2 to 3).",
+    "The Lord coming down in storm to rescue one who called on Him (verses 7 to 17).",
+    "God's dealings mirroring our own: merciful with the merciful, pure with the pure (verses 26 to 27).",
+    "The closing promise of mercy to the Lord's anointed and his seed forever (verse 51)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    17,
+    26,
+    29,
+    31,
+    51
+   ],
+   "links": [
+    [
+     1,
+     51,
+     "Psalms 18:1-3",
+     "The same song appears in the Psalms with small differences, showing it was used in Israel's worship."
+    ],
+    [
+     2,
+     3,
+     "Helaman 5:12",
+     "David's rock is named in the Book of Mormon as the rock of our Redeemer, who is Christ, the sure foundation."
+    ],
+    [
+     47,
+     47,
+     "2 Nephi 4:30",
+     "Nephi's own psalm praises God as the rock of his salvation, much as David does."
+    ],
+    [
+     50,
+     50,
+     "Romans 15:9",
+     "Paul quotes David's vow to praise God among the nations as a sign that the Gentiles would glorify God."
+    ],
+    [
+     51,
+     51,
+     "2 Samuel 7:16",
+     "The closing line recalls the Lord's covenant to establish David's house and throne forever."
+    ]
+   ]
+  },
+  "23": {
+   "who": "David, in his last inspired words, and then the narrator listing his mighty men.",
+   "to": "Israel and its future rulers, and the honor roll of David's bravest warriors.",
+   "where": "Near the end of his life, perhaps about 970 BC, David speaks as the anointed one and the sweet psalmist of Israel, saying the Spirit of the Lord spoke through him. A ruler who governs justly in the fear of God, he says, is like sunrise on a cloudless morning and grass after rain. Though his house has not always been right with God, the Lord has made an everlasting covenant with him. The rest of the chapter honors David's mighty men: the Three, Abishai, Benaiah, and the Thirty. The list ends, quietly and pointedly, with Uriah the Hittite.",
+   "expect": [
+    "David's witness that the Spirit of the Lord spoke by him (verse 2).",
+    "The picture of a just ruler as morning light and grass after rain (verses 3 to 4).",
+    "The everlasting covenant, ordered in all things and sure (verse 5).",
+    "Water from the well of Bethlehem poured out to the Lord because it cost men's lives (verses 15 to 17)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    15,
+    16,
+    39
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Doctrine and Covenants 68:4",
+     "David says the Lord's word was on his tongue; the Lord teaches that what His servants speak when moved by the Holy Ghost is scripture."
+    ],
+    [
+     3,
+     4,
+     "Doctrine and Covenants 98:10",
+     "David's ideal of rulers who govern justly in the fear of God matches the Lord's counsel to seek out honest, wise and good leaders."
+    ],
+    [
+     4,
+     4,
+     "Malachi 4:2",
+     "David's image of the just ruler as sunrise points ahead to the Sun of righteousness rising with healing."
+    ],
+    [
+     15,
+     17,
+     "1 Chronicles 11:17-19",
+     "Chronicles also tells how David poured out the water his men risked their lives to bring."
+    ],
+    [
+     39,
+     39,
+     "2 Samuel 11:3",
+     "Uriah, the last name among the mighty men, is the loyal soldier David wronged; Eliam son of Ahithophel in verse 34 may be Bathsheba's father."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The narrator, telling of David's census, the plague, and the purchase of the threshing floor.",
+   "to": "David, Joab, the prophet Gad, the people of Israel, the destroying angel, and Araunah the Jebusite.",
+   "where": "Late in his reign David orders a count of Israel's fighting men, over Joab's protest; the parallel in 1 Chronicles 21 says Satan provoked it. After nine months the count is done, and David's heart smites him. Through the prophet Gad the Lord offers three punishments, and David chooses to fall into the Lord's hands because His mercies are great. A plague strikes until the Lord stops the angel at the threshing floor of Araunah in Jerusalem. David asks that the punishment fall on him rather than the people, then buys the site and offers sacrifice, refusing to give what cost him nothing. That spot later becomes the temple mount.",
+   "expect": [
+    "Joab's warning against the census and David's insistence (verses 3 to 4).",
+    "David's heart smiting him and his quick confession (verse 10).",
+    "Choosing the hand of the Lord, whose mercies are great, over the hand of man (verse 14).",
+    "David's refusal to offer the Lord something that cost him nothing (verse 24)."
+   ],
+   "key": [
+    1,
+    10,
+    14,
+    16,
+    17,
+    18,
+    24,
+    25
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Chronicles 21:1",
+     "Chronicles says Satan provoked the census, helping explain the hard wording of this verse."
+    ],
+    [
+     18,
+     25,
+     "2 Chronicles 3:1",
+     "Solomon builds the temple on Mount Moriah at this very threshing floor, bought by David."
+    ],
+    [
+     1,
+     15,
+     "Exodus 30:12",
+     "The law required a ransom for each soul when Israel was counted, lest a plague come among them."
+    ],
+    [
+     24,
+     24,
+     "Omni 1:26",
+     "David will not offer what costs him nothing; Amaleki invites us to offer our whole souls to Christ."
+    ],
+    [
+     17,
+     17,
+     "John 10:11",
+     "David asks that the blow fall on him instead of the sheep, a shepherd's instinct fulfilled in the Good Shepherd who gives His life."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

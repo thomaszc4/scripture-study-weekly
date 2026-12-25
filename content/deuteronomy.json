@@ -1,18 +1,1777 @@
 {
  "schema": 1,
  "book": "Deuteronomy",
- "overview": null,
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Moses' farewell sermons on the plains of Moab: remember what the Lord has done, love Him with all your heart, and choose life as you enter the promised land.",
+  "facts": [
+   [
+    "Speaker",
+    "Moses (1:1), with a closing account of his death (34)"
+   ],
+   [
+    "When",
+    "Traditionally the fortieth year after the Exodus (1:3), often dated about 1400 BC"
+   ],
+   [
+    "Where",
+    "The plains of Moab, east of the Jordan across from Jericho (1:5)"
+   ],
+   [
+    "Length",
+    "34 chapters"
+   ]
+  ],
+  "setting": "Forty years after the Exodus, the generation that refused to enter Canaan has died, and their children are camped east of the Jordan. Moses, now 120 years old and forbidden to cross over, gathers them for a series of farewell addresses. He retells their history, repeats the Ten Commandments, explains the law they will live by in the land, and renews the covenant before handing leadership to Joshua. The name Deuteronomy comes from Greek words meaning a second law, or a copy of the law, though the book is really a preaching of the law to a new generation. Many scholars think it reached its final form later, and it is often linked with the book of the law found in the temple in King Josiah's day (2 Kings 22). Jesus quoted it more than almost any other book, and Book of Mormon prophets cite its promise of a prophet like Moses.",
+  "themes": [
+   "The Shema: the Lord is one, and Israel is to love Him with all heart, soul and might (6:4 to 5).",
+   "Remember and do not forget the Lord, especially in prosperity (8:2, 11 to 18).",
+   "Chosen by love and covenant, not by merit or size (7:7 to 8; 9:4 to 6).",
+   "Care for the Levite, the stranger, the fatherless and the widow (10:18 to 19; 14:29).",
+   "A prophet like Moses whom the Lord will raise up (18:15 to 18).",
+   "Blessings and curses, and the call to choose life (28:1 to 2; 30:19)."
+  ],
+  "structure": [
+   [
+    1,
+    4,
+    "Moses' first address: remembering the journey",
+    "A review of the years from Horeb to Moab and an urgent call to obey and never make idols."
+   ],
+   [
+    5,
+    11,
+    "The heart of the covenant",
+    "The Ten Commandments, the Shema, and warnings against forgetting the Lord."
+   ],
+   [
+    12,
+    26,
+    "The law for life in the land",
+    "Laws on worship, feasts, leaders, justice, family and care for the poor."
+   ],
+   [
+    27,
+    30,
+    "Blessings, curses and covenant renewal",
+    "The ceremony at Ebal and Gerizim, the blessings and curses, and the choice between life and death."
+   ],
+   [
+    31,
+    34,
+    "Moses' last days",
+    "Joshua commissioned, the Song of Moses, Moses' blessing on the tribes, and his death on Mount Nebo."
+   ]
+  ],
+  "expect": [
+   "Repeated words such as remember, this day, love and the place the Lord will choose.",
+   "Jesus answers all three of Satan's temptations with lines from Deuteronomy (Matthew 4:4, 7, 10; Deuteronomy 8:3; 6:16; 6:13).",
+   "Much of chapters 1 to 11 retells stories from Exodus and Numbers from Moses' point of view.",
+   "Book of Mormon writers quote the prophet like Moses and apply it to Christ (1 Nephi 22:20 to 21; 3 Nephi 20:23)."
+  ],
+  "sources": []
+ },
  "chapters": {
+  "1": {
+   "who": "Moses, speaking to Israel near the end of his life.",
+   "to": "All Israel, the new generation camped east of the Jordan in the land of Moab.",
+   "where": "In the fortieth year after the Exodus, likely around 1400 BC by traditional dating, Moses begins his farewell addresses on the plains of Moab. He starts by retelling their history: the Lord's command at Horeb to go take the land, the appointment of wise leaders and judges to share the load, and the sending of the twelve spies. He reminds them that their parents refused to go in, so the Lord swore that only Caleb, Joshua and the children would enter. A failed attack after that judgment led to defeat at Hormah.",
+   "expect": [
+    "An eleven-day journey that took forty years (verses 2 to 3).",
+    "Judges told to hear the small as well as the great and not fear any man, for the judgment is God's (verse 17).",
+    "The Lord carried Israel as a man carries his son (verse 31), yet they did not believe Him (verse 32).",
+    "The little ones who did not yet know good from evil are the ones who will go in (verse 39)."
+   ],
+   "key": [
+    3,
+    8,
+    13,
+    17,
+    21,
+    30,
+    31,
+    39
+   ],
+   "links": [
+    [
+     9,
+     15,
+     "Exodus 18:21-22",
+     "Moses' appointment of leaders over thousands, hundreds, fifties and tens follows Jethro's counsel at Sinai."
+    ],
+    [
+     26,
+     36,
+     "Numbers 14:22-24",
+     "The original account of Israel's refusal at Kadesh and the Lord's oath that only Caleb, who followed fully, would enter."
+    ],
+    [
+     31,
+     31,
+     "Isaiah 63:9",
+     "Isaiah remembers that the Lord bare and carried Israel all the days of old, like the father in Moses' picture."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 1:35",
+     "The Lord declares in modern revelation that He is no respecter of persons, the standard He set for Israel's judges."
+    ],
+    [
+     39,
+     39,
+     "Moroni 8:8",
+     "Mormon teaches that little children are whole, not capable of committing sin, much like the children Moses describes."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Moses, continuing his retelling of Israel's journey.",
+   "to": "Israel on the plains of Moab, reminded of how the Lord guided them past their neighbors.",
+   "where": "Moses recounts the last stage of the wilderness years. After circling Mount Seir for many days, the Lord turns Israel north and tells them not to fight Edom, Moab or Ammon, the descendants of Esau and Lot, because He has given those peoples their own lands. Thirty eight years pass between Kadesh-barnea and the brook Zered, until the old generation of warriors has died. Then Israel crosses the Arnon, offers peace to Sihon of Heshbon, and when he refuses, defeats him and takes his land.",
+   "expect": [
+    "The Lord protects the inheritance of Esau's and Lot's descendants (verses 5, 9 and 19).",
+    "Forty years in the wilderness and they lacked nothing (verse 7).",
+    "Thirty eight years from Kadesh-barnea to the brook Zered (verse 14)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    9,
+    14,
+    19,
+    25,
+    33
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Genesis 36:8",
+     "Genesis records that Esau, also called Edom, settled in Mount Seir, the land the Lord tells Israel not to touch."
+    ],
+    [
+     9,
+     19,
+     "Genesis 19:36-38",
+     "Moab and Ammon descend from Lot's sons, which is why the Lord calls them Lot's children here."
+    ],
+    [
+     7,
+     7,
+     "Nehemiah 9:21",
+     "Nehemiah's prayer remembers forty years in which Israel lacked nothing and their clothes did not wear out."
+    ],
+    [
+     14,
+     15,
+     "Numbers 14:33-35",
+     "The death of the old generation fulfills the Lord's decree at Kadesh that they would die in the wilderness."
+    ],
+    [
+     26,
+     33,
+     "Numbers 21:21-24",
+     "The first account of Israel's request to pass through Sihon's land and its victory at Jahaz."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Moses, finishing his historical review.",
+   "to": "Israel, and especially Joshua and the tribes settling east of the Jordan.",
+   "where": "Moses recalls the defeat of Og, king of Bashan, the last of the giant Rephaim, whose huge iron bed was still on display in the Ammonite city of Rabbah. He reviews how the conquered land east of the Jordan was given to Reuben, Gad and half of Manasseh on condition that their men cross over to fight. Then Moses shares a personal moment: he pleaded with the Lord to let him cross and see the good land, but the Lord told him to speak no more of it and to strengthen Joshua instead.",
+   "expect": [
+    "Og's iron bedstead, a reminder of the giants Israel had feared (verse 11).",
+    "Moses tells Joshua not to fear, for the Lord will fight for Israel (verses 21 to 22).",
+    "Moses' heartfelt plea to enter the land, and the Lord's firm answer (verses 23 to 27)."
+   ],
+   "key": [
+    2,
+    11,
+    18,
+    22,
+    24,
+    25,
+    26,
+    28
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Numbers 21:33-35",
+     "Numbers gives the first account of the battle at Edrei, where the Lord told Moses not to fear Og."
+    ],
+    [
+     18,
+     20,
+     "Numbers 32:20-22",
+     "Moses' condition for Reuben and Gad is first set out in Numbers: cross over armed until the land is subdued."
+    ],
+    [
+     28,
+     28,
+     "Joshua 1:6-7",
+     "The Lord Himself repeats the charge to Joshua to be strong and of good courage."
+    ],
+    [
+     25,
+     27,
+     "Matthew 17:3",
+     "Moses, denied entry here, later appears in the holy land on the Mount of Transfiguration, talking with Jesus."
+    ]
+   ]
+  },
+  "4": {
+   "who": "Moses, urging Israel to obey.",
+   "to": "Israel, about to enter the land, and their children after them.",
+   "where": "Having reviewed the past, Moses now turns to its lesson. Obeying the Lord's statutes will be Israel's wisdom before the nations. He reminds them of Horeb, where they heard God's voice out of the fire but saw no form, so they must never make images or worship the sun and stars. He warns that if they turn to idols they will be scattered among the nations, yet promises that if they seek the Lord with all their heart even there, they will find Him. Moses then sets apart three cities of refuge east of the Jordan.",
+   "expect": [
+    "Do not add to or take from the word of the Lord (verse 2).",
+    "Remember what your eyes have seen and teach it to your children and grandchildren (verse 9).",
+    "Scattering among the nations, then the promise that those who seek the Lord with all their heart will find Him (verses 27 to 31).",
+    "The LORD is God in heaven and on earth, and there is none else (verses 35 and 39)."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    9,
+    12,
+    24,
+    29,
+    39
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Revelation 22:18-19",
+     "Revelation closes with a similar warning against adding to or taking from the words of its prophecy."
+    ],
+    [
+     29,
+     29,
+     "Doctrine and Covenants 88:63",
+     "The Lord repeats the promise in modern revelation: seek me diligently and ye shall find me."
+    ],
+    [
+     27,
+     27,
+     "1 Nephi 22:3",
+     "Nephi explains that the house of Israel would be scattered upon all the face of the earth and among all nations."
+    ],
+    [
+     24,
+     24,
+     "Hebrews 12:29",
+     "Hebrews quotes the description of God as a consuming fire."
+    ],
+    [
+     9,
+     10,
+     "Doctrine and Covenants 68:25",
+     "Modern revelation places the duty of teaching children the gospel on parents, as Moses does here."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Moses, repeating the covenant the Lord gave at Horeb.",
+   "to": "All Israel, the generation about to enter the land.",
+   "where": "On the plains of Moab, about forty years after Sinai, Moses gathers Israel and repeats the Ten Commandments the Lord spoke from the fire at Horeb, another name for Sinai. He insists the covenant was made with them, the living, not only with their parents. The wording differs a little from Exodus 20; the Sabbath here is tied to remembering slavery in Egypt. Moses recalls how the people, afraid of the fire, asked him to stand between them and God, and the Lord's longing that they would always have such a heart.",
+   "expect": [
+    "The covenant is with us, all of us here alive this day (verse 3).",
+    "Keep the Sabbath because you were once servants in Egypt and the Lord set you free (verse 15).",
+    "The Lord's wish, O that there were such an heart in them (verse 29)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    16,
+    29,
+    33
+   ],
+   "links": [
+    [
+     6,
+     21,
+     "Exodus 20:2-17",
+     "The first giving of the Ten Commandments at Sinai, which Moses repeats here with small differences."
+    ],
+    [
+     6,
+     21,
+     "Mosiah 13:12-24",
+     "The prophet Abinadi recites the Ten Commandments to King Noah's priests, showing the Nephites kept this law."
+    ],
+    [
+     12,
+     15,
+     "Doctrine and Covenants 59:9-10",
+     "Modern revelation calls the Sabbath a day to rest from labor and pay devotions to the Most High."
+    ],
+    [
+     16,
+     16,
+     "Ephesians 6:2-3",
+     "Paul notes that honoring father and mother is the first commandment with a promise attached."
+    ],
+    [
+     29,
+     29,
+     "Ezekiel 36:26",
+     "The heart the Lord longs for here He later promises to give: a new heart and a new spirit."
+    ]
+   ]
+  },
+  "6": {
+   "who": "Moses, explaining the heart of the law.",
+   "to": "Israel and every coming generation of parents and children.",
+   "where": "Still on the plains of Moab, Moses gives what became Israel's central confession of faith, called the Shema from its first word, hear. The Lord is one, and Israel is to love Him with all heart, soul and might. These words are to be in their hearts, taught to their children through the day, bound on hand and forehead, and written on doorposts. Moses warns that ease in a land of cities and vineyards they did not build could make them forget the Lord, and he gives parents an answer for when a child asks what the commandments mean.",
+   "expect": [
+    "Hear, O Israel: The LORD our God is one LORD (verse 4), followed by the call to love Him with all your heart (verse 5).",
+    "Teach the words to your children when you sit, walk, lie down and rise up (verse 7).",
+    "Two lines Jesus quoted when tempted by Satan (verses 13 and 16).",
+    "A ready answer for a child's question about the law (verses 20 to 25)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    16,
+    20
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Mark 12:29-30",
+     "Jesus calls this the first of all the commandments when a scribe asks which is greatest."
+    ],
+    [
+     16,
+     16,
+     "Matthew 4:7",
+     "Jesus answers Satan's temptation with this verse: thou shalt not tempt the Lord thy God."
+    ],
+    [
+     13,
+     13,
+     "Matthew 4:10",
+     "Jesus quotes this command to worship and serve God alone when He sends Satan away."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 59:5",
+     "The Lord repeats this command to the Saints in Zion, adding that they serve Him in the name of Jesus Christ."
+    ],
+    [
+     7,
+     7,
+     "Mosiah 4:15",
+     "King Benjamin also tells parents to teach their children to walk in truth and to love and serve one another."
+    ]
+   ]
+  },
+  "7": {
+   "who": "Moses, continuing his counsel.",
+   "to": "Israel, about to face the nations of Canaan.",
+   "where": "Moses tells Israel that the Lord will drive out seven nations of Canaan and that Israel must make no covenants or marriages with them, destroy their altars and idols, and not be drawn into their worship. He explains why the Lord chose Israel: not because they were many, for they were the fewest, but because He loved them and kept His oath to their fathers. Obedience will bring blessings on family, fields and health. Israel need not fear, for the Lord will drive the nations out little by little.",
+   "expect": [
+    "Israel is chosen as a holy, special people because the Lord loved them, not because they were great (verses 6 to 8).",
+    "The faithful God keeps covenant to a thousand generations (verse 9).",
+    "The Lord drives out the nations by little and little (verse 22)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    12,
+    22
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "1 Peter 2:9",
+     "Peter applies Israel's calling to the Saints: a chosen generation, an holy nation, a peculiar people."
+    ],
+    [
+     1,
+     2,
+     "1 Nephi 17:33-35",
+     "Nephi explains that the Canaanites were driven out because they were ripe in iniquity, for the Lord esteems all flesh in one."
+    ],
+    [
+     3,
+     4,
+     "1 Kings 11:2-4",
+     "Solomon later married women of these nations, and they turned his heart to other gods, as Moses warned."
+    ],
+    [
+     22,
+     22,
+     "Exodus 23:29-30",
+     "The Lord had promised at Sinai to drive out the nations by little and little so the land would not go wild."
+    ],
+    [
+     7,
+     8,
+     "Abraham 2:9-11",
+     "The oath the Lord keeps is His covenant with Abraham to bless his seed and, through them, all nations."
+    ]
+   ]
+  },
+  "8": {
+   "who": "Moses, teaching Israel what the wilderness years meant.",
+   "to": "Israel, about to move from the hard wilderness into a rich land.",
+   "where": "On the plains of Moab, Moses asks Israel to remember why the Lord led them forty years in the wilderness: to humble them, test them and show what was in their hearts. He fed them manna so they would learn that people live by every word from the Lord's mouth, not by bread alone, and their clothes did not wear out. Now He is bringing them into a land of brooks, wheat, vines, olives and iron. Moses warns that full stomachs and growing wealth can lead them to forget the Lord and credit their own strength.",
+   "expect": [
+    "Man does not live by bread only (verse 3), a line Jesus quotes in the wilderness.",
+    "The Lord chastens Israel as a father chastens his son (verse 5).",
+    "The danger of prosperity: when you have eaten and are full, beware lest you forget (verses 11 to 14).",
+    "It is the Lord who gives power to get wealth (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    10,
+    11,
+    14,
+    17,
+    18
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Matthew 4:4",
+     "Jesus answers Satan's first temptation with this verse after fasting forty days in the wilderness."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 84:44",
+     "The Lord repeats to modern Saints that they shall live by every word from the mouth of God."
+    ],
+    [
+     11,
+     14,
+     "Helaman 12:2",
+     "Mormon describes the same pattern among the Nephites: when the Lord prospers them, they forget Him."
+    ],
+    [
+     5,
+     5,
+     "Hebrews 12:6",
+     "Hebrews teaches that the Lord chastens those He loves, as a father does his son."
+    ],
+    [
+     17,
+     18,
+     "Jacob 2:18-19",
+     "Jacob teaches to seek the kingdom of God before riches, and then use riches to bless others."
+    ]
+   ]
+  },
+  "9": {
+   "who": "Moses, recalling Israel's rebellions and his own intercession.",
+   "to": "Israel, warned not to think they earned the land by their righteousness.",
+   "where": "As Israel prepares to cross the Jordan against fortified cities and the feared Anakim, Moses says the Lord will go before them like a consuming fire. But they must not think the land is a reward for their goodness. It comes because of the other nations' wickedness and the Lord's oath to the patriarchs. To prove they are stiffnecked, he retells the golden calf at Horeb, the broken tablets, and his forty days face down before the Lord pleading for them and for Aaron, along with other rebellions at Taberah, Massah, Kibroth-hattaavah and Kadesh.",
+   "expect": [
+    "Not for thy righteousness (verses 4 to 6): the land is a gift of grace and covenant.",
+    "Tables of stone written with the finger of God (verse 10).",
+    "Moses fasts and prays forty days and nights for the people (verses 18 and 25), pleading the names of Abraham, Isaac and Jacob (verse 27)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    10,
+    16,
+    18,
+    26,
+    29
+   ],
+   "links": [
+    [
+     4,
+     6,
+     "Titus 3:5",
+     "Paul teaches that God saves us not by our works of righteousness but by His mercy, the same principle Moses applies to the land."
+    ],
+    [
+     10,
+     10,
+     "Exodus 31:18",
+     "Exodus first describes the two tables of testimony written with the finger of God."
+    ],
+    [
+     16,
+     21,
+     "Exodus 32:19-20",
+     "The original account of Moses breaking the tables and grinding the golden calf to powder."
+    ],
+    [
+     18,
+     18,
+     "Matthew 4:2",
+     "Jesus also fasted forty days and forty nights in the wilderness before His ministry."
+    ],
+    [
+     26,
+     27,
+     "Exodus 32:13",
+     "At Sinai Moses had pleaded with the Lord to remember His promises to Abraham, Isaac and Israel."
+    ]
+   ]
+  },
+  "10": {
+   "who": "Moses, finishing the story of the second tablets and summing up what the Lord requires.",
+   "to": "Israel, called to love and serve the Lord with all their heart.",
+   "where": "Moses tells how the Lord had him cut two new tablets and make a wooden ark to hold them, and how the Lord wrote the commandments again. A short travel note mentions Aaron's death and Eleazar's succession, and the Lord's setting apart of Levi to carry the ark and bless in His name. Then Moses asks the great question: what does the Lord require? To fear Him, walk in His ways, love and serve Him with all the heart, and keep His commands. Israel must circumcise their hearts and love the stranger, as God does.",
+   "expect": [
+    "The new tablets placed in the ark (verses 1 to 5); the Joseph Smith Translation adds that the second tablets left out some higher covenant words.",
+    "What doth the LORD thy God require of thee (verses 12 to 13).",
+    "Circumcise the foreskin of your heart (verse 16).",
+    "Love the stranger, for you were strangers in Egypt (verse 19)."
+   ],
+   "key": [
+    2,
+    8,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19
+   ],
+   "links": [
+    [
+     12,
+     13,
+     "Micah 6:8",
+     "Micah asks the same question and answers that the Lord requires justice, mercy and walking humbly with God."
+    ],
+    [
+     16,
+     16,
+     "Romans 2:29",
+     "Paul teaches that true circumcision is of the heart, in the spirit and not in the letter."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 4:2",
+     "The Lord asks those who serve Him today to do it with all their heart, might, mind and strength."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 84:26-27",
+     "Modern revelation explains that the lesser priesthood continued with the house of Aaron and the Levites after the higher was taken."
+    ],
+    [
+     19,
+     19,
+     "Leviticus 19:34",
+     "Leviticus also tells Israel to love the stranger as themselves, for they were strangers in Egypt."
+    ]
+   ]
+  },
+  "11": {
+   "who": "Moses, closing the first part of his long sermon.",
+   "to": "The adults of Israel who saw the Lord's mighty acts, and through them their children.",
+   "where": "Moses appeals to those who personally saw the plagues on Egypt, the sea closing on Pharaoh's army and the earth swallowing Dathan and Abiram. Canaan is not like Egypt, where fields were watered by hand from the Nile; it is a land of hills that drinks rain from heaven, and the Lord's eyes are always on it. Rain will depend on faithfulness. Moses repeats the charge to keep these words in heart and home, then sets before Israel a blessing and a curse, to be proclaimed from Mount Gerizim and Mount Ebal in the land.",
+   "expect": [
+    "A land the LORD thy God careth for, watched by His eyes all year (verses 11 to 12).",
+    "The first and latter rain promised for obedience, and heaven shut for idolatry (verses 14 to 17).",
+    "I set before you this day a blessing and a curse (verses 26 to 28)."
+   ],
+   "key": [
+    1,
+    7,
+    12,
+    13,
+    14,
+    18,
+    19,
+    26
+   ],
+   "links": [
+    [
+     26,
+     28,
+     "Doctrine and Covenants 130:20-21",
+     "Modern revelation teaches that every blessing is predicated on obedience to the law it depends on."
+    ],
+    [
+     26,
+     28,
+     "2 Nephi 2:27",
+     "Lehi teaches that people are free to choose liberty and eternal life or captivity and death."
+    ],
+    [
+     29,
+     29,
+     "Joshua 8:33-34",
+     "Joshua later gathers Israel between Gerizim and Ebal and reads the blessings and cursings of the law."
+    ],
+    [
+     16,
+     17,
+     "1 Kings 17:1",
+     "Elijah's drought in Ahab's day fulfills the warning that the Lord would shut up the heavens for idolatry."
+    ],
+    [
+     14,
+     14,
+     "James 5:7",
+     "James uses the farmer waiting for the early and latter rain as a picture of patience until the Lord comes."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Moses, beginning the detailed laws of the covenant.",
+   "to": "Israel, about how and where to worship once they settle in the land.",
+   "where": "Here begins the central law code of Deuteronomy, given on the plains of Moab. Israel must tear down every Canaanite shrine on hills and under green trees and must not worship the Lord the way those nations worshiped their gods. Instead, sacrifices, tithes and vows are to be brought to the one place the Lord will choose to put His name, where families will eat and rejoice before Him with the Levites. Meat may be eaten at home, but never the blood, for the blood is the life.",
+   "expect": [
+    "The place the Lord will choose to put His name there (verses 5 and 11), fulfilled later in the temple at Jerusalem.",
+    "Rejoice before the Lord with your whole household and the Levite (verses 7 and 12).",
+    "Do not eat the blood, for the blood is the life (verse 23).",
+    "Do not ask how the nations served their gods in order to copy them (verse 30)."
+   ],
+   "key": [
+    2,
+    5,
+    7,
+    8,
+    11,
+    12,
+    23,
+    32
+   ],
+   "links": [
+    [
+     5,
+     11,
+     "1 Kings 8:29",
+     "At the dedication of the temple, Solomon prays toward the place where the Lord said My name shall be there."
+    ],
+    [
+     5,
+     7,
+     "Doctrine and Covenants 97:15-16",
+     "The Lord promises the Saints that His glory and presence will rest on a house built to His name and kept pure."
+    ],
+    [
+     23,
+     23,
+     "Leviticus 17:11",
+     "Leviticus explains that the life is in the blood and that blood on the altar makes atonement."
+    ],
+    [
+     8,
+     8,
+     "Judges 21:25",
+     "The book of Judges ends with the very problem Moses warns against: everyone doing what was right in his own eyes."
+    ],
+    [
+     16,
+     16,
+     "Acts 15:20",
+     "The apostles asked Gentile converts to abstain from blood, keeping a part of this ancient rule."
+    ]
+   ]
+  },
+  "13": {
+   "who": "Moses, giving laws against those who lead Israel to other gods.",
+   "to": "Israel, warned about false prophets, enticing relatives and apostate cities.",
+   "where": "Continuing the law code on the plains of Moab, Moses addresses three ways Israel might be pulled toward idolatry. A prophet or dreamer may give a sign that comes true, but if he urges other gods he is false, and the Lord is testing whether Israel loves Him with all their heart. Even a close family member or dear friend who secretly entices someone to idolatry must not be protected. A whole town that turns to other gods is to be investigated carefully and, if guilty, destroyed. Under the old covenant these were capital crimes.",
+   "expect": [
+    "A sign that comes true does not prove a prophet true if he leads away from the Lord (verses 1 to 3).",
+    "The Lord proves His people, to know whether they love Him with all their heart (verse 3).",
+    "Inquire, search and ask diligently before judging (verse 14)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    14,
+    18
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Joseph Smith—Matthew 1:22",
+     "Jesus warns that false prophets will show great signs and wonders, deceiving if possible even the elect."
+    ],
+    [
+     1,
+     5,
+     "Matthew 7:15",
+     "Jesus tells His disciples to beware of false prophets who look like sheep but are wolves within."
+    ],
+    [
+     6,
+     8,
+     "Matthew 10:37",
+     "Jesus teaches that loyalty to Him must come before love of father, mother, son or daughter."
+    ],
+    [
+     13,
+     13,
+     "2 Corinthians 6:15",
+     "Paul uses Belial, the name given here to the worthless men, as a name for what is opposed to Christ."
+    ]
+   ]
+  },
+  "14": {
+   "who": "Moses, continuing the law code.",
+   "to": "Israel, a holy people, about mourning customs, clean food and tithes.",
+   "where": "Because Israel are children of the Lord and a holy, chosen people, Moses says they must not cut themselves or shave their foreheads in mourning as other nations did. He lists clean and unclean animals, fish and birds, much like Leviticus 11. Then he turns to the tithe: each year Israel is to bring a tenth of grain, wine, oil and firstborn animals to the place the Lord chooses and eat it there in joy, selling it for money if the journey is long. Every third year the tithe is stored locally to feed the Levite, stranger, orphan and widow.",
+   "expect": [
+    "Ye are the children of the LORD your God (verse 1), the reason for a distinct way of life.",
+    "A tithe eaten in celebration before the Lord (verses 22 to 26).",
+    "Every third year, the tithe feeds the Levite, the stranger, the fatherless and the widow (verses 28 to 29)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    22,
+    23,
+    26,
+    28,
+    29
+   ],
+   "links": [
+    [
+     3,
+     20,
+     "Leviticus 11:2-3",
+     "Leviticus gives the fuller list of clean animals, those that part the hoof and chew the cud."
+    ],
+    [
+     3,
+     8,
+     "Acts 10:13-15",
+     "In Peter's vision the Lord declares that what God has cleansed is no longer common, opening the gospel to the Gentiles."
+    ],
+    [
+     22,
+     22,
+     "Doctrine and Covenants 119:4",
+     "In modern revelation the Lord sets the law of tithing as one tenth of one's increase each year."
+    ],
+    [
+     28,
+     29,
+     "James 1:27",
+     "James calls pure religion visiting the fatherless and widows, the very people the third-year tithe fed."
+    ],
+    [
+     1,
+     1,
+     "Leviticus 19:28",
+     "Leviticus also forbids cutting the flesh for the dead."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Moses, continuing the law code.",
+   "to": "Israel, especially creditors, masters and those who are better off.",
+   "where": "Moses describes the year of release that comes every seventh year, when debts between Israelites are canceled. He says there should be no poor among them if they obey, yet since the poor will always be in the land, Israel must open its hand wide and lend freely, even when the year of release is near. Hebrew servants go free in the seventh year and must not be sent away empty-handed, since Israel was once enslaved in Egypt. A servant who chooses to stay has his ear pierced at the door. Firstborn animals belong to the Lord.",
+   "expect": [
+    "The ideal that there be no poor among you (verse 4), alongside the reality that the poor will never cease (verse 11).",
+    "Do not harden your heart or shut your hand to a poor brother (verses 7 to 8), and give without a grudging heart (verse 10).",
+    "A freed servant sent off with generous gifts, because Israel was redeemed from bondage (verses 13 to 15)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    8,
+    10,
+    11,
+    14,
+    15
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Moses 7:18",
+     "Enoch's people were called Zion because they were of one heart and mind and there were no poor among them."
+    ],
+    [
+     4,
+     5,
+     "4 Nephi 1:3",
+     "After Christ's visit the Nephites had all things in common, with no rich and poor among them."
+    ],
+    [
+     11,
+     11,
+     "Matthew 26:11",
+     "Jesus echoes this verse: the poor will always be with you."
+    ],
+    [
+     7,
+     8,
+     "Mosiah 4:16",
+     "King Benjamin teaches the same open hand: do not let the beggar ask in vain."
+    ],
+    [
+     16,
+     17,
+     "Exodus 21:5-6",
+     "Exodus first gave the law of the servant who chooses to stay and has his ear bored at the door."
+    ]
+   ]
+  },
+  "16": {
+   "who": "Moses, continuing the law code.",
+   "to": "Israel, about the three yearly pilgrimage feasts and the duty of fair judges.",
+   "where": "Moses sets out the three great feasts all Israelite men are to keep each year at the place the Lord chooses. Passover in the month of Abib recalls the night they left Egypt in haste, with seven days of unleavened bread, the bread of affliction. Seven weeks after harvest begins comes the Feast of Weeks, and after the autumn harvest the seven-day Feast of Tabernacles. Each feast is a time to rejoice with servants, Levites, strangers, orphans and widows. The chapter ends with a charge to appoint honest judges who take no bribes.",
+   "expect": [
+    "Unleavened bread, the bread of affliction, eaten to remember the haste of leaving Egypt (verse 3).",
+    "Rejoice before the Lord, and include the Levite, stranger, fatherless and widow (verses 11 and 14).",
+    "Every man gives as he is able (verse 17).",
+    "A gift blinds the eyes of the wise (verse 19); follow what is altogether just (verse 20)."
+   ],
+   "key": [
+    1,
+    3,
+    11,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Luke 22:7-8",
+     "Jesus sends Peter and John to prepare the Passover, the feast He would turn into the sacrament."
+    ],
+    [
+     3,
+     4,
+     "1 Corinthians 5:8",
+     "Paul invites the Saints to keep the feast with the unleavened bread of sincerity and truth."
+    ],
+    [
+     16,
+     16,
+     "Luke 2:41",
+     "Jesus' parents went up to Jerusalem every year for the Passover, as this law directed."
+    ],
+    [
+     19,
+     19,
+     "Exodus 23:8",
+     "Exodus gives the same warning that a gift blinds the wise and twists the words of the righteous."
+    ],
+    [
+     18,
+     20,
+     "Mosiah 29:28",
+     "King Mosiah's reforms provide that judges who do not judge by the law can themselves be judged."
+    ]
+   ]
+  },
+  "17": {
+   "who": "Moses, continuing his long sermon of law to Israel.",
+   "to": "Israel on the plains of Moab, especially its judges, priests and any future king.",
+   "where": "On the plains of Moab, near the end of the forty years in the wilderness, Moses keeps laying out how life in the promised land should be governed. This chapter covers blemished offerings, how to try a person accused of idolatry, a central court for hard cases, and the first biblical rules for a king. The king passage looks ahead centuries to Saul, David and Solomon, and it sets a standard that the later books use to measure every ruler of Israel.",
+   "expect": [
+    "No one may be put to death on the word of a single witness; two or three are required (verse 6).",
+    "Hard cases go to the priests and the judge at the place the Lord chooses (verses 8 to 11).",
+    "A king must not gather horses, wives or great wealth for himself (verses 16 to 17).",
+    "The king is to write his own copy of the law and read it all his life (verses 18 to 20)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    15,
+    17,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Matthew 18:16",
+     "Jesus applies the rule of two or three witnesses to settling a wrong between disciples."
+    ],
+    [
+     6,
+     6,
+     "Doctrine and Covenants 6:28",
+     "The Lord repeats the law of witnesses to Joseph Smith and Oliver Cowdery as the work of translation begins."
+    ],
+    [
+     14,
+     15,
+     "1 Samuel 8:5",
+     "Israel later asks Samuel for a king so they can be like all the nations, the very wish foreseen here."
+    ],
+    [
+     16,
+     17,
+     "1 Kings 11:3",
+     "Solomon gathered many wives, and they turned his heart away, the danger this law warned against."
+    ],
+    [
+     14,
+     20,
+     "Mosiah 29:16-18",
+     "King Mosiah explains why kings are dangerous when men are not just, pointing to wicked King Noah."
+    ]
+   ]
+  },
   "18": {
    "who": "Moses.",
    "to": "Israel, before they enter the promised land.",
    "where": "The Lord will raise up a Prophet like unto Moses. Peter quotes it in Acts 3, and Jesus in 3 Nephi 20."
+  },
+  "19": {
+   "who": "Moses, teaching the law in his final addresses.",
+   "to": "Israel, about to enter Canaan and set up courts and cities.",
+   "where": "Still speaking on the plains of Moab, Moses tells Israel to set apart cities of refuge once they hold the land, so that a person who kills someone by accident can flee there and be safe from a relative seeking revenge. A deliberate murderer, though, gets no shelter. The chapter adds laws against moving a neighbor's boundary stone and against false witnesses. Together these rules guard innocent life and honest courts, and Joshua 20 later carries out the plan for the cities.",
+   "expect": [
+    "An accident with an axe head shows what kind of killing the refuge cities protect (verse 5).",
+    "Three more cities may be added if Israel's borders grow (verses 8 to 9).",
+    "A false witness receives the penalty he meant for his brother (verses 16 to 19).",
+    "The phrase eye for eye sets a limit on punishment in court (verse 21)."
+   ],
+   "key": [
+    2,
+    4,
+    10,
+    11,
+    14,
+    15,
+    19,
+    21
+   ],
+   "links": [
+    [
+     1,
+     10,
+     "Joshua 20:2-3",
+     "Joshua appoints the cities of refuge that Moses commanded here."
+    ],
+    [
+     1,
+     10,
+     "Numbers 35:11",
+     "The first command to set up cities of refuge for those who kill without intent."
+    ],
+    [
+     15,
+     15,
+     "Ether 5:4",
+     "Moroni says the Book of Mormon will be established in the mouth of three witnesses."
+    ],
+    [
+     21,
+     21,
+     "3 Nephi 12:38",
+     "The risen Lord quotes eye for eye to the Nephites and then teaches a higher law."
+    ],
+    [
+     14,
+     14,
+     "Proverbs 22:28",
+     "The proverb repeats the warning not to remove an ancient boundary marker."
+    ]
+   ]
+  },
+  "20": {
+   "who": "Moses, giving Israel's rules of war.",
+   "to": "Israel's army, its priests and its officers.",
+   "where": "On the plains of Moab, Moses prepares Israel for the wars of conquest ahead. A priest is to remind the soldiers that the Lord fights for them, and officers are to send home the man with a new house, a new vineyard, a new bride or a fearful heart. Distant cities are first offered peace, while the nations of Canaan are to be destroyed so their worship cannot corrupt Israel. Even fruit trees are protected during a siege. The chapter shows faith, mercy and holiness all shaping how war is fought.",
+   "expect": [
+    "Horses and chariots should not frighten Israel, because the Lord goes with them (verses 1 to 4).",
+    "Four kinds of men are sent home before battle, including the fainthearted (verses 5 to 8).",
+    "Peace is offered to a city before any attack (verse 10).",
+    "Fruit trees are spared, since people live from them (verse 19)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    8,
+    10,
+    16,
+    18,
+    19
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Doctrine and Covenants 98:33-36",
+     "The Lord says He gave the ancients a law to raise a standard of peace before going to battle."
+    ],
+    [
+     8,
+     8,
+     "Judges 7:3",
+     "Gideon sends home everyone who is afraid, as this law directs."
+    ],
+    [
+     1,
+     4,
+     "Psalms 20:7",
+     "The psalm contrasts trust in chariots and horses with remembering the name of the Lord."
+    ],
+    [
+     1,
+     4,
+     "Alma 48:14",
+     "The Nephites were taught to fight only to defend their lives, never to give offense."
+    ]
+   ]
+  },
+  "21": {
+   "who": "Moses, continuing the laws of the covenant.",
+   "to": "Israel's elders, judges, fathers and households.",
+   "where": "Moses, on the plains of Moab, gives a varied group of laws. When a murder victim is found and no killer is known, the elders of the nearest town must perform a rite to clear the land of blood guilt. Other laws protect a captive woman taken as a wife, guard the rights of a firstborn son whose mother is unloved, deal with a rebellious son, and require that the body of an executed man be buried before night. That last rule takes on great meaning in the New Testament.",
+   "expect": [
+    "Elders wash their hands to declare they did not shed innocent blood (verses 6 to 8).",
+    "A firstborn keeps his double portion even if his father favors another wife (verses 15 to 17).",
+    "One who is hanged on a tree is called accursed, and his body may not stay up overnight (verses 22 to 23)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    8,
+    14,
+    17,
+    22,
+    23
+   ],
+   "links": [
+    [
+     22,
+     23,
+     "Galatians 3:13",
+     "Paul quotes this verse to teach that Christ became a curse for us on the cross."
+    ],
+    [
+     22,
+     23,
+     "John 19:31",
+     "The Jews asked that Jesus' body not remain on the cross, following this law."
+    ],
+    [
+     6,
+     7,
+     "Matthew 27:24",
+     "Pilate washes his hands to claim innocence of Jesus' blood, echoing the elders' rite."
+    ],
+    [
+     15,
+     17,
+     "1 Chronicles 5:1-2",
+     "The birthright passed from Reuben to Joseph, a case where the firstborn's right was lost."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Moses, setting out more laws of daily life.",
+   "to": "Israelite households, neighbors and married couples.",
+   "where": "Speaking on the plains of Moab, Moses gives laws for everyday holiness. Israelites must return a neighbor's lost animal, help lift a fallen donkey, build a railing on a flat roof, and spare a mother bird. Several laws about mixing seeds, animals and fabrics remind Israel to stay distinct. The chapter then turns to marriage, protecting a wife from false charges and setting severe penalties for adultery and assault. Behind these old forms stands a steady call to care for others and keep covenants pure.",
+   "expect": [
+    "You may not look away from a neighbor's lost or fallen animal (verses 1 to 4).",
+    "A roof railing protects others from harm, a law of responsibility (verse 8).",
+    "Fringes on clothing remind Israel of the commandments (verse 12).",
+    "A woman assaulted in the field is declared innocent (verses 25 to 27)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    12,
+    22,
+    26
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Exodus 23:4-5",
+     "The earlier law asks Israel to help even an enemy's straying or fallen animal."
+    ],
+    [
+     12,
+     12,
+     "Numbers 15:38-39",
+     "The fringes are explained as a reminder to remember and keep all the commandments."
+    ],
+    [
+     10,
+     10,
+     "2 Corinthians 6:14",
+     "Paul's counsel not to be unequally yoked recalls the ban on plowing with an ox and a donkey together."
+    ],
+    [
+     22,
+     22,
+     "John 8:4-5",
+     "Jesus' accusers cite the law of Moses on adultery when they bring a woman to Him."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Moses, continuing the law of the covenant.",
+   "to": "The congregation of Israel and its army.",
+   "where": "On the plains of Moab, Moses lists who may enter the congregation of the Lord, recalling that Ammon and Moab refused Israel bread and hired Balaam to curse them. Edomites and Egyptians, by contrast, are not to be despised. The chapter then covers cleanliness in the army camp, because the Lord walks among His people, along with shelter for runaway slaves, a ban on charging interest to fellow Israelites, the keeping of vows, and gleaning a little from a neighbor's field.",
+   "expect": [
+    "The Lord turned Balaam's curse into a blessing out of love for Israel (verse 5).",
+    "The camp must be holy because the Lord walks in it (verse 14).",
+    "A runaway slave is to be sheltered and not returned to his master (verses 15 to 16).",
+    "Vows must be paid, but no one has to make one (verses 21 to 23)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    14,
+    15,
+    19,
+    21,
+    23
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Nehemiah 13:1-2",
+     "After the exile Nehemiah's people read this law and separated themselves accordingly."
+    ],
+    [
+     3,
+     3,
+     "Ruth 4:13-17",
+     "Ruth the Moabite became the great grandmother of David, showing faith that crossed national lines."
+    ],
+    [
+     21,
+     23,
+     "Ecclesiastes 5:4-5",
+     "The Preacher repeats that it is better not to vow than to vow and not pay."
+    ],
+    [
+     24,
+     25,
+     "Matthew 12:1",
+     "Jesus' disciples pluck grain as they walk through a field, which this law allowed."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Moses, giving laws of mercy and justice.",
+   "to": "Israelite husbands, lenders, employers and farmers.",
+   "where": "On the plains of Moab, Moses addresses divorce, a newlywed's year at home, loans and pledges, kidnapping, wages, and justice for the stranger, the orphan and the widow. Again and again he reminds Israel that they were once slaves in Egypt, so they must treat the poor with the mercy God showed them. The divorce rule here is the one later debated before Jesus, and the gleaning law is the one that let Ruth gather grain in Boaz's field.",
+   "expect": [
+    "A bill of divorce is described, a law Jesus later explains (verses 1 to 4).",
+    "A poor man's cloak taken as a pledge must be returned by nightfall (verses 12 to 13).",
+    "Each person dies for his own sin, not for a parent's or child's (verse 16).",
+    "Forgotten sheaves and leftover fruit are left for the needy (verses 19 to 21)."
+   ],
+   "key": [
+    1,
+    5,
+    13,
+    15,
+    16,
+    17,
+    19,
+    22
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Matthew 19:7-8",
+     "Jesus says Moses allowed divorce because of hard hearts, but it was not so from the beginning."
+    ],
+    [
+     1,
+     1,
+     "3 Nephi 12:31-32",
+     "The Savior teaches the Nephites a higher law about putting away a wife."
+    ],
+    [
+     16,
+     16,
+     "Articles of Faith 1:2",
+     "Latter-day Saints believe people are punished for their own sins, a principle this verse also states."
+    ],
+    [
+     16,
+     16,
+     "2 Kings 14:6",
+     "King Amaziah spared the murderers' children, citing this very law of Moses."
+    ],
+    [
+     19,
+     21,
+     "Ruth 2:2-3",
+     "Ruth gleans in the fields of Boaz under the provision of this law."
+    ]
+   ]
+  },
+  "25": {
+   "who": "Moses, finishing a section of civil and family law.",
+   "to": "Israel's judges, families and merchants.",
+   "where": "Moses, on the plains of Moab, limits court beatings to forty stripes, tells Israel not to muzzle an ox while it threshes, and explains the duty of a man to marry his dead brother's childless widow so the brother's name lives on. A brother who refuses is shamed at the city gate. The chapter calls for honest weights and measures and ends by telling Israel to remember Amalek, who attacked the weak and weary at the rear of the march out of Egypt.",
+   "expect": [
+    "Punishment is capped at forty stripes so a brother is not degraded (verse 3).",
+    "The duty to raise up a name for a dead brother (verses 5 to 6).",
+    "The ritual of the loosened shoe for a brother who refuses (verses 9 to 10).",
+    "Honest weights and measures lengthen Israel's days in the land (verses 13 to 15)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    15,
+    17,
+    18
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "1 Corinthians 9:9",
+     "Paul quotes the law about the ox to show that laborers in the gospel deserve support."
+    ],
+    [
+     5,
+     10,
+     "Ruth 4:7-10",
+     "Boaz redeems Ruth at the city gate, with a shoe passed as the token of the transaction."
+    ],
+    [
+     5,
+     6,
+     "Matthew 22:24",
+     "The Sadducees cite this law in their question to Jesus about the resurrection."
+    ],
+    [
+     3,
+     3,
+     "2 Corinthians 11:24",
+     "Paul received forty stripes save one five times, a sign of how this law was kept."
+    ],
+    [
+     17,
+     19,
+     "1 Samuel 15:2-3",
+     "The Lord sends Saul against Amalek, recalling the attack described here."
+    ]
+   ]
+  },
+  "26": {
+   "who": "Moses, closing the long section of laws.",
+   "to": "Israelite farmers who will bring offerings in the promised land.",
+   "where": "On the plains of Moab, Moses describes two acts of worship for life in Canaan. At harvest, each family brings a basket of firstfruits to the priest and recites Israel's story, from a wandering forefather who went down to Egypt to God's deliverance and the gift of a fruitful land. Every third year the tithe is given to the Levite, the stranger, the orphan and the widow. The chapter ends with Israel and the Lord declaring themselves bound to each other by covenant.",
+   "expect": [
+    "A short creed telling Israel's history is spoken with the offering (verses 5 to 9).",
+    "Worship ends in rejoicing shared with the Levite and the stranger (verse 11).",
+    "The third-year tithe feeds the poor, and the giver declares he has obeyed (verses 12 to 14).",
+    "Israel and the Lord each avouch the other in covenant (verses 17 to 18)."
+   ],
+   "key": [
+    2,
+    5,
+    8,
+    10,
+    11,
+    12,
+    15,
+    18
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Genesis 46:3-4",
+     "God promised Jacob He would make him a great nation in Egypt, the story the creed retells."
+    ],
+    [
+     12,
+     13,
+     "Malachi 3:10",
+     "Malachi later calls Israel to bring all the tithes into the storehouse."
+    ],
+    [
+     12,
+     12,
+     "Doctrine and Covenants 119:4",
+     "In this dispensation the Lord set tithing as one tenth of increase, a standing law."
+    ],
+    [
+     18,
+     19,
+     "1 Peter 2:9",
+     "Peter calls the Saints a peculiar people and a holy nation, using this covenant language."
+    ]
+   ]
+  },
+  "27": {
+   "who": "Moses with the elders and the Levitical priests.",
+   "to": "All Israel, preparing to cross the Jordan.",
+   "where": "Moses and the elders tell Israel what to do as soon as they cross the Jordan: set up large plastered stones on Mount Ebal, write the law on them, and build an altar of uncut stones for offerings. Six tribes are to stand on Mount Gerizim to bless and six on Mount Ebal to curse, while the Levites read out twelve curses on hidden sins and the people answer Amen. Joshua carries out this ceremony in Joshua 8, renewing the covenant in the heart of the land.",
+   "expect": [
+    "The law is to be written very plainly on plastered stones (verses 2 to 3 and 8).",
+    "No iron tool may touch the stones of the altar (verses 5 to 6).",
+    "The tribes divide between Gerizim and Ebal (verses 12 to 13).",
+    "Each curse ends with the people's Amen, a public promise (verses 15 to 26)."
+   ],
+   "key": [
+    2,
+    5,
+    8,
+    9,
+    12,
+    13,
+    15,
+    26
+   ],
+   "links": [
+    [
+     2,
+     13,
+     "Joshua 8:30-35",
+     "Joshua builds the altar on Ebal, writes the law and reads the blessings and cursings as commanded here."
+    ],
+    [
+     5,
+     6,
+     "Exodus 20:25",
+     "The earlier law forbids using a tool on the stones of an altar."
+    ],
+    [
+     12,
+     13,
+     "Deuteronomy 11:29",
+     "Moses first announced that the blessing would be placed on Gerizim and the curse on Ebal."
+    ],
+    [
+     26,
+     26,
+     "Galatians 3:10",
+     "Paul quotes this last curse to show no one is justified by keeping the law alone."
+    ]
+   ]
+  },
+  "28": {
+   "who": "Moses, setting the blessings and curses of the covenant before Israel.",
+   "to": "All Israel, about to enter the promised land.",
+   "where": "This long chapter, delivered on the plains of Moab, lays out the consequences of the covenant. Obedience brings blessings in city and field, in family and flocks, and makes Israel the head and not the tail. Disobedience brings disease, drought, defeat, siege, famine and finally scattering among all nations. Israel's later history, including the Assyrian and Babylonian conquests and the long dispersion of the Jews, reads like a fulfillment, and Book of Mormon prophets speak of the same scattering.",
+   "expect": [
+    "Blessings that overtake the obedient everywhere they go (verses 2 to 6).",
+    "The Lord opens His good treasure, the heavens, to give rain (verse 12).",
+    "A nation from far away, swift as an eagle, will besiege Israel (verses 49 to 52).",
+    "Scattering among all peoples, with no rest for the sole of the foot (verses 64 to 65)."
+   ],
+   "key": [
+    1,
+    2,
+    9,
+    12,
+    13,
+    15,
+    47,
+    64
+   ],
+   "links": [
+    [
+     1,
+     14,
+     "Leviticus 26:3-6",
+     "Leviticus gives a parallel list of covenant blessings for obedience."
+    ],
+    [
+     37,
+     37,
+     "1 Nephi 19:14",
+     "Nephi foresees the Jews becoming a hiss and a byword among all nations."
+    ],
+    [
+     64,
+     64,
+     "2 Nephi 25:15-16",
+     "Nephi prophesies the Jews' scattering among all nations until they believe in Christ."
+    ],
+    [
+     49,
+     49,
+     "Habakkuk 1:6-8",
+     "Habakkuk describes the Chaldeans coming from far, flying like an eagle."
+    ],
+    [
+     53,
+     57,
+     "Lamentations 4:10",
+     "During Babylon's siege of Jerusalem the horror of verse 53 came true."
+    ]
+   ]
+  },
+  "29": {
+   "who": "Moses, beginning his covenant renewal speech in Moab.",
+   "to": "All Israel, from leaders to children, strangers and servants.",
+   "where": "In the land of Moab, Moses gathers everyone, down to the woodcutters and water carriers, to enter a covenant with the Lord beside the one made at Horeb. He reminds them of forty years in which their clothes never wore out and the defeat of Sihon and Og. He warns against any root of bitterness, any person who hears the curse yet thinks he will be safe. Future generations will see a ruined land and know why. The chapter ends with a famous line about secret and revealed things.",
+   "expect": [
+    "The Lord had not yet given them a heart to perceive (verse 4).",
+    "Clothes and shoes did not wear out in forty years (verse 5).",
+    "The covenant includes those not yet born (verses 14 to 15).",
+    "Secret things belong to the Lord, revealed things to us and our children (verse 29)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    9,
+    12,
+    15,
+    18,
+    29
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Romans 11:8",
+     "Paul cites this verse about eyes that do not see to describe Israel's unbelief."
+    ],
+    [
+     5,
+     5,
+     "Nehemiah 9:21",
+     "The Levites praise God that Israel's clothes did not wear out in the wilderness."
+    ],
+    [
+     18,
+     18,
+     "Hebrews 12:15",
+     "The warning against a root of bitterness echoes the root bearing gall here."
+    ],
+    [
+     29,
+     29,
+     "Alma 12:9-10",
+     "Alma teaches that the mysteries of God are given in portions to those who do not harden their hearts."
+    ],
+    [
+     23,
+     23,
+     "Hosea 11:8",
+     "Hosea also names Admah and Zeboim, cities destroyed with Sodom, as a warning to Israel."
+    ]
+   ]
+  },
+  "30": {
+   "who": "Moses, closing his covenant speech.",
+   "to": "All Israel, and the scattered Israel of later ages.",
+   "where": "Still in Moab, Moses looks beyond the curses to a day of return. When scattered Israel remembers the covenant and turns to the Lord with all their heart, He will gather them from the farthest places and circumcise their hearts to love Him. Moses then says the commandment is not far off in heaven or across the sea but near, in the mouth and heart. He ends by setting life and death before them and pleading with them to choose life. It is one of the clearest teachings on agency in the Old Testament.",
+   "expect": [
+    "A promise of gathering from the outmost parts of heaven (verses 3 to 4).",
+    "The Lord will circumcise the heart, not only the body (verse 6).",
+    "The word is very near, in the mouth and in the heart (verses 11 to 14).",
+    "Choose life, that you and your children may live (verse 19)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    11,
+    14,
+    15,
+    19,
+    20
+   ],
+   "links": [
+    [
+     1,
+     5,
+     "1 Nephi 22:12",
+     "Nephi teaches that the Lord will bring scattered Israel out of captivity to the lands of their inheritance."
+    ],
+    [
+     6,
+     6,
+     "Romans 2:29",
+     "Paul teaches that true circumcision is of the heart, in the spirit."
+    ],
+    [
+     11,
+     14,
+     "Romans 10:6-8",
+     "Paul applies this passage about the near word to faith in Christ."
+    ],
+    [
+     15,
+     19,
+     "2 Nephi 2:27",
+     "Lehi teaches that people are free to choose liberty and eternal life, or captivity and death."
+    ],
+    [
+     19,
+     19,
+     "Helaman 14:31",
+     "Samuel the Lamanite says God has given us to know good from evil and to choose life or death."
+    ]
+   ]
+  },
+  "31": {
+   "who": "Moses in his last days, and the Lord who speaks to him.",
+   "to": "Israel, Joshua, and the Levites who carry the ark.",
+   "where": "At one hundred twenty years old, Moses tells Israel he will not cross the Jordan and charges Joshua before all the people to be strong and courageous. He writes the law and gives it to the priests, commanding that it be read publicly every seventh year at the Feast of Tabernacles. In the tabernacle the Lord appears in a cloud, warns that Israel will turn away after Moses dies, and tells Moses to write a song as a witness. The book of the law is placed beside the ark.",
+   "expect": [
+    "The Lord will not fail or forsake His people (verses 6 and 8).",
+    "The law read aloud to men, women, children and strangers every seven years (verses 10 to 13).",
+    "The Lord foretells Israel's coming apostasy (verses 16 to 18).",
+    "The book of the law placed by the ark as a witness (verse 26)."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    8,
+    12,
+    19,
+    23,
+    26
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "Hebrews 13:5",
+     "Hebrews quotes the promise that the Lord will never leave nor forsake His people."
+    ],
+    [
+     7,
+     8,
+     "Joshua 1:6-7",
+     "The Lord repeats the charge to be strong and of good courage as Joshua takes command."
+    ],
+    [
+     10,
+     13,
+     "Nehemiah 8:18",
+     "Ezra reads the book of the law day by day during the Feast of Tabernacles."
+    ],
+    [
+     24,
+     26,
+     "2 Kings 22:8",
+     "Centuries later the book of the law is found in the temple in Josiah's day."
+    ],
+    [
+     16,
+     18,
+     "Judges 2:10-12",
+     "After Joshua's generation died, Israel forsook the Lord just as foretold."
+    ]
+   ]
+  },
+  "32": {
+   "who": "Moses, singing the song the Lord told him to write, then the Lord speaking to Moses.",
+   "to": "Israel, with heaven and earth called as witnesses.",
+   "where": "The Song of Moses is a long poem sung on the plains of Moab just before his death. It praises God as the Rock, perfect and just, and remembers how He found Israel in a howling wilderness and carried them like an eagle. Then it mourns how Jeshurun grew fat and forgot the Rock that made him, foretells judgment, and ends with God's promise to vindicate and show mercy. Afterward the Lord sends Moses up Mount Nebo to see the land he may not enter.",
+   "expect": [
+    "Doctrine falling like rain and dew (verse 2).",
+    "God called the Rock again and again (verses 4, 15, 18 and 31).",
+    "The eagle that stirs its nest and carries its young (verses 11 to 12).",
+    "Vengeance belongs to the Lord (verse 35)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    9,
+    11,
+    15,
+    35,
+    39
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Doctrine and Covenants 121:45",
+     "The doctrine of the priesthood will distil on the soul like dews from heaven."
+    ],
+    [
+     4,
+     4,
+     "Helaman 5:12",
+     "Helaman teaches his sons to build on the rock of our Redeemer, who is Christ."
+    ],
+    [
+     4,
+     4,
+     "1 Corinthians 10:4",
+     "Paul says the Rock that followed Israel was Christ."
+    ],
+    [
+     11,
+     12,
+     "Exodus 19:4",
+     "At Sinai the Lord said He bore Israel on eagles' wings."
+    ],
+    [
+     35,
+     35,
+     "Mormon 3:15",
+     "The Lord declares to Mormon that vengeance is His and He will repay."
+    ]
+   ]
+  },
+  "33": {
+   "who": "Moses, the man of God, pronouncing a blessing.",
+   "to": "The twelve tribes of Israel.",
+   "where": "Just before his death, Moses blesses the tribes one by one, much as Jacob blessed his sons in Genesis 49. He opens with the Lord coming from Sinai with ten thousands of saints and closes with praise for the God of Jeshurun. Levi receives the Urim and Thummim and the task of teaching the law, and Joseph receives the richest blessing of land and the power to push the people together to the ends of the earth. Latter-day revelation applies that phrase to the gathering of Israel.",
+   "expect": [
+    "Levi entrusted with the Urim and Thummim and with teaching (verses 8 to 10).",
+    "Joseph blessed with the precious things of the lasting hills (verses 13 to 16).",
+    "Ephraim and Manasseh pushing the people together (verse 17).",
+    "Underneath are the everlasting arms (verse 27)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    10,
+    13,
+    16,
+    17,
+    27
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Genesis 49:1",
+     "Jacob also blessed his sons before his death, telling what would befall them."
+    ],
+    [
+     13,
+     16,
+     "Genesis 49:22-26",
+     "Jacob's blessing on Joseph shares the images of the deep and the everlasting hills."
+    ],
+    [
+     17,
+     17,
+     "Doctrine and Covenants 58:45",
+     "The Lord says the elders shall push the people together from the ends of the earth."
+    ],
+    [
+     15,
+     17,
+     "Doctrine and Covenants 133:31-34",
+     "The everlasting hills tremble as gathered Israel come to Ephraim, who holds the richer blessing."
+    ],
+    [
+     8,
+     8,
+     "Exodus 28:30",
+     "The Urim and Thummim were placed in the high priest's breastplate."
+    ]
+   ]
+  },
+  "34": {
+   "who": "The narrator, telling of Moses' death.",
+   "to": "Moses, Joshua and the children of Israel.",
+   "where": "Moses climbs Mount Nebo, the top of Pisgah, across from Jericho, and the Lord shows him the whole land promised to Abraham, Isaac and Jacob. Moses dies there at one hundred twenty with his eyes still strong, and no one knows where he was buried. Israel mourns thirty days, and Joshua, filled with wisdom because Moses laid hands on him, takes the lead. The book closes by saying no prophet arose in Israel like Moses, who knew the Lord face to face. The Book of Mormon adds that the Lord took Moses unto Himself.",
+   "expect": [
+    "The Lord shows Moses the land from north to south (verses 1 to 4).",
+    "No one knows the place of Moses' burial (verse 6).",
+    "Joshua receives the spirit of wisdom through the laying on of hands (verse 9).",
+    "No prophet like Moses, who knew the Lord face to face (verse 10)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "Alma 45:19",
+     "The Book of Mormon notes that the scriptures say the Lord took Moses unto Himself."
+    ],
+    [
+     9,
+     9,
+     "Numbers 27:18-23",
+     "The account of Moses laying his hands on Joshua and giving him a charge."
+    ],
+    [
+     10,
+     10,
+     "Moses 1:41",
+     "The Lord tells Moses He will raise up another like him to restore his words."
+    ],
+    [
+     0,
+     0,
+     "Matthew 17:3",
+     "Moses appears with Elias on the Mount of Transfiguration, talking with Jesus."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 110:11",
+     "Moses returns in the Kirtland Temple to commit the keys of the gathering of Israel."
+    ]
+   ]
   }
  },
  "insights": {},
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-02"
+ }
 }

@@ -1,0 +1,254 @@
+{
+ "schema": 1,
+ "book": "Ruth",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "A short, tender story of loyalty and redemption in the days of the judges, in which a Moabite widow becomes the great-grandmother of King David.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; Jewish tradition names Samuel"
+   ],
+   [
+    "Covers",
+    "A few years in the days when the judges ruled (1:1), likely the 1100s BC"
+   ],
+   [
+    "Where",
+    "Moab, east of the Dead Sea, and Bethlehem in Judah"
+   ],
+   [
+    "Length",
+    "4 chapters"
+   ]
+  ],
+  "setting": "Ruth is set in the same period as Judges, but its mood could hardly be more different. Where Judges shows Israel falling apart, Ruth shows ordinary people living with quiet faithfulness and kindness in Bethlehem. A famine drives Naomi's family to Moab, a neighboring people often at odds with Israel. After her husband and sons die, Naomi returns home with her Moabite daughter-in-law Ruth, who chooses Naomi's people and God. The story turns on Israel's laws for caring for the poor through gleaning and for redeeming a dead relative's land and name. Boaz, a near kinsman, becomes Ruth's redeemer, and their son Obed becomes the grandfather of David. The book was likely written down during or after David's reign; its date and author are not known for certain.",
+  "themes": [
+   "Covenant loyalty and kindness, the Hebrew hesed, shown by Ruth, Naomi and Boaz (1:8; 2:20; 3:10).",
+   "A foreigner joining the Lord's people by choice and faith (1:16 to 17).",
+   "Trust under the wings of the God of Israel (2:12).",
+   "The kinsman redeemer who buys back land and raises up a family name (3:9; 4:9 to 10).",
+   "The Lord working through ordinary events to bring about David's line and, later, Christ's (4:17; 4:22)."
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Emptiness: from Moab to Bethlehem",
+    "Naomi loses her husband and sons, and Ruth refuses to leave her."
+   ],
+   [
+    2,
+    2,
+    "Gleaning in Boaz's field",
+    "Ruth works to feed Naomi and finds favor with Boaz, a relative."
+   ],
+   [
+    3,
+    3,
+    "Night at the threshing floor",
+    "Ruth asks Boaz to act as kinsman redeemer, and he promises to do so."
+   ],
+   [
+    4,
+    4,
+    "Redemption at the city gate",
+    "Boaz redeems the land and marries Ruth, and Obed is born, grandfather of David."
+   ]
+  ],
+  "expect": [
+   "God is rarely shown acting openly; His care comes through people's kindness and faithfulness.",
+   "Naomi's journey from bitter and empty (1:20 to 21) to full and blessed (4:14 to 17).",
+   "A Moabite woman honored in Israel's royal line, and later named in Matthew's genealogy of Jesus."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, telling of Naomi and her daughters-in-law.",
+   "to": "Naomi of Bethlehem, and Orpah and Ruth, her Moabite daughters-in-law.",
+   "where": "Moab and the road back to Bethlehem, in the days when the judges ruled, likely the 1100s BC. Famine drives Elimelech's family from Bethlehem, which means house of bread, to Moab. There Naomi's husband and both sons die, leaving three widows. Hearing that the Lord has given bread again, Naomi sets out for home and urges the younger women to stay. Orpah turns back, but Ruth clings to her with one of scripture's great vows of loyalty. Naomi arrives in Bethlehem calling herself bitter, just as the barley harvest begins.",
+   "expect": [
+    "The story set in the dark days of the judges (verse 1).",
+    "Naomi's blessing that the Lord deal kindly with her daughters-in-law (verse 8).",
+    "Ruth's vow: your people my people, your God my God (verses 16 to 17).",
+    "Naomi asking to be called Mara, meaning bitter, as the barley harvest starts (verses 20 to 22)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    14,
+    16,
+    17,
+    20,
+    22
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Judges 21:25",
+     "Ruth opens in the same era that Judges closes on, when there was no king and everyone did as he saw fit."
+    ],
+    [
+     16,
+     17,
+     "Isaiah 56:6-7",
+     "Isaiah promises that strangers who join themselves to the Lord will be welcome in His house, as Ruth was."
+    ],
+    [
+     16,
+     17,
+     "2 Nephi 26:33",
+     "Nephi teaches that the Lord denies none who come to Him and that all are alike to God, Jew and Gentile."
+    ],
+    [
+     20,
+     20,
+     "Exodus 15:23",
+     "Mara means bitter, the same word as Marah, the bitter waters Israel met after the Red Sea."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, telling of Ruth's first day in the fields of Boaz.",
+   "to": "Ruth, Naomi, and Boaz, a wealthy relative of Naomi's late husband.",
+   "where": "The barley fields around Bethlehem in early spring, likely the 1100s BC. Ruth goes out to glean, gathering the grain the reapers leave behind for the poor, and happens to come to the field of Boaz. Boaz greets his workers with a blessing, learns who she is, and has heard of her kindness to Naomi. He lets her glean among the sheaves, protects her, feeds her, and quietly tells his men to drop extra grain for her. Naomi rejoices that the Lord's kindness has not stopped, and reveals that Boaz is one of their redeemers.",
+   "expect": [
+    "Ruth just happening to come to Boaz's part of the field (verse 3).",
+    "Boaz's greeting to the reapers and their blessing back (verse 4).",
+    "Boaz's prayer that Ruth be rewarded by the God under whose wings she has come to trust (verse 12).",
+    "Naomi's first hopeful words since chapter 1 (verse 20)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    16,
+    20
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Leviticus 19:9-10",
+     "The law told Israel to leave the corners and gleanings of the harvest for the poor and the stranger, which Ruth relies on."
+    ],
+    [
+     12,
+     12,
+     "3 Nephi 10:4-6",
+     "The Savior speaks of gathering Israel as a hen gathers her chickens under her wings, the image Boaz uses for Ruth's trust."
+    ],
+    [
+     14,
+     16,
+     "Mosiah 4:16",
+     "King Benjamin teaches his people to give of their substance to those in need, as Boaz does freely and quietly."
+    ],
+    [
+     15,
+     16,
+     "Deuteronomy 24:19",
+     "The law said a forgotten sheaf was to be left for the stranger, the fatherless and the widow; Boaz goes further and leaves handfuls on purpose."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, telling of Naomi's plan and Ruth's night visit to Boaz.",
+   "to": "Ruth, Naomi and Boaz at the threshing floor.",
+   "where": "A threshing floor near Bethlehem at the end of the harvest, likely the 1100s BC. Naomi seeks rest, meaning a secure home, for Ruth and sends her to Boaz at night as he guards his grain. Ruth lies at his feet and asks him to spread his garment over her, a request for marriage and protection as a near kinsman. Boaz praises her kindness and virtue but tells her of a closer relative who has the first right. He sends her home before dawn with six measures of barley, and Naomi is sure he will settle the matter that day.",
+   "expect": [
+    "Naomi seeking rest, a home and husband, for Ruth (verse 1).",
+    "Ruth's request that Boaz spread his skirt over her, because he is a redeemer (verse 9).",
+    "Boaz calling Ruth a virtuous woman, known so by the whole city (verse 11).",
+    "A gift of barley so that Ruth will not return empty (verse 17)."
+   ],
+   "key": [
+    1,
+    5,
+    9,
+    10,
+    11,
+    13,
+    18
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Ezekiel 16:8",
+     "The Lord describes spreading His skirt over Israel and entering into covenant, the same image Ruth uses in asking Boaz to marry her."
+    ],
+    [
+     11,
+     11,
+     "Proverbs 31:10",
+     "Ruth is called a virtuous woman, the same Hebrew phrase used for the woman of strength whose worth is above rubies."
+    ],
+    [
+     12,
+     13,
+     "Leviticus 25:25",
+     "The law gave a near relative the right to redeem what a poor kinsman had lost, the role Boaz is willing to take."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, telling how Boaz redeemed Naomi's land and married Ruth.",
+   "to": "Boaz, the nearer kinsman, the elders at the city gate, Ruth, Naomi and the women of Bethlehem.",
+   "where": "The gate of Bethlehem, where legal business was done before witnesses, likely the 1100s BC. Boaz offers the nearer kinsman the right to redeem Elimelech's land; he agrees until he learns it includes marrying Ruth to raise up a son in the dead man's name. He gives up his right by handing over his shoe, and Boaz buys the land and takes Ruth as his wife before the elders. The Lord gives Ruth a son, Obed, and the women declare that Naomi is no longer empty. A closing genealogy leads from Perez to David.",
+   "expect": [
+    "The nearer kinsman willing to buy land but not to marry Ruth (verses 4 to 6).",
+    "The custom of the sandal to confirm the exchange (verses 7 to 8).",
+    "The blessing that Ruth be like Rachel and Leah, who built Israel (verse 11).",
+    "The women praising Ruth as better to Naomi than seven sons (verse 15)."
+   ],
+   "key": [
+    5,
+    6,
+    9,
+    10,
+    13,
+    14,
+    15,
+    17
+   ],
+   "links": [
+    [
+     5,
+     10,
+     "Deuteronomy 25:5-9",
+     "The law of raising up a name for a dead brother, including the shoe removed before the elders, stands behind this scene."
+    ],
+    [
+     12,
+     12,
+     "Genesis 38:29",
+     "Perez, Judah's son by Tamar, is another child born to raise up a family line through an unexpected woman."
+    ],
+    [
+     17,
+     22,
+     "Matthew 1:5-6",
+     "Matthew's genealogy of Jesus names Boaz, Ruth, Obed and Jesse, placing this Moabite woman in the Savior's line."
+    ],
+    [
+     14,
+     15,
+     "Isaiah 54:5",
+     "Isaiah names the Lord as Israel's husband and Redeemer, the larger pattern Boaz's redemption of Ruth and Naomi points to."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

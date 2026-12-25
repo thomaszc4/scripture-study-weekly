@@ -1,12 +1,1029 @@
 {
  "schema": 1,
  "book": "1 Kings",
- "overview": null,
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The rise and split of Israel's kingdom: Solomon's wisdom and temple, his fall, the division into Israel and Judah, and Elijah's stand against Baal.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; compiled from royal chronicles, traditionally credited to Jeremiah, likely finished during the exile"
+   ],
+   [
+    "Covers",
+    "About 970 to 853 BC, from David's death to Ahab's"
+   ],
+   [
+    "Where",
+    "Jerusalem and Judah in the south, Samaria and Israel in the north"
+   ],
+   [
+    "Length",
+    "22 chapters"
+   ]
+  ],
+  "setting": "First and Second Kings were originally one book, continuing the story of Samuel. First Kings opens with the aged David and the anointing of Solomon, whose reign brings peace, wealth and the building of the temple in Jerusalem, the house where the Lord promised to put His name. But Solomon's foreign wives turn his heart to other gods, and after his death about 930 BC the kingdom splits: ten northern tribes follow Jeroboam, who sets up golden calves at Bethel and Dan, while Judah stays with David's line. The writer judges every king by faithfulness to the Lord and the law of Moses, drawing on sources he names, such as the chronicles of the kings of Israel and of Judah. The book closes with the long struggle of the prophet Elijah against King Ahab, Queen Jezebel and the worship of Baal.",
+  "themes": [
+   "The covenant with David: a lasting throne, if his sons walk with the Lord (2:4; 9:4 to 5).",
+   "The temple as the place for the Lord's name, and prayer toward it (8:10 to 11, 8:29 to 30).",
+   "A divided heart leads to ruin, beginning with Solomon (11:4 to 11).",
+   "The sin of Jeroboam, the golden calves that shadow every northern king (12:28 to 30; 15:34).",
+   "The Lord speaks through prophets who confront kings: Nathan, Ahijah, Elijah and Micaiah (11:29 to 31; 18:21; 22:14).",
+   "The Lord is God, not Baal, and He speaks in a still small voice (18:39; 19:11 to 12)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Solomon takes David's throne",
+    "David's last days, Adonijah's bid for power and Solomon's anointing."
+   ],
+   [
+    3,
+    11,
+    "Solomon's wisdom, temple and fall",
+    "Wisdom given at Gibeon, the temple built and dedicated, great wealth, and a heart turned away."
+   ],
+   [
+    12,
+    16,
+    "The kingdom divides",
+    "Rehoboam and Jeroboam, the golden calves, and a line of kings in both kingdoms."
+   ],
+   [
+    17,
+    22,
+    "Elijah and the house of Ahab",
+    "Drought, the contest on Carmel, the still small voice, Naboth's vineyard and Ahab's death."
+   ]
+  ],
+  "expect": [
+   "Each reign has a set frame: when it began, how long it lasted, whether the king did right, and where more is written.",
+   "Two kingdoms told side by side, which takes some care to follow; a list of kings helps.",
+   "Prophets matter as much as kings; Elijah's story continues into 2 Kings 2."
+  ],
+  "sources": []
+ },
  "chapters": {
+  "1": {
+   "who": "The narrator; Nathan the prophet, Bathsheba, King David and Adonijah.",
+   "to": "About the struggle over who would follow David on the throne.",
+   "where": "Jerusalem, about 970 BC. David is old and bedridden, and his son Adonijah, backed by Joab and Abiathar, throws a feast and claims the throne. Nathan and Bathsheba remind David of his oath that Solomon would reign, and David has Zadok and Nathan anoint Solomon at the Gihon spring. Adonijah's guests scatter, and he clings to the horns of the altar for mercy. The chapter opens the story of Israel's kings, beginning with the son through whom the Lord's promise to David would continue.",
+   "expect": [
+    "Adonijah exalts himself and gathers chariots and runners, much as Absalom did (verses 5 to 6).",
+    "Nathan and Bathsheba work together to remind David of his oath that Solomon would reign (verses 11 to 14).",
+    "Solomon rides David's own mule to Gihon and is anointed with oil from the tabernacle (verses 33 to 39).",
+    "Adonijah grasps the horns of the altar, an ancient plea for sanctuary (verse 50)."
+   ],
+   "key": [
+    5,
+    13,
+    30,
+    34,
+    39,
+    50
+   ],
+   "links": [
+    [
+     29,
+     35,
+     "2 Samuel 7:12-13",
+     "The Lord had promised David a son who would build His house and whose kingdom He would establish."
+    ],
+    [
+     38,
+     40,
+     "1 Chronicles 29:22-23",
+     "Chronicles tells of Solomon's anointing as king and says he sat on the throne of the Lord."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 132:38",
+     "Modern revelation names David and Solomon among servants who received wives from the Lord, and says where they went wrong."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator; David's last charge, then King Solomon.",
+   "to": "Solomon, and those who had opposed David: Adonijah, Abiathar, Joab and Shimei.",
+   "where": "Jerusalem, about 970 BC. Dying, David charges Solomon to keep the law of Moses so the Lord's promise of a lasting throne will hold, and he leaves instructions about Joab, Barzillai's sons and Shimei. After David's death Solomon secures the kingdom: Adonijah is executed for asking for Abishag, Abiathar is banished to Anathoth, Joab is slain at the altar, and Shimei dies after breaking his oath. The chapter shows how the throne passed to Solomon and was made firm in his hand.",
+   "expect": [
+    "David's charge to be strong, keep the commandments and prosper (verses 2 to 4).",
+    "Asking for Abishag, the late king's companion, was taken as a bid for the throne (verses 17 to 22).",
+    "Abiathar's removal fulfills the word against the house of Eli (verse 27).",
+    "The repeated line that the kingdom was established in Solomon's hand (verses 12 and 46)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    12,
+    27,
+    46
+   ],
+   "links": [
+    [
+     26,
+     27,
+     "1 Samuel 2:31-35",
+     "Abiathar, of Eli's line, is removed from the priesthood, as the Lord had warned Eli long before."
+    ],
+    [
+     5,
+     6,
+     "2 Samuel 3:27",
+     "Joab had killed Abner in the gate at Hebron, part of the blood David asks Solomon to remember."
+    ],
+    [
+     8,
+     9,
+     "2 Samuel 16:5-7",
+     "Shimei had cursed David and thrown stones at him as the king fled from Absalom."
+    ],
+    [
+     7,
+     7,
+     "2 Samuel 19:31-34",
+     "Barzillai had fed David at Mahanaim, which is why his sons were to eat at the king's table."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator; the Lord and Solomon, then two women before the king.",
+   "to": "Solomon, and the people who come to him for judgment.",
+   "where": "Gibeon and Jerusalem, early in Solomon's reign, about 970 BC. Solomon marries Pharaoh's daughter and worships at the high place of Gibeon, where the Lord appears in a dream and invites him to ask for anything. Solomon humbly asks for an understanding heart to judge the people, and the Lord grants wisdom and adds riches and honor. Soon two women claim the same baby, and Solomon's command to divide the child reveals the true mother. All Israel sees that the wisdom of God is in him.",
+   "expect": [
+    "Solomon calls himself a little child who does not know how to go out or come in (verse 7).",
+    "He asks for an understanding heart to discern between good and bad (verse 9).",
+    "The Lord gives what he did not ask for as well, riches and honor (verse 13).",
+    "The famous judgment between the two mothers (verses 16 to 28)."
+   ],
+   "key": [
+    5,
+    7,
+    9,
+    12,
+    13,
+    26,
+    28
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "2 Chronicles 1:10-12",
+     "Chronicles tells the same dream: Solomon asks for wisdom and knowledge, and the Lord adds riches and honor."
+    ],
+    [
+     9,
+     9,
+     "James 1:5",
+     "James promises that anyone who lacks wisdom and asks God will receive it, as Solomon did."
+    ],
+    [
+     11,
+     13,
+     "Matthew 6:33",
+     "Seeking first what God values, with other blessings added, matches the Lord's answer to Solomon."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, describing Solomon's court and kingdom.",
+   "to": "About Solomon's officials, his twelve districts, his wealth and his wisdom.",
+   "where": "Solomon's kingdom at its height, about 960 BC. The chapter lists his chief officials and the twelve district officers who each supplied the royal household for one month a year. It pictures a peaceful, prosperous land stretching from the Euphrates to the border of Egypt, with Judah and Israel as many as the sand and every family safe under its own vine and fig tree. It ends with Solomon's wisdom, his proverbs and songs, and the rulers who came to hear him, showing the promise of chapter 3 fulfilled.",
+   "expect": [
+    "Twelve officers over twelve districts, each providing for one month (verse 7).",
+    "Israel as many as the sand by the sea, an echo of the promise to Abraham (verse 20).",
+    "Every man under his vine and fig tree, a picture of peace later used by the prophets (verse 25).",
+    "Three thousand proverbs and 1,005 songs, and wisdom about trees, beasts and birds (verses 32 to 33)."
+   ],
+   "key": [
+    7,
+    20,
+    21,
+    25,
+    29,
+    32,
+    34
+   ],
+   "links": [
+    [
+     20,
+     21,
+     "Genesis 22:17",
+     "Israel numerous as the sand and ruling to the river echo the Lord's promises to Abraham."
+    ],
+    [
+     25,
+     25,
+     "Micah 4:4",
+     "Micah uses the same picture of each person under vine and fig tree for the peace of the last days."
+    ],
+    [
+     32,
+     32,
+     "Proverbs 1:1",
+     "The book of Proverbs opens by naming Solomon, son of David, as their author."
+    ],
+    [
+     29,
+     34,
+     "Matthew 6:28-29",
+     "Jesus says even Solomon in all his glory was not dressed like the lilies of the field."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator; Solomon and Hiram king of Tyre.",
+   "to": "Hiram of Tyre, and the Israelite laborers raised for the work.",
+   "where": "Jerusalem and Lebanon, about 966 BC. Hiram, an old friend of David, greets the new king, and Solomon explains that David could not build the Lord's house because of his wars, but the Lord has now given rest. The two kings make a treaty: Tyre's skilled workers cut cedar and fir in Lebanon and float it down the coast, and Solomon pays in wheat and oil. Solomon raises a large labor force to cut timber and great stones for the temple's foundation, setting the stage for the building in chapter 6.",
+   "expect": [
+    "Solomon ties the temple to the Lord's promise to David that his son would build it (verse 5).",
+    "Rest on every side, with no adversary, makes the work possible (verse 4).",
+    "A levy of 30,000 Israelites working in shifts, one month away and two at home (verses 13 to 14), a burden that later stirs resentment.",
+    "Great costly hewn stones laid for the foundation (verse 17)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    7,
+    12,
+    17
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "1 Chronicles 22:8-10",
+     "David was told he could not build the house because of the blood he had shed; his son, a man of rest, would."
+    ],
+    [
+     1,
+     6,
+     "2 Chronicles 2:3",
+     "Chronicles records the same request to the king of Tyre for cedar."
+    ],
+    [
+     5,
+     5,
+     "2 Samuel 7:12-13",
+     "Solomon quotes the promise that David's son would build a house for the Lord's name."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator; the word of the Lord comes to Solomon midway.",
+   "to": "About the building of the temple, the house of the Lord.",
+   "where": "Jerusalem, beginning in Solomon's fourth year, traditionally about 966 BC, 480 years after the Exodus. The chapter gives the temple's size and plan: a porch, a main hall and the inner oracle or most holy place, a perfect cube overlaid with gold, with side chambers along the walls. Stones were finished at the quarry so no iron tool was heard at the site. Two great olive wood cherubim fill the inner room, and the walls and doors are carved with cherubim, palm trees and flowers. In the middle the Lord promises to dwell among Israel if they keep His commandments.",
+   "expect": [
+    "The 480 years from the Exodus, one of the Bible's key dates (verse 1).",
+    "Quiet building, with no hammer, axe or iron tool heard on the site (verse 7).",
+    "The Lord's conditional promise: keep My commandments and I will dwell among you (verses 12 to 13).",
+    "The most holy place, twenty cubits each way, covered in gold, with cherubim whose wings span the room (verses 20 to 28)."
+   ],
+   "key": [
+    1,
+    7,
+    12,
+    13,
+    19,
+    23,
+    38
+   ],
+   "links": [
+    [
+     12,
+     13,
+     "Doctrine and Covenants 97:15-17",
+     "The Lord's glory rests in His house only while it is kept holy, the same condition He set for Solomon."
+    ],
+    [
+     0,
+     0,
+     "2 Nephi 5:16",
+     "Nephi built a temple in the New World after the manner of Solomon's temple."
+    ],
+    [
+     23,
+     28,
+     "Exodus 25:18-22",
+     "Cherubim over the ark began in the tabernacle, where the Lord promised to commune from between them."
+    ],
+    [
+     19,
+     22,
+     "Hebrews 9:3-5",
+     "Hebrews describes the most holy place with the ark and the cherubim of glory."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator, describing Solomon's buildings and the bronze work of Hiram.",
+   "to": "About Solomon's palace complex and the furnishings of the temple.",
+   "where": "Jerusalem, about 960 BC. Solomon spends thirteen years on his own palace, the great House of the Forest of Lebanon, a hall of judgment and a house for Pharaoh's daughter. Then a skilled bronze worker named Hiram, son of a widow of Naphtali, casts the temple's furnishings: two great pillars named Jachin and Boaz, a huge basin called the molten sea resting on twelve oxen, ten wheeled stands with basins, and many vessels. Solomon adds the golden altar, table and lampstands, and brings in the treasures David had dedicated.",
+   "expect": [
+    "Thirteen years for the palace, set beside seven for the temple in chapter 6 (verse 1).",
+    "The two bronze pillars at the porch, named Jachin and Boaz (verse 21).",
+    "The molten sea set on twelve oxen facing the four directions, three to a side (verses 23 to 26).",
+    "So much bronze that it was never weighed (verse 47)."
+   ],
+   "key": [
+    1,
+    14,
+    21,
+    23,
+    25,
+    48,
+    51
+   ],
+   "links": [
+    [
+     23,
+     26,
+     "2 Chronicles 4:2-4",
+     "Chronicles describes the same molten sea standing on twelve oxen."
+    ],
+    [
+     23,
+     26,
+     "Exodus 30:18-19",
+     "The great basin for washing continues the bronze laver of the tabernacle where priests washed."
+    ],
+    [
+     23,
+     25,
+     "Doctrine and Covenants 124:29-30",
+     "The Lord tied baptism for the dead to His house; Latter-day Saint temple fonts rest on twelve oxen, after this sea."
+    ],
+    [
+     15,
+     26,
+     "Jeremiah 52:17",
+     "The bronze pillars, stands and sea were later broken up and carried to Babylon."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator; King Solomon in prayer and blessing.",
+   "to": "The Lord in prayer, and the assembled congregation of Israel.",
+   "where": "Jerusalem, at the Feast of Tabernacles in the seventh month, about 959 BC. The priests carry the ark into the most holy place beneath the cherubim, and the cloud of the Lord's glory fills the house so the priests cannot stand to minister. Solomon blesses the people and kneels at the altar with hands spread to heaven, offering a long dedicatory prayer: hear from heaven and forgive when Israel sins and turns back, in drought, famine, war and exile, and hear the stranger too. Then a fourteen day feast of joy follows.",
+   "expect": [
+    "The cloud of glory fills the temple as it once filled the tabernacle (verses 10 to 11).",
+    "Solomon's humble question: if heaven cannot contain God, how much less this house (verse 27).",
+    "A repeated pattern in the prayer: when they turn and pray toward this house, hear in heaven and forgive (verses 30 to 50).",
+    "A prayer for the foreigner who comes for the Lord's name's sake (verses 41 to 43)."
+   ],
+   "key": [
+    10,
+    11,
+    23,
+    27,
+    30,
+    39,
+    43,
+    61
+   ],
+   "links": [
+    [
+     10,
+     11,
+     "Exodus 40:34-35",
+     "The same cloud of glory filled the tabernacle so that Moses could not enter."
+    ],
+    [
+     22,
+     53,
+     "Doctrine and Covenants 109:10-12",
+     "The Kirtland Temple dedicatory prayer also asks the Lord's glory to rest on His house."
+    ],
+    [
+     27,
+     27,
+     "Acts 7:47-49",
+     "Stephen recalls Solomon's house and the truth that the Most High is not contained by buildings."
+    ],
+    [
+     62,
+     64,
+     "2 Chronicles 7:1-3",
+     "Chronicles adds that fire came from heaven to consume the sacrifices as the glory filled the house."
+    ],
+    [
+     29,
+     29,
+     "Doctrine and Covenants 110:7",
+     "At Kirtland the Lord accepted His house and said His name would be there, as Solomon asked."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator; the Lord speaks to Solomon a second time.",
+   "to": "Solomon, then about his dealings with Hiram, his building projects and his labor force.",
+   "where": "Jerusalem, about 946 BC, twenty years into the building work. The Lord appears to Solomon again, as at Gibeon, accepts the temple and sets two paths before him: walk with integrity and the throne lasts, or turn to other gods and Israel will be cut off and the house cast off, a byword to the nations. The rest of the chapter lists Solomon's affairs: cities given to Hiram, fortified cities like Hazor, Megiddo and Gezer, forced labor from the remaining Canaanites, and a fleet at Ezion-geber bringing gold from Ophir.",
+   "expect": [
+    "The Lord hallows the house and promises His eyes and heart will be there (verse 3).",
+    "A clear if and then: integrity brings a lasting throne, idolatry brings ruin (verses 4 to 9).",
+    "Passersby will ask why the Lord did this to the land and the house (verses 8 to 9), a warning fulfilled at the Babylonian conquest.",
+    "Solomon's ships sail from Ezion-geber to Ophir for gold (verses 26 to 28)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    26
+   ],
+   "links": [
+    [
+     6,
+     9,
+     "2 Chronicles 7:19-22",
+     "Chronicles records the same warning: the house would become a byword if Israel turned to other gods."
+    ],
+    [
+     7,
+     7,
+     "1 Nephi 19:14",
+     "Nephi also foresees Israel becoming a hiss and a byword for turning aside from the Holy One."
+    ],
+    [
+     7,
+     9,
+     "2 Kings 25:9",
+     "The warning came true when the Babylonians burned the house of the Lord."
+    ],
+    [
+     7,
+     7,
+     "Deuteronomy 28:37",
+     "Moses had warned that a disobedient Israel would become a proverb and a byword among the nations."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator; the queen of Sheba speaks with Solomon.",
+   "to": "About the queen of Sheba's visit and the height of Solomon's wealth.",
+   "where": "Jerusalem, about 950 BC. The queen of Sheba, likely from southern Arabia, travels with a great caravan to test Solomon with hard questions. Overwhelmed by his wisdom, his court and his worship, she says the half was not told her, praises the Lord who set him on the throne, and exchanges rich gifts. The chapter then catalogs Solomon's gold, golden shields, ivory throne, trading fleets and many horses and chariots from Egypt. The splendor is real, yet the list quietly matches what Deuteronomy warned a king not to gather.",
+   "expect": [
+    "The queen came because of Solomon's fame concerning the name of the Lord (verse 1).",
+    "Her confession that the half was not told her (verse 7).",
+    "She praises the Lord for loving Israel and making Solomon king to do justice (verse 9).",
+    "Gold, horses from Egypt and great wealth (verses 14 to 29), set against the law for kings in Deuteronomy 17."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    9,
+    23,
+    24,
+    28
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Matthew 12:42",
+     "Jesus says the queen of the south came far to hear Solomon, yet one greater than Solomon was present."
+    ],
+    [
+     14,
+     29,
+     "Deuteronomy 17:16-17",
+     "Moses warned that a king should not multiply horses from Egypt, wives, or silver and gold."
+    ],
+    [
+     1,
+     3,
+     "2 Chronicles 9:1",
+     "Chronicles tells the same visit of the queen of Sheba with her hard questions."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator; the Lord speaks to Solomon, and the prophet Ahijah to Jeroboam.",
+   "to": "About Solomon's fall into idolatry and the rise of his adversaries.",
+   "where": "Late in Solomon's reign, about 935 to 930 BC. Solomon's many foreign wives turn his heart to their gods, and he builds high places for Chemosh and Molech on the hill facing Jerusalem. The Lord declares He will tear away the kingdom, though not in Solomon's day and not all of it, for David's sake. Adversaries rise: Hadad of Edom, Rezon of Damascus, and Jeroboam, an able officer. The prophet Ahijah tears a new cloak into twelve pieces and gives Jeroboam ten, a sign of the coming split. Solomon dies after forty years.",
+   "expect": [
+    "His wives turned away his heart when he was old (verses 3 to 4), the very danger the law warned of.",
+    "The Lord had appeared to him twice, which made the turning more serious (verse 9).",
+    "Ahijah's acted parable: a cloak torn in twelve, ten pieces for Jeroboam (verses 29 to 31).",
+    "A lamp kept for David in Jerusalem, and an affliction on his seed that is not forever (verses 36 and 39)."
+   ],
+   "key": [
+    3,
+    4,
+    9,
+    11,
+    13,
+    31,
+    36,
+    38
+   ],
+   "links": [
+    [
+     1,
+     8,
+     "Jacob 2:24",
+     "The Lord told the Nephites that David and Solomon's many wives and concubines were abominable before Him."
+    ],
+    [
+     2,
+     4,
+     "Deuteronomy 7:3-4",
+     "The law warned that marrying into the nations would turn Israel's heart to other gods."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 132:38",
+     "Modern revelation teaches that Solomon sinned in taking wives he did not receive from the Lord."
+    ],
+    [
+     1,
+     4,
+     "Nehemiah 13:26",
+     "Nehemiah points to Solomon, beloved of God, as proof that foreign wives led even him to sin."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The narrator; Rehoboam, his counselors, the people, the prophet Shemaiah and Jeroboam.",
+   "to": "About the division of Solomon's kingdom into Judah in the south and Israel in the north.",
+   "where": "Shechem, Jerusalem, Bethel and Dan, about 930 BC. The northern tribes ask Solomon's son Rehoboam to lighten the heavy labor and taxes. He rejects the elders' advice to serve the people and follows his young friends, promising whips with scorpions. Ten tribes break away and make Jeroboam king, leaving Judah and Benjamin to Rehoboam, and the prophet Shemaiah stops a civil war. Fearing his people will return to the temple in Jerusalem, Jeroboam sets up golden calves at Bethel and Dan with his own priests and feast. His sin shadows every northern king after him.",
+   "expect": [
+    "The elders' counsel: be a servant to this people and they will serve you forever (verse 7).",
+    "Rehoboam's harsh answer about whips and scorpions (verse 14).",
+    "The cry that ends the union: what portion have we in David? (verse 16).",
+    "Jeroboam's two golden calves, presented in words that echo Aaron's calf at Sinai (verses 28 to 30)."
+   ],
+   "key": [
+    4,
+    7,
+    14,
+    16,
+    20,
+    24,
+    28,
+    30
+   ],
+   "links": [
+    [
+     28,
+     28,
+     "Exodus 32:4",
+     "Jeroboam presents his calves with almost the same words Israel used for Aaron's golden calf."
+    ],
+    [
+     6,
+     7,
+     "Mark 10:43-44",
+     "Jesus taught the same principle the elders gave: whoever would be great must serve all."
+    ],
+    [
+     4,
+     4,
+     "Mosiah 2:14",
+     "King Benjamin labored with his own hands so his people would not carry heavy taxes, the opposite of Rehoboam."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 121:41-42",
+     "Power is rightly kept by persuasion, gentleness and kindness, not by harsh threats like Rehoboam's."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The narrator; an unnamed man of God from Judah, King Jeroboam and an old prophet of Bethel.",
+   "to": "Jeroboam and his altar at Bethel, then the man of God himself.",
+   "where": "Bethel, soon after the kingdom divided, about 930 BC. A man of God from Judah cries out against Jeroboam's altar, naming a future king, Josiah, who will burn the false priests' bones on it. The altar splits and the king's outstretched hand withers until the prophet prays for him. Told by the Lord not to eat or drink there, the man refuses the king, but an old prophet lies, claiming an angel sent him, and brings him home to eat. On the way back a lion kills him. Jeroboam still does not turn from his ways.",
+   "expect": [
+    "A prophecy naming Josiah some three centuries before he lived (verse 2), fulfilled in 2 Kings 23.",
+    "The king's hand withers and is restored at the prophet's prayer (verses 4 to 6).",
+    "The old prophet's false claim that an angel spoke to him (verse 18).",
+    "The lion stands by the body without eating it or the donkey, a sign the death was from the Lord (verse 28)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    9,
+    18,
+    21,
+    26,
+    33
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "2 Kings 23:15-18",
+     "Josiah burns bones on the Bethel altar as foretold and spares the tomb of the man of God from Judah."
+    ],
+    [
+     18,
+     19,
+     "Galatians 1:8",
+     "Paul warns not to follow a different message even if an angel seems to bring it."
+    ],
+    [
+     15,
+     22,
+     "Doctrine and Covenants 3:6-8",
+     "Joseph Smith was rebuked for following the persuasions of men over God's clear word, as this prophet did."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator; the blind prophet Ahijah speaks to Jeroboam's wife.",
+   "to": "Jeroboam's house, then Rehoboam and Judah.",
+   "where": "Shiloh, Tirzah and Jerusalem, about 930 to 913 BC. When Jeroboam's son Abijah falls sick, Jeroboam sends his wife in disguise to the aged, blind prophet Ahijah, but the Lord reveals who she is. Ahijah declares that because Jeroboam made idols and cast the Lord behind his back, his house will be swept away; only the boy, in whom some good was found, will be buried with honor, and Israel itself will one day be scattered beyond the river. The child dies as she returns. In Judah, Rehoboam's people also worship on the high places, and Shishak of Egypt carries off the temple's treasures and Solomon's golden shields.",
+   "expect": [
+    "A disguise cannot fool a prophet whom the Lord has told (verses 5 to 6).",
+    "Jeroboam has cast the Lord behind his back (verse 9).",
+    "The first warning that Israel will be scattered beyond the river for Jeroboam's sins (verses 15 to 16).",
+    "Bronze shields replace Solomon's gold ones, a picture of glory lost (verses 26 to 27)."
+   ],
+   "key": [
+    6,
+    8,
+    9,
+    13,
+    15,
+    16,
+    26
+   ],
+   "links": [
+    [
+     10,
+     14,
+     "1 Kings 15:29-30",
+     "Baasha wipes out Jeroboam's house, fulfilling Ahijah's word."
+    ],
+    [
+     15,
+     16,
+     "2 Kings 17:21-23",
+     "Israel is finally carried to Assyria because it never left the sins of Jeroboam."
+    ],
+    [
+     25,
+     26,
+     "2 Chronicles 12:2-9",
+     "Chronicles adds that Judah humbled itself before Shishak, so Jerusalem was spared destruction."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, drawing on the royal chronicles of Judah and Israel.",
+   "to": "About kings Abijam and Asa of Judah, and Nadab and Baasha of Israel.",
+   "where": "Judah and Israel, about 913 to 886 BC. Abijam of Judah follows his father's sins, but the Lord keeps a lamp burning in Jerusalem for David's sake. His son Asa reigns forty one years and does right: he removes idols and even deposes his grandmother for making an Asherah image, though the high places remain. Pressed by Baasha of Israel, Asa pays Ben-hadad of Syria with temple treasure to attack the north. In Israel, Baasha kills Jeroboam's son Nadab and wipes out Jeroboam's whole house, as Ahijah had warned, yet he walks in the same sins.",
+   "expect": [
+    "A lamp kept in Jerusalem for David's sake (verse 4).",
+    "David's single great failure named: the matter of Uriah the Hittite (verse 5).",
+    "Asa removes idols and his own grandmother from her place, though the high places stay (verses 12 to 14).",
+    "Ahijah's word against Jeroboam's house fulfilled by Baasha (verses 29 to 30)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    11,
+    13,
+    14,
+    29,
+    34
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 132:39",
+     "Modern revelation also names the case of Uriah and his wife as David's grave sin."
+    ],
+    [
+     17,
+     22,
+     "2 Chronicles 16:7-9",
+     "Chronicles adds that a seer rebuked Asa for relying on Syria instead of on the Lord."
+    ],
+    [
+     11,
+     13,
+     "2 Chronicles 14:2-4",
+     "Chronicles describes Asa's reforms and his call for Judah to seek the Lord."
+    ],
+    [
+     29,
+     30,
+     "1 Kings 14:10-14",
+     "Baasha's slaughter of Jeroboam's house fulfills what Ahijah told Jeroboam's wife."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator; the prophet Jehu son of Hanani speaks against Baasha.",
+   "to": "About Israel's kings Baasha, Elah, Zimri, Omri and Ahab.",
+   "where": "Tirzah and Samaria, about 886 to 874 BC. The northern kingdom falls into a cycle of murder and seizure of power. The prophet Jehu condemns Baasha; his son Elah is killed while drunk by Zimri, who rules seven days before burning the palace over himself. After civil war, the general Omri wins, buys the hill of Samaria and builds a new capital. His son Ahab is worse than all before him: he marries Jezebel of Sidon, builds a temple and altar for Baal in Samaria and sets up an Asherah. The stage is set for Elijah.",
+   "expect": [
+    "Each northern king repeats the sin of Jeroboam that made Israel to sin (verses 2, 19 and 26).",
+    "Zimri's reign of seven days (verse 15).",
+    "Omri founds Samaria, the north's capital from then on (verse 24).",
+    "Ahab and Jezebel bring Baal worship into Israel (verses 31 to 33), and Jericho is rebuilt at the cost of the builder's sons (verse 34)."
+   ],
+   "key": [
+    2,
+    12,
+    24,
+    25,
+    30,
+    31,
+    33,
+    34
+   ],
+   "links": [
+    [
+     34,
+     34,
+     "Joshua 6:26",
+     "Joshua had pronounced that whoever rebuilt Jericho would lay its foundation and gates at the cost of his sons."
+    ],
+    [
+     25,
+     33,
+     "Micah 6:16",
+     "Micah later condemns Judah for keeping the statutes of Omri and the works of Ahab's house."
+    ],
+    [
+     8,
+     22,
+     "Mosiah 29:17-18",
+     "Mosiah warns how much iniquity and destruction one wicked king can bring on a people."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator; the prophet Elijah, the Lord, and a widow of Zarephath.",
+   "to": "King Ahab first, then the widow and her son.",
+   "where": "Gilead, the brook Cherith and Zarephath near Sidon, about 870 BC, in Ahab's reign. Elijah the Tishbite suddenly appears and tells Ahab there will be no dew or rain except by his word, a direct challenge to Baal, the storm god. The Lord hides him by a brook where ravens bring him food, then sends him to a poor widow in Jezebel's home country. She shares her last meal, and her meal and oil do not run out. When her son dies, Elijah stretches himself on the child and prays, and the boy lives. The chapter prepares for the contest on Mount Carmel.",
+   "expect": [
+    "Elijah stands before the living Lord and seals the heavens (verse 1).",
+    "Ravens feed the prophet morning and evening (verse 6).",
+    "The widow is asked to give first from her last handful, and the meal and oil never fail (verses 13 to 16).",
+    "The first raising of the dead recorded in scripture (verses 21 to 22), and the widow's testimony (verse 24)."
+   ],
+   "key": [
+    1,
+    4,
+    9,
+    13,
+    14,
+    16,
+    22,
+    24
+   ],
+   "links": [
+    [
+     8,
+     16,
+     "Luke 4:25-26",
+     "Jesus points out that Elijah was sent to a widow of Sidon, outside Israel, during the long famine."
+    ],
+    [
+     1,
+     1,
+     "James 5:17-18",
+     "James holds up Elijah, a man like us, whose earnest prayer stopped and later brought the rain."
+    ],
+    [
+     1,
+     1,
+     "Helaman 11:4-5",
+     "Nephi likewise asked the Lord for a famine to turn the people to repentance, and it came."
+    ],
+    [
+     17,
+     24,
+     "2 Kings 4:32-35",
+     "Elisha later raises a mother's son in the same way, stretching himself on the child."
+    ],
+    [
+     9,
+     16,
+     "Alma 10:7",
+     "Amulek was sent to feed a hungry prophet, and the Lord's blessing rested on his house, as on the widow's."
+    ]
+   ]
+  },
   "18": {
    "who": "The narrator; Elijah, Obadiah, Ahab.",
    "to": "Elijah speaks to Ahab, to all Israel, and to the prophets of Baal.",
    "where": "In the third year of drought under King Ahab and Queen Jezebel. On Mount Carmel, Elijah repairs the Lord's altar with twelve stones, one for each tribe, fire falls from heaven, and rain returns."
+  },
+  "19": {
+   "who": "The narrator; Elijah, an angel, and the Lord.",
+   "to": "Elijah himself, then Elisha whom he calls.",
+   "where": "Just after Mount Carmel, about 860 BC. Jezebel vows to kill Elijah, and he flees past Beersheba into the wilderness, where he lies under a broom tree and asks to die. An angel twice feeds him, and he travels forty days to Horeb, Mount Sinai. There the Lord passes by: not in the wind, the earthquake or the fire, but in a still small voice. The Lord gives him new work, to anoint Hazael, Jehu and Elisha, and tells him seven thousand in Israel have not bowed to Baal. Elijah casts his mantle on Elisha, who leaves his oxen and follows.",
+   "expect": [
+    "A great prophet worn out and discouraged, gently cared for by an angel (verses 4 to 8).",
+    "Forty days to Horeb, the mount where Moses met the Lord (verse 8).",
+    "The Lord's voice comes not in the wind, earthquake or fire, but as a still small voice (verses 11 to 12).",
+    "Elijah is not alone: seven thousand have not bowed to Baal (verse 18)."
+   ],
+   "key": [
+    4,
+    5,
+    8,
+    12,
+    15,
+    16,
+    18,
+    19
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "Helaman 5:30",
+     "The voice heard in the prison was not thunder but a still voice of perfect mildness that pierced the soul."
+    ],
+    [
+     10,
+     18,
+     "Romans 11:2-4",
+     "Paul cites Elijah's complaint and the Lord's answer of seven thousand faithful as proof of a remnant."
+    ],
+    [
+     12,
+     12,
+     "1 Nephi 17:45",
+     "Nephi reminds his brothers that the Lord had spoken to them in a still small voice, but they were past feeling."
+    ],
+    [
+     19,
+     21,
+     "Luke 9:61-62",
+     "Elisha asks to kiss his parents goodbye before following; Jesus later warns against looking back from the plow."
+    ],
+    [
+     8,
+     8,
+     "Exodus 34:28",
+     "Moses also spent forty days and nights with the Lord at the same mountain."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The narrator; Ben-hadad of Syria, King Ahab and several unnamed prophets.",
+   "to": "Ahab and Israel at war with Syria.",
+   "where": "Samaria and Aphek, about 857 BC. Ben-hadad of Damascus and thirty two allied kings besiege Samaria and demand Ahab's wealth and family. Though Ahab is wicked, a prophet promises victory so that he will know the Lord, and a small force routs the drunken Syrians. A year later the Syrians claim Israel's God rules only the hills, so the Lord gives Israel victory in the plain as well. But Ahab spares Ben-hadad and makes a treaty with him. A prophet, wounded and disguised, tells a story that leads Ahab to pronounce his own sentence.",
+   "expect": [
+    "Ahab's proverb: let not the one putting on his armor boast like the one taking it off (verse 11).",
+    "Victories given so that ye shall know that I am the LORD (verses 13 and 28).",
+    "The Syrians' mistake: thinking the Lord is a god of the hills only (verse 28).",
+    "A prophet's acted story makes the king condemn himself, much as Nathan did with David (verses 39 to 42)."
+   ],
+   "key": [
+    11,
+    13,
+    23,
+    28,
+    34,
+    40,
+    42
+   ],
+   "links": [
+    [
+     39,
+     42,
+     "2 Samuel 12:5-7",
+     "Nathan's parable also led a king to pronounce judgment on himself before hearing thou art the man."
+    ],
+    [
+     42,
+     42,
+     "1 Samuel 15:22-23",
+     "Saul too spared a king the Lord had devoted to destruction and lost his throne for disobeying."
+    ],
+    [
+     42,
+     42,
+     "1 Kings 22:34-38",
+     "The sentence on Ahab's life is carried out when he dies in battle against Syria."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator; Ahab, Naboth, Jezebel and Elijah.",
+   "to": "About Naboth's vineyard, and the Lord's judgment on Ahab and Jezebel.",
+   "where": "Jezreel, about 855 BC. Ahab wants Naboth's vineyard next to his palace, but Naboth refuses to sell the inheritance of his fathers, as the law taught. Ahab sulks, and Jezebel uses his seal to arrange a fast, false witnesses and Naboth's stoning. As Ahab goes to take the vineyard, Elijah meets him with the Lord's word: dogs will lick his blood where they licked Naboth's, his house will be cut off, and dogs will eat Jezebel. Ahab humbles himself in sackcloth, and the Lord delays the disaster to his son's days.",
+   "expect": [
+    "Naboth's reason for refusing: the land was the inheritance of his fathers (verse 3).",
+    "Jezebel uses a religious fast and two false witnesses to kill an innocent man (verses 9 to 13).",
+    "Elijah's question: have you killed and also taken possession? (verse 19).",
+    "Even Ahab's humility is noticed and answered with mercy (verses 27 to 29)."
+   ],
+   "key": [
+    3,
+    7,
+    13,
+    19,
+    20,
+    23,
+    25,
+    29
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Leviticus 25:23",
+     "The law said the land belonged to the Lord and was not to be sold forever, which is why Naboth refused."
+    ],
+    [
+     19,
+     19,
+     "1 Kings 22:38",
+     "Dogs licked Ahab's blood after his death in battle, according to the Lord's word."
+    ],
+    [
+     21,
+     23,
+     "2 Kings 9:25-26",
+     "Jehu throws Ahab's son Joram onto Naboth's field, recalling this very prophecy."
+    ],
+    [
+     10,
+     13,
+     "Matthew 26:59-60",
+     "Jesus too was condemned with the help of false witnesses sought by the leaders."
+    ],
+    [
+     27,
+     29,
+     "Jonah 3:10",
+     "God likewise turned aside promised judgment when Nineveh humbled itself."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The narrator; Ahab, Jehoshaphat, four hundred court prophets and the prophet Micaiah.",
+   "to": "Ahab, and about the battle at Ramoth-gilead and the reigns that follow.",
+   "where": "Samaria and Ramoth-gilead, about 853 BC. Ahab invites Jehoshaphat of Judah to retake Ramoth-gilead from Syria. Four hundred court prophets promise success, but Jehoshaphat asks for a prophet of the Lord, and Micaiah, whom Ahab hates, is brought. He sees Israel scattered like sheep without a shepherd and describes a vision of the heavenly council in which Ahab is allowed to be misled by the prophets he prefers. Ahab jails him and goes to battle in disguise, yet a random arrow kills him, and dogs lick his blood as Elijah foretold. The chapter closes with Jehoshaphat's good reign and Ahaziah's evil one.",
+   "expect": [
+    "Jehoshaphat asks whether there is a true prophet of the Lord besides these (verse 7).",
+    "Micaiah's pledge to speak only what the Lord says (verse 14).",
+    "Ahab hates the prophet because he does not prophesy good about him (verse 8).",
+    "An arrow drawn at a venture finds the disguised king (verse 34), and dogs lick his blood (verse 38)."
+   ],
+   "key": [
+    7,
+    8,
+    14,
+    17,
+    19,
+    23,
+    34,
+    38
+   ],
+   "links": [
+    [
+     6,
+     13,
+     "Helaman 13:27-28",
+     "Samuel the Lamanite warns that people gladly accept prophets who flatter them and say all is well, as Ahab did."
+    ],
+    [
+     17,
+     17,
+     "Matthew 9:36",
+     "Jesus also had compassion on people scattered like sheep having no shepherd."
+    ],
+    [
+     19,
+     23,
+     "2 Chronicles 18:18-22",
+     "Chronicles repeats Micaiah's vision of the Lord's council and the lying spirit in Ahab's prophets."
+    ],
+    [
+     34,
+     38,
+     "1 Kings 21:19",
+     "Ahab's death and the dogs licking his blood fulfill Elijah's word at Naboth's vineyard."
+    ],
+    [
+     41,
+     44,
+     "2 Chronicles 19:2",
+     "A seer rebuked the good king Jehoshaphat for helping the ungodly Ahab."
+    ]
+   ]
   }
  },
  "insights": {
@@ -51,6 +1068,5 @@
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-02"
+ }
 }

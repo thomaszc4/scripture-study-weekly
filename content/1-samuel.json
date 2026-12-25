@@ -1,0 +1,1495 @@
+{
+ "schema": 1,
+ "book": "1 Samuel",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of Israel's move from judges to kings, told through Hannah, Samuel, Saul and the young David.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; tradition credits Samuel, with Nathan and Gad (see 1 Chronicles 29:29)"
+   ],
+   [
+    "Covers",
+    "About 1100 to 1010 BC, from Samuel's birth to Saul's death"
+   ],
+   [
+    "Where",
+    "Shiloh, Ramah, Gibeah, Bethlehem and the hill country of Israel and Judah"
+   ],
+   [
+    "Length",
+    "31 chapters"
+   ]
+  ],
+  "setting": "First and Second Samuel were one book in the Hebrew Bible. First Samuel opens at the end of the judges period, when the tabernacle stood at Shiloh, the priesthood under Eli had become corrupt, and the Philistines, with iron weapons and organized armies, pressed hard on Israel. Samuel, given to the Lord as a child, becomes prophet, priest and the last of the judges. When the people demand a king like the nations, the Lord gives them Saul of Benjamin, who starts well but disobeys and is rejected. The Lord then has Samuel anoint David, a shepherd from Bethlehem, who defeats Goliath and serves at Saul's court until Saul's jealousy drives him into exile. The book ends with Saul and Jonathan dying in battle with the Philistines on Mount Gilboa.",
+  "themes": [
+   "The Lord hears and answers sincere prayer (1:10 to 11, 27).",
+   "Those who honor the Lord He will honor (2:30).",
+   "Listening to the Lord's voice: Speak, for thy servant heareth (3:10).",
+   "Rejecting the Lord as King and the costs of earthly kingship (8:7, 11 to 18).",
+   "To obey is better than sacrifice (15:22).",
+   "The Lord looks on the heart (16:7)."
+  ],
+  "structure": [
+   [
+    1,
+    7,
+    "Samuel and the fall of Eli's house",
+    "Hannah's prayer, Samuel's call, the loss and return of the ark, and Samuel as judge."
+   ],
+   [
+    8,
+    15,
+    "Saul becomes king",
+    "Israel asks for a king, Saul is anointed and wins battles, then is rejected for disobedience."
+   ],
+   [
+    16,
+    20,
+    "David rises at Saul's court",
+    "David is anointed, kills Goliath, wins Jonathan's friendship and Saul's jealousy."
+   ],
+   [
+    21,
+    31,
+    "David in exile and Saul's end",
+    "David flees and spares Saul's life; Saul consults a medium and dies on Mount Gilboa."
+   ]
+  ],
+  "expect": [
+   "Strong contrasts between pairs: Hannah and Peninnah, Samuel and Eli's sons, Saul and David.",
+   "A few places where the story seems told twice or from two angles, such as David meeting Saul in chapters 16 and 17.",
+   "Samuel and Saul both standing at the turning point between the age of the judges and the age of the kings."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, telling of Elkanah's family and Hannah's prayer.",
+   "to": "Hannah, her husband Elkanah, her rival Peninnah, and Eli the priest at Shiloh.",
+   "where": "Ramah in the hill country of Ephraim and the tabernacle at Shiloh, near the end of the judges period, about 1100 BC. Each year Elkanah takes his family to worship at Shiloh, and each year childless Hannah is taunted by Peninnah. In deep grief she prays silently at the house of the Lord and vows that if He gives her a son, she will give him to the Lord for life. Eli first mistakes her for drunk, then blesses her. She bears Samuel and, once he is weaned, brings him to Shiloh to serve the Lord.",
+   "expect": [
+    "Elkanah's tender but limited comfort to his grieving wife (verse 8).",
+    "Hannah's vow of a son given to the Lord, with no razor on his head (verse 11).",
+    "Hannah pouring out her soul in silent prayer (verses 13 and 15).",
+    "The name Samuel tied to asking of the Lord (verses 20 and 27 to 28)."
+   ],
+   "key": [
+    3,
+    8,
+    10,
+    11,
+    15,
+    18,
+    20,
+    27
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Judges 13:5",
+     "Like Samson before him, Samuel is set apart before birth with the sign that no razor will touch his head."
+    ],
+    [
+     10,
+     16,
+     "Alma 34:26",
+     "Amulek teaches us to pour out our souls in secret places, just as Hannah poured out her soul before the Lord."
+    ],
+    [
+     19,
+     20,
+     "Genesis 30:22",
+     "As God remembered Rachel and opened her womb, the Lord remembers Hannah."
+    ]
+   ]
+  },
+  "2": {
+   "who": "Hannah, in a song of praise, then the narrator and an unnamed man of God.",
+   "to": "The Lord, and then Eli, whose sons are corrupting the priesthood at Shiloh.",
+   "where": "Shiloh, about 1100 BC. Hannah praises the Lord who lowers the proud and lifts the poor, and her song ends by naming the Lord's king, His anointed, before Israel even has a king. The chapter then sets the young Samuel, faithfully serving in a linen ephod, against Eli's sons Hophni and Phinehas, who steal from the sacrifices and abuse the women at the tabernacle. Eli scolds them weakly. A man of God warns that Eli's house will lose the priesthood and both sons will die on one day, and promises a faithful priest instead.",
+   "expect": [
+    "Hannah's song of reversals, the barren bearing and the poor raised from the dust (verses 5 to 8).",
+    "The Lord's king and anointed named at the end of her song (verse 10).",
+    "Samuel growing in favor with the Lord and with men (verse 26).",
+    "The principle: those who honor the Lord, He will honor (verse 30)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    8,
+    10,
+    17,
+    26,
+    30
+   ],
+   "links": [
+    [
+     1,
+     10,
+     "Luke 1:46-55",
+     "Mary's song echoes Hannah's, rejoicing that God scatters the proud, lifts the lowly and fills the hungry."
+    ],
+    [
+     26,
+     26,
+     "Luke 2:52",
+     "Luke describes the boy Jesus growing in favor with God and man, in words that recall the young Samuel."
+    ],
+    [
+     12,
+     17,
+     "Doctrine and Covenants 121:36-37",
+     "Priesthood power depends on righteousness; when it is used to serve pride or appetite, the heavens withdraw, as with Eli's sons."
+    ],
+    [
+     31,
+     35,
+     "1 Kings 2:27",
+     "Solomon removes Abiathar, Eli's descendant, from the priesthood, fulfilling the word spoken against Eli's house."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, telling of the Lord's call to the boy Samuel.",
+   "to": "Samuel, a young boy serving at Shiloh, and the aging priest Eli.",
+   "where": "The tabernacle at Shiloh, about 1100 BC, in a time when revelation was rare. Samuel sleeps near the ark while the lamp still burns, and three times he hears his name and runs to Eli. Eli finally understands that the Lord is calling and teaches him to answer, Speak; for thy servant heareth. The Lord's first message is hard: judgment on Eli's house because he did not restrain his sons. Samuel tells Eli everything, and Eli accepts it. Samuel grows into a prophet whom all Israel recognizes.",
+   "expect": [
+    "The word of the Lord rare and no open vision in those days (verse 1).",
+    "Samuel's answer, Here am I, and then, Speak; for thy servant heareth (verses 4 and 10).",
+    "Eli judged because his sons made themselves vile and he did not restrain them (verse 13).",
+    "None of Samuel's words falling to the ground (verse 19)."
+   ],
+   "key": [
+    1,
+    4,
+    7,
+    9,
+    10,
+    13,
+    18,
+    19
+   ],
+   "links": [
+    [
+     4,
+     10,
+     "Joseph Smith—History 1:33",
+     "Like Samuel, the young Joseph Smith was called by name at night by a heavenly messenger and given a work to do."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 93:42",
+     "The Lord rebukes a latter-day leader for not teaching his children light and truth, the same failing that cost Eli's house."
+    ],
+    [
+     1,
+     1,
+     "Amos 8:11",
+     "Amos warns of a famine of hearing the words of the Lord, like the rare word of Samuel's childhood."
+    ],
+    [
+     19,
+     20,
+     "Doctrine and Covenants 1:38",
+     "The Lord's word spoken by His servants will all be fulfilled, as none of Samuel's words failed."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, telling of Israel's defeat at Eben-ezer and the capture of the ark.",
+   "to": "The army and elders of Israel, the Philistines, Eli and his family.",
+   "where": "Eben-ezer and Aphek on the edge of the coastal plain, and Shiloh, about 1100 BC. After losing a battle, Israel's elders bring the ark of the covenant into camp, treating it like a charm that will force the Lord to save them. The Philistines are terrified but fight harder, and Israel is crushed. The ark is captured and Hophni and Phinehas die on one day, just as foretold. At the news of the ark, the ninety-eight-year-old Eli falls and dies, and his dying daughter-in-law names her son Ichabod: the glory has departed.",
+   "expect": [
+    "Israel asking why the Lord let them lose, then bringing the ark instead of repenting (verse 3).",
+    "The Philistines' fear of the God who struck Egypt (verses 7 to 8).",
+    "Eli's heart trembling more for the ark than for his sons (verses 13 and 18).",
+    "The name Ichabod, the glory is departed (verses 21 to 22)."
+   ],
+   "key": [
+    3,
+    5,
+    10,
+    11,
+    13,
+    18,
+    21,
+    22
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "1 Samuel 2:34",
+     "The man of God's sign is fulfilled: Hophni and Phinehas die on the same day."
+    ],
+    [
+     3,
+     11,
+     "Jeremiah 7:12",
+     "Jeremiah later tells Judah to look at what the Lord did to Shiloh, warning that a holy place cannot protect the wicked."
+    ],
+    [
+     10,
+     11,
+     "Psalms 78:60-61",
+     "The psalmist says the Lord forsook the tabernacle at Shiloh and gave His glory into the enemy's hand."
+    ],
+    [
+     21,
+     22,
+     "Mormon 2:26",
+     "Mormon laments that the strength of the Lord was no longer with his armies, a Book of Mormon Ichabod moment."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The narrator, telling what happened when the Philistines kept the ark.",
+   "to": "The Philistines of Ashdod, Gath and Ekron, and their god Dagon.",
+   "where": "The Philistine cities of Ashdod, Gath and Ekron on the coastal plain, about 1100 BC. The Philistines set the captured ark in the temple of Dagon as a trophy, but the next morning Dagon lies face down before it, and the morning after that he is broken at the threshold. A plague of tumors strikes Ashdod, and when the ark is moved to Gath and then Ekron, the plague follows it. The chapter shows that the Lord was not defeated when Israel was; He fights for His own honor even in enemy land.",
+   "expect": [
+    "Dagon fallen on his face before the ark, twice (verses 3 to 4).",
+    "The hand of the Lord heavy on each city that holds the ark (verses 6, 9 and 11).",
+    "Ekron crying out before the ark even arrives (verse 10).",
+    "The cry of the city going up to heaven (verse 12)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    11,
+    12
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Abraham 1:20",
+     "The Lord broke down the altar and gods of the land in Abraham's day, as He brings down Dagon before His ark."
+    ],
+    [
+     6,
+     12,
+     "Exodus 12:12",
+     "As the Lord executed judgment on the gods of Egypt, He now shows His power over the Philistines and their god."
+    ],
+    [
+     3,
+     4,
+     "Judges 16:23-30",
+     "The Philistines once praised Dagon for giving them Samson; Samson brought down Dagon's temple, and now Dagon falls before the ark."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator, telling how the Philistines sent the ark back to Israel.",
+   "to": "The Philistine priests and lords, and the men of Beth-shemesh.",
+   "where": "Philistia and the Israelite border town of Beth-shemesh in the Sorek Valley, about 1100 BC. After seven months of plague, the Philistine priests advise returning the ark with a guilt offering of golden tumors and golden mice, and warn against hardening their hearts as Pharaoh did. As a test, they hitch two nursing cows that have never been yoked to a new cart; the cows go straight to Israel, lowing as they go. Beth-shemesh rejoices and offers sacrifices, but some men look into the ark and are struck down. Fearful, they send it on to Kirjath-jearim.",
+   "expect": [
+    "Philistine priests recalling how Pharaoh hardened his heart (verse 6).",
+    "The test of the cows leaving their calves to carry the ark straight to Israel (verses 7 to 12).",
+    "The people of Beth-shemesh struck for looking into the ark (verse 19).",
+    "The question, who is able to stand before this holy Lord God (verse 20)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    9,
+    12,
+    14,
+    19,
+    20
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Exodus 8:15",
+     "The priests remember how Pharaoh hardened his heart whenever relief came, and they do not want to repeat it."
+    ],
+    [
+     19,
+     19,
+     "Numbers 4:20",
+     "The law warned that even Levites must not look on the covered holy things lest they die."
+    ],
+    [
+     19,
+     20,
+     "2 Samuel 6:6-7",
+     "Uzzah later dies for touching the ark, another reminder that the Lord's holy things must be handled His way."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator, telling of Samuel's call to repentance and the victory at Mizpeh.",
+   "to": "All the house of Israel, gathered at Mizpeh, and the Philistines.",
+   "where": "Kirjath-jearim, Mizpeh and Ramah, about 1080 BC, some twenty years after the ark was lost. Israel mourns after the Lord, and Samuel tells them that real return means putting away their idols and serving the Lord only. They do, and at Mizpeh they pour out water, fast and confess. When the Philistines attack, Samuel offers a lamb and prays, and the Lord thunders and routs the enemy. Samuel sets up a stone called Eben-ezer, saying the Lord has helped them this far, and judges Israel on a yearly circuit for the rest of his life.",
+   "expect": [
+    "Samuel's call to return with all the heart, put away idols and serve the Lord only (verse 3).",
+    "A day of fasting and confession at Mizpeh (verse 6).",
+    "The people begging Samuel not to stop praying for them (verse 8).",
+    "The stone Eben-ezer: hitherto hath the Lord helped us (verse 12)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    15
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Mosiah 7:33",
+     "King Limhi teaches that if his people turn to the Lord with full purpose of heart, He will deliver them from bondage, as here."
+    ],
+    [
+     12,
+     12,
+     "Alma 36:27",
+     "Alma looks back at how God delivered him and trusts He will still deliver him, the faith behind Samuel's stone of help."
+    ],
+    [
+     15,
+     17,
+     "Acts 13:20",
+     "Paul summarizes this era: God gave Israel judges until Samuel the prophet."
+    ],
+    [
+     12,
+     12,
+     "1 Samuel 4:1",
+     "The name Eben-ezer, stone of help, now marks a victory, recalling the place where Israel had earlier been defeated and lost the ark."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, telling of Israel's demand for a king, with the Lord's words to Samuel.",
+   "to": "Samuel, now old, and the elders of Israel who come to him at Ramah.",
+   "where": "Ramah, about 1050 BC. Samuel's sons, judging at Beersheba, take bribes, and the elders use this as a reason to ask for a king like all the nations. Samuel is hurt and prays. The Lord tells him the people are rejecting not Samuel but the Lord Himself, yet to grant their wish after warning them. Samuel describes what a king will take: their sons, daughters, fields, flocks and a tenth of everything, until they cry out. The people insist, and the Lord tells Samuel to give them a king.",
+   "expect": [
+    "Samuel's sons turning aside after money and bribes (verse 3).",
+    "The wish to be like all the nations (verses 5 and 20).",
+    "The Lord's comfort: they have rejected Me, not you (verse 7).",
+    "The repeated word take in Samuel's warning about kings (verses 11 to 17)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Deuteronomy 17:14-15",
+     "Moses foresaw Israel asking for a king like the nations and required that it be one the Lord chose."
+    ],
+    [
+     11,
+     17,
+     "Mosiah 11:3-6",
+     "King Noah taxed his people a fifth of all they had to support his court, the very burden Samuel described."
+    ],
+    [
+     19,
+     20,
+     "Mosiah 29:16-18",
+     "King Mosiah taught that because not all men are just, it is not wise to be ruled by kings, and pointed to Noah as proof."
+    ],
+    [
+     7,
+     7,
+     "Judges 8:23",
+     "Gideon had refused to be king, saying the Lord should rule Israel, the principle the people now set aside."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, telling how the Lord brought Saul to Samuel.",
+   "to": "Saul son of Kish, his servant, and Samuel the seer.",
+   "where": "The tribe of Benjamin and the land of Zuph, likely near Ramah, about 1050 BC. Saul, a tall and handsome young Benjamite, searches in vain for his father's lost donkeys. His servant suggests asking the man of God in a nearby town. The Lord had told Samuel the day before that He would send a Benjamite to be anointed captain to save Israel from the Philistines. Samuel honors Saul at a sacrificial meal, tells him the donkeys are found, and early the next morning stops him to give him the word of God.",
+   "expect": [
+    "Saul's outward stature, taller than anyone in Israel (verse 2).",
+    "The note that prophets were once called seers (verse 9).",
+    "The Lord revealing Saul's coming to Samuel a day early (verses 15 to 17).",
+    "Saul's humble protest that he is from the smallest tribe and least family (verse 21)."
+   ],
+   "key": [
+    2,
+    6,
+    9,
+    16,
+    17,
+    20,
+    21,
+    27
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Mosiah 8:13-17",
+     "Ammon explains that a seer is a revelator and a prophet also, one who can know things past and to come."
+    ],
+    [
+     16,
+     16,
+     "Exodus 3:7",
+     "As at the burning bush, the Lord says He has seen His people's affliction and heard their cry."
+    ],
+    [
+     21,
+     21,
+     "Judges 6:15",
+     "Gideon also protested that his family was poor and he was the least; the Lord often calls those who feel small."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator, telling of Saul's anointing, the signs that followed, and his public choosing.",
+   "to": "Saul, his uncle, and all Israel gathered at Mizpeh.",
+   "where": "From near Ramah through Benjamin to Gibeah and Mizpeh, about 1050 BC. Samuel privately anoints Saul with oil and gives him three signs, all of which come true that day. God gives Saul another heart, and the Spirit comes on him so that he prophesies with a band of prophets, leaving onlookers asking if Saul is also among the prophets. Later at Mizpeh, Samuel reminds Israel they have rejected their God and then casts lots; Saul is chosen but found hiding among the baggage. Samuel writes down the rules of the kingdom.",
+   "expect": [
+    "Saul anointed with oil as captain over the Lord's inheritance (verse 1).",
+    "Saul turned into another man and given another heart (verses 6 and 9).",
+    "The proverb, Is Saul also among the prophets (verses 11 to 12).",
+    "The new king hiding among the stuff (verse 22)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    9,
+    19,
+    22,
+    24,
+    25
+   ],
+   "links": [
+    [
+     6,
+     9,
+     "Mosiah 5:2",
+     "King Benjamin's people describe a mighty change of heart by the Spirit, like the new heart God gave Saul."
+    ],
+    [
+     9,
+     9,
+     "Ezekiel 36:26",
+     "The Lord promises to give His people a new heart and a new spirit."
+    ],
+    [
+     25,
+     25,
+     "Deuteronomy 17:18-20",
+     "The law required a king to keep a written copy of the law so his heart would not be lifted up above his brethren."
+    ],
+    [
+     1,
+     1,
+     "1 Samuel 16:13",
+     "Samuel later anoints David with oil as well, and the Spirit comes on him from that day forward."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator, telling of Saul's first victory as king.",
+   "to": "Saul, the besieged town of Jabesh-gilead, Nahash the Ammonite, and the people of Israel.",
+   "where": "Jabesh-gilead east of the Jordan and Saul's home at Gibeah, about 1050 BC. Nahash the Ammonite offers Jabesh a treaty only if every man's right eye is gouged out. When messengers reach Gibeah, Saul comes in from plowing, the Spirit of God comes on him, and he cuts up his oxen to summon the tribes. Israel answers as one, and Saul routs the Ammonites at dawn. When some want to kill those who had doubted him, Saul refuses, crediting the Lord with the victory, and the kingdom is renewed at Gilgal.",
+   "expect": [
+    "Nahash's cruel terms meant to shame all Israel (verse 2).",
+    "The Spirit of God coming on Saul, as on the judges before him (verse 6).",
+    "The fear of the Lord bringing the people out with one consent (verse 7).",
+    "Saul's generous refusal to punish his critics (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    7,
+    11,
+    13,
+    15
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Judges 21:8-12",
+     "Jabesh-gilead had a painful past tie to Benjamin; now a Benjamite king rescues it."
+    ],
+    [
+     7,
+     7,
+     "Judges 19:29",
+     "Saul's grim summons with pieces of oxen recalls the Levite's call to the tribes from the same town of Gibeah."
+    ],
+    [
+     6,
+     6,
+     "Judges 11:29",
+     "The Spirit of the Lord came on Jephthah before he defeated Ammon, the same pattern seen in Saul's first battle."
+    ],
+    [
+     9,
+     11,
+     "1 Samuel 31:11-13",
+     "Years later the men of Jabesh repay Saul's kindness by rescuing his body from the Philistines."
+    ]
+   ]
+  },
+  "12": {
+   "who": "Samuel, giving his farewell address as judge.",
+   "to": "All Israel, gathered at Gilgal with their new king.",
+   "where": "Gilgal, about 1050 BC, at the renewing of the kingdom. Samuel asks the people to witness that he never took, cheated or oppressed anyone, and they agree. He reviews the Lord's saving acts from Moses through the judges and reminds them that the Lord was their king when they asked for another. To show their mistake, he calls down thunder and rain in the dry wheat harvest, and the people beg him to pray for them. Samuel comforts them: serve the Lord with all your heart, and He will not forsake His people.",
+   "expect": [
+    "Samuel's open challenge to find any wrong he had done (verses 3 to 5).",
+    "A history of the judges in a few verses (verses 9 to 11).",
+    "Thunder and rain during wheat harvest as a sign (verses 17 to 18).",
+    "Samuel counting it a sin to stop praying for his people (verse 23)."
+   ],
+   "key": [
+    3,
+    12,
+    14,
+    20,
+    22,
+    23,
+    24
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Mosiah 2:12-14",
+     "King Benjamin likewise asks his people to witness that he never took their riches and labored with his own hands to serve them."
+    ],
+    [
+     23,
+     23,
+     "2 Nephi 33:3",
+     "Nephi prays continually for his people by day and weeps for them at night, like Samuel who would not cease to pray."
+    ],
+    [
+     24,
+     24,
+     "Moroni 10:3",
+     "Moroni asks readers to remember how merciful the Lord has been, as Samuel tells Israel to consider the great things He has done."
+    ],
+    [
+     12,
+     12,
+     "Judges 8:23",
+     "Samuel's reminder that the Lord was their king echoes Gideon's refusal of the crown."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The narrator, telling of Saul's early wars and his first great mistake.",
+   "to": "Saul, his son Jonathan, Samuel, and Israel facing a huge Philistine army.",
+   "where": "Gibeah, Michmash and Gilgal in the hills of Benjamin, early in Saul's reign, about 1050 to 1040 BC; the Hebrew numbers in verse 1 are uncertain. Jonathan strikes a Philistine garrison, and the Philistines answer with a vast force. Israel's soldiers hide in caves or flee across the Jordan. Saul waits seven days for Samuel at Gilgal, then offers the sacrifice himself as his army melts away. Samuel arrives just as he finishes and declares that Saul's kingdom will not continue; the Lord has sought a man after His own heart. Israel is left without even swords.",
+   "expect": [
+    "Israel hiding in caves, thickets and pits (verse 6).",
+    "Saul's reasons for offering the sacrifice: the people scattering and Samuel late (verses 11 to 12).",
+    "The Lord seeking a man after His own heart (verse 14).",
+    "The Philistines keeping all blacksmiths, so only Saul and Jonathan have weapons (verses 19 to 22)."
+   ],
+   "key": [
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    22
+   ],
+   "links": [
+    [
+     9,
+     13,
+     "Hebrews 5:4",
+     "No one takes this honor to himself unless called of God as Aaron was, which is why Saul's sacrifice was wrong."
+    ],
+    [
+     9,
+     13,
+     "2 Chronicles 26:16-18",
+     "King Uzziah later burns incense in the temple, a priest's duty, and is rebuked for the same kind of overreach."
+    ],
+    [
+     14,
+     14,
+     "Acts 13:21-22",
+     "Paul quotes this verse, naming David as the man after God's own heart who replaced Saul."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator, telling of Jonathan's bold attack and Saul's rash oath.",
+   "to": "Jonathan and his armorbearer, Saul, the army of Israel and the Philistines at Michmash.",
+   "where": "The rocky pass between Gibeah and Michmash in Benjamin, early in Saul's reign, about 1040 BC. Without telling his father, Jonathan climbs to a Philistine outpost with only his armorbearer, trusting that the Lord can save by many or by few. Their attack, followed by an earthquake, throws the Philistine army into panic. But Saul has sworn that no one may eat until evening, so his exhausted men cannot press the victory and later eat meat with the blood. Jonathan, unaware of the oath, tastes honey, and Saul would have killed him had the people not stepped in.",
+   "expect": [
+    "Jonathan's faith that nothing restrains the Lord from saving by many or by few (verse 6).",
+    "A trembling in the camp and the earth quaking (verse 15).",
+    "Saul's oath that kept his men hungry, and Jonathan's view that it troubled the land (verses 24 and 29).",
+    "The people rescuing Jonathan, who had worked with God that day (verse 45)."
+   ],
+   "key": [
+    6,
+    12,
+    15,
+    23,
+    24,
+    29,
+    39,
+    45
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "1 Nephi 4:1",
+     "Nephi reasons that the Lord, mightier than all the earth, can surely deliver them from Laban and his fifty, the same faith Jonathan shows."
+    ],
+    [
+     6,
+     6,
+     "Judges 7:2",
+     "The Lord had saved Israel with Gideon's three hundred, proof that He is not limited by numbers."
+    ],
+    [
+     32,
+     34,
+     "Leviticus 17:10-11",
+     "The law forbade eating blood because the life is in the blood, so Saul stops the famished army from sinning."
+    ],
+    [
+     24,
+     24,
+     "Judges 11:30-31",
+     "Like Jephthah, Saul makes a rash vow that ends up threatening his own child."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, telling of Saul's war on Amalek and the Lord's rejection of him as king.",
+   "to": "Saul, Samuel, and Agag king of the Amalekites.",
+   "where": "The southern desert where the Amalekites roamed, and Gilgal, about 1030 BC. The Lord sends Saul to destroy Amalek completely, as judgment for attacking Israel on the way out of Egypt. Saul wins, but he spares King Agag and the best of the livestock. He even sets up a monument to himself. When Samuel confronts him, Saul insists he obeyed and blames the people, saying the animals were for sacrifice. Samuel answers that to obey is better than sacrifice, and that the Lord has rejected Saul as king. Samuel mourns for Saul and never visits him again.",
+   "expect": [
+    "Saul sparing the Kenites for their old kindness to Israel (verse 6).",
+    "Saul claiming obedience while the sheep bleat in Samuel's ears (verses 13 to 14).",
+    "Samuel's teaching: to obey is better than sacrifice (verse 22).",
+    "Saul admitting he feared the people and obeyed their voice (verse 24)."
+   ],
+   "key": [
+    3,
+    9,
+    11,
+    17,
+    22,
+    23,
+    24,
+    28
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Deuteronomy 25:17-19",
+     "Moses commanded Israel to remember how Amalek attacked the faint and weary at the rear, the judgment Saul is sent to carry out."
+    ],
+    [
+     22,
+     22,
+     "Moses 5:5-6",
+     "Adam offered sacrifices simply because the Lord commanded, the kind of obedience that gives sacrifice its meaning."
+    ],
+    [
+     22,
+     23,
+     "Micah 6:6-8",
+     "Micah asks whether the Lord wants thousands of rams and answers that He wants justice, mercy and a humble walk."
+    ],
+    [
+     24,
+     24,
+     "Doctrine and Covenants 3:6-7",
+     "The Lord rebukes Joseph Smith for fearing man more than God, the same failing Saul confesses."
+    ],
+    [
+     29,
+     29,
+     "Numbers 23:19",
+     "Balaam also declared that God is not a man that He should lie or repent; His word stands."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, telling of David's anointing and his coming to Saul's court.",
+   "to": "Samuel, Jesse and his sons, the young shepherd David, and the troubled King Saul.",
+   "where": "Bethlehem and Saul's court at Gibeah, about 1025 BC. The Lord tells Samuel to stop mourning for Saul and go to Jesse's family to anoint a new king. Samuel is impressed by the tall eldest son, Eliab, but the Lord reminds him that He looks on the heart. Seven sons pass by before the youngest, David, is called in from the sheep and anointed, and the Spirit comes on him from that day. Meanwhile the Spirit leaves Saul, an evil spirit troubles him, and David is brought to soothe him with the harp.",
+   "expect": [
+    "The Lord looking on the heart rather than outward appearance (verse 7).",
+    "The forgotten youngest son, out keeping the sheep (verse 11).",
+    "The Spirit coming on David as it departs from Saul (verses 13 to 14); the Joseph Smith Translation says the evil spirit was not from the Lord.",
+    "David's music refreshing Saul (verse 23)."
+   ],
+   "key": [
+    1,
+    7,
+    11,
+    12,
+    13,
+    14,
+    18,
+    23
+   ],
+   "links": [
+    [
+     7,
+     7,
+     "Doctrine and Covenants 64:34",
+     "The Lord requires the heart and a willing mind, the same inward measure He used in choosing David."
+    ],
+    [
+     6,
+     7,
+     "1 Samuel 9:2",
+     "Saul was chosen as the tallest and most impressive man in Israel; now the Lord warns Samuel not to judge by height again."
+    ],
+    [
+     11,
+     13,
+     "Psalms 78:70-71",
+     "The psalm praises the Lord for taking David from the sheepfolds to shepherd His people Israel."
+    ],
+    [
+     23,
+     23,
+     "Doctrine and Covenants 25:12",
+     "The Lord says the song of the righteous is a prayer to Him, a hint of why David's music could calm Saul's spirit."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, telling of David and Goliath.",
+   "to": "David, Saul, David's brothers, the armies of Israel, and Goliath the Philistine champion.",
+   "where": "The valley of Elah in the foothills of Judah, about 1025 BC. For forty days the giant Goliath of Gath taunts Israel, and Saul's army is paralyzed with fear. David, sent by his father with food for his brothers, is shocked that anyone would defy the armies of the living God. He tells Saul how the Lord saved him from a lion and a bear, refuses Saul's armor, and goes out with his sling and five stones. Declaring that the battle is the Lord's, he fells Goliath with one stone, and the Philistines flee.",
+   "expect": [
+    "Goliath's armor and weapons described in detail (verses 4 to 7).",
+    "David's question, who is this Philistine to defy the armies of the living God (verse 26).",
+    "David setting aside Saul's untested armor (verses 38 to 39).",
+    "David coming in the name of the Lord of hosts, for the battle is the Lord's (verses 45 to 47)."
+   ],
+   "key": [
+    11,
+    26,
+    32,
+    37,
+    40,
+    45,
+    47,
+    50
+   ],
+   "links": [
+    [
+     45,
+     47,
+     "2 Chronicles 20:15",
+     "A prophet tells King Jehoshaphat not to fear a great army, for the battle is not yours but God's."
+    ],
+    [
+     47,
+     47,
+     "Doctrine and Covenants 98:37",
+     "The Lord promises to fight the battles of His faithful people and their children."
+    ],
+    [
+     32,
+     37,
+     "Alma 57:26-27",
+     "Helaman's young warriors, firm in their faith, are preserved by God's power as the young David was."
+    ],
+    [
+     38,
+     40,
+     "Doctrine and Covenants 27:15",
+     "David refuses Saul's armor and trusts the Lord; the Lord invites His saints to put on His whole armor."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator of 1 Samuel, following David's rise at Saul's court after his victory over Goliath.",
+   "to": "David, Jonathan, Saul, and Saul's daughters Merab and Michal.",
+   "where": "At Saul's court in Gibeah, about 1015 BC, David's fame grows quickly. Jonathan binds himself to David in covenant and gives him his own robe and weapons. When the women sing that David has slain more than Saul, the king's envy turns to fear, and twice he throws a javelin at David. Saul then tries to get David killed by the Philistines through marriage offers, first Merab and then Michal, yet each scheme only raises David higher. The chapter sets the pattern for the rest of the book: the Lord is with David, and Saul fights against that.",
+   "expect": [
+    "Jonathan's soul knit with David's, and the covenant sealed with his robe, sword and bow (verses 1 to 4).",
+    "The women's song of thousands and ten thousands that turns Saul's heart to envy (verses 7 to 9).",
+    "The evil spirit that troubles Saul (verse 10); the Joseph Smith Translation reads it as a spirit that was not from the Lord.",
+    "The refrain that David behaved wisely and the Lord was with him, while Saul grows more afraid (verses 12 to 15 and 28 to 29)."
+   ],
+   "key": [
+    1,
+    3,
+    7,
+    9,
+    12,
+    14,
+    16,
+    29
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Mosiah 18:21",
+     "Jonathan's soul is knit with David's; Alma asks his people to have their hearts knit together in unity and love."
+    ],
+    [
+     7,
+     7,
+     "1 Samuel 21:11",
+     "The same victory song follows David to Gath, where Philistine servants use it to identify him as a threat."
+    ],
+    [
+     12,
+     14,
+     "Genesis 39:2-3",
+     "Like Joseph in Egypt, David prospers because the Lord is with him, and those over him can see it."
+    ],
+    [
+     10,
+     11,
+     "1 Samuel 16:14",
+     "The troubling spirit first came upon Saul when the Spirit of the Lord left him, the root of his attacks on David."
+    ],
+    [
+     1,
+     4,
+     "2 Samuel 1:26",
+     "David's lament at Jonathan's death recalls the deep love that began here."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The narrator, telling how David escapes Saul's open attempts to kill him.",
+   "to": "Saul and his messengers, Jonathan, Michal, David, and Samuel with the prophets at Naioth in Ramah.",
+   "where": "Saul now orders openly that David be killed. Jonathan pleads for his friend and wins a brief truce, but after another victory over the Philistines Saul again hurls his javelin. Michal lets David down through a window and puts a household image in his bed to fool the soldiers. David flees to Samuel at Ramah, and the Spirit of God falls on each group of Saul's messengers, and finally on Saul himself, so that they prophesy instead of seizing David. The Lord protects His anointed through friends, family and His own power.",
+   "expect": [
+    "Jonathan's defense of David's innocence, recalling the great salvation the Lord gave through him (verses 4 to 5).",
+    "Michal's escape plan with the window and the image in the bed (verses 11 to 17).",
+    "Three groups of messengers, then Saul, overcome by the Spirit at Naioth (verses 20 to 24).",
+    "The old saying Is Saul also among the prophets returning in a new and sadder light (verse 24)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    10,
+    12,
+    18,
+    20,
+    24
+   ],
+   "links": [
+    [
+     23,
+     24,
+     "1 Samuel 10:10-12",
+     "The saying about Saul among the prophets began at his anointing; now the same Spirit stops him from harming David."
+    ],
+    [
+     13,
+     16,
+     "Genesis 31:34",
+     "As Rachel hid household images from her father, Michal uses one to deceive her father's men."
+    ],
+    [
+     9,
+     10,
+     "1 Samuel 18:10-11",
+     "A second javelin attack repeats the first, showing that Saul's truce with David could not hold."
+    ],
+    [
+     11,
+     12,
+     "Psalms 59:1-2",
+     "Tradition ties this psalm to the night Saul's men watched David's house; it pleads for rescue from bloody men."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The narrator, centering on the covenant friendship of David and Jonathan.",
+   "to": "Jonathan and David, with Saul at the new moon feast.",
+   "where": "David slips away from Ramah and asks Jonathan why Saul wants him dead. The two make a plan around the new moon feast: if Saul is angry at David's empty seat, Jonathan will warn him with a signal of arrows in the field. They renew their covenant, and Jonathan asks David to show kindness to his family forever. At the feast Saul rages, insults Jonathan and throws a javelin at his own son. Jonathan gives the signal, and the friends part in tears. Their oath will shape how David treats Saul's house for years.",
+   "expect": [
+    "David's sense that there is only a step between him and death (verse 3).",
+    "Jonathan's covenant asking kindness for his descendants, not only for himself (verses 14 to 17).",
+    "Saul's outburst revealing that he sees David as a threat to Jonathan's throne (verses 30 to 33).",
+    "The arrow signal and the tearful parting with the Lord as witness between them (verses 35 to 42)."
+   ],
+   "key": [
+    3,
+    8,
+    14,
+    15,
+    17,
+    31,
+    33,
+    42
+   ],
+   "links": [
+    [
+     14,
+     16,
+     "2 Samuel 9:1",
+     "Years later David seeks someone left of Saul's house to show kindness for Jonathan's sake, keeping this covenant."
+    ],
+    [
+     42,
+     42,
+     "2 Samuel 21:7",
+     "David spares Jonathan's son Mephibosheth because of the oath between David and Jonathan made here."
+    ],
+    [
+     17,
+     17,
+     "John 15:13",
+     "Jonathan risks his life and his claim to the throne for his friend, the kind of love Jesus calls the greatest."
+    ],
+    [
+     41,
+     42,
+     "Proverbs 18:24",
+     "Jonathan proves to be a friend who sticks closer than a brother."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator, following David's first days as a fugitive.",
+   "to": "David, Ahimelech the priest at Nob, Doeg the Edomite, and Achish king of Gath.",
+   "where": "Alone and in a hurry, David comes to the priests' town of Nob, a short way from Gibeah. He tells Ahimelech he is on a secret errand for the king and receives the holy shewbread and Goliath's sword. Doeg, Saul's chief herdsman, sees it all. David then flees to the Philistine city of Gath, but when Achish's servants recognize him he pretends to be insane and is sent away. The chapter shows a frightened David using half truths and tricks, and it sets up the tragedy at Nob in the next chapter.",
+   "expect": [
+    "The hallowed bread given to David and his men because there is no other (verses 4 to 6).",
+    "Doeg the Edomite quietly watching, a detail that matters later (verse 7).",
+    "Goliath's sword kept behind the ephod and handed to the man who won it (verse 9).",
+    "David feigning madness at Gath to escape Achish (verses 12 to 15)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    9,
+    12,
+    13
+   ],
+   "links": [
+    [
+     3,
+     6,
+     "Matthew 12:3-4",
+     "Jesus points to David eating the shewbread to show that mercy and need can outweigh rules about holy things."
+    ],
+    [
+     1,
+     6,
+     "Mark 2:25-26",
+     "Mark's version of the same teaching names Abiathar, Ahimelech's son who soon escapes to David."
+    ],
+    [
+     4,
+     6,
+     "Leviticus 24:9",
+     "The law reserved the shewbread for Aaron's sons in the holy place, which is why the priest hesitates."
+    ],
+    [
+     7,
+     7,
+     "1 Samuel 22:9-10",
+     "Doeg's presence at Nob leads straight to his report to Saul and the massacre of the priests."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The narrator, telling of David's growing band and Saul's slaughter of the priests.",
+   "to": "David and his followers, the prophet Gad, Saul's servants, Ahimelech and the priests of Nob, and Abiathar.",
+   "where": "David hides in the cave of Adullam in the hills of Judah, where his family and about four hundred distressed and indebted men gather to him. He places his parents in safety with the king of Moab, and the prophet Gad sends him back into Judah. Meanwhile Saul, sitting under a tree with spear in hand, accuses his own men of conspiracy. Doeg reports what he saw at Nob, Saul condemns Ahimelech, and when his guards refuse to strike the priests, Doeg kills eighty five of them and destroys the town. Only Abiathar escapes to David.",
+   "expect": [
+    "Outcasts in distress, debt or discontent becoming David's company (verse 2).",
+    "David sending his parents to Moab, the land of his great grandmother Ruth (verses 3 to 4).",
+    "Saul's guards refusing to lift a hand against the priests of the Lord (verse 17).",
+    "David taking responsibility for the deaths and promising Abiathar safety (verses 22 to 23)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    14,
+    17,
+    18,
+    22,
+    23
+   ],
+   "links": [
+    [
+     11,
+     20,
+     "1 Samuel 2:31-33",
+     "Ahimelech descends from Eli; the slaughter at Nob fulfills the warning that Eli's house would be cut off."
+    ],
+    [
+     20,
+     23,
+     "1 Kings 2:27",
+     "Abiathar, the lone survivor, is later removed from the priesthood by Solomon, completing the word against Eli's house."
+    ],
+    [
+     3,
+     4,
+     "Ruth 4:17",
+     "David's ties to Moab run through Ruth, mother of Obed and great grandmother of David."
+    ],
+    [
+     9,
+     10,
+     "Psalms 52:1",
+     "This psalm's heading links it to Doeg's report; it rebukes a mighty man who boasts in mischief."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The narrator, showing David on the run but still asking the Lord before he acts.",
+   "to": "David and his men, the people of Keilah, Jonathan, the Ziphites, and Saul.",
+   "where": "Though hunted himself, David asks the Lord whether to rescue the town of Keilah from Philistine raiders, and he saves it. Abiathar has arrived with the ephod, so David inquires again and learns that Keilah would hand him over to Saul, and he leaves. In the wilderness of Ziph, Jonathan secretly visits him and strengthens his hand in God. The Ziphites betray David's hiding place, and Saul nearly traps him on a mountain in the wilderness of Maon until news of a Philistine raid calls Saul away.",
+   "expect": [
+    "David inquiring of the Lord again and again before each move (verses 2, 4 and 9 to 12).",
+    "Jonathan coming to strengthen David's hand in God and foreseeing David as king (verses 16 to 17).",
+    "The narrow escape at the mountain, ended by a messenger at just the right moment (verses 26 to 28)."
+   ],
+   "key": [
+    2,
+    4,
+    11,
+    12,
+    14,
+    16,
+    17,
+    27
+   ],
+   "links": [
+    [
+     9,
+     12,
+     "Alma 43:23-24",
+     "Captain Moroni sends to the prophet Alma to ask the Lord where to defend, much as David asks through the priest's ephod."
+    ],
+    [
+     16,
+     18,
+     "1 Samuel 20:42",
+     "Jonathan renews the covenant made at their parting, now openly naming David as the next king."
+    ],
+    [
+     17,
+     17,
+     "1 Samuel 24:20",
+     "Jonathan says even Saul knows David will reign, and Saul admits it himself in the next chapter."
+    ],
+    [
+     19,
+     20,
+     "Psalms 54:3",
+     "Tradition ties this psalm to the Ziphites' betrayal; it speaks of strangers and oppressors seeking his soul."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The narrator, recording David's first chance to kill Saul and his refusal.",
+   "to": "David, his men, and King Saul at the cave near En-gedi.",
+   "where": "Saul hunts David with three thousand men near En-gedi, by the Dead Sea. Saul steps alone into the very cave where David and his men are hiding. David's men urge him to strike, but he only cuts off the edge of Saul's robe, and even that troubles his conscience. Outside, David bows to Saul, shows the cut cloth, and leaves judgment to the Lord. Saul weeps, admits David is more righteous, acknowledges he will be king, and asks him to spare his descendants. David's restraint shows trust that the Lord will give the throne in His own way.",
+   "expect": [
+    "David's heart smiting him for cutting Saul's robe (verse 5).",
+    "His refusal to harm the Lord's anointed (verses 6 and 10).",
+    "Leaving vengeance to the Lord: the Lord judge between me and thee (verses 12 and 15).",
+    "Saul's confession that David is more righteous and will surely be king (verses 17 to 20)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    17,
+    20
+   ],
+   "links": [
+    [
+     12,
+     15,
+     "Doctrine and Covenants 64:10-11",
+     "David asks the Lord to judge between him and Saul, the very attitude the Lord asks of us toward those who wrong us."
+    ],
+    [
+     17,
+     19,
+     "Romans 12:19-21",
+     "David repays evil with good and leaves vengeance to God, as Paul later teaches."
+    ],
+    [
+     6,
+     6,
+     "2 Samuel 1:14",
+     "David's reverence for the Lord's anointed explains his anger at the man who claims to have killed Saul."
+    ],
+    [
+     3,
+     11,
+     "1 Samuel 26:9-11",
+     "A second chance to kill Saul comes in the wilderness of Ziph, and David refuses again for the same reason."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The narrator, telling how a wise woman kept David from bloodshed.",
+   "to": "Nabal, his wife Abigail, and David with his men in the wilderness of Maon and Carmel.",
+   "where": "Samuel dies and all Israel mourns him. In the south of Judah, David's men have protected the flocks of a rich man named Nabal, but at shearing time Nabal insults them and refuses food. David straps on his sword to wipe out Nabal's household. Abigail hurries out with gifts, bows at David's feet, and pleads with him not to stain his coming reign with needless blood. David blesses her and turns back. Ten days later the Lord strikes Nabal, and David marries Abigail. The story is a turning point in David's character.",
+   "expect": [
+    "Samuel's death and Israel's mourning at Ramah (verse 1).",
+    "Nabal, whose name means fool, answering kindness with insults (verses 10 to 11 and 25).",
+    "Abigail's wise plea that David's soul be bound in the bundle of life with the Lord (verses 24 to 31).",
+    "David thanking God for sending her to keep him from avenging himself (verses 32 to 34)."
+   ],
+   "key": [
+    1,
+    3,
+    25,
+    26,
+    28,
+    29,
+    32,
+    33
+   ],
+   "links": [
+    [
+     23,
+     31,
+     "Proverbs 15:1",
+     "Abigail's humble, gentle answer turns away David's fury, a living example of this proverb."
+    ],
+    [
+     26,
+     34,
+     "Doctrine and Covenants 98:23-25",
+     "Abigail helps David bear an insult without revenge, the patient course the Lord later promises to reward."
+    ],
+    [
+     26,
+     33,
+     "1 Samuel 24:12",
+     "David had promised to leave vengeance to the Lord with Saul; Abigail reminds him to do the same with Nabal."
+    ],
+    [
+     39,
+     42,
+     "2 Samuel 3:3",
+     "Abigail later bears David a son, Chileab, at Hebron."
+    ]
+   ]
+  },
+  "26": {
+   "who": "The narrator, recording David's second time sparing Saul.",
+   "to": "David, Abishai, Abner, and Saul in the wilderness of Ziph.",
+   "where": "The Ziphites again betray David, and Saul comes after him with three thousand men. By night David and Abishai slip into Saul's camp, where a deep sleep from the Lord has fallen on everyone. Abishai offers to pin Saul to the ground with one blow, but David refuses to touch the Lord's anointed and takes only Saul's spear and water jug. From a distant hilltop he calls out to Abner for failing to guard the king. Saul confesses that he has played the fool and blesses David. It is the last time the two men meet.",
+   "expect": [
+    "Abishai's offer and David's question about who can harm the Lord's anointed and be guiltless (verses 8 to 11).",
+    "A deep sleep from the Lord that lets David in and out unseen (verse 12).",
+    "Saul's confession that he has sinned and played the fool (verse 21).",
+    "David's hope that the Lord will value his life as he valued Saul's (verses 23 to 24)."
+   ],
+   "key": [
+    9,
+    10,
+    11,
+    12,
+    21,
+    23,
+    24,
+    25
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "1 Samuel 24:6",
+     "The same conviction about the Lord's anointed stopped David in the cave at En-gedi."
+    ],
+    [
+     23,
+     24,
+     "Matthew 5:44",
+     "David does good to the man who hunts him, as Jesus asks His disciples to do for their enemies."
+    ],
+    [
+     10,
+     10,
+     "1 Samuel 31:4",
+     "David trusted the Lord to end Saul's life in His own time; Saul later falls in battle on Mount Gilboa."
+    ],
+    [
+     1,
+     1,
+     "Psalms 54:3",
+     "The Ziphites betray David a second time; Psalm 54 is traditionally tied to their betrayal."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The narrator, telling of David's time living among the Philistines.",
+   "to": "David, his six hundred men and their households, and Achish king of Gath.",
+   "where": "Worn down by Saul's pursuit, David decides he will be safer in Philistine land, and Saul stops hunting him. Achish of Gath gives David the town of Ziklag in the south, where he stays for a year and four months. From there David raids old enemies of Israel such as the Amalekites, leaving no one alive to report, while telling Achish he has been raiding Judah. Achish trusts him completely. The chapter is honest about David's survival tactics in a hard season and sets up the problem of the coming Philistine war against Israel.",
+   "expect": [
+    "David reasoning in his heart that he will perish one day unless he leaves Israel (verse 1).",
+    "Ziklag given to David, a town later held by the kings of Judah (verse 6).",
+    "David's deception of Achish about where he has been raiding (verses 10 to 12)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    12
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "1 Samuel 21:10-15",
+     "David's earlier flight to Achish ended with him feigning madness; now he returns with an army of his own."
+    ],
+    [
+     6,
+     7,
+     "1 Chronicles 12:1-2",
+     "Chronicles lists skilled warriors, even from Saul's own tribe of Benjamin, who joined David at Ziklag."
+    ],
+    [
+     8,
+     9,
+     "1 Samuel 15:2-3",
+     "David strikes the Amalekites whom Saul was commanded to destroy and did not."
+    ]
+   ]
+  },
+  "28": {
+   "who": "The narrator, telling of Saul's desperate visit to a medium on the night before his last battle.",
+   "to": "Saul, the woman of En-dor, the figure who appears as Samuel, and David in the Philistine camp.",
+   "where": "The Philistines gather at Shunem, and Achish expects David to fight with them. Saul, camped on Mount Gilboa, is terrified. He asks the Lord, but no answer comes by dreams, by the Urim or by prophets. Though he had banished mediums himself, he disguises himself and visits a woman at En-dor who claims to call up the dead. A figure like Samuel appears and repeats that the kingdom has gone to David because of Saul's disobedience, and that Saul and his sons will die the next day. Saul collapses, then eats and goes out into the night.",
+   "expect": [
+    "Silence from heaven: no answer by dreams, Urim or prophets (verse 6).",
+    "Saul breaking his own law against those with familiar spirits (verses 3 and 7 to 9).",
+    "The message that the kingdom has been torn away because Saul did not obey about Amalek (verses 17 to 18).",
+    "Readers have long debated whether Samuel truly appeared; the text reports what the woman saw and said (verses 12 to 14)."
+   ],
+   "key": [
+    3,
+    5,
+    6,
+    7,
+    15,
+    16,
+    17,
+    19
+   ],
+   "links": [
+    [
+     7,
+     11,
+     "2 Nephi 18:19",
+     "Isaiah, quoted by Nephi, asks why people seek those with familiar spirits instead of seeking their God."
+    ],
+    [
+     3,
+     9,
+     "Deuteronomy 18:10-11",
+     "The law of Moses forbade consulting familiar spirits and necromancers, the very thing Saul now does."
+    ],
+    [
+     6,
+     7,
+     "1 Chronicles 10:13-14",
+     "Chronicles names Saul's turn to a familiar spirit, rather than the Lord, as a reason for his death."
+    ],
+    [
+     17,
+     18,
+     "1 Samuel 15:28",
+     "Samuel had already told Saul the kingdom was torn from him and given to a better neighbor."
+    ]
+   ]
+  },
+  "29": {
+   "who": "The narrator, telling how the Philistine lords sent David away from their army.",
+   "to": "David, Achish, and the princes of the Philistines gathered at Aphek.",
+   "where": "As the Philistine armies march north to fight Israel at Jezreel, David and his men follow at the rear with Achish. The other Philistine commanders object: what if David turns on them in battle to win back Saul's favor? They even quote the old song about David's ten thousands. Achish defends David's loyalty, calling him as good as an angel of God, but sends him home. The rejection spares David from fighting his own people or betraying his host, and it brings him back to Ziklag just when he is needed there.",
+   "expect": [
+    "The Philistine princes recalling the song of Saul's thousands and David's ten thousands (verse 5).",
+    "Achish's high praise for David, even comparing him to an angel of God (verses 6 and 9).",
+    "A quiet providence that keeps David out of the battle against Israel (verses 10 to 11)."
+   ],
+   "key": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    11
+   ],
+   "links": [
+    [
+     4,
+     7,
+     "1 Chronicles 12:19",
+     "Chronicles notes the Philistine lords sent David away for fear he would fall back to Saul."
+    ],
+    [
+     5,
+     5,
+     "1 Samuel 18:7",
+     "The women's victory song, first sung when David returned from killing Goliath, still follows him."
+    ],
+    [
+     9,
+     11,
+     "Romans 8:28",
+     "Even an awkward rejection works for David's good, sparing him from war with Israel."
+    ]
+   ]
+  },
+  "30": {
+   "who": "The narrator, telling of the raid on Ziklag and David's recovery of all that was lost.",
+   "to": "David, his six hundred men, Abiathar, an abandoned Egyptian servant, and the Amalekite raiders.",
+   "where": "Returning from the Philistine camp, David and his men find Ziklag burned and their families taken by Amalekites. The men weep until they can weep no more and talk of stoning David, but he strengthens himself in the Lord and inquires through the ephod. Guided by a sick Egyptian slave the raiders had left behind, David overtakes them and recovers every person and possession. When some of his men refuse to share the spoil with the two hundred who stayed behind exhausted, David makes it a lasting rule that all share alike.",
+   "expect": [
+    "David encouraging himself in the Lord his God when even his own men turn on him (verse 6).",
+    "The promise to pursue and without fail recover all (verse 8).",
+    "Kindness to a forgotten servant that leads to victory (verses 11 to 15).",
+    "The rule that those who guard the supplies share equally with those who fight (verses 22 to 25)."
+   ],
+   "key": [
+    4,
+    6,
+    8,
+    11,
+    18,
+    19,
+    23,
+    24
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "2 Nephi 4:34",
+     "Like David in his darkest hour, Nephi resolves to trust in the Lord rather than in the arm of flesh."
+    ],
+    [
+     22,
+     25,
+     "Numbers 31:27",
+     "Moses divided the spoil between the fighters and the whole congregation, a precedent for David's rule."
+    ],
+    [
+     24,
+     25,
+     "Doctrine and Covenants 70:14",
+     "David's ordinance of equal shares echoes the Lord's call for the Saints to be equal in temporal things."
+    ],
+    [
+     1,
+     2,
+     "1 Samuel 15:2-3",
+     "The Amalekites Saul failed to destroy now raid Ziklag, but David defeats them."
+    ]
+   ]
+  },
+  "31": {
+   "who": "The narrator, closing 1 Samuel with the death of Israel's first king.",
+   "to": "Saul, his sons including Jonathan, his armor bearer, the Philistines, and the men of Jabesh-gilead.",
+   "where": "On Mount Gilboa, about 1010 BC, Israel's army breaks before the Philistines. Jonathan and two of his brothers are killed, and Saul, badly wounded by archers, falls on his own sword when his armor bearer will not kill him. The Philistines take over Israelite towns, cut off Saul's head, put his armor in a temple of their goddess, and hang his body on the wall of Beth-shan. The men of Jabesh-gilead, whom Saul had rescued at the start of his reign, march all night to recover the bodies and give them honorable burial.",
+   "expect": [
+    "Samuel's word in the previous chapter coming true: Saul and his sons dead in one day (verses 2 and 6).",
+    "Saul choosing his own death rather than capture (verses 4 to 5).",
+    "The loyalty of Jabesh-gilead, repaying Saul's first act as king (verses 11 to 13)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    10,
+    12,
+    13
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "1 Chronicles 10:1-6",
+     "Chronicles retells Saul's last battle almost word for word, then adds its own verdict on why he fell."
+    ],
+    [
+     4,
+     5,
+     "2 Samuel 1:6-10",
+     "An Amalekite later gives David a different, self serving account of Saul's death."
+    ],
+    [
+     11,
+     13,
+     "1 Samuel 11:9-11",
+     "Saul's first great act as king was rescuing Jabesh-gilead; its men now honor him in death."
+    ],
+    [
+     11,
+     13,
+     "2 Samuel 2:4-6",
+     "David blesses the men of Jabesh-gilead for the kindness they showed in burying Saul."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 3:4",
+     "Saul began with great gifts but set aside God's counsel for his own will, and he fell, as the Lord warns here."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

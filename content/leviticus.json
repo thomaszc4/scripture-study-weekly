@@ -1,0 +1,1264 @@
+{
+ "schema": 1,
+ "book": "Leviticus",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The Lord's instructions from the tabernacle at Sinai on sacrifice, priesthood, purity and holy living, so a redeemed people could dwell near a holy God.",
+  "facts": [
+   [
+    "Written by",
+    "Traditionally Moses; many scholars think priestly writers later shaped the book"
+   ],
+   [
+    "Covers",
+    "About one month at Sinai, in the second year after the Exodus"
+   ],
+   [
+    "Where",
+    "The camp at Mount Sinai, around the newly built tabernacle"
+   ],
+   [
+    "Length",
+    "27 chapters"
+   ]
+  ],
+  "setting": "Exodus ends with the glory of the Lord filling the tabernacle; Leviticus begins with the Lord speaking from it. Between the raising of the tabernacle (Exodus 40:17) and the census a month later (Numbers 1:1), Israel stays camped at Sinai while the Lord teaches them how to approach Him. The name Leviticus comes from the Levites, though most of the book concerns Aaron's sons the priests and the whole congregation. Its laws cover offerings, the priests' consecration, clean and unclean food and conditions, the yearly Day of Atonement, and a long call to holiness in family life, worship, farming and fair dealing. Latter-day Saints read these laws, given as part of the law of Moses, as types that pointed to Jesus Christ. The Book of Mormon teaches that the whole law looked forward to His great and last sacrifice, and that the risen Savior ended blood offerings and asked instead for a broken heart and a contrite spirit.",
+  "themes": [
+   "Holiness: be holy, for I the Lord your God am holy (11:44; 19:2).",
+   "Sacrifice and atonement: the life is in the blood, given on the altar for the soul (17:11).",
+   "The Day of Atonement, with sins confessed over the scapegoat and the people made clean (16:21 to 22, 30).",
+   "Love for the neighbor, the poor and the stranger (19:9 to 10, 18, 34).",
+   "Sacred time: Sabbaths, feasts and the jubilee that proclaims liberty (23:2 to 3; 25:10).",
+   "God dwelling and walking among His covenant people (26:11 to 12)."
+  ],
+  "structure": [
+   [
+    1,
+    7,
+    "The offerings",
+    "Burnt, grain, peace, sin and trespass offerings, from the worshiper's side and the priest's."
+   ],
+   [
+    8,
+    10,
+    "The priests consecrated",
+    "Aaron and his sons ordained, fire from the Lord, and the death of Nadab and Abihu."
+   ],
+   [
+    11,
+    15,
+    "Clean and unclean",
+    "Food laws, childbirth, skin disease and bodily discharges."
+   ],
+   [
+    16,
+    16,
+    "The Day of Atonement",
+    "The high priest within the veil and the scapegoat sent into the wilderness."
+   ],
+   [
+    17,
+    26,
+    "A call to holiness",
+    "Blood, family purity, love of neighbor, priests, feasts, jubilee, and covenant blessings and curses."
+   ],
+   [
+    27,
+    27,
+    "Vows and tithes",
+    "Dedicated persons and property, and the tithe that is holy to the Lord."
+   ]
+  ],
+  "expect": [
+   "Long, detailed laws that are easier to read when you ask what each one teaches about God and about Christ.",
+   "The repeated phrase I am the Lord, which grounds the laws in who God is (chapters 18 to 26).",
+   "Clean and unclean are about fitness to approach the sanctuary, not always about moral sin.",
+   "Many New Testament and Book of Mormon passages, especially Hebrews and Alma 34, explain these offerings."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The Lord, speaking to Moses from the tabernacle.",
+   "to": "The children of Israel, through Moses, and the priests who serve at the altar.",
+   "where": "Leviticus begins right where Exodus ends: the tabernacle is standing at Mount Sinai and the Lord now speaks from it. The first law is the burnt offering, the one sacrifice that was wholly burned on the altar. A worshiper could bring a bull, a sheep or goat, or for the poor, a dove or pigeon. The offerer laid a hand on the animal's head, and it was accepted to make atonement for him. Latter-day Saints read these offerings as a likeness of the sacrifice of Jesus Christ.",
+   "expect": [
+    "An offering given of one's own free will, and a male without blemish (verse 3).",
+    "The offerer's hand on the animal's head, and atonement made for him (verse 4).",
+    "A sweet savour unto the Lord, said of each kind of burnt offering (verses 9, 13 and 17).",
+    "Doves or pigeons allowed, so the poor could also offer (verse 14)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    9,
+    14
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Moses 5:5-7",
+     "An angel taught Adam that sacrifice is a similitude of the sacrifice of the Only Begotten."
+    ],
+    [
+     3,
+     9,
+     "Alma 34:10-14",
+     "Amulek explains that every part of the law points to the great and last sacrifice, the Son of God."
+    ],
+    [
+     3,
+     3,
+     "1 Peter 1:18-19",
+     "Peter calls Christ a lamb without blemish and without spot."
+    ],
+    [
+     9,
+     9,
+     "Ephesians 5:2",
+     "Paul says Christ gave Himself as an offering to God for a sweetsmelling savour."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Israelites bringing grain offerings, and the priests who receive them.",
+   "where": "At Sinai, the Lord explains the grain offering (called the meat offering in the King James Version, meaning food). It was fine flour with oil and frankincense, or loaves and wafers baked in an oven, pan or griddle. The priest burned a handful as a memorial and the rest became food for the priests. Leaven and honey were not to be burned, and every offering had to be seasoned with salt, the salt of the covenant. The grain offering expressed thanks and devotion from the work of a person's hands.",
+   "expect": [
+    "A handful burned as a memorial, and the rest given to the priests as most holy (verses 2 to 3).",
+    "No leaven or honey on the altar (verse 11).",
+    "The salt of the covenant, never to be missing from any offering (verse 13).",
+    "Green ears of grain offered as firstfruits (verse 14)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    11,
+    13,
+    14
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Numbers 18:19",
+     "The priests' share of offerings is also called a covenant of salt forever."
+    ],
+    [
+     13,
+     13,
+     "Doctrine and Covenants 101:39-40",
+     "Those who make the everlasting covenant are the salt of the earth and must not lose their savor."
+    ],
+    [
+     11,
+     11,
+     "1 Corinthians 5:7-8",
+     "Paul uses leaven as a figure for malice and wickedness that the Saints must purge out."
+    ],
+    [
+     14,
+     16,
+     "1 Corinthians 15:20",
+     "Paul calls the risen Christ the firstfruits of them that slept."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Israelites bringing peace offerings, and the priests of Aaron's line.",
+   "where": "At Sinai, the Lord sets out the peace offering, a sacrifice of fellowship that could be a male or female from the herd, a lamb, or a goat. The offerer laid a hand on it, the priests sprinkled its blood on the altar, and the fat around the inner organs was burned as the Lord's portion. Unlike the burnt offering, most of the meat was eaten in a shared meal, which Leviticus 7 explains. It pictured peace and communion between God and the worshiper. The chapter ends with a lasting rule against eating fat or blood.",
+   "expect": [
+    "Male or female animals allowed, but always without blemish (verses 1 and 6).",
+    "The fat set apart for the Lord, called the food of the offering (verses 11 and 16).",
+    "A perpetual statute against eating fat or blood (verse 17)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    11,
+    16,
+    17
+   ],
+   "links": [
+    [
+     1,
+     5,
+     "Colossians 1:20",
+     "Paul teaches that Christ made peace through the blood of His cross."
+    ],
+    [
+     17,
+     17,
+     "Genesis 9:4",
+     "The rule against eating blood goes back to the covenant God made with Noah."
+    ],
+    [
+     17,
+     17,
+     "Acts 15:20",
+     "The early Church asked gentile converts to abstain from blood."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Anyone in Israel who sins in ignorance: the anointed priest, the whole congregation, a ruler, or a common person.",
+   "where": "At Sinai, the Lord gives the law of the sin offering for sins done through ignorance or without intent. The offering depended on who had sinned: a young bull for the high priest or the whole people, a male goat for a ruler, and a female goat or lamb for anyone else. For the priest and congregation, blood was sprinkled seven times before the veil and put on the incense altar, and the rest of the bull was burned outside the camp. Each case ends with the promise that atonement is made and the sin forgiven.",
+   "expect": [
+    "Four kinds of sinners, from the high priest to the common people (verses 3, 13, 22 and 27).",
+    "Blood sprinkled seven times before the veil (verses 6 and 17).",
+    "The whole bull carried outside the camp and burned (verses 11 to 12).",
+    "The repeated promise that it shall be forgiven (verses 20, 26, 31 and 35)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    12,
+    13,
+    20,
+    27,
+    35
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Mosiah 3:11",
+     "King Benjamin teaches that Christ's blood atones for those who have ignorantly sinned."
+    ],
+    [
+     11,
+     12,
+     "Hebrews 13:11-12",
+     "Hebrews links the sin offering burned outside the camp to Jesus suffering outside the gate."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 58:42",
+     "The Lord promises that He forgives and remembers no more the sins of those who repent."
+    ]
+   ]
+  },
+  "5": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Israelites who must make amends for particular sins and trespasses.",
+   "where": "At Sinai, the law continues with specific cases: refusing to testify as a witness, touching something unclean, or making a rash oath. The sinner must confess, then bring an offering. The offering scales to what a person can afford: a lamb or goat, two birds, or for the very poor a small measure of flour. A second section begins the trespass or guilt offering for wrongs against holy things, which requires a ram plus repayment with a fifth added. Mercy is open to everyone, rich or poor.",
+   "expect": [
+    "Confession named as part of the remedy (verse 5).",
+    "Offerings scaled to means: a lamb, two birds, or flour (verses 6 to 11).",
+    "Restitution with a fifth part added for wrongs in holy things (verse 16).",
+    "Guilt even for sins done unknowingly (verse 17)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    7,
+    11,
+    13,
+    16,
+    17
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Doctrine and Covenants 58:42-43",
+     "The Lord teaches that those who repent will confess their sins and forsake them."
+    ],
+    [
+     15,
+     16,
+     "Numbers 5:6-8",
+     "Numbers repeats the rule to confess and repay the wrong with a fifth added."
+    ],
+    [
+     1,
+     1,
+     "Proverbs 29:24",
+     "Proverbs also condemns the one who hears an oath and keeps silent."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Israelites who wrong a neighbor, and then Aaron and his sons as priests.",
+   "where": "At Sinai, the first verses finish the trespass offering: lying about a deposit, theft, extortion, or keeping lost property and swearing falsely are all sins against the Lord. The guilty person repays in full, adds a fifth, and only then brings a ram. The rest of the chapter turns to the priests, giving the laws of the burnt offering, grain offering and sin offering from their side of the altar. The altar fire is to be kept burning and never go out, a picture of constant worship.",
+   "expect": [
+    "Wronging a neighbor treated as a trespass against the Lord (verse 2).",
+    "Restitution in full plus a fifth before the offering (verses 4 to 6).",
+    "A fire on the altar that must never go out (verses 12 to 13).",
+    "Whatever touches the sin offering becomes holy (verse 27)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    7,
+    9,
+    13,
+    25
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Luke 19:8",
+     "Zacchaeus goes beyond this law, offering to restore fourfold what he had taken."
+    ],
+    [
+     2,
+     7,
+     "Matthew 5:23-24",
+     "Jesus teaches to be reconciled with a brother before bringing a gift to the altar."
+    ],
+    [
+     4,
+     5,
+     "Mosiah 27:35",
+     "The sons of Mosiah zealously worked to repair all the injuries they had done."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "The priests and the people of Israel.",
+   "where": "At Sinai, the Lord completes the laws of the offerings. He gives the rules for the trespass offering, and the portions that belong to the priest. Then come the peace offerings, given for thanksgiving, a vow, or freely, with limits on how long the meat may be eaten. Fat and blood are forbidden as food. The breast and right shoulder are the priests' share. A closing summary lists all five offerings given at Sinai, and Latter-day Saints remember that the Savior later ended blood sacrifice and asked for a broken heart instead.",
+   "expect": [
+    "One law for the sin and trespass offerings (verse 7).",
+    "The thanksgiving offering, with bread and a meal eaten the same day (verses 12 to 15).",
+    "A firm rule against eating blood (verses 26 to 27).",
+    "A summary of all the offerings commanded at Sinai (verses 37 to 38)."
+   ],
+   "key": [
+    7,
+    11,
+    12,
+    15,
+    26,
+    34,
+    37,
+    38
+   ],
+   "links": [
+    [
+     12,
+     15,
+     "Psalms 107:22",
+     "The psalmist calls the people to offer sacrifices of thanksgiving and tell His works."
+    ],
+    [
+     12,
+     12,
+     "Hebrews 13:15",
+     "Hebrews speaks of the sacrifice of praise, the fruit of lips giving thanks."
+    ],
+    [
+     37,
+     38,
+     "3 Nephi 9:19-20",
+     "The risen Lord ends burnt offerings and asks instead for a broken heart and contrite spirit."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, telling how Moses carried out the Lord's command.",
+   "to": "Aaron and his sons, consecrated before the whole congregation.",
+   "where": "At Sinai, Moses gathers all Israel at the tabernacle door and does what Exodus 29 commanded. He washes Aaron and his sons, clothes Aaron in the holy garments with the Urim and Thummim, and anoints the tabernacle and Aaron's head with oil. Then come three sacrifices: a sin offering, a burnt offering, and a ram of consecration whose blood is put on the right ear, thumb and great toe of each priest. The priests stay at the tent door for seven days. Their consecration shows that only those called and prepared by God may serve in His house.",
+   "expect": [
+    "The whole congregation gathered to witness (verses 3 to 5).",
+    "Washing, clothing and anointing, in that order (verses 6 to 13).",
+    "Blood on the right ear, thumb and great toe, as if to sanctify hearing, doing and walking (verses 23 to 24).",
+    "Seven days of consecration at the door of the tent (verses 33 to 35)."
+   ],
+   "key": [
+    6,
+    8,
+    12,
+    23,
+    24,
+    30,
+    33,
+    36
+   ],
+   "links": [
+    [
+     6,
+     13,
+     "Exodus 29:4-9",
+     "Moses carries out step by step the consecration the Lord commanded on the mount."
+    ],
+    [
+     12,
+     12,
+     "Psalms 133:2",
+     "The psalmist pictures the anointing oil running down Aaron's beard as a sign of unity."
+    ],
+    [
+     1,
+     13,
+     "Hebrews 5:4",
+     "No one takes this honor to himself, but must be called of God as Aaron was."
+    ],
+    [
+     1,
+     13,
+     "Articles of Faith 1:5",
+     "Joseph Smith taught that a person must be called of God by those in authority."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, with Moses directing and Aaron serving at the altar.",
+   "to": "Aaron, his sons, the elders, and all the congregation of Israel.",
+   "where": "On the eighth day, after the week of consecration, Aaron offers sacrifices for the first time. Moses promises that the glory of the Lord will appear. Aaron offers a sin offering and burnt offering for himself, then the people's sin, burnt, grain and peace offerings. He lifts his hands and blesses the people, and he and Moses go into the tabernacle and come out to bless them again. Then the glory of the Lord appears, and fire from the Lord consumes the offering on the altar. The people shout and fall on their faces.",
+   "expect": [
+    "The promise that the Lord will appear to them that day (verses 4 and 6).",
+    "Aaron atoning first for himself, then for the people (verses 7 to 8 and 15).",
+    "Aaron lifting his hands to bless the people (verses 22 to 23).",
+    "Fire from the Lord consuming the offering, and the people falling on their faces (verse 24)."
+   ],
+   "key": [
+    1,
+    4,
+    6,
+    7,
+    22,
+    23,
+    24
+   ],
+   "links": [
+    [
+     22,
+     23,
+     "Numbers 6:23-26",
+     "The Lord later gives Aaron's sons the words of the priestly blessing for Israel."
+    ],
+    [
+     23,
+     24,
+     "2 Chronicles 7:1-3",
+     "At Solomon's temple, fire again falls on the offering and the people bow and worship."
+    ],
+    [
+     24,
+     24,
+     "1 Kings 18:38-39",
+     "On Carmel the Lord's fire consumes Elijah's sacrifice and the people fall on their faces."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator, with words from Moses and from the Lord to Aaron.",
+   "to": "Aaron and his sons Nadab, Abihu, Eleazar and Ithamar.",
+   "where": "On the very day the priesthood began, Aaron's sons Nadab and Abihu offer strange fire that the Lord had not commanded, and fire from the Lord consumes them. Moses explains that God will be treated as holy by those who come near Him, and Aaron holds his peace. The Lord then tells Aaron that priests must not drink wine when they serve, so they can tell holy from common and teach Israel. The chapter ends with a quiet disagreement over the sin offering that Moses accepts when Aaron explains.",
+   "expect": [
+    "Strange fire, which the Lord had not commanded (verse 1).",
+    "I will be sanctified in them that come nigh me, and Aaron's silence (verse 3).",
+    "No wine or strong drink when serving, so priests can discern and teach (verses 9 to 11).",
+    "Moses satisfied by Aaron's explanation (verses 16 to 20)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    20
+   ],
+   "links": [
+    [
+     1,
+     2,
+     "Numbers 3:4",
+     "Numbers recalls that Nadab and Abihu died for strange fire and left no children."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 38:42",
+     "The Lord tells those who bear the vessels of the Lord to be clean."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 89:5-7",
+     "The Word of Wisdom also counsels against wine and strong drink."
+    ],
+    [
+     10,
+     11,
+     "Ezekiel 44:23",
+     "Ezekiel's temple priests also teach the difference between holy and profane."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Lord, speaking to Moses and Aaron.",
+   "to": "The children of Israel.",
+   "where": "At Sinai, the Lord gives the food laws that set Israel apart. Land animals must part the hoof and chew the cud; water creatures need fins and scales; certain birds and most insects are forbidden; and touching dead animals makes a person unclean until evening. Scholars offer different reasons for these rules, from health to symbolism, but the chapter itself gives one: the Lord brought Israel out of Egypt to be their God, so they must be holy as He is holy. Daily meals became a reminder of covenant identity.",
+   "expect": [
+    "Parting the hoof and chewing the cud as the test for land animals (verse 3).",
+    "Fins and scales for creatures of the water (verse 9).",
+    "Uncleanness until evening from touching a carcass (verses 24 to 25).",
+    "Be holy, for I am holy, the reason behind it all (verses 44 to 45)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    24,
+    44,
+    45,
+    47
+   ],
+   "links": [
+    [
+     44,
+     45,
+     "1 Peter 1:15-16",
+     "Peter quotes this command, be ye holy for I am holy, for Christian disciples."
+    ],
+    [
+     0,
+     0,
+     "Acts 10:11-15",
+     "In Peter's vision of unclean animals, God shows that the gospel is now for all nations."
+    ],
+    [
+     47,
+     47,
+     "Daniel 1:8",
+     "In Babylon, Daniel resolves not to defile himself with the king's food."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Mothers in Israel after childbirth.",
+   "where": "At Sinai, the Lord gives the law for a mother after giving birth. She was ritually unclean for a time, longer after a daughter than a son, and could not enter the sanctuary. A son was circumcised on the eighth day. When her days were complete she brought a lamb for a burnt offering and a bird for a sin offering, or two birds if she was poor. Ritual uncleanness here is about blood and the sanctuary, not moral sin. Mary, the mother of Jesus, kept this law and brought the offering of the poor.",
+   "expect": [
+    "Circumcision on the eighth day (verse 3).",
+    "Days of purifying before she could come into the sanctuary (verses 4 to 5).",
+    "A burnt offering and a sin offering to complete her cleansing (verses 6 to 7).",
+    "Two turtledoves or pigeons allowed for those who could not afford a lamb (verse 8)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "links": [
+    [
+     6,
+     8,
+     "Luke 2:22-24",
+     "Mary and Joseph keep this law after Jesus' birth and bring the poor family's pair of birds."
+    ],
+    [
+     3,
+     3,
+     "Genesis 17:12",
+     "Circumcision on the eighth day began as the token of God's covenant with Abraham."
+    ],
+    [
+     3,
+     3,
+     "Moroni 8:8",
+     "Mormon records the Savior's word that the law of circumcision is done away in Him."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Lord, speaking to Moses and Aaron.",
+   "to": "The priests, and Israelites with skin diseases or marked garments.",
+   "where": "At Sinai, the Lord teaches the priests how to examine skin conditions. The Hebrew word translated leprosy covers many skin diseases, and even mold in cloth. The priest looks at the spot, watches it for seven days, and declares the person clean or unclean. Someone declared unclean had to tear their clothes, cover the lip, cry unclean, and live outside the camp. The careful testing protected the camp where God dwelt. The sad isolation of lepers makes Jesus' later touch and healing of them all the more moving.",
+   "expect": [
+    "The priest's careful examination and seven days of waiting (verses 3 to 6).",
+    "The leper's torn clothes and cry of unclean (verse 45).",
+    "Life alone outside the camp (verse 46).",
+    "The same law applied to cloth and leather (verses 47 to 59)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    13,
+    45,
+    46,
+    59
+   ],
+   "links": [
+    [
+     45,
+     46,
+     "Matthew 8:2-4",
+     "Jesus touches a leper, heals him, and sends him to the priest as Moses commanded."
+    ],
+    [
+     45,
+     46,
+     "Luke 17:12-14",
+     "Ten lepers stand afar off and are cleansed as they go to show themselves to the priests."
+    ],
+    [
+     46,
+     46,
+     "Numbers 5:2-3",
+     "Lepers are put outside the camp so the camp where God dwells is not defiled."
+    ],
+    [
+     12,
+     13,
+     "Numbers 12:10",
+     "Miriam becomes leprous, white as snow, after speaking against Moses."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The Lord, speaking to Moses and Aaron.",
+   "to": "The priests, and Israelites healed of skin disease or living in houses marked by mold.",
+   "where": "At Sinai, chapter 13's examinations are followed by the way back in. When a person is healed, the priest goes outside the camp to meet him. One bird is killed over running water and a living bird, dipped in its blood with cedar, scarlet and hyssop, is set free. After washing, shaving and seven days, the person brings offerings, and blood and oil are put on the right ear, thumb and toe, just as at the priests' consecration. A poorer person may bring less. The chapter ends with rules for mold in houses once Israel lives in Canaan.",
+   "expect": [
+    "The priest going out of the camp to the one who was shut out (verse 3).",
+    "Two birds: one slain, one dipped in its blood and let go free (verses 4 to 7).",
+    "Blood and oil on the right ear, thumb and great toe (verses 14 to 18).",
+    "Smaller offerings allowed for the poor (verses 21 to 22)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    7,
+    14,
+    18,
+    21,
+    57
+   ],
+   "links": [
+    [
+     2,
+     20,
+     "Mark 1:44",
+     "Jesus sends a healed leper to offer for his cleansing what Moses commanded."
+    ],
+    [
+     4,
+     7,
+     "Psalms 51:7",
+     "David asks to be purged with hyssop and washed whiter than snow."
+    ],
+    [
+     14,
+     18,
+     "Leviticus 8:23-24",
+     "The healed leper is marked on ear, thumb and toe just as the priests were at their consecration."
+    ],
+    [
+     4,
+     7,
+     "Hebrews 9:19",
+     "Moses also used blood with scarlet wool and hyssop when he sprinkled the people."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The Lord, speaking to Moses and Aaron.",
+   "to": "Men and women of Israel, concerning bodily discharges.",
+   "where": "At Sinai, the Lord gives laws about ritual uncleanness from bodily discharges, both unusual illnesses and the normal processes of men's and women's bodies. Most cases called for washing and waiting until evening or for seven days; longer illnesses ended with an offering of two birds. These rules were about fitness to come near the sanctuary, not about moral guilt. The chapter states its purpose plainly: so that Israel would not defile the tabernacle where God dwelt among them.",
+   "expect": [
+    "Washing the clothes and bathing in water, repeated through the chapter (verses 5 to 11).",
+    "Seven days counted, then an offering on the eighth day (verses 13 to 15 and 28 to 30).",
+    "A woman with a long flow of blood counted as unclean (verses 25 to 27).",
+    "The purpose: not to defile the tabernacle in their midst (verse 31)."
+   ],
+   "key": [
+    2,
+    13,
+    14,
+    15,
+    25,
+    28,
+    31
+   ],
+   "links": [
+    [
+     25,
+     27,
+     "Mark 5:25-29",
+     "A woman unclean for twelve years under this law touches Jesus' clothes and is healed."
+    ],
+    [
+     31,
+     31,
+     "Doctrine and Covenants 97:15-17",
+     "The Lord says He will not come into a temple that is defiled."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The Lord, speaking to Moses after the death of Nadab and Abihu.",
+   "to": "Aaron and every high priest after him, and all Israel.",
+   "where": "After Nadab and Abihu died for coming near the wrong way, the Lord tells Moses how Aaron may safely enter the most holy place, once a year on the Day of Atonement. Dressed in plain linen, Aaron offers for himself, then takes incense and blood within the veil and sprinkles it on the mercy seat. Of two goats, one is sacrificed for the people's sin, and on the other Aaron lays both hands, confesses Israel's sins, and sends it into the wilderness. This holiest day of Israel's year is a powerful type of Jesus Christ's Atonement.",
+   "expect": [
+    "Aaron may not enter within the veil whenever he wishes (verse 2).",
+    "Lots cast for the two goats, one for the Lord and one for the scapegoat (verses 7 to 10).",
+    "Blood sprinkled on the mercy seat (verses 14 to 15).",
+    "Israel's sins confessed over the living goat and carried away (verses 21 to 22)."
+   ],
+   "key": [
+    2,
+    8,
+    10,
+    14,
+    16,
+    21,
+    22,
+    30
+   ],
+   "links": [
+    [
+     2,
+     17,
+     "Hebrews 9:7-12",
+     "Hebrews contrasts the yearly entry of the high priest with Christ entering once by His own blood."
+    ],
+    [
+     21,
+     22,
+     "Mosiah 14:6",
+     "Abinadi quotes Isaiah: the Lord laid on Him the iniquities of us all."
+    ],
+    [
+     30,
+     30,
+     "2 Nephi 2:7",
+     "Lehi teaches that Christ offered Himself a sacrifice for sin to answer the ends of the law."
+    ],
+    [
+     29,
+     31,
+     "Acts 27:9",
+     "Luke dates Paul's voyage by saying the fast, the Day of Atonement, was already past."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Aaron, his sons, all Israel, and strangers living among them.",
+   "where": "At Sinai, the Lord requires that animals offered in sacrifice be brought to the tabernacle door, not offered in open fields, so Israel would stop sacrificing to goat idols. He then forbids eating blood for Israelites and strangers alike, and gives the reason: the life of the flesh is in the blood, and He has given it on the altar to make atonement. Hunters must pour out an animal's blood and cover it with dust. This chapter is the clearest statement in the law of why blood mattered in sacrifice.",
+   "expect": [
+    "Sacrifices brought only to the tabernacle door (verses 3 to 5).",
+    "A ban on offering to goat idols, called devils in the King James Version (verse 7).",
+    "The life of the flesh is in the blood, given for atonement (verse 11).",
+    "Blood poured out and covered with dust (verse 13)."
+   ],
+   "key": [
+    4,
+    7,
+    10,
+    11,
+    12,
+    14
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Hebrews 9:22",
+     "Hebrews notes that under the law almost all is cleansed with blood."
+    ],
+    [
+     11,
+     11,
+     "Moses 6:59-60",
+     "God taught Adam that by the blood we are sanctified."
+    ],
+    [
+     10,
+     14,
+     "Deuteronomy 12:23",
+     "Moses repeats that the blood is the life and must not be eaten."
+    ],
+    [
+     7,
+     7,
+     "1 Corinthians 10:20",
+     "Paul likewise warns that idol sacrifices are offered to devils, not to God."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "The children of Israel, and strangers living among them.",
+   "where": "At Sinai, the Lord begins a section often called the Holiness Code (chapters 17 to 26). He tells Israel not to live by the customs of Egypt, which they left, or of Canaan, where they are going, but by His statutes, which give life. The chapter forbids close family unions, adultery, child sacrifice to Molech, and other sexual sins. It warns that the land itself had been defiled by such practices and would cast out any people, Israel included, who did them. Sexual purity is presented as part of covenant holiness.",
+   "expect": [
+    "Not the ways of Egypt or Canaan, but the Lord's ways (verses 3 to 4).",
+    "Keeping the statutes as the way to life (verse 5).",
+    "Children passed through the fire to Molech forbidden (verse 21).",
+    "The land spewing out its inhabitants for defilement (verses 24 to 28)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    21,
+    24,
+    28,
+    30
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Romans 10:5",
+     "Paul quotes this verse to describe the righteousness that comes by the law."
+    ],
+    [
+     24,
+     28,
+     "1 Nephi 17:35",
+     "Nephi explains that the Lord drove out Canaan's people because they were ripe in iniquity."
+    ],
+    [
+     21,
+     21,
+     "2 Kings 23:10",
+     "King Josiah defiles Topheth so no one could pass a child through the fire to Molech."
+    ],
+    [
+     8,
+     8,
+     "1 Corinthians 5:1",
+     "Paul rebukes the Corinthian Saints for tolerating this very sin with a father's wife."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "All the congregation of the children of Israel.",
+   "where": "At Sinai, the Lord opens with the heart of Leviticus: be holy, for I am holy. What follows shows that holiness touches all of life: honoring parents, keeping the Sabbath, leaving the edges of the field for the poor, paying wages the same day, protecting the deaf and blind, judging fairly, honoring the aged, loving the stranger, and keeping honest weights. In the middle stands the command to love your neighbor as yourself, which Jesus would later call the second great commandment. The repeated I am the Lord grounds every rule in who God is.",
+   "expect": [
+    "Be holy, for I am holy, said to the whole congregation (verse 2).",
+    "Leaving the corners of the field and the gleanings for the poor and stranger (verses 9 to 10).",
+    "Love thy neighbour as thyself (verse 18).",
+    "Loving the stranger as yourself, because Israel was once a stranger in Egypt (verses 33 to 34)."
+   ],
+   "key": [
+    2,
+    3,
+    9,
+    10,
+    13,
+    18,
+    32,
+    34
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Matthew 22:37-40",
+     "Jesus names this verse as the second great commandment."
+    ],
+    [
+     18,
+     18,
+     "Doctrine and Covenants 59:6",
+     "The Lord repeats this command to the Saints in Zion in 1831."
+    ],
+    [
+     2,
+     2,
+     "3 Nephi 12:48",
+     "The risen Lord invites the Nephites to become perfect even as He and the Father are."
+    ],
+    [
+     9,
+     10,
+     "Ruth 2:2-3",
+     "Ruth the Moabite lives on the gleanings this law left for the poor and stranger."
+    ],
+    [
+     13,
+     13,
+     "James 5:4",
+     "James warns that withheld wages cry out and reach the ears of the Lord."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "The children of Israel and strangers living in Israel.",
+   "where": "At Sinai, this chapter gives the penalties for many of the sins named in chapter 18: offering children to Molech, turning to mediums, cursing parents, adultery, and forbidden sexual unions. Many carried the death penalty under the law of Moses, showing how seriously such acts threatened the covenant people. Between the penalties come reminders of purpose: sanctify yourselves, for the Lord sanctifies you, and be holy, for He has separated you from other peoples to be His. The goal was a people fit to live in the land God was giving them.",
+   "expect": [
+    "Severe penalties for offering children to Molech (verses 2 to 5).",
+    "I am the Lord which sanctify you (verses 7 to 8).",
+    "The land that flows with milk and honey, promised if they stay holy (verses 22 to 24).",
+    "Separated from other peoples to be the Lord's (verse 26)."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    8,
+    10,
+    22,
+    24,
+    26
+   ],
+   "links": [
+    [
+     2,
+     5,
+     "Jeremiah 32:35",
+     "Centuries later Judah built high places to pass children through the fire to Molech."
+    ],
+    [
+     26,
+     26,
+     "1 Peter 2:9",
+     "Peter calls the Saints a holy nation and a peculiar people set apart for God."
+    ],
+    [
+     10,
+     10,
+     "John 8:4-5",
+     "Accusers cite this law to Jesus about a woman taken in adultery."
+    ],
+    [
+     6,
+     6,
+     "1 Samuel 28:7-9",
+     "Saul had cut off mediums by this law, yet later seeks one at Endor."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The Lord, speaking to Moses for the priests.",
+   "to": "The priests, the sons of Aaron, and especially the high priest.",
+   "where": "At Sinai, the Lord sets higher standards for the priests, because they offer the bread of their God. They must not take part in certain mourning customs or be defiled by a corpse except for close family, and must marry with care. The high priest, with the anointing oil on his head, was held to a still stricter rule: no mourning rites even for his parents. A descendant of Aaron with a physical blemish could eat the holy food but could not serve at the altar, a symbol of the wholeness God's service pictured.",
+   "expect": [
+    "Priests holy because they offer the bread of their God (verses 6 to 8).",
+    "The high priest must not tear his clothes or leave the sanctuary to mourn (verses 10 to 12).",
+    "A blemished priest still eats the holy bread but does not approach the altar (verses 21 to 23)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    10,
+    12,
+    17,
+    22
+   ],
+   "links": [
+    [
+     10,
+     12,
+     "Matthew 26:65",
+     "At Jesus' trial the high priest tears his clothes, an act this law forbade him."
+    ],
+    [
+     17,
+     21,
+     "Hebrews 7:26",
+     "Hebrews describes Christ as the high priest who is holy, harmless and undefiled."
+    ],
+    [
+     6,
+     8,
+     "Doctrine and Covenants 84:33-34",
+     "Faithful priesthood holders are sanctified and become the sons of Moses and of Aaron."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Aaron and his sons, and all who bring offerings in Israel.",
+   "where": "At Sinai, the Lord tells the priests to treat the holy offerings with reverence. A priest who was unclean had to wait until evening and wash before eating holy food, and only the priest's household could share it. Then the Lord turns to the offerings themselves: any animal brought must be without blemish, not blind, broken or maimed, or it would not be accepted. Young animals had to stay seven days with their mothers. The chapter ends with the Lord's desire to be hallowed among His people.",
+   "expect": [
+    "Priests washing and waiting until sunset before eating holy food (verses 6 to 7).",
+    "Only the priest's household may eat the holy things (verses 10 to 13).",
+    "Offerings must be perfect to be accepted (verses 19 to 22).",
+    "I will be hallowed among the children of Israel (verse 32)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    19,
+    20,
+    21,
+    32,
+    33
+   ],
+   "links": [
+    [
+     20,
+     22,
+     "Malachi 1:8",
+     "Malachi rebukes priests for offering the blind and lame to the Lord."
+    ],
+    [
+     19,
+     21,
+     "Hebrews 9:14",
+     "Christ offered Himself without spot to God, the perfect offering these pointed to."
+    ],
+    [
+     32,
+     32,
+     "3 Nephi 13:9",
+     "The Savior teaches the Nephites to pray that the Father's name be hallowed."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "The children of Israel, who are to keep these holy days.",
+   "where": "At Sinai, the Lord sets out Israel's sacred calendar. Beginning with the weekly Sabbath, He names the yearly feasts: Passover and Unleavened Bread in spring, the waving of the first sheaf, the Feast of Weeks fifty days later (later called Pentecost), the blowing of trumpets, the Day of Atonement, and the Feast of Tabernacles in the fall, when families lived in booths to remember the wilderness. These holy convocations wove remembrance of God's deliverance into the rhythm of the farming year, and several became settings for events in the Savior's life.",
+   "expect": [
+    "The weekly Sabbath named first among the feasts (verse 3).",
+    "The first sheaf waved the day after the Sabbath (verses 10 to 11).",
+    "Fifty days counted to the Feast of Weeks (verses 15 to 16).",
+    "Living in booths to remember the Exodus (verses 42 to 43)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    10,
+    16,
+    27,
+    34,
+    43
+   ],
+   "links": [
+    [
+     10,
+     11,
+     "1 Corinthians 15:20",
+     "Paul calls the risen Christ the firstfruits, echoing the first sheaf waved after the Sabbath."
+    ],
+    [
+     15,
+     21,
+     "Acts 2:1-4",
+     "On the day of Pentecost, the Feast of Weeks, the Holy Ghost is poured out on the disciples."
+    ],
+    [
+     34,
+     36,
+     "John 7:37-38",
+     "On the last great day of the Feast of Tabernacles Jesus offers living water."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 59:9-10",
+     "The Lord calls the Sabbath a day to rest from labor and offer devotions to Him."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The Lord, speaking through Moses, and the narrator of an event in the camp.",
+   "to": "Aaron and the people of Israel, including the son of an Israelite mother and an Egyptian father.",
+   "where": "At Sinai, the Lord commands pure olive oil so the lamps can burn continually before the veil, and twelve loaves to be set on the gold table every Sabbath as an everlasting covenant. Then a short story breaks into the laws: a man of mixed parentage blasphemes the Lord's name in a fight. Moses waits for the Lord's direction, and the man is put to death. The Lord then states that the same law applies to Israelite and stranger alike, including the principle of eye for eye, which set fair limits on punishment in that day.",
+   "expect": [
+    "Pure beaten olive oil for lamps burning continually (verses 2 to 4).",
+    "Twelve loaves set before the Lord every Sabbath (verses 5 to 8).",
+    "Moses waiting to know the mind of the Lord (verse 12).",
+    "Eye for eye and one law for stranger and native (verses 20 to 22)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    8,
+    12,
+    16,
+    20,
+    22
+   ],
+   "links": [
+    [
+     5,
+     9,
+     "John 6:35",
+     "Jesus calls Himself the bread of life, the true bread before the Lord."
+    ],
+    [
+     19,
+     20,
+     "3 Nephi 12:38-39",
+     "The risen Savior replaces eye for eye with turning the other cheek."
+    ],
+    [
+     22,
+     22,
+     "Numbers 15:15-16",
+     "Numbers repeats that one law and manner apply to Israel and the stranger."
+    ],
+    [
+     2,
+     4,
+     "3 Nephi 18:24",
+     "The Savior tells His disciples to hold up their light, with Him as the light they hold up."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The Lord, speaking to Moses on Mount Sinai.",
+   "to": "The children of Israel, looking ahead to life in the promised land.",
+   "where": "On Mount Sinai, the Lord gives laws for life in Canaan. Every seventh year the land rests. After seven sevens comes the fiftieth year, the jubilee, announced by trumpet on the Day of Atonement: land returns to its family, and Israelites who sold themselves into service go free. The reason is plain: the land belongs to the Lord, and His people are His servants whom He brought out of Egypt. Laws of redemption by a near kinsman and loans without interest to the poor show God's care for families and the needy.",
+   "expect": [
+    "A Sabbath year of rest for the land (verses 2 to 7).",
+    "The jubilee trumpet proclaiming liberty throughout the land (verses 9 to 10).",
+    "The land is mine; you are strangers and sojourners with me (verse 23).",
+    "A kinsman redeeming what a poor brother sold (verses 25 and 47 to 49)."
+   ],
+   "key": [
+    4,
+    9,
+    10,
+    13,
+    23,
+    25,
+    35,
+    55
+   ],
+   "links": [
+    [
+     10,
+     10,
+     "Luke 4:18-19",
+     "In Nazareth Jesus announces the acceptable year of the Lord, liberty to captives."
+    ],
+    [
+     23,
+     23,
+     "Doctrine and Covenants 104:13-15",
+     "The Lord teaches that the earth and all in it are His, and we are His stewards."
+    ],
+    [
+     25,
+     25,
+     "Ruth 4:4-6",
+     "Boaz acts as the near kinsman who redeems family land under this law."
+    ],
+    [
+     35,
+     37,
+     "Mosiah 4:16-19",
+     "King Benjamin urges the people to relieve the poor, for all are beggars before God."
+    ]
+   ]
+  },
+  "26": {
+   "who": "The Lord, speaking through Moses at Sinai.",
+   "to": "The children of Israel as a covenant people.",
+   "where": "As the laws given at Sinai close, the Lord sets out the blessings of keeping His covenant and the curses of breaking it. Obedience brings rain, harvest, peace and His presence: He will walk among them and be their God. Disobedience brings growing chastening in rounds of seven, ending in exile and a land left to enjoy its missed Sabbaths. Yet even then, if Israel confesses and humbles its heart, the Lord will remember His covenant with Abraham, Isaac and Jacob. The Book of Mormon prophets read Israel's scattering and gathering in this light.",
+   "expect": [
+    "Rain, harvest and peace promised for obedience (verses 3 to 6).",
+    "I will walk among you, and be your God (verse 12).",
+    "Chastening seven times more, in widening rounds (verses 18, 21, 24 and 28).",
+    "The covenant remembered when Israel confesses and is humbled (verses 40 to 45)."
+   ],
+   "key": [
+    3,
+    4,
+    11,
+    12,
+    13,
+    33,
+    42,
+    44
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "2 Corinthians 6:16",
+     "Paul quotes this promise to show the Saints are the temple of the living God."
+    ],
+    [
+     3,
+     13,
+     "Mosiah 2:22",
+     "King Benjamin teaches that the Lord promises to prosper those who keep His commandments."
+    ],
+    [
+     33,
+     33,
+     "1 Nephi 22:3-4",
+     "Nephi explains that Israel would be scattered among all nations."
+    ],
+    [
+     42,
+     45,
+     "3 Nephi 20:29",
+     "The risen Lord promises to remember His covenant and gather His people again."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The Lord, speaking through Moses.",
+   "to": "Israelites who make vows or dedicate people, animals, houses or land to the Lord.",
+   "where": "Leviticus ends at Sinai with laws for vows and dedications. A person who vowed himself or a family member to the Lord could pay a set value in silver, adjusted for the poor. Animals, houses and fields could be dedicated, and most could be bought back by adding a fifth. Things wholly devoted could not be redeemed. Firstlings already belonged to the Lord, and so did the tithe of crops and herds. The book's last verse reminds readers that these commandments came from the Lord through Moses on Mount Sinai.",
+   "expect": [
+    "Set values for persons vowed to the Lord, eased for the poor (verses 2 to 8).",
+    "Redeeming a dedicated thing by adding a fifth (verses 13, 15 and 19).",
+    "The tithe of land and flock is holy unto the Lord (verses 30 to 32).",
+    "A closing note that these laws were given on Mount Sinai (verse 34)."
+   ],
+   "key": [
+    2,
+    8,
+    9,
+    26,
+    28,
+    30,
+    32,
+    34
+   ],
+   "links": [
+    [
+     30,
+     32,
+     "Malachi 3:8-10",
+     "Malachi calls Israel to bring all the tithes into the storehouse and promises heaven's blessings."
+    ],
+    [
+     30,
+     30,
+     "Doctrine and Covenants 119:4",
+     "In 1838 the Lord made tithing a standing law for the Saints, one tenth of their interest."
+    ],
+    [
+     2,
+     8,
+     "1 Samuel 1:11",
+     "Hannah vows to give her son to the Lord all the days of his life."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

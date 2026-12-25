@@ -1,0 +1,1015 @@
+{
+ "schema": 1,
+ "book": "Judges",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The turbulent years between Joshua and the kings, when Israel kept forgetting the Lord and He kept raising up deliverers to save them.",
+  "facts": [
+   [
+    "Written by",
+    "Unknown; Jewish tradition names Samuel"
+   ],
+   [
+    "Covers",
+    "About 1375 to 1050 BC, from Joshua's death to just before Samuel"
+   ],
+   [
+    "Where",
+    "Canaan and the lands east of the Jordan"
+   ],
+   [
+    "Length",
+    "21 chapters"
+   ]
+  ],
+  "setting": "After Joshua's death, Israel lived as a loose group of tribes with no king and no capital, each trying to hold its own land among the Canaanites, Philistines, Moabites, Ammonites and desert raiders. The judges were not mainly courtroom figures but deliverers whom the Lord raised up in a crisis, often from one tribe or region, and some of their stories may overlap in time. Twelve are named, from Othniel to Samson, along with Deborah, who was also a prophetess. The book shows a repeating pattern: Israel serves other gods, falls under an enemy, cries to the Lord, and is rescued, only to fall again. Over time the deliverers themselves grow more flawed, and the closing chapters show idolatry, violence and civil war. The refrain that there was no king and everyone did what was right in his own eyes prepares the way for Samuel and the kings.",
+  "themes": [
+   "The cycle of apostasy, oppression, crying out and deliverance (2:11 to 19).",
+   "The Spirit of the Lord coming on ordinary and flawed people to save Israel (3:10; 6:34; 14:6).",
+   "The Lord saving by few so Israel will not boast in its own strength (7:2).",
+   "The Lord as Israel's true King (8:23).",
+   "The danger of half obedience and of living among false gods (1:28; 2:2 to 3).",
+   "Moral collapse when everyone does what is right in his own eyes (17:6; 21:25)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Unfinished conquest and the pattern of the book",
+    "The tribes leave the Canaanites in the land, and the cycle of the judges is explained."
+   ],
+   [
+    3,
+    5,
+    "Othniel, Ehud, Shamgar and Deborah",
+    "Early deliverers, including Deborah and Barak's victory and song."
+   ],
+   [
+    6,
+    9,
+    "Gideon and Abimelech",
+    "Gideon's three hundred defeat Midian, then his son seizes power by murder."
+   ],
+   [
+    10,
+    12,
+    "Jephthah and the minor judges",
+    "Jephthah saves Gilead from Ammon at the cost of his daughter, and civil strife follows."
+   ],
+   [
+    13,
+    16,
+    "Samson",
+    "A Nazarite from birth fights the Philistines but squanders his calling."
+   ],
+   [
+    17,
+    21,
+    "No king in Israel",
+    "Micah's idol, Dan's migration, the crime at Gibeah and the war against Benjamin."
+   ]
+  ],
+  "expect": [
+   "The stories get darker as the book goes on; the narrator lets many wrong actions stand without comment, trusting the reader to judge.",
+   "Repeated phrases mark the cycle: the children of Israel did evil in the sight of the Lord, and the land had rest.",
+   "Many of the judges reappear in Hebrews 11 as examples of faith, despite their flaws."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator of Judges, telling how the tribes fared after Joshua's death.",
+   "to": "The tribes of Israel, led first by Judah and Simeon, and the Canaanites they faced.",
+   "where": "Canaan, likely in the generation after Joshua, around the 1300s or 1200s BC. Judah and Simeon win battles in the south, Caleb's family settles Hebron and Debir, and the house of Joseph takes Beth-el. Then the tone shifts: tribe after tribe fails to drive out the Canaanites and settles for making them pay tribute. This list of half-finished conquest sets up the whole book, because the peoples Israel let stay become the source of its idolatry and troubles.",
+   "expect": [
+    "Adoni-bezek admits he is receiving what he once did to seventy kings (verses 6 to 7).",
+    "Achsah boldly asks her father Caleb for springs of water as a blessing (verses 14 to 15).",
+    "The repeated phrase that a tribe did not drive out the inhabitants, from verse 21 through verse 33.",
+    "Israel choosing tribute over full obedience once it grew strong (verse 28)."
+   ],
+   "key": [
+    1,
+    2,
+    7,
+    15,
+    19,
+    21,
+    28
+   ],
+   "links": [
+    [
+     12,
+     15,
+     "Joshua 15:16-19",
+     "The same story of Othniel winning Achsah and her asking Caleb for springs is told almost word for word in Joshua."
+    ],
+    [
+     21,
+     21,
+     "2 Samuel 5:6-9",
+     "Benjamin could not take Jebus; generations later David captures it and makes it the city of David."
+    ],
+    [
+     27,
+     33,
+     "Deuteronomy 7:2-4",
+     "Moses had warned Israel to make no covenants or marriages with these peoples, because they would turn Israel to other gods."
+    ],
+    [
+     0,
+     0,
+     "1 Nephi 17:32-35",
+     "Nephi explains why the Lord gave Israel power to drive out the Canaanites: they were ripe in iniquity, and the Lord favors the righteous."
+    ]
+   ]
+  },
+  "2": {
+   "who": "An angel of the Lord at Bochim, and the narrator who explains the pattern of the coming stories.",
+   "to": "All Israel, a new generation after Joshua and the elders who outlived him.",
+   "where": "Bochim, near Gilgal, and then a look across the whole period of the judges, roughly 1300 to 1050 BC. The angel rebukes Israel for making leagues with the Canaanites and warns that those peoples will be thorns in their sides, and the people weep. The narrator then recalls Joshua's death and lays out the cycle that drives the book: a generation forgets the Lord, serves Baal, falls to enemies, groans, and is rescued by a judge, only to fall back further after the judge dies.",
+   "expect": [
+    "A new generation that did not know the Lord or His works (verse 10).",
+    "The full cycle of sin, oppression, crying out and deliverance laid out in verses 11 to 19.",
+    "The Lord's compassion moved by their groaning (verse 18).",
+    "The nations left in the land to test whether Israel would keep the way of the Lord (verses 21 to 22)."
+   ],
+   "key": [
+    1,
+    3,
+    10,
+    11,
+    16,
+    18,
+    19,
+    22
+   ],
+   "links": [
+    [
+     3,
+     3,
+     "Numbers 33:55",
+     "Moses warned that peoples left in the land would become pricks in their eyes and thorns in their sides; the angel says it has come true."
+    ],
+    [
+     10,
+     10,
+     "Mosiah 26:1-4",
+     "The Book of Mormon tells of a rising generation that did not believe its fathers' faith, much like the generation that knew not the Lord."
+    ],
+    [
+     11,
+     19,
+     "Helaman 12:2-3",
+     "Mormon describes the same cycle: when blessed, people forget the Lord, and they remember Him only when chastened."
+    ],
+    [
+     0,
+     0,
+     "Joshua 23:13",
+     "Joshua's farewell warned that unremoved nations would become snares and scourges, the very outcome announced at Bochim."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The narrator, telling the stories of the first judges: Othniel, Ehud and Shamgar.",
+   "to": "Israel under oppression from Mesopotamia, Moab and the Philistines.",
+   "where": "Canaan in the early judges period, likely the 1200s BC. The chapter names the nations left to test Israel, then shows the cycle in action. Israel intermarries and serves idols, falls to Chushan-rishathaim, and is saved by Othniel when the Spirit of the Lord comes on him. Later Moab's king Eglon rules from Jericho until the left-handed Ehud carries a hidden dagger into his private room and kills him, leading Israel to victory at the Jordan fords. Shamgar's brief note closes the chapter.",
+   "expect": [
+    "The Spirit of the Lord coming upon Othniel before he judges and fights (verse 10).",
+    "Ehud, a left-handed Benjamite, hiding his dagger on his right thigh (verses 15 to 16).",
+    "The servants waiting outside locked doors while Ehud escapes (verses 24 to 26).",
+    "Shamgar defeating six hundred Philistines with an ox goad (verse 31)."
+   ],
+   "key": [
+    4,
+    6,
+    9,
+    10,
+    15,
+    21,
+    28,
+    30
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "Joshua 15:17",
+     "Othniel first appears in Joshua as the young warrior who took Debir and married Caleb's daughter."
+    ],
+    [
+     15,
+     15,
+     "Judges 20:16",
+     "Benjamin was known for its skilled left-handed fighters, seven hundred of whom are named later in Judges."
+    ],
+    [
+     7,
+     9,
+     "Mosiah 23:21-23",
+     "Alma's people learn that the Lord chastens His people to try their faith, and that only He can deliver them from bondage."
+    ],
+    [
+     0,
+     0,
+     "Alma 46:8",
+     "Mormon observes how quickly people forget the Lord, the very pattern shown as Israel falls again after each rest."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The narrator, telling of Deborah the prophetess, Barak the commander and Jael.",
+   "to": "Israel, oppressed twenty years by Jabin of Hazor and his general Sisera.",
+   "where": "Northern Israel, in the Jezreel Valley near Mount Tabor and the Kishon River, likely the 1100s BC. Deborah judges Israel under a palm tree in the hill country of Ephraim and calls Barak to lead ten thousand men. Barak will not go without her, so she foretells that the honor of the victory will go to a woman. The Lord routs Sisera's nine hundred iron chariots, and Sisera flees on foot to the tent of Jael, who kills him as he sleeps.",
+   "expect": [
+    "Deborah as both prophetess and judge, settling disputes under her palm tree (verses 4 to 5).",
+    "Barak's condition that Deborah go with him, and her prophecy about a woman (verses 8 to 9).",
+    "Deborah's question whether the Lord has not gone out before Barak (verse 14).",
+    "Jael's hospitality turning into the end of Sisera (verses 18 to 21)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    14,
+    15,
+    21
+   ],
+   "links": [
+    [
+     4,
+     4,
+     "Exodus 15:20",
+     "Miriam is called a prophetess as well, an earlier woman who led Israel in praise after a deliverance."
+    ],
+    [
+     6,
+     16,
+     "Hebrews 11:32-34",
+     "Hebrews names Barak among those who through faith turned to flight the armies of their enemies."
+    ],
+    [
+     17,
+     22,
+     "Judges 5:24-27",
+     "Deborah's song retells Jael's deed in poetry and calls her blessed above women in the tent."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Deborah and Barak, singing a victory song.",
+   "to": "The Lord, and the tribes of Israel, praising some and rebuking others.",
+   "where": "The same victory over Sisera told in chapter 4, now as a poem, one of the oldest pieces of Hebrew poetry in the Bible, likely from the 1100s BC. The song praises the Lord who marches out as in the days of Sinai, honors Deborah as a mother in Israel, and names which tribes came to battle and which stayed home. It tells of the stars fighting from heaven and the Kishon sweeping the enemy away, praises Jael, and ends with Sisera's mother waiting for a son who will not return.",
+   "expect": [
+    "Praise for those who offered themselves willingly (verses 2 and 9).",
+    "Deborah arising as a mother in Israel (verse 7).",
+    "Reuben, Gilead, Dan and Asher rebuked for staying home (verses 15 to 17).",
+    "The sad, ironic picture of Sisera's mother at the window (verses 28 to 30)."
+   ],
+   "key": [
+    2,
+    4,
+    7,
+    12,
+    18,
+    20,
+    24,
+    31
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Exodus 15:1",
+     "Like Moses and Israel at the Red Sea, Deborah and Barak answer a deliverance with a song to the Lord."
+    ],
+    [
+     4,
+     5,
+     "Psalms 68:7-8",
+     "The psalm repeats the same picture of the earth shaking and the heavens dropping as God marches, with Sinai moved at His presence."
+    ],
+    [
+     31,
+     31,
+     "Matthew 13:43",
+     "The song closes with those who love the Lord as the sun in its strength; Jesus says the righteous shall shine forth as the sun."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The narrator, telling of an unnamed prophet, an angel of the Lord and Gideon.",
+   "to": "Israel, stripped bare by Midianite raiders, and Gideon of Manasseh.",
+   "where": "The hill country and the Jezreel Valley, likely the 1100s BC. For seven years Midianite and Amalekite raiders sweep in at harvest like locusts, and Israel hides in caves. After a prophet reminds them of the Exodus, an angel finds Gideon threshing wheat in a winepress and calls him a mighty man of valour. Gideon, the least in his family, asks for signs, tears down his father's altar to Baal by night, gathers the tribes, and tests the Lord twice with a fleece.",
+   "expect": [
+    "Gideon's honest question about where the miracles of the fathers have gone (verse 13).",
+    "The Lord's answer, Go in this thy might, and the promise to be with him (verses 14 and 16).",
+    "Fire from the rock consuming Gideon's offering, and the altar named Jehovah-shalom (verses 21 to 24).",
+    "The two tests with the fleece, wet and then dry (verses 36 to 40)."
+   ],
+   "key": [
+    1,
+    12,
+    13,
+    14,
+    16,
+    24,
+    34,
+    37
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Mormon 9:15-19",
+     "Moroni answers the question Gideon asks: God has not ceased to be a God of miracles, because He does not change."
+    ],
+    [
+     15,
+     16,
+     "Ether 12:27",
+     "Gideon calls himself the least in his house; the Lord promises to make weak things strong for the humble who trust Him."
+    ],
+    [
+     25,
+     32,
+     "1 Kings 18:21",
+     "Joash dares Baal to defend himself, as Elijah later challenges Israel to follow the Lord or Baal, but not both."
+    ],
+    [
+     36,
+     40,
+     "Exodus 4:1-9",
+     "Moses was also given signs when he doubted he could deliver Israel, showing the Lord's patience with a reluctant servant."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator, telling how the Lord gave Gideon victory with three hundred men.",
+   "to": "Gideon and his small band, and the vast Midianite camp in the Jezreel Valley.",
+   "where": "By the spring of Harod at the edge of the Jezreel Valley, likely the 1100s BC. The Lord says Gideon's army is too large, lest Israel boast that its own hand saved it. Twenty-two thousand fearful men go home, and a test at the water leaves only three hundred. After overhearing a Midianite's dream of a barley loaf flattening a tent, Gideon arms his men with trumpets, pitchers and torches. At night they surround the camp, break the jars and shout, and the enemy turns on itself and flees.",
+   "expect": [
+    "The reason the army must shrink: so Israel will not claim the victory (verse 2).",
+    "The test by the water that leaves three hundred men (verses 5 to 7).",
+    "The enemy's dream of the barley bread, which strengthens Gideon (verses 13 to 15).",
+    "The cry, The sword of the LORD, and of Gideon (verses 18 and 20)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    14,
+    15,
+    20,
+    22
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Deuteronomy 8:17-18",
+     "Moses warned Israel never to say its own might had won its blessings, the very danger the Lord guards against here."
+    ],
+    [
+     2,
+     7,
+     "Helaman 4:13",
+     "Nephites who boasted in their own strength were left in it and lost their lands, the opposite of Gideon's three hundred."
+    ],
+    [
+     22,
+     25,
+     "Isaiah 10:26",
+     "Isaiah recalls the slaughter of Midian at the rock of Oreb as a model of how the Lord will break Assyria."
+    ],
+    [
+     19,
+     22,
+     "Isaiah 9:4",
+     "Isaiah promises the oppressor's yoke will be broken as in the day of Midian, looking back to this night."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The narrator, telling of Gideon's pursuit of Midian and the years after his victory.",
+   "to": "Gideon, the Ephraimites, the towns of Succoth and Penuel, and the kings Zebah and Zalmunna.",
+   "where": "East of the Jordan and back home in Ophrah, likely the 1100s BC. Gideon calms Ephraim's anger with a gentle answer, then pursues the Midianite kings, punishing Succoth and Penuel for refusing his weary men bread. Israel asks him to found a ruling dynasty, and he refuses, saying the Lord will rule them. Yet he makes a golden ephod that becomes an object of false worship, and after his death Israel turns at once to Baal-berith and forgets the kindness of his house.",
+   "expect": [
+    "Gideon's soft answer that turns away Ephraim's anger (verses 2 to 3).",
+    "His men faint, yet pursuing (verse 4).",
+    "Gideon's refusal of kingship: the Lord shall rule over you (verse 23).",
+    "The ephod that becomes a snare to Gideon and his house (verse 27)."
+   ],
+   "key": [
+    3,
+    4,
+    22,
+    23,
+    27,
+    28,
+    33,
+    34
+   ],
+   "links": [
+    [
+     22,
+     23,
+     "Mosiah 23:6-7",
+     "Like Gideon, Alma refuses his people's wish to make him king and teaches that it is not expedient to have one."
+    ],
+    [
+     22,
+     23,
+     "1 Samuel 8:7",
+     "When Israel later demands a king, the Lord tells Samuel they have rejected Him as their ruler, the point Gideon made here."
+    ],
+    [
+     10,
+     21,
+     "Psalms 83:9-11",
+     "The psalmist prays that the Lord deal with Israel's enemies as with Oreb, Zeeb, Zebah and Zalmunna."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, telling of Abimelech, Gideon's son by a concubine in Shechem, and of Jotham's warning.",
+   "to": "Abimelech, the men of Shechem, and Jotham, Gideon's youngest son.",
+   "where": "Shechem and nearby towns in the hill country of Ephraim, likely the 1100s BC. Abimelech wins Shechem's backing by appealing to kinship, uses silver from Baal's temple to hire idle men, and murders his seventy brothers on one stone. Only Jotham escapes, and from Mount Gerizim he tells a fable of trees choosing a worthless bramble as king. Three years later Shechem turns on Abimelech, he destroys the city, and at Thebez a woman drops a millstone on his head. The narrator says God repaid both sides for their crimes.",
+   "expect": [
+    "The murder of seventy brothers on one stone, with Jotham alone escaping (verse 5).",
+    "Jotham's fable of the olive, fig, vine and bramble (verses 8 to 15).",
+    "A ruler who sows Shechem with salt after taking it (verse 45).",
+    "God rendering to Abimelech and Shechem the evil they had done (verses 56 to 57)."
+   ],
+   "key": [
+    2,
+    5,
+    8,
+    15,
+    20,
+    23,
+    53,
+    56
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Mosiah 29:21-23",
+     "King Mosiah warns that a wicked king surrounds himself with friends in iniquity and can only be removed with much bloodshed."
+    ],
+    [
+     8,
+     15,
+     "2 Kings 14:9",
+     "King Jehoash later uses a similar plant fable, a thistle and a cedar, to mock a proud king."
+    ],
+    [
+     50,
+     54,
+     "2 Samuel 11:21",
+     "Generations later Joab expects David to recall how Abimelech died when a woman dropped a millstone from the wall."
+    ],
+    [
+     56,
+     57,
+     "Galatians 6:7",
+     "Paul's teaching that a person reaps what he sows fits the narrator's closing verdict on Abimelech and Shechem."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator, recording two minor judges and a frank exchange between the Lord and Israel.",
+   "to": "Israel under Tola and Jair, and then Israel oppressed by Ammon and the Philistines.",
+   "where": "Gilead east of the Jordan and the central hill country, likely the 1100s BC. Tola and Jair judge Israel quietly for over forty years. Then Israel serves the gods of every neighboring people, and Ammon crushes Gilead for eighteen years. When Israel cries out, the Lord answers that He has saved them again and again and tells them to call on the gods they chose. They confess, put away their idols, and serve Him, and His soul is grieved for their misery. The chapter ends with Gilead looking for a leader.",
+   "expect": [
+    "A long list of foreign gods Israel served (verse 6).",
+    "The Lord's sharp answer to cry to the gods they had chosen (verses 13 to 14).",
+    "Israel's real repentance: putting away strange gods, not only asking for rescue (verses 15 to 16).",
+    "The Lord grieving over Israel's misery (verse 16)."
+   ],
+   "key": [
+    6,
+    10,
+    13,
+    14,
+    15,
+    16,
+    18
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Jeremiah 2:28",
+     "Jeremiah repeats the Lord's challenge: let the gods you made arise and save you in your time of trouble."
+    ],
+    [
+     16,
+     16,
+     "Moses 7:28-33",
+     "Enoch sees the God of heaven weep over His children's choices, showing the same grief recorded here."
+    ],
+    [
+     16,
+     16,
+     "Isaiah 63:9",
+     "Isaiah says that in all Israel's affliction the Lord was afflicted and in His love redeemed them."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator, telling of Jephthah the Gileadite.",
+   "to": "Jephthah, the elders of Gilead, the king of Ammon, and Jephthah's only daughter.",
+   "where": "Gilead east of the Jordan, likely the 1100s BC. Jephthah, driven out by his half brothers, is called back by the same elders to fight Ammon. He first sends a careful history to the Ammonite king, recounting how Israel took the land from Sihon, not from Ammon, three hundred years before. The Spirit of the Lord comes on him and he wins, but he had made a rash vow to offer whatever first came out of his house. His only daughter meets him with dancing. Readers have long debated whether he offered her as a sacrifice or devoted her to a life unmarried.",
+   "expect": [
+    "A rejected son becoming the leader who saves those who cast him out (verses 1 to 11).",
+    "Jephthah's history lesson to the king of Ammon (verses 15 to 27).",
+    "The rash vow, made after the Spirit had already come on him (verses 29 to 31).",
+    "His daughter's faithful response and the yearly mourning for her (verses 36 to 40)."
+   ],
+   "key": [
+    1,
+    11,
+    27,
+    29,
+    30,
+    31,
+    35,
+    36
+   ],
+   "links": [
+    [
+     19,
+     22,
+     "Numbers 21:21-25",
+     "Jephthah's account of Sihon refusing passage and losing his land matches the original story in Numbers."
+    ],
+    [
+     30,
+     35,
+     "Ecclesiastes 5:4-5",
+     "The Preacher teaches that it is better not to vow than to vow rashly, a lesson Jephthah learns in grief."
+    ],
+    [
+     31,
+     31,
+     "Deuteronomy 12:31",
+     "The law of Moses forbade offering children to God as the Canaanites did, which is why many readers see the vow as tragic."
+    ],
+    [
+     29,
+     33,
+     "Hebrews 11:32",
+     "Hebrews lists Jephthah among the judges whose faith brought victory."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The narrator, telling of Jephthah's clash with Ephraim and four minor judges.",
+   "to": "Jephthah and the men of Gilead, the Ephraimites, and the judges Ibzan, Elon and Abdon.",
+   "where": "The fords of the Jordan between Gilead and Ephraim, likely the 1100s BC. Ephraim, angry at being left out of the victory over Ammon, threatens to burn Jephthah's house. Unlike Gideon, Jephthah answers with force, and the Gileadites seize the river crossings and test each fugitive with the word Shibboleth. A tragic civil war follows. The chapter then lists Ibzan of Bethlehem, Elon and Abdon, judges remembered for their large families and quiet years.",
+   "expect": [
+    "Ephraim's jealous complaint, the same one it made to Gideon (verse 1).",
+    "The password Shibboleth, which an Ephraimite could not pronounce (verses 5 to 6).",
+    "Israelites killing Israelites at the Jordan fords (verse 6).",
+    "Short notes on three judges with many sons and daughters (verses 8 to 15)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "links": [
+    [
+     1,
+     3,
+     "Judges 8:1-3",
+     "Ephraim made the same complaint to Gideon, who calmed it with a humble answer; here pride on both sides leads to war."
+    ],
+    [
+     1,
+     4,
+     "Proverbs 15:1",
+     "A soft answer turns away wrath, but harsh words stir anger, the difference between Gideon's reply and this one."
+    ],
+    [
+     4,
+     6,
+     "Matthew 12:25",
+     "Jesus taught that a house divided against itself cannot stand, as Israel's tribes learn at the Jordan."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The narrator, telling of an angel of the Lord who appears to Manoah and his wife.",
+   "to": "Manoah of the tribe of Dan and his barren wife, who become Samson's parents.",
+   "where": "Zorah in the low hills west of Jerusalem, near Philistine country, likely the 1100s BC. Israel has been under the Philistines for forty years. An angel tells Manoah's childless wife she will bear a son who must be a Nazarite from the womb and who will begin to deliver Israel. Manoah prays for the messenger to return and teach them how to raise the child. The angel refuses food, will not give his name, and rises in the flame of their offering. Samson is born, and the Spirit of the Lord begins to move him.",
+   "expect": [
+    "The Nazarite rules given even to the mother before the child's birth (verses 4 to 5).",
+    "Manoah's prayer to be taught how to raise the child (verse 8).",
+    "The angel's name called secret, a Hebrew word that also means wonderful (verse 18).",
+    "Manoah's wife calmly reasoning that the Lord would not have shown them all this only to kill them (verse 23)."
+   ],
+   "key": [
+    3,
+    5,
+    8,
+    12,
+    18,
+    20,
+    23,
+    24
+   ],
+   "links": [
+    [
+     3,
+     5,
+     "Luke 1:13-15",
+     "An angel also promises Zacharias a son who will drink no wine and be set apart from the womb: John the Baptist."
+    ],
+    [
+     5,
+     5,
+     "Numbers 6:2-5",
+     "The law of the Nazarite vow, with no wine and no razor, explains the rules placed on Samson."
+    ],
+    [
+     5,
+     5,
+     "1 Samuel 1:11",
+     "Hannah later vows that no razor will touch her son Samuel, another child dedicated before birth."
+    ],
+    [
+     18,
+     18,
+     "Isaiah 9:6",
+     "The angel's name is called secret, or wonderful; Isaiah gives the coming Messiah the name Wonderful."
+    ],
+    [
+     22,
+     22,
+     "Genesis 32:30",
+     "Like Manoah, Jacob marveled that he had seen God face to face and still lived."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator, telling of Samson's marriage to a Philistine woman of Timnath.",
+   "to": "Samson, his parents, his Philistine bride and the thirty young men at the wedding feast.",
+   "where": "Timnath and the vineyards of the Philistine lowlands, likely the 1100s BC. Samson insists on marrying a Philistine woman despite his parents' protest, and the narrator notes the Lord was using it to bring conflict with the Philistines. He kills a lion with his bare hands, later finds honey in its carcass, and turns it into a riddle at his wedding feast. His bride, threatened by her people, coaxes the answer out of him, and he pays his debt by killing thirty men of Ashkelon. His wife is given to another man.",
+   "expect": [
+    "Samson's parents asking why he must marry outside Israel (verse 3).",
+    "The Spirit of the Lord coming on Samson against the lion (verse 6).",
+    "Samson touching a dead carcass, which a Nazarite was to avoid (verses 8 to 9).",
+    "The riddle of the eater and the strong (verse 14)."
+   ],
+   "key": [
+    3,
+    4,
+    6,
+    9,
+    14,
+    17,
+    19
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Genesis 28:1",
+     "Isaac charged Jacob not to marry a Canaanite, the same covenant concern Samson's parents raise."
+    ],
+    [
+     5,
+     6,
+     "1 Samuel 17:34-36",
+     "David also killed a lion and saw it as preparation for facing the Philistine Goliath."
+    ],
+    [
+     8,
+     9,
+     "Numbers 6:2-5",
+     "A Nazarite was set apart to the Lord, yet Samson treats his calling lightly, beginning with the lion's carcass."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, telling of Samson's revenge on the Philistines and his deliverance at Lehi.",
+   "to": "Samson, the Philistines, and the men of Judah who hand him over.",
+   "where": "Philistine farmland and the territory of Judah, likely the 1100s BC. Finding his wife given to another, Samson burns the Philistine harvest with foxes and torches, and the Philistines burn his wife and her father in return. The men of Judah, content to live under Philistine rule, bind Samson and deliver him to them. The Spirit of the Lord comes on him, the ropes melt like burnt flax, and he kills a thousand men with a jawbone. Then, nearly dying of thirst, he calls on the Lord, who opens a spring for him.",
+   "expect": [
+    "A cycle of revenge that keeps growing on both sides (verses 3 to 8).",
+    "Judah choosing to bind its own deliverer rather than resist the Philistines (verses 11 to 13).",
+    "The new cords becoming like flax burnt with fire (verse 14).",
+    "Samson's first recorded prayer and the spring of En-hakkore (verses 18 to 19)."
+   ],
+   "key": [
+    3,
+    11,
+    14,
+    15,
+    18,
+    19,
+    20
+   ],
+   "links": [
+    [
+     13,
+     14,
+     "1 Nephi 7:17-18",
+     "Nephi prays for strength to burst the bands his brothers tied, and the bands fall from his hands and feet."
+    ],
+    [
+     14,
+     14,
+     "Alma 14:26-28",
+     "Alma and Amulek break their cords through faith in Christ, and the Lord delivers them from their captors."
+    ],
+    [
+     18,
+     19,
+     "Exodus 17:6",
+     "The Lord brought water from the rock for thirsty Israel, as He opens a spring for the thirsty Samson."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, telling of Samson, Delilah and Samson's death in the temple of Dagon.",
+   "to": "Samson, Delilah, and the lords of the Philistines.",
+   "where": "Gaza and the valley of Sorek, likely the 1100s BC. Samson carries off the gates of Gaza, then falls in love with Delilah, whom the Philistine lords pay to learn the secret of his strength. Three times he lies to her, and three times she betrays him, yet he finally tells her of his Nazarite vow. His hair is shaved, the Lord departs from him, and he is blinded and set to grind grain in prison. At a feast to Dagon, Samson prays one last time and pulls down the temple, dying with the Philistine lords.",
+   "expect": [
+    "Delilah's three failed attempts before Samson tells her all his heart (verses 6 to 17).",
+    "Samson not knowing the Lord had departed from him (verse 20).",
+    "His hair beginning to grow again in prison (verse 22).",
+    "His final prayer to be remembered and strengthened once more (verse 28)."
+   ],
+   "key": [
+    5,
+    15,
+    17,
+    19,
+    20,
+    22,
+    28,
+    30
+   ],
+   "links": [
+    [
+     20,
+     20,
+     "Mosiah 2:36-37",
+     "King Benjamin warns that those who rebel withdraw themselves from the Spirit of the Lord, as Samson did without realizing it."
+    ],
+    [
+     20,
+     20,
+     "1 Samuel 16:14",
+     "The Spirit of the Lord also departs from Saul, the next deliverer who would not keep his calling."
+    ],
+    [
+     28,
+     30,
+     "Hebrews 11:32-34",
+     "Hebrews names Samson among those who out of weakness were made strong through faith."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, opening the closing stories of Judges with a man named Micah.",
+   "to": "Micah of Ephraim, his mother, and a wandering young Levite from Bethlehem.",
+   "where": "The hill country of Ephraim, likely early in the judges period, though placed near the end of the book. Micah returns silver he stole from his mother, and she uses part of it to have an idol made in the Lord's name. Micah sets up a household shrine with an ephod and teraphim, first makes his son a priest, then hires a Levite for a yearly wage. He is sure the Lord will now bless him. The narrator's comment that there was no king and everyone did what was right in his own eyes frames the rest of the book.",
+   "expect": [
+    "A mother blessing a thief and then dedicating silver to make an idol for the Lord (verses 2 to 4).",
+    "The refrain of no king and every man doing what was right in his own eyes (verse 6).",
+    "A Levite hired for ten shekels a year, clothing and food (verse 10).",
+    "Micah's confidence that a hired Levite guarantees God's favor (verse 13)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    10,
+    13
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "Deuteronomy 12:8",
+     "Moses told Israel that in the promised land they must not each do whatever was right in their own eyes, the very state Judges describes."
+    ],
+    [
+     3,
+     5,
+     "Exodus 20:4",
+     "The second commandment forbade graven images, yet Micah's mother makes one and dedicates it to the Lord."
+    ],
+    [
+     10,
+     13,
+     "2 Nephi 26:29",
+     "Nephi defines priestcraft as serving for gain rather than for Zion's welfare, a fair description of this hired priesthood."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator, telling how the tribe of Dan found new land and took Micah's shrine with it.",
+   "to": "The Danite spies and warriors, Micah's Levite, Micah, and the quiet people of Laish.",
+   "where": "From Zorah and Eshtaol in the south to Laish in the far north, likely in the 1200s or 1100s BC. Unable to hold its assigned land, Dan sends five spies, who stop at Micah's house and get a favorable word from his Levite. Six hundred armed Danites later return, steal Micah's idols, and lure the Levite away with the offer of serving a whole tribe. They destroy the peaceful town of Laish, rename it Dan, and set up the stolen image, which stays in use for generations while the true house of God stands at Shiloh.",
+   "expect": [
+    "The Levite giving the spies a vague, pleasing answer (verse 6).",
+    "The Levite happily leaving his employer for a bigger position (verses 19 to 20).",
+    "Micah's cry that they have taken the gods he made (verse 24).",
+    "An idol worshipped at Dan all the time the house of God was in Shiloh (verses 30 to 31)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    19,
+    20,
+    24,
+    27,
+    30
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Joshua 19:47",
+     "Joshua briefly notes that Dan's land was too small and that the tribe took Leshem and renamed it Dan."
+    ],
+    [
+     30,
+     30,
+     "Exodus 2:22",
+     "Gershom was Moses' son; many scholars think the priest here was Moses' grandson and that the name was later changed."
+    ],
+    [
+     29,
+     31,
+     "1 Kings 12:28-30",
+     "Centuries later Jeroboam set a golden calf at Dan, continuing the false worship that began here."
+    ],
+    [
+     31,
+     31,
+     "Joshua 18:1",
+     "The tabernacle had been set up at Shiloh under Joshua, the true place of worship Dan ignored."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The narrator, telling of a Levite and his concubine and a crime at Gibeah.",
+   "to": "A Levite of Ephraim, his concubine, her father, an old man of Gibeah, and the men of Gibeah.",
+   "where": "Bethlehem, Jebus (Jerusalem) and Gibeah of Benjamin, likely early in the judges period. A Levite brings his concubine home from her father's house, and they avoid foreign Jebus to lodge in the Israelite town of Gibeah, where only an old man takes them in. Men of the town surround the house like the men of Sodom, and the Levite pushes his concubine out to them. She is abused all night and found dead at the door. He cuts her body into twelve pieces and sends them through Israel. This dark story shows how far Israel had fallen without the Lord.",
+   "expect": [
+    "Gibeah, an Israelite town, proving less safe than a foreign one (verses 12 to 15).",
+    "A scene that closely echoes Sodom in Genesis 19 (verses 22 to 24).",
+    "The woman's hands on the threshold at dawn (verse 27).",
+    "All Israel saying nothing like this had happened since the Exodus (verse 30)."
+   ],
+   "key": [
+    1,
+    12,
+    15,
+    22,
+    25,
+    27,
+    29,
+    30
+   ],
+   "links": [
+    [
+     22,
+     24,
+     "Genesis 19:4-8",
+     "The men of Gibeah act like the men of Sodom, showing that Israel had become like the wicked city destroyed long before."
+    ],
+    [
+     0,
+     0,
+     "Hosea 9:9",
+     "Centuries later Hosea says Israel has corrupted itself as in the days of Gibeah, remembering this crime."
+    ],
+    [
+     29,
+     29,
+     "1 Samuel 11:7",
+     "Saul of Gibeah later cuts oxen in pieces and sends them through Israel to rally the tribes, echoing this grim summons."
+    ],
+    [
+     25,
+     26,
+     "Moroni 9:9-10",
+     "Mormon describes the same cruelty toward women among the Nephites near the end, a sign of a people ripe for destruction."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The narrator, telling of Israel's war against the tribe of Benjamin.",
+   "to": "The assembled tribes of Israel, the Levite, and the Benjamites who defend Gibeah.",
+   "where": "Mizpeh, Bethel and Gibeah in Benjamin, likely early in the judges period, since Aaron's grandson Phinehas still serves. United as one man, Israel demands that Benjamin hand over the guilty men of Gibeah, but Benjamin refuses and fights for them. Israel loses two battles despite asking the Lord, then weeps, fasts and offers sacrifices. On the third day an ambush succeeds, and Benjamin is nearly wiped out, with only six hundred men escaping to the rock of Rimmon.",
+   "expect": [
+    "Israel united as one man for once, but against a brother tribe (verses 1, 8 and 11).",
+    "Benjamin protecting the guilty instead of putting away evil (verse 13).",
+    "Weeping, fasting and offerings before the Lord after two defeats (verse 26).",
+    "Phinehas and the ark at Bethel, dating the story early (verses 27 to 28)."
+   ],
+   "key": [
+    1,
+    11,
+    13,
+    18,
+    23,
+    26,
+    28,
+    35
+   ],
+   "links": [
+    [
+     18,
+     18,
+     "Judges 1:1-2",
+     "The book opened with Judah sent first against the Canaanites; now Judah is sent first against a brother tribe."
+    ],
+    [
+     12,
+     14,
+     "Hosea 10:9",
+     "Hosea recalls that Israel has sinned since the days of Gibeah and the battle fought there."
+    ],
+    [
+     16,
+     16,
+     "Judges 3:15",
+     "Benjamin's left-handed fighters recall Ehud, the left-handed Benjamite judge who once saved Israel."
+    ],
+    [
+     42,
+     48,
+     "Mormon 4:11-12",
+     "Mormon describes a civil slaughter so terrible that hearts were hardened, a later echo of tribes destroying each other."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator, telling how Israel tried to keep the tribe of Benjamin from dying out.",
+   "to": "The tribes of Israel, the six hundred surviving Benjamites, Jabesh-gilead, and the daughters of Shiloh.",
+   "where": "Bethel, Jabesh-gilead east of the Jordan, and Shiloh, likely early in the judges period. Having sworn not to give their daughters to Benjamin, Israel grieves that a tribe may vanish. They destroy Jabesh-gilead for not joining the war and give its four hundred young women to Benjamin, then let the remaining men seize dancers at the yearly feast at Shiloh. Every step keeps the letter of their oath while causing new harm. The book ends with its sad refrain: no king, and everyone doing what was right in his own eyes.",
+   "expect": [
+    "Rash oaths that box Israel into further violence (verses 1, 5 and 18).",
+    "Grief that one tribe is missing from Israel (verses 3 and 6).",
+    "Jabesh-gilead, which will later be rescued by Saul, a Benjamite (verses 8 to 12).",
+    "The closing refrain of Judges (verse 25)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    10,
+    17,
+    21,
+    25
+   ],
+   "links": [
+    [
+     1,
+     7,
+     "Matthew 5:34-37",
+     "Jesus teaches His followers not to swear oaths but to let their yes mean yes, a lesson these rash vows illustrate."
+    ],
+    [
+     8,
+     12,
+     "1 Samuel 11:1-11",
+     "Jabesh-gilead and Benjamin stay tied: Saul of Benjamin later rescues the city from the Ammonites."
+    ],
+    [
+     19,
+     21,
+     "1 Samuel 1:3",
+     "The yearly feast at Shiloh is the same pilgrimage Elkanah and Hannah make at the start of 1 Samuel."
+    ],
+    [
+     25,
+     25,
+     "Judges 17:6",
+     "The final verse repeats the refrain that opened these closing stories, framing them as a portrait of a lawless time."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

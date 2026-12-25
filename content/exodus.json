@@ -1,0 +1,2027 @@
+{
+ "schema": 1,
+ "book": "Exodus",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The book of deliverance and covenant: the Lord frees Israel from Egypt, makes them His people at Sinai, and comes to dwell among them in the tabernacle.",
+  "facts": [
+   [
+    "Written by",
+    "Traditionally Moses"
+   ],
+   [
+    "Covers",
+    "From Israel's bondage in Egypt to the tabernacle's first year; the exodus is traditionally dated about 1446 BC, though many scholars favor about 1250 BC"
+   ],
+   [
+    "Where",
+    "Egypt, the wilderness of Sinai, and Mount Sinai (Horeb)"
+   ],
+   [
+    "Length",
+    "40 chapters"
+   ]
+  ],
+  "setting": "Exodus picks up the story about four centuries after Joseph, when Jacob's family has grown into a nation and a new Pharaoh forces them into slavery. Egypt was the great power of the region, with a king regarded as divine and many gods tied to the Nile, the sun and the land. The Lord raises up Moses, a Hebrew raised in Pharaoh's court and trained as a shepherd in Midian, and through ten plagues shows that He, not Pharaoh or Egypt's gods, is Lord. Israel leaves at Passover, crosses the Red Sea, and travels to Mount Sinai, where the Lord makes a covenant with them and gives the Ten Commandments and the laws that follow. Most of the second half describes the tabernacle, a portable temple where God's presence could dwell among His people. Latter-day scripture adds much: the Book of Moses records visions Moses received, the Doctrine and Covenants explains that Israel lost the higher priesthood after the golden calf, and the Book of Mormon prophets constantly point back to the Exodus as proof of God's power to deliver.",
+  "themes": [
+   "The Lord hears the cry of His people and comes down to deliver them (3:7 to 8).",
+   "The divine name I AM and the question of who the Lord is (3:14; 5:2).",
+   "Passover and the blood of the lamb as a type of Christ's Atonement (12:13).",
+   "Covenant at Sinai: a kingdom of priests and an holy nation (19:5 to 6).",
+   "God dwelling among His people in a sacred place built after a heavenly pattern (25:8 to 9).",
+   "Sin, intercession and renewal after the golden calf (32:30 to 32; 34:6 to 7)."
+  ],
+  "structure": [
+   [
+    1,
+    2,
+    "Bondage in Egypt and Moses' birth",
+    "Israel is enslaved, and Moses is saved from the Nile and later flees to Midian."
+   ],
+   [
+    3,
+    6,
+    "Moses called",
+    "At the burning bush the Lord reveals His name and sends Moses and Aaron to Pharaoh."
+   ],
+   [
+    7,
+    11,
+    "The plagues",
+    "The Lord shows His power over Egypt through nine plagues and announces the tenth."
+   ],
+   [
+    12,
+    15,
+    "Passover and the Red Sea",
+    "The firstborn die, Israel leaves at Passover, crosses the sea, and sings of deliverance."
+   ],
+   [
+    16,
+    18,
+    "Journey to Sinai",
+    "Manna, water from the rock, victory over Amalek, and Jethro's counsel."
+   ],
+   [
+    19,
+    24,
+    "Covenant at Sinai",
+    "The Lord descends on the mount, gives the Ten Commandments and laws, and seals the covenant."
+   ],
+   [
+    25,
+    31,
+    "Plans for the tabernacle",
+    "The Lord shows Moses the pattern for the sanctuary, its furnishings and its priests."
+   ],
+   [
+    32,
+    34,
+    "The golden calf and renewal",
+    "Israel breaks the covenant, Moses intercedes, and the Lord renews it with new tables."
+   ],
+   [
+    35,
+    40,
+    "The tabernacle built",
+    "Israel gives willingly, the work is finished, and the Lord's glory fills the tabernacle."
+   ]
+  ],
+  "expect": [
+   "Long, detailed building instructions in chapters 25 to 31, repeated almost word for word in chapters 35 to 40 as the work is done.",
+   "The phrase that ye may know that I am the LORD runs through the plague chapters.",
+   "Many Christ-centered symbols: the Passover lamb, manna, the smitten rock, the veil and the mercy seat.",
+   "The Joseph Smith Translation changes several verses, especially about who hardened Pharaoh's heart and what the second tables contained."
+  ],
+  "sources": []
+ },
+ "chapters": {
+  "1": {
+   "who": "The narrator, traditionally Moses, telling Israel's story in Egypt.",
+   "to": "The children of Israel in Egypt, Pharaoh, and the Hebrew midwives.",
+   "where": "Generations after Joseph, Israel has grown from seventy souls into a great people in Egypt. A new king who did not know Joseph fears their numbers, so he forces them into hard labor building the store cities of Pithom and Raamses, likely in the 1400s or 1200s BC. When labor does not stop their growth, he orders the midwives to kill Hebrew baby boys. The midwives Shiphrah and Puah fear God and refuse, so Pharaoh commands that every newborn son be thrown into the Nile. This sets the stage for Moses' birth.",
+   "expect": [
+    "The family of seventy (verse 5) has become a people who filled the land (verse 7), fulfilling God's promise to Abraham.",
+    "A new king which knew not Joseph (verse 8) marks the turn from welcome to bondage.",
+    "The more Israel is afflicted, the more it grows (verse 12).",
+    "Two named midwives quietly defy Pharaoh because they fear God (verses 17 and 21), an early example of righteous civil courage."
+   ],
+   "key": [
+    7,
+    8,
+    11,
+    12,
+    14,
+    17,
+    20,
+    22
+   ],
+   "links": [
+    [
+     8,
+     10,
+     "Acts 7:17-19",
+     "Stephen retells how a king who knew not Joseph oppressed Israel and cast out their children."
+    ],
+    [
+     11,
+     14,
+     "1 Nephi 17:24-25",
+     "Nephi reminds his brothers that Israel in Egypt was laden with grievous tasks until the Lord sent Moses."
+    ],
+    [
+     15,
+     22,
+     "Matthew 2:16",
+     "As Pharaoh ordered Hebrew boys killed, Herod later slays the children of Bethlehem, and the deliverer again survives."
+    ],
+    [
+     5,
+     7,
+     "Genesis 46:26-27",
+     "The seventy souls who came down with Jacob are listed at the start of the stay in Egypt."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, telling Moses' early life.",
+   "to": "Moses, his mother and sister, Pharaoh's daughter, and Reuel (Jethro) of Midian.",
+   "where": "A Levite mother hides her baby for three months, then sets him in a basket of reeds by the Nile, where Pharaoh's daughter finds him, pities him, and raises him as her son, naming him Moses. Grown, Moses kills an Egyptian who was beating a Hebrew, then flees when it becomes known. In Midian he defends seven sisters at a well, marries Zipporah, daughter of the priest Reuel, and has a son, Gershom. Meanwhile Israel groans in bondage, and God hears and remembers His covenant.",
+   "expect": [
+    "The basket is called an ark (verse 3), the same Hebrew word used for Noah's ark, a vessel that saves through water.",
+    "Moses' own mother is paid to nurse him (verses 8 and 9), a quiet mercy.",
+    "Moses names his son for being a stranger in a strange land (verse 22).",
+    "God hears, remembers, looks upon and has respect unto Israel (verses 24 and 25), preparing for the call in the next chapter."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    10,
+    11,
+    15,
+    22,
+    24
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Hebrews 11:23",
+     "Hebrews praises the faith of Moses' parents, who hid him three months and did not fear the king."
+    ],
+    [
+     11,
+     15,
+     "Acts 7:22-29",
+     "Stephen adds that Moses was forty and hoped his brethren would see God delivering them through him."
+    ],
+    [
+     11,
+     11,
+     "Hebrews 11:24-26",
+     "Moses chose to suffer with God's people rather than enjoy the treasures of Egypt."
+    ],
+    [
+     16,
+     21,
+     "Doctrine and Covenants 84:6",
+     "Modern revelation says Moses received the holy priesthood under the hand of his father-in-law Jethro."
+    ],
+    [
+     23,
+     25,
+     "2 Nephi 3:9-10",
+     "Joseph of Egypt foresaw that the Lord would raise up Moses to deliver Israel out of Egypt."
+    ]
+   ]
+  },
+  "3": {
+   "who": "The Lord, speaking to Moses from the burning bush.",
+   "to": "Moses, and through him the elders of Israel and Pharaoh.",
+   "where": "While tending Jethro's flock near Horeb, the mountain of God (also called Sinai), Moses sees a bush that burns without being consumed. The Lord calls to him, tells him to remove his shoes on holy ground, and declares that He has seen Israel's affliction and will bring them to a land flowing with milk and honey. Moses protests that he is no one, and asks God's name. God answers I AM THAT I AM, and sends Moses to gather the elders and confront Pharaoh, promising wonders and that Israel will not leave empty.",
+   "expect": [
+    "Moses must turn aside to see before God calls him (verses 3 and 4).",
+    "God says He has seen, heard and knows His people's sorrows (verse 7), and has come down to deliver them (verse 8).",
+    "The divine name I AM (verse 14) is the root of the name Jehovah; Jesus later claims it.",
+    "The sign that God sent Moses is that Israel will worship on this same mountain (verse 12)."
+   ],
+   "key": [
+    2,
+    5,
+    7,
+    8,
+    10,
+    12,
+    14,
+    15
+   ],
+   "links": [
+    [
+     13,
+     15,
+     "John 8:58",
+     "Jesus declares that before Abraham was, I am, taking to Himself the name revealed at the bush."
+    ],
+    [
+     14,
+     14,
+     "Doctrine and Covenants 38:1",
+     "The Lord identifies Himself as Jesus Christ, the Great I AM."
+    ],
+    [
+     2,
+     8,
+     "Acts 7:30-34",
+     "Stephen retells the burning bush, the holy ground and the promise to deliver Israel."
+    ],
+    [
+     5,
+     5,
+     "Joshua 5:15",
+     "Joshua is likewise told to loose his shoe because the place where he stands is holy."
+    ]
+   ]
+  },
+  "4": {
+   "who": "The Lord and Moses, then the narrator.",
+   "to": "Moses, Aaron, Zipporah, and the elders of Israel.",
+   "where": "Still at the bush, Moses fears that Israel will not believe him, so the Lord gives him signs: a rod that becomes a serpent, a hand made leprous and healed, and water turned to blood. Moses pleads that he is slow of speech, and the Lord, though displeased, appoints Aaron as his spokesman. Moses takes leave of Jethro and returns to Egypt with his family and the rod of God. On the way, Zipporah circumcises their son in a brief and puzzling scene. Aaron meets Moses at the mountain, and the elders believe and worship.",
+   "expect": [
+    "Three signs to help Israel believe (verses 2 to 9), all given through ordinary things in Moses' hand.",
+    "The Lord reminds Moses who made man's mouth (verse 11) and gives Aaron as spokesman (verses 14 to 16).",
+    "Israel is called the Lord's firstborn son (verse 22), setting up the last plague.",
+    "The King James text says the Lord will harden Pharaoh's heart (verse 21); the Joseph Smith Translation reads that Pharaoh will harden his own heart."
+   ],
+   "key": [
+    2,
+    5,
+    10,
+    11,
+    12,
+    16,
+    22,
+    31
+   ],
+   "links": [
+    [
+     10,
+     16,
+     "2 Nephi 3:17",
+     "Joseph of Egypt foresaw that the Lord would not make Moses mighty in speaking but would give him a spokesman."
+    ],
+    [
+     22,
+     23,
+     "Hosea 11:1",
+     "Hosea recalls God loving Israel as a child and calling His son out of Egypt."
+    ],
+    [
+     21,
+     21,
+     "Romans 9:17",
+     "Paul cites Pharaoh as one through whom God showed His power so His name would be declared."
+    ],
+    [
+     29,
+     31,
+     "Exodus 3:16-18",
+     "Moses and Aaron gather the elders just as the Lord directed at the bush."
+    ]
+   ]
+  },
+  "5": {
+   "who": "Moses and Aaron, Pharaoh, and the Israelite foremen.",
+   "to": "Pharaoh, the taskmasters, and the burdened Israelites.",
+   "where": "Moses and Aaron ask Pharaoh to let Israel go into the wilderness to hold a feast to the Lord. Pharaoh scorns the Lord he does not know and responds by making the labor harder: the people must now gather their own straw while making the same number of bricks. The Israelite foremen are beaten and blame Moses and Aaron. Moses takes his discouragement straight to the Lord, asking why things have only gotten worse since he obeyed. The chapter shows that deliverance often begins with things getting harder.",
+   "expect": [
+    "Pharaoh's question, Who is the LORD (verse 2), is answered by the plagues that follow.",
+    "Bricks without straw (verses 7 and 18) become a picture of oppression that only increases.",
+    "Moses honestly asks the Lord why he was sent (verses 22 and 23), a model of bringing hard questions to God."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    7,
+    18,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    [
+     2,
+     2,
+     "Mosiah 11:27",
+     "King Noah asks who is the Lord, echoing Pharaoh's defiance before Abinadi."
+    ],
+    [
+     22,
+     23,
+     "Doctrine and Covenants 121:1-3",
+     "In Liberty Jail, Joseph Smith also asks how long the Lord will let His people suffer."
+    ],
+    [
+     1,
+     1,
+     "1 Nephi 17:24-25",
+     "Nephi notes that Israel was led from grievous tasks only because the Lord commanded Moses."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Lord, speaking to Moses, followed by a family record of Moses and Aaron.",
+   "to": "Moses, and through him the discouraged children of Israel.",
+   "where": "Answering Moses' complaint, the Lord renews His promise in strong covenant language. He reminds Moses of the covenant with Abraham, Isaac and Jacob and lists what He will do: bring Israel out, rid them of bondage, redeem them, take them as His people, and bring them into the land. Israel, crushed by anguish and cruel labor, cannot listen, and Moses again doubts his uncircumcised lips. A genealogy of Reuben, Simeon and especially Levi then places Moses and Aaron in their family line before the contest with Pharaoh begins.",
+   "expect": [
+    "Seven I will promises in a row (verses 6 to 8), framed by the phrase I am the LORD.",
+    "The King James text says the name Jehovah was not known to the patriarchs (verse 3); the Joseph Smith Translation turns this into a question, implying they did know it, and the Book of Abraham agrees.",
+    "Israel cannot hear good news for anguish of spirit (verse 9), an honest picture of how suffering can block hope.",
+    "The genealogy (verses 14 to 25) names Amram and Jochebed as Moses' parents (verse 20)."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    20
+   ],
+   "links": [
+    [
+     2,
+     3,
+     "Abraham 1:16",
+     "The Lord told Abraham directly that His name is Jehovah, showing the patriarchs knew the name."
+    ],
+    [
+     6,
+     6,
+     "Deuteronomy 7:8",
+     "Moses later explains that the Lord redeemed Israel from bondage because He loved them and kept His oath."
+    ],
+    [
+     12,
+     12,
+     "Ether 12:27",
+     "Moses' feeling of weakness fits the promise that the Lord gives weakness so men may be humble and made strong."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The Lord, Moses and Aaron, Pharaoh and his magicians.",
+   "to": "Pharaoh and the Egyptians.",
+   "where": "The Lord tells Moses that he will be as a god to Pharaoh, with Aaron as his prophet. Moses is eighty and Aaron eighty-three when they stand before the king. Aaron's rod becomes a serpent, and though the magicians copy it, Aaron's rod swallows theirs. Then the first plague begins: Moses and Aaron strike the Nile, and its water turns to blood, the fish die, and the Egyptians dig for water. The magicians imitate it, Pharaoh's heart stays hard, and seven days pass. The contest between the Lord and the gods of Egypt is now under way.",
+   "expect": [
+    "The purpose of the signs: that the Egyptians shall know that I am the LORD (verse 5).",
+    "Aaron's rod swallows the magicians' rods (verse 12), a sign of whose power is greater.",
+    "The Nile, Egypt's source of life, is the first target (verses 17 to 21).",
+    "The King James text often says the Lord hardened Pharaoh's heart (verse 3); the Joseph Smith Translation repeatedly reads that Pharaoh hardened his own heart."
+   ],
+   "key": [
+    1,
+    3,
+    5,
+    7,
+    12,
+    17,
+    20,
+    22
+   ],
+   "links": [
+    [
+     11,
+     12,
+     "2 Timothy 3:8",
+     "Paul names Jannes and Jambres, traditionally the magicians who withstood Moses."
+    ],
+    [
+     19,
+     21,
+     "Revelation 11:6",
+     "The two latter-day witnesses receive power, like Moses, to turn waters to blood."
+    ],
+    [
+     1,
+     2,
+     "Moses 1:25",
+     "Moses was promised that waters would obey his command as if he were God."
+    ],
+    [
+     19,
+     21,
+     "Psalms 78:43-44",
+     "The psalm remembers God turning Egypt's rivers into blood so they could not drink."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Lord, Moses and Aaron, Pharaoh and his magicians.",
+   "to": "Pharaoh and Egypt.",
+   "where": "Three more plagues strike Egypt: frogs fill the houses, beds and ovens; dust becomes lice; and swarms of flies corrupt the land. The magicians copy the frogs but fail with the lice and confess that this is the finger of God. With the flies, the Lord sets Goshen apart so that Israel is spared. Pharaoh twice bargains, first promising release and then offering to let Israel sacrifice in Egypt or not far away, but each time relief comes he hardens his heart again. The pattern of plea, relief and relapse becomes clear.",
+   "expect": [
+    "Moses lets Pharaoh choose the time of relief (verses 9 and 10), so he will know there is none like the Lord.",
+    "The magicians admit this is the finger of God (verse 19).",
+    "From the flies onward the Lord puts a division between Israel and Egypt (verses 22 and 23).",
+    "When relief comes, Pharaoh hardens his heart (verses 15 and 32)."
+   ],
+   "key": [
+    1,
+    10,
+    15,
+    19,
+    22,
+    23,
+    28,
+    32
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Luke 11:20",
+     "Jesus says He casts out devils with the finger of God, the phrase the magicians used."
+    ],
+    [
+     22,
+     23,
+     "Exodus 11:7",
+     "Before the last plague, the Lord again says He puts a difference between Egypt and Israel."
+    ],
+    [
+     2,
+     7,
+     "Revelation 16:13",
+     "John sees unclean spirits like frogs in the last-days plagues, echoing Egypt's frogs."
+    ],
+    [
+     15,
+     15,
+     "1 Samuel 6:6",
+     "The Philistines later warn one another not to harden their hearts as Pharaoh did."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The Lord, Moses and Aaron, and Pharaoh.",
+   "to": "Pharaoh, his servants, and the people of Egypt.",
+   "where": "Plagues five through seven fall. A disease kills Egypt's livestock while Israel's cattle live; ashes from a furnace become boils so severe the magicians cannot stand before Moses; and a terrible storm of hail and fire destroys crops, trees and anything left in the fields. This time some of Pharaoh's servants fear the word of the Lord and bring their animals in. Pharaoh confesses that he has sinned and the Lord is righteous, but when the storm stops he sins yet more. Barley and flax are ruined, while wheat survives for now.",
+   "expect": [
+    "The Lord says He raised Pharaoh up to show His power and declare His name in all the earth (verse 16).",
+    "Egyptians who feared the word of the Lord protected their servants and cattle (verses 20 and 21), showing a choice open to anyone.",
+    "Pharaoh's confession, I have sinned this time (verse 27), proves short-lived (verse 34).",
+    "Moses knows Pharaoh will not yet fear the Lord (verse 30)."
+   ],
+   "key": [
+    4,
+    6,
+    11,
+    16,
+    20,
+    26,
+    27,
+    34
+   ],
+   "links": [
+    [
+     16,
+     16,
+     "Romans 9:17",
+     "Paul quotes this verse about God raising Pharaoh up to show His power."
+    ],
+    [
+     22,
+     25,
+     "Revelation 16:21",
+     "Great hail from heaven is among the last-days plagues John sees."
+    ],
+    [
+     23,
+     24,
+     "Revelation 8:7",
+     "At the first trumpet, hail and fire mingled with blood fall on the earth, echoing the seventh plague."
+    ],
+    [
+     3,
+     25,
+     "Psalms 78:47-50",
+     "The psalm recalls the hail, the frost and the pestilence that struck Egypt."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The Lord, Moses and Aaron, Pharaoh and his servants.",
+   "to": "Pharaoh and Egypt, and Israel's future children.",
+   "where": "Before the eighth plague, Pharaoh's own servants beg him to let Israel go, for Egypt is ruined. Pharaoh offers to let only the men go, but Moses insists that young and old, flocks and herds must all go. Locusts then devour every green thing left by the hail, and Pharaoh again confesses and then refuses. Next, a thick darkness that can be felt covers Egypt for three days, while Israel has light in their dwellings. Pharaoh offers to let the people go without their flocks, and when Moses refuses, Pharaoh banishes him forever.",
+   "expect": [
+    "The plagues are to be told to children and grandchildren (verse 2), the start of Passover teaching at home.",
+    "Moses will not leave anyone or anything behind (verses 9 and 26).",
+    "The darkness which may be felt (verse 21) and the light in Israel's homes (verse 23).",
+    "Pharaoh and Moses part with a vow never to see each other's face again (verses 28 and 29)."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    9,
+    15,
+    21,
+    23,
+    26
+   ],
+   "links": [
+    [
+     21,
+     23,
+     "3 Nephi 8:20-23",
+     "Before Christ appears in America, a thick darkness that could be felt covers the land for three days."
+    ],
+    [
+     1,
+     2,
+     "Deuteronomy 6:20-22",
+     "Parents are told to answer their children's questions by recounting the signs in Egypt."
+    ],
+    [
+     12,
+     15,
+     "Revelation 9:3",
+     "Locusts with terrible power appear among John's last-days judgments."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The Lord, speaking to Moses, and Moses announcing the last plague to Pharaoh.",
+   "to": "Pharaoh and Egypt, with instructions for Israel.",
+   "where": "Still standing before Pharaoh after the darkness, Moses announces the tenth and final plague. The Lord will go out about midnight, and every firstborn in Egypt will die, from Pharaoh's heir to the servant's child and the firstborn of the cattle. A great cry will fill Egypt, but not even a dog will bark against Israel. Israel is told to ask their neighbors for silver and gold, and the Egyptians now regard Moses as very great. Moses leaves Pharaoh in hot anger. This short chapter is the hinge between the plagues and the Passover.",
+   "expect": [
+    "The final plague strikes the firstborn (verse 5), answering Pharaoh's treatment of Israel, the Lord's firstborn son.",
+    "Not a dog will move its tongue against Israel (verse 7), the clearest statement of the difference the Lord makes between the two peoples.",
+    "Moses, once a fugitive, is now very great in Egypt's eyes (verse 3)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Psalms 78:51",
+     "The psalm remembers the Lord smiting all the firstborn of Egypt."
+    ],
+    [
+     7,
+     7,
+     "Malachi 3:18",
+     "Malachi foresees a day when the Lord's people again discern between the righteous and the wicked."
+    ],
+    [
+     2,
+     3,
+     "Exodus 3:21-22",
+     "At the bush the Lord had promised Israel would leave with the silver and gold of Egypt."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The Lord, giving the Passover through Moses and Aaron, then the narrator.",
+   "to": "All the congregation of Israel, and their children in every generation.",
+   "where": "The Lord institutes the Passover and makes its month the first of Israel's year. Each household is to choose an unblemished male lamb, kill it, put its blood on the doorposts and lintel, and eat it roasted with unleavened bread and bitter herbs, dressed and ready to leave. At midnight the Lord strikes Egypt's firstborn but passes over the homes marked with blood. Pharaoh finally sends Israel away, and about six hundred thousand men, with families, a mixed multitude and flocks, leave Rameses after 430 years. Passover becomes Israel's central remembrance.",
+   "expect": [
+    "The lamb without blemish (verse 5) and its blood on the door (verse 7) point to Jesus Christ, the Lamb of God.",
+    "When I see the blood, I will pass over you (verse 13), the meaning of the name Passover.",
+    "Children are to ask what the service means (verse 26), so the feast is built to teach.",
+    "Not a bone of the lamb may be broken (verse 46), a detail John sees fulfilled at the cross."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    14,
+    26,
+    46
+   ],
+   "links": [
+    [
+     46,
+     46,
+     "John 19:36",
+     "John says Jesus' bones were not broken so the Passover scripture would be fulfilled."
+    ],
+    [
+     5,
+     7,
+     "1 Peter 1:18-19",
+     "Peter teaches we are redeemed by the blood of Christ, a lamb without blemish."
+    ],
+    [
+     15,
+     20,
+     "1 Corinthians 5:7",
+     "Paul calls Christ our Passover and urges Saints to purge out the old leaven."
+    ],
+    [
+     21,
+     23,
+     "Doctrine and Covenants 89:21",
+     "Those who keep the Word of Wisdom are promised the destroying angel will pass by them as it did Israel."
+    ],
+    [
+     14,
+     14,
+     "Luke 22:15",
+     "Jesus eagerly keeps this Passover with His disciples before He suffers."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Lord and Moses, then the narrator describing the journey.",
+   "to": "The children of Israel newly freed from Egypt.",
+   "where": "Right after the exodus, the Lord claims every firstborn in Israel as His, since He spared them in Egypt. Moses tells the people to remember the day by keeping the seven-day feast of unleavened bread and by redeeming their firstborn sons, explaining it all to their children. God leads them not by the short coastal road through Philistine land, where war might make them turn back, but by the wilderness road toward the Red Sea. Moses carries Joseph's bones, and the Lord goes before them in a pillar of cloud by day and fire by night.",
+   "expect": [
+    "Every firstborn belongs to the Lord (verse 2) and must be redeemed (verse 13).",
+    "Parents are to explain the feast to their sons (verses 8 and 14).",
+    "God chooses the longer road to protect a people not yet ready for war (verse 17).",
+    "The pillar of cloud and fire never leaves them (verses 21 and 22)."
+   ],
+   "key": [
+    2,
+    3,
+    8,
+    9,
+    14,
+    17,
+    19,
+    21
+   ],
+   "links": [
+    [
+     19,
+     19,
+     "Genesis 50:25",
+     "Moses keeps the oath Joseph made Israel swear to carry his bones out of Egypt."
+    ],
+    [
+     2,
+     2,
+     "Luke 2:22-23",
+     "Mary and Joseph present the infant Jesus at the temple under this law of the firstborn."
+    ],
+    [
+     21,
+     22,
+     "1 Corinthians 10:1-2",
+     "Paul says Israel was baptized unto Moses in the cloud and in the sea."
+    ],
+    [
+     21,
+     22,
+     "1 Nephi 17:30",
+     "Nephi recalls the Redeemer going before Israel, leading by day and giving light by night."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator, with the Lord, Moses, the frightened Israelites and the Egyptians.",
+   "to": "Israel, trapped between the sea and Pharaoh's army.",
+   "where": "The Lord has Israel camp by the sea so Pharaoh will think they are trapped. Pharaoh regrets letting them go and pursues with six hundred chosen chariots. Terrified, Israel cries that it would have been better to stay slaves. Moses tells them to fear not and see the salvation of the Lord. The pillar moves behind them, darkness to Egypt and light to Israel; Moses stretches out his hand, a strong east wind parts the sea, and Israel walks through on dry ground. When the Egyptians follow, the waters return and cover them.",
+   "expect": [
+    "Moses' words to stand still and see the salvation of the Lord (verse 13), and the Lord's reply to go forward (verse 15).",
+    "The pillar of cloud stands between the camps, dark to one and light to the other (verses 19 and 20).",
+    "The waters stand as a wall on the right and the left (verses 22 and 29).",
+    "After the crossing Israel fears and believes the Lord and His servant Moses (verse 31)."
+   ],
+   "key": [
+    4,
+    13,
+    14,
+    15,
+    16,
+    21,
+    22,
+    31
+   ],
+   "links": [
+    [
+     21,
+     22,
+     "1 Nephi 4:2",
+     "Nephi urges his brothers to be strong like Moses, who divided the Red Sea."
+    ],
+    [
+     13,
+     14,
+     "Doctrine and Covenants 123:17",
+     "After doing all they can, Saints may stand still with assurance to see the salvation of God."
+    ],
+    [
+     21,
+     29,
+     "Hebrews 11:29",
+     "By faith Israel passed through the Red Sea, while the Egyptians who tried were drowned."
+    ],
+    [
+     21,
+     22,
+     "Helaman 8:11",
+     "Nephi son of Helaman cites the parting of the Red Sea as proof of God's power through a prophet."
+    ]
+   ]
+  },
+  "15": {
+   "who": "Moses and the children of Israel singing, then Miriam, then the narrator.",
+   "to": "The Lord, in praise, and then Israel in the wilderness.",
+   "where": "On the far shore of the Red Sea, Moses and Israel sing one of the oldest songs in the Bible, praising the Lord as a warrior who threw horse and rider into the sea and who will plant His people in His holy mountain. Miriam the prophetess leads the women with timbrels and dancing. Three days into the wilderness of Shur, the people find only bitter water at Marah and murmur. The Lord shows Moses a tree that makes the water sweet and promises health to those who obey, and Israel rests at Elim with twelve springs.",
+   "expect": [
+    "The LORD is my strength and song (verse 2), a line later sung by Isaiah and Nephi.",
+    "Who is like unto thee among the gods (verse 11), the heart of the song.",
+    "The song looks ahead to a sanctuary the Lord will build (verse 17).",
+    "The Lord names Himself the one who heals (verse 26), right after sweetening bitter water with a tree (verse 25)."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    11,
+    13,
+    17,
+    21,
+    26
+   ],
+   "links": [
+    [
+     1,
+     19,
+     "Revelation 15:3",
+     "The redeemed in heaven sing the song of Moses and the song of the Lamb."
+    ],
+    [
+     2,
+     2,
+     "2 Nephi 22:2",
+     "Nephi quotes Isaiah praising the Lord Jehovah as his strength and his song."
+    ],
+    [
+     20,
+     21,
+     "Micah 6:4",
+     "The Lord reminds Israel that He sent Moses, Aaron and Miriam to lead them out of Egypt."
+    ],
+    [
+     13,
+     13,
+     "Mosiah 7:19",
+     "King Limhi points to the God who brought Israel out of Egypt and through the Red Sea as a reason to trust Him."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, with the Lord, Moses and Aaron, and the murmuring people.",
+   "to": "The whole congregation of Israel in the wilderness of Sin.",
+   "where": "A month after leaving Egypt, in the wilderness of Sin between Elim and Sinai, the people complain that they miss Egypt's pots of meat. The Lord promises bread from heaven and sends quail in the evening and, in the morning, a small white flake they call manna. Each person gathers what they need; leftovers spoil, except on the sixth day, when a double portion keeps for the Sabbath. Some test the rules and fail. A jar of manna is kept as a witness, and Israel eats manna for forty years until reaching Canaan.",
+   "expect": [
+    "Bread from heaven is a daily test of trust and obedience (verse 4).",
+    "Whoever gathered much had nothing over and whoever gathered little had no lack (verse 18).",
+    "The Sabbath is taught through the manna before the commandments are given at Sinai (verses 23 to 30).",
+    "An omer of manna is laid up before the Testimony for future generations (verses 32 to 34)."
+   ],
+   "key": [
+    3,
+    4,
+    15,
+    18,
+    23,
+    26,
+    29,
+    35
+   ],
+   "links": [
+    [
+     4,
+     15,
+     "John 6:31-35",
+     "Jesus says Moses' manna points to Him, the true bread from heaven and the bread of life."
+    ],
+    [
+     16,
+     18,
+     "2 Corinthians 8:15",
+     "Paul quotes the manna rule to urge Saints to share so that all have enough."
+    ],
+    [
+     14,
+     15,
+     "Deuteronomy 8:3",
+     "Moses explains that manna taught Israel that man does not live by bread alone."
+    ],
+    [
+     32,
+     34,
+     "Hebrews 9:4",
+     "The golden pot of manna was later kept in the ark of the covenant."
+    ],
+    [
+     22,
+     30,
+     "Doctrine and Covenants 59:9-10",
+     "Modern revelation also calls the Lord's day a day to rest from labors and worship."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, with Moses, the thirsty people, Joshua, Aaron and Hur.",
+   "to": "Israel at Rephidim.",
+   "where": "At Rephidim the people find no water and turn on Moses so fiercely that he fears they will stone him. The Lord tells him to strike the rock in Horeb with his rod, and water flows out. Moses names the place Massah and Meribah, testing and strife, because the people asked whether the Lord was among them. Then the Amalekites attack. Joshua leads the fight while Moses holds up the rod on a hilltop; when his hands grow tired, Aaron and Hur hold them up until victory. Moses builds an altar named Jehovah-nissi.",
+   "expect": [
+    "The real question behind the complaint: is the Lord among us, or not (verse 7).",
+    "Water from the smitten rock (verse 6), a symbol Paul applies to Christ.",
+    "Joshua appears for the first time as Israel's military leader (verse 9).",
+    "Aaron and Hur hold up Moses' hands (verse 12), a picture of sustaining leaders."
+   ],
+   "key": [
+    2,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15
+   ],
+   "links": [
+    [
+     6,
+     6,
+     "1 Corinthians 10:4",
+     "Paul says Israel drank from a spiritual Rock that followed them, and that Rock was Christ."
+    ],
+    [
+     5,
+     6,
+     "1 Nephi 17:29",
+     "Nephi reminds his brothers that Moses smote the rock and water came forth."
+    ],
+    [
+     7,
+     7,
+     "Psalms 95:8-9",
+     "The psalm warns not to harden hearts as Israel did in the day of testing in the wilderness."
+    ],
+    [
+     11,
+     12,
+     "Doctrine and Covenants 107:22",
+     "Like Moses' raised hands, the First Presidency is upheld by the faith and prayer of the Church."
+    ],
+    [
+     8,
+     16,
+     "Deuteronomy 25:17-19",
+     "Moses later tells Israel to remember how Amalek attacked the weary at the rear."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator, with Jethro and Moses.",
+   "to": "Moses, his family, and the leaders of Israel.",
+   "where": "Jethro, priest of Midian and Moses' father-in-law, brings Zipporah and her two sons to the camp near the mount of God. Moses tells him all the Lord has done, and Jethro rejoices, confesses that the Lord is greater than all gods, and offers sacrifice with Aaron and the elders. The next day Jethro watches Moses judge the people alone from morning until evening and warns that he will wear himself out. He counsels Moses to teach the law and appoint able, honest men over thousands, hundreds, fifties and tens, bringing only hard cases to Moses.",
+   "expect": [
+    "Moses' second son is named Eliezer, for God was his help (verse 4).",
+    "A priest of Midian testifies that the Lord is greater than all gods (verse 11).",
+    "Jethro's counsel to share the load (verses 17 to 23), and Moses' humility in accepting it (verse 24).",
+    "The qualities of good leaders: able, God-fearing, truthful, hating covetousness (verse 21)."
+   ],
+   "key": [
+    1,
+    9,
+    11,
+    17,
+    18,
+    21,
+    22,
+    24
+   ],
+   "links": [
+    [
+     1,
+     12,
+     "Doctrine and Covenants 84:6",
+     "Modern revelation says Moses received the holy priesthood under the hand of Jethro."
+    ],
+    [
+     21,
+     25,
+     "Deuteronomy 1:13-15",
+     "Moses later recalls appointing wise men as captains over thousands, hundreds, fifties and tens."
+    ],
+    [
+     17,
+     23,
+     "Acts 6:2-3",
+     "The Twelve likewise appoint seven trusted men so they can focus on the word of God."
+    ],
+    [
+     21,
+     22,
+     "Mosiah 29:11",
+     "King Mosiah also proposes appointing wise judges to share the burden of judging the people."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The Lord, speaking to Moses on Mount Sinai, and the narrator.",
+   "to": "The house of Jacob, the children of Israel camped before the mount.",
+   "where": "Three months after leaving Egypt, Israel camps before Mount Sinai. The Lord offers a covenant: He carried them on eagles' wings, and if they obey, they will be His special treasure, a kingdom of priests and a holy nation. The people answer that they will do all the Lord has said. They spend three days preparing, washing their clothes and keeping back from the mountain. On the third day the mountain quakes with thunder, lightning, a thick cloud, fire, smoke and a growing trumpet blast as the Lord descends. Moses goes up to meet Him.",
+   "expect": [
+    "The covenant offer: a peculiar treasure, a kingdom of priests, and an holy nation (verses 5 and 6).",
+    "The people promise in one voice to do all the Lord has spoken (verse 8).",
+    "Careful preparation before meeting God (verses 10 to 15), a pattern for temple worship.",
+    "Fire, smoke, quaking and the trumpet growing louder as God descends (verses 16 to 19)."
+   ],
+   "key": [
+    4,
+    5,
+    6,
+    8,
+    11,
+    16,
+    18,
+    20
+   ],
+   "links": [
+    [
+     5,
+     6,
+     "1 Peter 2:9",
+     "Peter tells Christian Saints they are a royal priesthood, an holy nation, a peculiar people."
+    ],
+    [
+     10,
+     13,
+     "Doctrine and Covenants 84:23-24",
+     "Moses sought to sanctify Israel so they could behold God's face, but they hardened their hearts."
+    ],
+    [
+     4,
+     4,
+     "Deuteronomy 32:11",
+     "Moses' song pictures the Lord as an eagle bearing its young on its wings."
+    ]
+   ]
+  },
+  "20": {
+   "who": "God, speaking from Sinai, and Moses.",
+   "to": "All Israel gathered at the foot of the mount.",
+   "where": "God speaks the Ten Commandments directly to Israel from the mountain, beginning with who He is: the Lord who brought them out of bondage. The first commandments concern loyalty and reverence toward God, the Sabbath ties back to Creation, and the rest protect family, life, marriage, property, truth and the heart's desires. Terrified by the thunder and smoke, the people beg Moses to speak to them instead. Moses draws near to the thick darkness where God is, and the Lord gives first rules for a simple altar of earth or uncut stone.",
+   "expect": [
+    "The commandments begin with grace: I am the LORD who brought you out of bondage (verse 2).",
+    "The Sabbath is rooted in God's rest at Creation (verse 11).",
+    "Honoring father and mother carries a promise of long life in the land (verse 12).",
+    "The people ask Moses to speak for God (verse 19), stepping back from direct contact."
+   ],
+   "key": [
+    2,
+    3,
+    7,
+    8,
+    12,
+    17,
+    19,
+    21
+   ],
+   "links": [
+    [
+     2,
+     4,
+     "Mosiah 12:33-36",
+     "Abinadi quotes the first commandments to King Noah's priests, who claimed to teach the law of Moses."
+    ],
+    [
+     7,
+     17,
+     "Mosiah 13:15-24",
+     "Abinadi finishes reciting the Ten Commandments to King Noah's court."
+    ],
+    [
+     2,
+     17,
+     "Deuteronomy 5:6-7",
+     "Moses repeats the Ten Commandments to the next generation on the plains of Moab."
+    ],
+    [
+     3,
+     17,
+     "Matthew 22:36-40",
+     "Jesus sums up the law in two great commandments, love of God and of neighbor."
+    ],
+    [
+     8,
+     11,
+     "Doctrine and Covenants 59:9-10",
+     "The Lord renews the Sabbath in this dispensation as a day of rest and devotion."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The Lord, giving judgments to Moses.",
+   "to": "Moses, to set before Israel as civil law.",
+   "where": "Right after the Ten Commandments, the Lord gives the first part of what scholars call the Book of the Covenant, case laws for life in community. This chapter limits servitude to six years with release in the seventh, protects servant women, and sets penalties for murder, kidnapping, cursing parents and injury. It separates accidental killing from murder and provides a place of refuge. It sets the principle of equal, limited justice, eye for eye, and covers harm from goring oxen and open pits. The laws show God caring about justice in daily life.",
+   "expect": [
+    "Hebrew servants go free in the seventh year (verse 2), and a willing servant may choose to stay for life (verses 5 and 6).",
+    "Accidental killing is treated differently from planned murder (verses 12 to 14).",
+    "Eye for eye (verse 24) limited revenge to fair repayment, a law Jesus raises to a higher standard.",
+    "The price of a slave gored by an ox is thirty shekels of silver (verse 32)."
+   ],
+   "key": [
+    2,
+    5,
+    6,
+    12,
+    13,
+    16,
+    24,
+    32
+   ],
+   "links": [
+    [
+     23,
+     25,
+     "3 Nephi 12:38-39",
+     "The risen Lord tells the Nephites to turn the other cheek instead of seeking eye for eye."
+    ],
+    [
+     2,
+     6,
+     "Deuteronomy 15:12-17",
+     "Deuteronomy adds that a freed servant must be sent away with generous gifts."
+    ],
+    [
+     12,
+     13,
+     "Numbers 35:11",
+     "Cities of refuge are later set up for those who kill someone by accident."
+    ],
+    [
+     32,
+     32,
+     "Matthew 26:15",
+     "Judas sells Jesus for thirty pieces of silver, the price of a slave in this law."
+    ]
+   ]
+  },
+  "22": {
+   "who": "The Lord, continuing His judgments through Moses.",
+   "to": "Israel, as rules for property, justice and kindness.",
+   "where": "The Book of the Covenant continues with laws on theft and restitution, damage to fields, goods left in trust, and borrowed animals. The thief must repay double or more, and the person who causes loss must make it good. Then the laws turn to moral and religious duties: no sorcery or idol worship, and special care for the vulnerable. Israel must not oppress strangers, widows or orphans, because they were strangers in Egypt, and must lend to the poor without interest and return a pledged cloak by sunset. The Lord says He will hear the cry of the oppressed.",
+   "expect": [
+    "Restitution, not just punishment, is the center of property law (verses 1 to 15).",
+    "Remember you were strangers in Egypt (verse 21), the reason for kindness to outsiders.",
+    "The Lord promises to hear the cry of the widow and fatherless (verses 22 and 23).",
+    "A poor man's cloak must be returned by sunset, for the Lord is gracious (verses 26 and 27)."
+   ],
+   "key": [
+    1,
+    4,
+    21,
+    22,
+    23,
+    25,
+    27,
+    31
+   ],
+   "links": [
+    [
+     22,
+     24,
+     "James 1:27",
+     "James defines pure religion as visiting the fatherless and widows in their affliction."
+    ],
+    [
+     21,
+     21,
+     "Deuteronomy 10:18-19",
+     "Israel is told to love the stranger, for they were strangers in Egypt."
+    ],
+    [
+     25,
+     27,
+     "Mosiah 4:16",
+     "King Benjamin urges his people to help all who stand in need of their help."
+    ],
+    [
+     26,
+     27,
+     "Deuteronomy 24:12-13",
+     "The rule to return a poor man's pledge before sundown is repeated and called righteousness."
+    ]
+   ]
+  },
+  "23": {
+   "who": "The Lord, finishing the Book of the Covenant.",
+   "to": "Israel, about justice, Sabbath rest, feasts and the journey ahead.",
+   "where": "The Lord gives laws for honest courts: no false reports, no following the crowd to do evil, no bribes, and no twisting justice for rich or poor. Israel must even help an enemy's straying or overloaded animal. A Sabbath year lets the land rest so the poor may eat, and three yearly feasts are set: Unleavened Bread, Harvest and Ingathering. The Lord promises an Angel to lead them, bearing His name, and promises to drive out the peoples of Canaan little by little, warning Israel not to make covenants with them or worship their gods.",
+   "expect": [
+    "Do not follow a multitude to do evil (verse 2).",
+    "Kindness to an enemy's animals (verses 4 and 5), an early form of loving one's enemy.",
+    "The three pilgrimage feasts (verses 14 to 17) shape Israel's year.",
+    "An Angel in whom the Lord's name dwells will go before them (verses 20 and 21)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    9,
+    12,
+    14,
+    20,
+    30
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "3 Nephi 12:44",
+     "The Savior teaches the Nephites to love enemies and do good to those who hate them."
+    ],
+    [
+     8,
+     8,
+     "Deuteronomy 16:19",
+     "The warning that a gift blinds the eyes of the wise is repeated for Israel's judges."
+    ],
+    [
+     14,
+     17,
+     "Deuteronomy 16:16",
+     "The three feasts when all males appear before the Lord are named again."
+    ],
+    [
+     20,
+     23,
+     "Doctrine and Covenants 103:19-20",
+     "The Lord tells Zion's Camp that His angels and also His presence will go before them."
+    ]
+   ]
+  },
+  "24": {
+   "who": "The narrator, with Moses, the elders, and the Lord.",
+   "to": "All Israel, entering covenant at Sinai.",
+   "where": "Moses tells the people all the Lord's words, and they promise to obey. He writes them down, builds an altar with twelve pillars for the tribes, and offers sacrifices. He reads the book of the covenant, the people pledge again, and Moses sprinkles them with the blood of the covenant. Then Moses, Aaron, Nadab, Abihu and seventy elders go up and see the God of Israel, with something like a pavement of sapphire beneath His feet, and they eat and drink. Moses climbs higher into the cloud and stays on the mountain forty days and nights.",
+   "expect": [
+    "Twice the people say they will do all the Lord has said (verses 3 and 7).",
+    "The blood of the covenant sprinkled on the people (verse 8), words Jesus echoes at the Last Supper.",
+    "The elders see God and eat in His presence (verses 10 and 11).",
+    "The glory of the Lord looks like devouring fire on the mountain top (verse 17)."
+   ],
+   "key": [
+    3,
+    4,
+    7,
+    8,
+    10,
+    11,
+    17,
+    18
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "Matthew 26:28",
+     "At the Last Supper Jesus calls the cup His blood of the new covenant, shed for many."
+    ],
+    [
+     6,
+     8,
+     "Hebrews 9:19-20",
+     "Hebrews explains Moses' sprinkling of the book and the people with the blood of the covenant."
+    ],
+    [
+     10,
+     10,
+     "Doctrine and Covenants 110:2",
+     "In the Kirtland Temple the Lord appears with a paved work of pure gold under His feet."
+    ],
+    [
+     3,
+     7,
+     "Mosiah 5:5",
+     "King Benjamin's people likewise promise to enter a covenant to obey all God commands."
+    ],
+    [
+     18,
+     18,
+     "Matthew 4:2",
+     "Jesus also fasts forty days and forty nights before His ministry."
+    ]
+   ]
+  },
+  "25": {
+   "who": "The Lord, speaking to Moses on Mount Sinai.",
+   "to": "Moses, with instructions for the children of Israel.",
+   "where": "During Moses' forty days on Sinai, the Lord begins revealing the plan of the tabernacle, a portable sanctuary so that He may dwell among His people. He asks for freewill offerings of gold, silver, fine cloth, wood, oil and precious stones. Then He describes the most sacred furnishings: the ark of the covenant with its golden mercy seat and two cherubim, where He will meet with Moses; the table for the shewbread; and the seven-branched golden lampstand. Everything is to follow the pattern shown on the mount, a theme repeated throughout these chapters.",
+   "expect": [
+    "The purpose of the whole tabernacle: that I may dwell among them (verse 8).",
+    "The offering must come willingly from the heart (verse 2).",
+    "The mercy seat between the cherubim is where God will meet and speak with Moses (verse 22).",
+    "Make it after the pattern shown in the mount (verses 9 and 40)."
+   ],
+   "key": [
+    2,
+    8,
+    9,
+    16,
+    17,
+    22,
+    30,
+    40
+   ],
+   "links": [
+    [
+     9,
+     9,
+     "Hebrews 8:5",
+     "Hebrews calls the tabernacle a shadow of heavenly things, built to the pattern shown on the mount."
+    ],
+    [
+     8,
+     9,
+     "Doctrine and Covenants 115:14-16",
+     "The Lord likewise asks the Saints to build His house according to a pattern He will show."
+    ],
+    [
+     17,
+     22,
+     "Hebrews 9:5",
+     "Hebrews names the cherubim of glory shadowing the mercy seat in the holiest place."
+    ],
+    [
+     31,
+     37,
+     "Revelation 1:12-13",
+     "John sees the risen Christ standing among seven golden lampstands."
+    ],
+    [
+     2,
+     2,
+     "2 Corinthians 9:7",
+     "Paul teaches that God loves a cheerful giver who gives as he purposes in his heart."
+    ]
+   ]
+  },
+  "26": {
+   "who": "The Lord, continuing the tabernacle plans for Moses.",
+   "to": "Moses and the craftsmen who will build the tabernacle.",
+   "where": "The Lord describes the tent itself. Inner curtains of fine linen in blue, purple and scarlet, woven with cherubim, form the ceiling and walls, covered by layers of goats' hair, rams' skins dyed red, and outer skins. Gold-covered acacia boards set in silver sockets frame the structure. A veil embroidered with cherubim divides the holy place from the most holy place, where the ark and mercy seat stand. Outside the veil go the table and the lampstand, and a needlework hanging closes the door. The design moves inward toward ever greater holiness.",
+   "expect": [
+    "Cherubim are woven into the curtains and the veil (verses 1 and 31), recalling the cherubim who guarded the way to the tree of life.",
+    "The veil divides the holy place from the most holy (verse 33).",
+    "The ark and mercy seat go inside the veil; the table and lampstand stay outside (verses 34 and 35).",
+    "Again, build it as shown in the mount (verse 30)."
+   ],
+   "key": [
+    1,
+    6,
+    14,
+    30,
+    31,
+    33,
+    34,
+    35
+   ],
+   "links": [
+    [
+     31,
+     33,
+     "Matthew 27:51",
+     "At Jesus' death the veil of the temple is torn from top to bottom."
+    ],
+    [
+     31,
+     33,
+     "Hebrews 10:19-20",
+     "Hebrews teaches that Christ opened a new and living way through the veil, His flesh."
+    ],
+    [
+     33,
+     34,
+     "Hebrews 9:3",
+     "Hebrews describes the second veil and the Holiest of all behind it."
+    ],
+    [
+     30,
+     30,
+     "Hebrews 8:5",
+     "Moses was warned to make all things after the pattern shown him on the mount."
+    ]
+   ]
+  },
+  "27": {
+   "who": "The Lord, giving Moses more tabernacle plans.",
+   "to": "Moses and the builders, and Aaron's priests who will tend the lamp.",
+   "where": "This chapter moves outside the tent. The Lord describes the large altar of burnt offering, made of acacia wood overlaid with bronze, with a horn at each corner, a bronze grate and poles for carrying. Around everything is a courtyard about a hundred cubits by fifty, enclosed by linen hangings on pillars, with a colorful embroidered gate on the east. Finally Israel is to bring pure beaten olive oil so the lamp in the holy place burns continually, tended by Aaron and his sons from evening to morning.",
+   "expect": [
+    "The bronze altar with four horns stands first inside the gate (verses 1 and 2), so sacrifice comes before drawing near.",
+    "There is only one gate into the court (verse 16).",
+    "Pure beaten olive oil keeps the lamp burning always (verse 20).",
+    "Tending the light is a statute for all generations (verse 21)."
+   ],
+   "key": [
+    1,
+    2,
+    8,
+    9,
+    16,
+    18,
+    20,
+    21
+   ],
+   "links": [
+    [
+     20,
+     21,
+     "Matthew 25:3-4",
+     "In the parable of the ten virgins, the wise keep oil ready for their lamps."
+    ],
+    [
+     20,
+     20,
+     "Doctrine and Covenants 45:56-57",
+     "The Lord explains that the wise virgins are those who take the Holy Spirit as their guide."
+    ],
+    [
+     1,
+     2,
+     "1 Kings 1:50",
+     "Adonijah later grabs the horns of the altar seeking mercy and safety."
+    ]
+   ]
+  },
+  "28": {
+   "who": "The Lord, speaking to Moses.",
+   "to": "Moses, about Aaron and his sons as priests.",
+   "where": "The Lord calls Aaron and his sons to the priest's office and describes holy garments for glory and for beauty. The high priest's ephod bears two onyx stones engraved with the names of the twelve tribes on his shoulders. The breastplate of judgment holds twelve precious stones, one for each tribe, over his heart, along with the Urim and Thummim. A blue robe has bells and pomegranates on its hem, and a gold plate on the turban reads HOLINESS TO THE LORD. Linen coats and caps are made for his sons, who are anointed and consecrated.",
+   "expect": [
+    "Aaron carries Israel's names on his shoulders and over his heart (verses 12 and 29), a picture of a priest bearing his people before God.",
+    "The Urim and Thummim are placed in the breastplate (verse 30).",
+    "HOLINESS TO THE LORD engraved on the high priest's forehead plate (verse 36), words now written on Latter-day Saint temples.",
+    "Garments, anointing and consecration prepare priests to minister (verse 41)."
+   ],
+   "key": [
+    1,
+    2,
+    12,
+    21,
+    29,
+    30,
+    36,
+    41
+   ],
+   "links": [
+    [
+     30,
+     30,
+     "Joseph Smith—History 1:35",
+     "Moroni tells Joseph Smith of two stones fastened to a breastplate, called the Urim and Thummim."
+    ],
+    [
+     30,
+     30,
+     "Abraham 3:1",
+     "Abraham also had the Urim and Thummim, given him by the Lord in Ur."
+    ],
+    [
+     1,
+     1,
+     "Hebrews 5:4",
+     "No one takes this honor to himself unless called of God, as Aaron was."
+    ],
+    [
+     1,
+     1,
+     "Doctrine and Covenants 107:13",
+     "The lesser priesthood is called the Aaronic Priesthood because it was conferred on Aaron and his seed."
+    ],
+    [
+     36,
+     36,
+     "Zechariah 14:20",
+     "Zechariah foresees a day when even ordinary things bear the words Holiness unto the Lord."
+    ]
+   ]
+  },
+  "29": {
+   "who": "The Lord, instructing Moses.",
+   "to": "Moses, about consecrating Aaron and his sons.",
+   "where": "The Lord sets out a seven-day ordination for Aaron and his sons. They are washed at the tabernacle door, clothed in the holy garments, and Aaron is anointed with oil. A bullock is offered as a sin offering and a ram as a burnt offering; blood from a second ram is placed on the priests' right ear, thumb and big toe, and they share a consecration meal. Then the Lord commands a continual daily offering of a lamb each morning and evening, promising to meet Israel there, sanctify the tabernacle with His glory, and dwell among them.",
+   "expect": [
+    "The order of consecration: washing, clothing and anointing (verses 4 to 7).",
+    "Blood on the ear, thumb and toe (verse 20), suggesting that hearing, doing and walking are all made holy.",
+    "A lamb every morning and evening (verses 38 and 39), a constant reminder of sacrifice.",
+    "The goal of it all: I will dwell among the children of Israel, and will be their God (verse 45)."
+   ],
+   "key": [
+    4,
+    7,
+    9,
+    20,
+    38,
+    42,
+    43,
+    45
+   ],
+   "links": [
+    [
+     4,
+     7,
+     "Doctrine and Covenants 124:37-39",
+     "The Lord says He commanded Moses to build a tabernacle so ordinances like washings and anointings could be revealed."
+    ],
+    [
+     7,
+     7,
+     "Leviticus 8:12",
+     "Moses carries out this command, pouring anointing oil on Aaron's head."
+    ],
+    [
+     38,
+     42,
+     "Hebrews 10:11-12",
+     "The daily sacrifices are contrasted with Christ's one offering for sins forever."
+    ],
+    [
+     45,
+     46,
+     "Revelation 21:3",
+     "John hears that the tabernacle of God is with men and He will dwell with them."
+    ]
+   ]
+  },
+  "30": {
+   "who": "The Lord, speaking to Moses.",
+   "to": "Moses, about the remaining sacred objects and offerings.",
+   "where": "The Lord describes a small golden altar of incense to stand before the veil, where Aaron burns sweet incense every morning and evening and makes atonement once a year. Every Israelite counted in a census gives the same half shekel as a ransom for his soul, rich and poor alike, to support the tabernacle. A bronze laver is set between the tabernacle and the altar so the priests wash before ministering. Finally the Lord gives recipes for a holy anointing oil and a sacred incense, which may not be copied for common use.",
+   "expect": [
+    "Incense rises every morning and evening before the Lord (verses 7 and 8), later a symbol of prayer.",
+    "Rich and poor give the same half shekel (verse 15), equal before God in the price of redemption.",
+    "Priests must wash at the laver lest they die (verses 19 to 21).",
+    "The holy anointing oil and incense are set apart and not to be copied (verses 32 and 37)."
+   ],
+   "key": [
+    1,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    30
+   ],
+   "links": [
+    [
+     7,
+     8,
+     "Revelation 8:3-4",
+     "An angel offers incense with the prayers of all saints on the golden altar before God's throne."
+    ],
+    [
+     7,
+     8,
+     "Luke 1:9-11",
+     "Zacharias is burning incense in the temple when an angel appears beside the altar of incense."
+    ],
+    [
+     10,
+     10,
+     "Hebrews 9:7",
+     "The high priest enters the holiest once each year, and not without blood."
+    ],
+    [
+     12,
+     16,
+     "Matthew 17:24",
+     "The temple tribute collected in Jesus' day likely grew out of this half-shekel offering."
+    ]
+   ]
+  },
+  "31": {
+   "who": "The Lord, speaking to Moses on the mount.",
+   "to": "Moses, and through him the craftsmen and all Israel.",
+   "where": "The Lord names Bezaleel of Judah and Aholiab of Dan as the master craftsmen, filled with the Spirit of God in wisdom and skill, to build everything He has described. He then repeats the Sabbath commandment in the strongest terms, calling it a sign between Him and Israel forever and a perpetual covenant, rooted in His rest after Creation. As Moses' forty days end, the Lord gives him two tables of stone written with the finger of God. The next chapter shows what was happening below the mountain at that very moment.",
+   "expect": [
+    "Skill in crafts is a gift of the Spirit of God (verse 3).",
+    "The Sabbath is a sign that the Lord sanctifies His people (verse 13).",
+    "The Sabbath is called a perpetual covenant (verse 16).",
+    "The tables of stone are written with the finger of God (verse 18)."
+   ],
+   "key": [
+    2,
+    3,
+    6,
+    13,
+    16,
+    17,
+    18
+   ],
+   "links": [
+    [
+     13,
+     13,
+     "Ezekiel 20:12",
+     "Ezekiel recalls that God gave His Sabbaths as a sign that He sanctifies Israel."
+    ],
+    [
+     18,
+     18,
+     "Deuteronomy 9:10",
+     "Moses remembers the two tables written with the finger of God."
+    ],
+    [
+     18,
+     18,
+     "2 Corinthians 3:3",
+     "Paul contrasts tables of stone with God's law written by the Spirit on the heart."
+    ],
+    [
+     13,
+     17,
+     "Doctrine and Covenants 59:9-10",
+     "The Lord renews the Sabbath in this dispensation as a day to rest and worship."
+    ]
+   ]
+  },
+  "32": {
+   "who": "The narrator, with the people, Aaron, the Lord, Moses and Joshua.",
+   "to": "Israel at the foot of Sinai, and Moses on the mount.",
+   "where": "While Moses is on the mountain, the people grow impatient and ask Aaron to make gods to lead them. Aaron melts their gold earrings into a calf and calls a feast, and they worship it as the god who brought them out of Egypt. The Lord tells Moses, who pleads for the people by recalling the covenant with Abraham, Isaac and Israel. Coming down, Moses sees the dancing, breaks the tables, destroys the calf, and calls those on the Lord's side; the Levites respond. Moses then offers to be blotted out of God's book if the people cannot be forgiven.",
+   "expect": [
+    "Aaron's weak excuse that the calf simply came out of the fire (verse 24).",
+    "Moses pleads for Israel by reminding the Lord of His covenant and His name before the nations (verses 11 to 13); the Joseph Smith Translation adds that the Lord would spare them if they repented.",
+    "Moses breaks the tables written by God (verse 19), a sign the covenant has been broken.",
+    "Moses offers himself for his people (verse 32), a type of Christ the Mediator."
+   ],
+   "key": [
+    1,
+    4,
+    8,
+    11,
+    14,
+    19,
+    26,
+    32
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Acts 7:39-41",
+     "Stephen says Israel turned back to Egypt in their hearts and rejoiced in a calf made by their hands."
+    ],
+    [
+     6,
+     6,
+     "1 Corinthians 10:7",
+     "Paul quotes this verse, warning Saints not to become idolaters as some in Israel did."
+    ],
+    [
+     4,
+     4,
+     "1 Kings 12:28",
+     "Jeroboam later sets up golden calves with the same words, these are your gods who brought you out of Egypt."
+    ],
+    [
+     19,
+     19,
+     "Doctrine and Covenants 84:24-25",
+     "Because Israel hardened their hearts, the Lord took Moses and the holy priesthood out of their midst."
+    ],
+    [
+     30,
+     32,
+     "Doctrine and Covenants 45:3-5",
+     "Like Moses, Christ pleads with the Father to spare those who believe on His name."
+    ]
+   ]
+  },
+  "33": {
+   "who": "The Lord and Moses, with the narrator.",
+   "to": "Moses, and the mourning people of Israel.",
+   "where": "After the golden calf, the Lord says He will send an angel to lead Israel to Canaan but will not go in their midst. The people mourn and remove their ornaments. Moses pitches a tent of meeting outside the camp, where the pillar of cloud descends and the Lord speaks with him face to face, as a man with his friend, while the people worship at their tent doors. Moses pleads for the Lord's presence to go with them and asks to see His glory. The Lord agrees to go, and promises to place Moses in a cleft of the rock while His goodness passes by.",
+   "expect": [
+    "The Lord spoke with Moses face to face, as a man speaketh unto his friend (verse 11).",
+    "My presence shall go with thee, and I will give thee rest (verse 14).",
+    "Moses' bold request: shew me thy glory (verse 18).",
+    "The King James text says no man can see God's face and live (verse 20); the Joseph Smith Translation limits this to sinful men, which fits Moses seeing God face to face."
+   ],
+   "key": [
+    3,
+    9,
+    11,
+    13,
+    14,
+    17,
+    18,
+    20
+   ],
+   "links": [
+    [
+     11,
+     11,
+     "Moses 1:2",
+     "The Book of Moses records Moses seeing God face to face and enduring His presence."
+    ],
+    [
+     20,
+     23,
+     "Doctrine and Covenants 67:11",
+     "No man has seen God in the flesh except quickened by the Spirit of God."
+    ],
+    [
+     11,
+     11,
+     "Deuteronomy 34:10",
+     "No later prophet in Israel was like Moses, whom the Lord knew face to face."
+    ],
+    [
+     14,
+     15,
+     "Doctrine and Covenants 103:20",
+     "The Lord promises the Saints of Zion's Camp that both His angels and His presence will go with them."
+    ],
+    [
+     11,
+     11,
+     "Ether 12:39",
+     "Moroni testifies that Jesus talked with him face to face, as one man talks to another."
+    ]
+   ]
+  },
+  "34": {
+   "who": "The Lord, proclaiming His name to Moses, and the narrator.",
+   "to": "Moses, and through him all Israel.",
+   "where": "Moses cuts two new stone tables and climbs Sinai again. The Lord descends in the cloud and proclaims His name: merciful and gracious, slow to anger, abundant in goodness and truth, forgiving sin yet just. Moses worships and pleads again for the Lord to go with His stiffnecked people. The Lord renews the covenant, warning against covenants with the Canaanites and their gods and restating the feasts, the firstborn and the Sabbath. After another forty days, Moses comes down with his face shining so brightly that he veils it when speaking with the people.",
+   "expect": [
+    "The Lord's own description of His character (verses 6 and 7), quoted again and again in later scripture.",
+    "Rules for the renewed covenant (verses 10 to 26), a shorter list that repeats earlier commands.",
+    "The Joseph Smith Translation adds that the second tables did not contain the higher priesthood order, only a lesser law.",
+    "Moses' face shone (verses 29 and 30), and he wore a veil (verses 33 to 35)."
+   ],
+   "key": [
+    1,
+    5,
+    6,
+    7,
+    9,
+    10,
+    28,
+    29
+   ],
+   "links": [
+    [
+     1,
+     4,
+     "Doctrine and Covenants 84:26-27",
+     "After the higher priesthood was taken, the lesser priesthood and its preparatory gospel continued with Israel."
+    ],
+    [
+     29,
+     30,
+     "Mosiah 13:5",
+     "Abinadi's face shines with exceeding luster, even as Moses' did on Mount Sinai."
+    ],
+    [
+     29,
+     35,
+     "2 Corinthians 3:13-16",
+     "Paul uses Moses' veil to teach that the veil over hearts is taken away in Christ."
+    ],
+    [
+     6,
+     7,
+     "Numbers 14:18",
+     "Moses later quotes this description of the Lord when pleading for Israel again."
+    ],
+    [
+     6,
+     7,
+     "Alma 9:26",
+     "Alma describes the coming Son of God as full of grace, patience, mercy and long-suffering."
+    ]
+   ]
+  },
+  "35": {
+   "who": "Moses, speaking to the congregation, and the narrator.",
+   "to": "All the congregation of Israel.",
+   "where": "Now that the covenant has been renewed, Moses gathers Israel and begins carrying out what the Lord revealed on the mount. He first repeats the Sabbath, forbidding even kindling a fire. Then he invites everyone with a willing heart to bring offerings for the tabernacle, and men and women alike pour in gold, jewelry, cloth, skins, wood, spices and stones; skilled women spin yarn and goats' hair. Moses announces that Bezaleel and Aholiab, filled with the Spirit of God, will lead and teach the work. The people who gave gold for an idol now give it for God's house.",
+   "expect": [
+    "The Sabbath comes first, even before the building begins (verses 2 and 3).",
+    "The words willing and stirred describe the givers again and again (verses 5, 21, 22 and 29).",
+    "Women's skill and work are named as part of building the sanctuary (verses 25 and 26).",
+    "Bezaleel and Aholiab are given both skill and the gift to teach others (verse 34)."
+   ],
+   "key": [
+    2,
+    5,
+    10,
+    21,
+    22,
+    29,
+    31,
+    34
+   ],
+   "links": [
+    [
+     21,
+     29,
+     "Doctrine and Covenants 64:34",
+     "The Lord requires the heart and a willing mind in the last days too."
+    ],
+    [
+     21,
+     29,
+     "1 Chronicles 29:9",
+     "Under David, Israel again rejoices because they offered willingly for the house of the Lord."
+    ],
+    [
+     4,
+     9,
+     "Mosiah 18:27-28",
+     "Alma's people impart of their substance of their own free will and good desires toward God."
+    ],
+    [
+     30,
+     35,
+     "Doctrine and Covenants 46:11",
+     "Every person is given some gift by the Spirit of God, as Bezaleel was given skill."
+    ]
+   ]
+  },
+  "36": {
+   "who": "The narrator of Exodus, describing the work of Bezaleel, Aholiab and the skilled workers.",
+   "to": "Israel at Mount Sinai, who gave the materials and built the tabernacle.",
+   "where": "Israel is camped at Mount Sinai, about a year after leaving Egypt. Moses hands the gathered offerings to Bezaleel, Aholiab and every worker whose heart the Lord had filled with skill. The people keep bringing gifts each morning until the craftsmen report there is more than enough, and Moses has to tell the camp to stop giving. The chapter then shows the tabernacle's linen curtains, goat hair tent, coverings, gold covered boards, silver sockets and the veil being made exactly as the Lord had shown in chapter 26.",
+   "expect": [
+    "Wisdom in the heart as a gift from the Lord for making holy things (verses 1 to 2).",
+    "A rare problem: the people give so freely that they must be told to stop (verses 5 to 7).",
+    "Fifty gold clasps joining the curtains so the dwelling becomes one tabernacle (verse 13).",
+    "The veil with cherubim that will separate the holy place from the most holy (verse 35)."
+   ],
+   "key": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    35
+   ],
+   "links": [
+    [
+     5,
+     7,
+     "Exodus 35:21-22",
+     "The overflow of gifts began with every willing heart that the Spirit stirred to give."
+    ],
+    [
+     3,
+     7,
+     "Mosiah 18:27-28",
+     "Alma's church also gave of its substance freely and from good desires toward God."
+    ],
+    [
+     8,
+     34,
+     "Hebrews 8:5",
+     "Hebrews calls the tabernacle a shadow of heavenly things, made by the pattern shown on the mount."
+    ],
+    [
+     35,
+     35,
+     "Hebrews 10:19-20",
+     "Hebrews teaches that the veil stands for Christ's flesh, through which we now enter the holiest."
+    ]
+   ]
+  },
+  "37": {
+   "who": "The narrator of Exodus, following Bezaleel as he makes the sacred furniture.",
+   "to": "Israel at Sinai, whose sanctuary is being furnished.",
+   "where": "Still at Sinai, Bezaleel makes the furniture that will stand inside the tabernacle: the ark of acacia wood covered in gold, the gold mercy seat with two cherubim facing each other, the table for the bread of the presence, the seven lamp candlestick hammered from one piece of gold, and the incense altar. He also prepares the holy anointing oil and the incense. Each piece matches the instructions of chapters 25 and 30, and together they picture coming into the presence of God, who promised to meet His people above the mercy seat.",
+   "expect": [
+    "The mercy seat with cherubim whose wings cover it and whose faces look toward it (verses 6 to 9).",
+    "The table and its vessels for the bread set before the Lord (verses 10 to 16).",
+    "A candlestick of almond blossoms made from one talent of pure gold (verses 17 to 24).",
+    "The incense altar, anointing oil and sweet incense (verses 25 to 29)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    9,
+    10,
+    17,
+    25,
+    29
+   ],
+   "links": [
+    [
+     1,
+     9,
+     "Hebrews 9:3-5",
+     "Hebrews lists the ark and the cherubim of glory over the mercy seat in the holiest place."
+    ],
+    [
+     6,
+     6,
+     "Romans 3:25",
+     "Paul's word for Christ as a propitiation is the same Greek word Hebrews 9:5 uses for the mercy seat."
+    ],
+    [
+     17,
+     23,
+     "Revelation 1:12-13",
+     "John sees the risen Lord standing among golden lampstands."
+    ],
+    [
+     25,
+     29,
+     "Revelation 8:3-4",
+     "In John's vision, incense on a golden altar rises before God with the prayers of the saints."
+    ],
+    [
+     10,
+     16,
+     "Matthew 12:3-4",
+     "Jesus recalls David eating the holy bread from this table when he was hungry."
+    ]
+   ]
+  },
+  "38": {
+   "who": "The narrator of Exodus, with an accounting kept by Ithamar for Moses.",
+   "to": "Israel at Sinai, whose gifts built the courtyard and its altar.",
+   "where": "At Sinai, Bezaleel finishes the outer parts of the sanctuary: the bronze altar of burnt offering, the bronze laver made from the mirrors of the women who served at the tent door, and the linen walls of the courtyard on bronze and silver posts. The chapter closes with an inventory of the gold, silver and bronze used. The silver came from the half shekel paid by every counted man, and the count of 603,550 men matches the census in Numbers 1, tying worship to every member of the camp.",
+   "expect": [
+    "The altar of burnt offering, the first thing a worshiper met inside the gate (verses 1 to 7).",
+    "A laver made from the mirrors of women who served at the door of the tent (verse 8).",
+    "Bezaleel of Judah and Aholiab of Dan named as the builders (verses 22 to 23).",
+    "Silver from every man's half shekel cast into the sockets the whole tabernacle stood on (verses 25 to 27)."
+   ],
+   "key": [
+    1,
+    8,
+    18,
+    21,
+    22,
+    25,
+    26,
+    27
+   ],
+   "links": [
+    [
+     8,
+     8,
+     "1 Samuel 2:22",
+     "Women are again described as serving at the door of the tabernacle in Eli's day."
+    ],
+    [
+     25,
+     26,
+     "Exodus 30:12-16",
+     "The half shekel was the ransom each person gave, the same for rich and poor."
+    ],
+    [
+     26,
+     26,
+     "Numbers 1:46",
+     "The census at Sinai finds the same 603,550 men counted here."
+    ],
+    [
+     25,
+     27,
+     "1 Peter 1:18-19",
+     "Peter teaches that we are redeemed not with silver but with the blood of Christ."
+    ]
+   ]
+  },
+  "39": {
+   "who": "The narrator of Exodus, describing the workers who made the priestly clothing.",
+   "to": "Aaron and his sons, and the people who finished the tabernacle and brought it to Moses.",
+   "where": "At Sinai, the craftsmen make Aaron's holy garments: the ephod with onyx stones engraved with the tribes' names, the breastplate with twelve stones, the blue robe with bells and pomegranates, linen coats, and the gold plate engraved HOLINESS TO THE LORD. Again and again the text repeats that they did it as the Lord commanded Moses. Then the people bring every finished piece to Moses, he inspects the work, sees it was done as commanded, and blesses them, echoing the way God finished and blessed the Creation.",
+   "expect": [
+    "Onyx stones on the shoulders as a memorial of the twelve tribes (verses 6 to 7).",
+    "Twelve stones in the breastplate, one for each tribe (verses 10 to 14).",
+    "The gold plate engraved HOLINESS TO THE LORD on Aaron's mitre (verses 30 to 31).",
+    "The steady refrain that all was done as the Lord commanded Moses (verses 32, 42 and 43)."
+   ],
+   "key": [
+    6,
+    7,
+    14,
+    30,
+    32,
+    42,
+    43
+   ],
+   "links": [
+    [
+     8,
+     21,
+     "Exodus 28:29-30",
+     "Aaron would carry Israel's names and the Urim and Thummim on his heart before the Lord."
+    ],
+    [
+     8,
+     21,
+     "Doctrine and Covenants 17:1",
+     "The Three Witnesses were promised a view of the breastplate along with the plates and Urim and Thummim."
+    ],
+    [
+     30,
+     30,
+     "Zechariah 14:20",
+     "Zechariah foresees a day when even ordinary things bear the words holiness unto the Lord."
+    ],
+    [
+     32,
+     43,
+     "Moses 3:1-3",
+     "As God finished the Creation and blessed it, Moses sees the finished work and blesses the people."
+    ],
+    [
+     10,
+     14,
+     "Revelation 21:19-20",
+     "The foundations of the holy city are garnished with precious stones like the breastplate's."
+    ]
+   ]
+  },
+  "40": {
+   "who": "The Lord gives Moses instructions, and the narrator tells how Moses carried them out.",
+   "to": "Moses, Aaron and his sons, and all the house of Israel.",
+   "where": "On the first day of the first month of the second year after the Exodus, Moses sets up the tabernacle at Sinai. The Lord tells him where each piece goes and to anoint the tabernacle and to wash, clothe and anoint Aaron and his sons. Moses does each step as commanded. When the work is finished, a cloud covers the tent and the glory of the Lord fills it so fully that Moses cannot enter. From then on the cloud by day and fire by night lead Israel's journeys. Exodus ends with God dwelling among His people.",
+   "expect": [
+    "Aaron and his sons washed, clothed and anointed for an everlasting priesthood (verses 12 to 15).",
+    "The exact date the tabernacle was raised (verse 17).",
+    "The refrain that Moses did as the Lord commanded, repeated through the setup (verses 16 to 32).",
+    "The glory of the Lord filling the tabernacle and the cloud leading Israel (verses 34 to 38)."
+   ],
+   "key": [
+    2,
+    9,
+    12,
+    13,
+    15,
+    16,
+    34,
+    38
+   ],
+   "links": [
+    [
+     34,
+     35,
+     "1 Kings 8:10-11",
+     "At the dedication of Solomon's temple the cloud and glory fill the house the same way."
+    ],
+    [
+     34,
+     35,
+     "Doctrine and Covenants 84:5",
+     "The Lord promised a latter-day temple where a cloud, His glory, would rest and fill the house."
+    ],
+    [
+     36,
+     38,
+     "Numbers 9:15-18",
+     "Numbers describes how Israel moved and camped by the cloud over the tabernacle."
+    ],
+    [
+     12,
+     15,
+     "Doctrine and Covenants 124:39",
+     "The Lord names washings and anointings among the ordinances of His holy house."
+    ],
+    [
+     38,
+     38,
+     "1 Nephi 17:30",
+     "Nephi recalls the Lord leading Israel by day and giving them light by night."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

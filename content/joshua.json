@@ -1,18 +1,1180 @@
 {
  "schema": 1,
  "book": "Joshua",
- "overview": null,
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "The story of Israel entering, conquering and dividing the promised land under Joshua, Moses' successor, and renewing the covenant before his death.",
+  "facts": [
+   [
+    "Main figure",
+    "Joshua son of Nun, of Ephraim, Moses' minister"
+   ],
+   [
+    "Covers",
+    "From Moses' death to Joshua's death at 110 (24:29); traditionally about 1400 BC, many scholars say the 1200s BC"
+   ],
+   [
+    "Where",
+    "Canaan, from the Jordan crossing at Jericho to Shechem and Shiloh"
+   ],
+   [
+    "Written by",
+    "Traditionally Joshua, with later editing; the author is not named"
+   ],
+   [
+    "Length",
+    "24 chapters"
+   ]
+  ],
+  "setting": "Joshua opens right where Deuteronomy ends. Moses is dead, and the new generation born in the wilderness waits on the plains of Moab across the Jordan from Jericho. Canaan was a land of walled city states, each with its own king, loosely tied to Egypt and to many local gods. Under Joshua, Israel crosses the Jordan on dry ground, renews circumcision and the Passover at Gilgal, takes Jericho and Ai, and wins campaigns in the south and north. The second half divides the land among the tribes by lot at Gilgal and Shiloh, sets up cities of refuge and Levite cities, and closes with Joshua's farewell speeches and covenant at Shechem. The book is honest that much land was left unconquered, which sets up the troubles of Judges. Its name, Joshua, means the Lord saves, the same name as Jesus in Greek.",
+  "themes": [
+   "The Lord keeps His promises: not one good thing failed (21:45; 23:14).",
+   "Courage rooted in God's presence and in the law (1:6 to 9).",
+   "Holiness and obedience: one hidden sin weakens the whole people (7:11 to 13).",
+   "Faith that crosses boundaries, as with Rahab (2:9 to 11; 6:25).",
+   "The land as an inheritance given by lot and by grace (14:2; 24:13).",
+   "Covenant choice: choose this day whom you will serve (24:15)."
+  ],
+  "structure": [
+   [
+    1,
+    5,
+    "Entering the land",
+    "Joshua's commission, Rahab and the spies, the Jordan crossing, and renewal at Gilgal."
+   ],
+   [
+    6,
+    12,
+    "Taking the land",
+    "Jericho, Achan and Ai, the Gibeonite treaty, and the southern and northern campaigns."
+   ],
+   [
+    13,
+    21,
+    "Dividing the land",
+    "Lots for the tribes, Caleb's inheritance, cities of refuge and Levite cities."
+   ],
+   [
+    22,
+    24,
+    "Keeping the covenant",
+    "The altar of witness, Joshua's farewell, and the covenant at Shechem."
+   ]
+  ],
+  "expect": [
+   "Battle stories in the first half and long boundary and town lists in the second; the lists can be skimmed with a map.",
+   "The phrase unto this day, showing the writer lived some time after the events.",
+   "Hard passages on destroying whole cities; 1 Nephi 17:32 to 35 gives a Book of Mormon view that those nations were ripe in iniquity.",
+   "Constant echoes of Moses: Joshua is shown as his true successor (3:7; 5:15)."
+  ],
+  "sources": []
+ },
  "chapters": {
+  "1": {
+   "who": "The Lord speaking to Joshua, then Joshua speaking to Israel's officers and the eastern tribes.",
+   "to": "Joshua, the new leader of Israel, and the people he leads.",
+   "where": "Moses has died, and Israel is camped east of the Jordan, traditionally about 1400 BC, though many scholars date the entry into Canaan to about the 1200s BC. The Lord commissions Joshua, promising to be with him as He was with Moses and telling him three times to be strong and courageous. Success will come from keeping the book of the law in his mouth and meditating on it day and night. The tribes of Reuben, Gad and half of Manasseh pledge to cross over armed and help their brothers.",
+   "expect": [
+    "Every place the sole of their foot treads is promised to them (verse 3).",
+    "Be strong and of a good courage, repeated as a refrain (verses 6, 7, 9 and 18).",
+    "Meditate on the law day and night for true success (verse 8).",
+    "The eastern tribes promise to follow Joshua as they followed Moses (verses 16 to 17)."
+   ],
+   "key": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    16
+   ],
+   "links": [
+    [
+     5,
+     5,
+     "Hebrews 13:5",
+     "Hebrews applies the promise never to leave nor forsake to every believer."
+    ],
+    [
+     8,
+     8,
+     "Psalms 1:2",
+     "The blessed man delights in the law and meditates in it day and night."
+    ],
+    [
+     9,
+     9,
+     "Doctrine and Covenants 68:6",
+     "The Lord tells latter-day elders to be of good cheer and not fear, for He is with them."
+    ],
+    [
+     3,
+     4,
+     "Deuteronomy 11:24",
+     "Moses first gave the promise of land wherever the soles of their feet should tread."
+    ],
+    [
+     12,
+     15,
+     "Numbers 32:20-22",
+     "Moses had made the eastern tribes promise to cross over armed until the land was subdued."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The narrator, telling of two Israelite spies and Rahab of Jericho.",
+   "to": "Rahab, the king of Jericho, the spies and Joshua.",
+   "where": "From the camp at Shittim, Joshua secretly sends two spies to Jericho, the walled city just west of the Jordan. They lodge with Rahab, whose house is built into the city wall. When the king's men come, she hides the spies under flax on her roof and sends the searchers off the wrong way. She confesses that the Lord is God in heaven and on earth and asks for her family's lives. The spies promise safety if she ties a scarlet cord in her window, and they return with good news for Joshua.",
+   "expect": [
+    "Rahab's confession of faith in the Lord as God of heaven and earth (verses 9 to 11).",
+    "An oath of kindness for kindness (verses 12 to 14).",
+    "The scarlet thread in the window as a token of safety (verses 18 and 21).",
+    "The spies' report that the land's people are melting with fear (verse 24)."
+   ],
+   "key": [
+    1,
+    4,
+    9,
+    11,
+    12,
+    14,
+    18,
+    21
+   ],
+   "links": [
+    [
+     9,
+     11,
+     "Hebrews 11:31",
+     "Hebrews lists Rahab among the faithful because she received the spies in peace."
+    ],
+    [
+     4,
+     16,
+     "James 2:25",
+     "James points to Rahab as one justified by works when she hid and sent away the messengers."
+    ],
+    [
+     0,
+     0,
+     "Matthew 1:5",
+     "Rahab, spelled Rachab, appears in the genealogy of Jesus Christ as mother of Boaz."
+    ],
+    [
+     18,
+     21,
+     "Exodus 12:13",
+     "Like the blood on the doors at Passover, the scarlet cord marks a house to be spared."
+    ]
+   ]
+  },
+  "3": {
+   "who": "Joshua and the Lord, with the narrator describing the crossing.",
+   "to": "The priests carrying the ark and all the people of Israel.",
+   "where": "After three days at the Jordan, Israel prepares to cross into Canaan during harvest, when the river floods its banks. Joshua tells the people to sanctify themselves and to follow the ark at a distance. The Lord promises to magnify Joshua as He did Moses. As soon as the priests' feet touch the water, the river stops and piles up far upstream at the town of Adam, and the whole nation crosses on dry ground while the priests stand firm in the riverbed. The miracle echoes the Red Sea crossing a generation earlier.",
+   "expect": [
+    "Keep a space of about two thousand cubits from the ark (verse 4).",
+    "Sanctify yourselves, for tomorrow the Lord will do wonders (verse 5).",
+    "The waters stop when the priests' feet touch the river (verses 13 to 16).",
+    "The priests stand firm on dry ground until all pass over (verse 17)."
+   ],
+   "key": [
+    3,
+    5,
+    7,
+    10,
+    11,
+    13,
+    16,
+    17
+   ],
+   "links": [
+    [
+     13,
+     17,
+     "Exodus 14:21-22",
+     "Israel's parents crossed the Red Sea on dry ground, and now their children cross the Jordan."
+    ],
+    [
+     13,
+     17,
+     "1 Nephi 17:26",
+     "Nephi reminds his brothers how the waters were divided for Moses so Israel passed on dry ground."
+    ],
+    [
+     5,
+     5,
+     "Doctrine and Covenants 88:68",
+     "The Lord again asks His people to sanctify themselves so they may see His hand."
+    ],
+    [
+     13,
+     16,
+     "2 Kings 2:8",
+     "Elijah later divides the Jordan with his mantle and crosses on dry ground."
+    ]
+   ]
+  },
   "4": {
    "who": "The narrator; the Lord and Joshua.",
    "to": "The twelve men chosen from the tribes.",
    "where": "After crossing the Jordan, twelve stones are taken from the riverbed, one for each tribe, as a memorial at Gilgal."
+  },
+  "5": {
+   "who": "The narrator and the Lord, with a heavenly captain who appears to Joshua.",
+   "to": "Joshua and the new generation of Israel at Gilgal.",
+   "where": "Camped at Gilgal on the west bank of the Jordan, the generation born in the wilderness is circumcised, renewing the covenant sign their parents had neglected. The Lord says He has rolled away the reproach of Egypt. Israel keeps the Passover in the land for the first time, eats the produce of Canaan, and the manna stops after forty years. Near Jericho, Joshua meets a man with a drawn sword who calls himself captain of the Lord's host and tells him to remove his shoe, for the ground is holy.",
+   "expect": [
+    "Circumcision renewed for the generation born in the wilderness (verses 2 to 7).",
+    "Gilgal named for the rolling away of Egypt's reproach (verse 9).",
+    "The manna ceases once Israel eats the fruit of the land (verse 12).",
+    "Joshua told to take off his shoe on holy ground (verses 13 to 15)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "links": [
+    [
+     13,
+     15,
+     "Exodus 3:5",
+     "Moses was also told to remove his shoes at the burning bush because the ground was holy."
+    ],
+    [
+     12,
+     12,
+     "Exodus 16:35",
+     "The manna fed Israel forty years until they came to the borders of Canaan."
+    ],
+    [
+     2,
+     7,
+     "Deuteronomy 10:16",
+     "Moses had called Israel to circumcise their hearts as well as their bodies."
+    ],
+    [
+     1,
+     1,
+     "1 Nephi 17:32",
+     "Nephi recalls that after crossing the Jordan the Lord made Israel mighty to drive out the land's people."
+    ]
+   ]
+  },
+  "6": {
+   "who": "The Lord and Joshua, with the narrator telling the fall of Jericho.",
+   "to": "Israel's soldiers and priests, Jericho, and Rahab's household.",
+   "where": "Jericho is shut tight against Israel. The Lord gives an unusual battle plan: march around the city once a day for six days with seven priests blowing rams' horns before the ark, then seven times on the seventh day, and shout. The walls fall flat, and the city is devoted to destruction, with its metals given to the Lord's treasury. Rahab and her family are saved as the spies promised. Joshua then pronounces a curse on anyone who rebuilds Jericho, a curse fulfilled in the days of King Ahab.",
+   "expect": [
+    "The repeated number seven in priests, trumpets, days and circuits (verses 4 and 15).",
+    "Silence until Joshua gives the word to shout (verse 10).",
+    "Warning to keep away from the accursed things (verse 18).",
+    "Rahab and her whole household saved (verses 22 to 25)."
+   ],
+   "key": [
+    2,
+    4,
+    5,
+    16,
+    18,
+    20,
+    25,
+    26
+   ],
+   "links": [
+    [
+     20,
+     20,
+     "Hebrews 11:30",
+     "Hebrews says the walls of Jericho fell by faith after Israel circled them seven days."
+    ],
+    [
+     26,
+     26,
+     "1 Kings 16:34",
+     "Hiel rebuilt Jericho at the cost of his firstborn and youngest son, as Joshua foretold."
+    ],
+    [
+     22,
+     25,
+     "Hebrews 11:31",
+     "Rahab did not perish with the unbelievers because she received the spies in peace."
+    ],
+    [
+     17,
+     21,
+     "1 Nephi 17:33-35",
+     "Nephi explains that the land's people were driven out because they were ripe in iniquity."
+    ]
+   ]
+  },
+  "7": {
+   "who": "The narrator, Joshua and the Lord, with Achan's confession.",
+   "to": "Israel, and especially Achan of the tribe of Judah.",
+   "where": "After Jericho, a small force attacks Ai and is routed, and thirty-six Israelites die. Joshua tears his clothes and falls before the ark. The Lord reveals the cause: someone has taken from the devoted spoil of Jericho, breaking the covenant. By lot, tribe, clan, family and finally Achan are taken. He confesses he coveted a fine robe, silver and gold and hid them under his tent. Achan and his household are stoned in the Valley of Achor, which means trouble. One man's hidden sin had weakened the whole nation.",
+   "expect": [
+    "Joshua's anguished prayer after the defeat (verses 6 to 9).",
+    "Israel cannot stand before enemies while the accursed thing remains (verses 12 to 13).",
+    "Achan's confession: he saw, coveted, took and hid (verse 21).",
+    "A heap of stones in the Valley of Achor as a memorial (verse 26)."
+   ],
+   "key": [
+    1,
+    5,
+    11,
+    12,
+    13,
+    19,
+    21,
+    26
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "Joshua 22:20",
+     "Israel later recalls that Achan did not perish alone in his sin."
+    ],
+    [
+     1,
+     1,
+     "1 Chronicles 2:7",
+     "Achan is remembered as Achar, the troubler of Israel."
+    ],
+    [
+     26,
+     26,
+     "Hosea 2:15",
+     "Hosea promises that the valley of Achor will become a door of hope."
+    ],
+    [
+     21,
+     21,
+     "Helaman 13:18-19",
+     "Samuel the Lamanite warns that treasure hidden up in the earth, and not unto the Lord, brings a curse."
+    ],
+    [
+     1,
+     1,
+     "Acts 5:1-2",
+     "Ananias and Sapphira secretly kept back part of what was devoted, a similar betrayal."
+    ]
+   ]
+  },
+  "8": {
+   "who": "The Lord and Joshua, with the narrator describing Ai's fall and the covenant at Ebal.",
+   "to": "Israel's army, the king of Ai, and all the congregation.",
+   "where": "With Achan's sin removed, the Lord tells Joshua not to fear and to take Ai, this time allowing Israel to keep the spoil. Joshua sets an ambush behind the city, draws its defenders out by pretending to flee, and signals with his spear; the ambush takes and burns Ai. Then Joshua goes to Mount Ebal near Shechem, builds an altar of uncut stones, writes a copy of the law on stones, and reads every word of the blessings and cursings to all Israel, women, children and strangers included, as Moses had commanded.",
+   "expect": [
+    "The Lord's renewed word: fear not, neither be dismayed (verse 1).",
+    "Joshua holds out his spear until the victory is complete (verses 18 and 26).",
+    "An altar of whole stones on Mount Ebal (verses 30 to 31).",
+    "Not one word of Moses' law left unread (verses 34 to 35)."
+   ],
+   "key": [
+    1,
+    2,
+    18,
+    26,
+    30,
+    32,
+    34,
+    35
+   ],
+   "links": [
+    [
+     30,
+     35,
+     "Deuteronomy 27:2-8",
+     "Moses had commanded the plastered stones and the altar of uncut stones on Ebal."
+    ],
+    [
+     33,
+     34,
+     "Deuteronomy 11:29",
+     "The blessing was to be put on Gerizim and the curse on Ebal."
+    ],
+    [
+     29,
+     29,
+     "Deuteronomy 21:22-23",
+     "The king's body is taken down at sunset, as the law required."
+    ],
+    [
+     18,
+     18,
+     "Exodus 17:11",
+     "Like Moses holding up his hands against Amalek, Joshua's outstretched spear signals victory."
+    ]
+   ]
+  },
+  "9": {
+   "who": "The narrator, with the Gibeonites, Joshua and Israel's princes.",
+   "to": "The Gibeonites and the leaders of Israel.",
+   "where": "As the kings of Canaan band together against Israel, the people of Gibeon, a large city just north of Jerusalem, choose trickery instead. They arrive at Gilgal with worn sacks, patched sandals and moldy bread, claiming to come from a distant land, and ask for a treaty. Israel's leaders sample the food but do not ask counsel of the Lord, and they swear an oath of peace. Three days later the truth comes out. Bound by their oath, Israel spares Gibeon but makes its people woodcutters and water carriers for the altar.",
+   "expect": [
+    "The Gibeonites' elaborate disguise of age and distance (verses 4 to 5).",
+    "The leaders did not ask counsel at the mouth of the Lord (verse 14).",
+    "An oath sworn in the Lord's name is kept even after deception (verses 18 to 20).",
+    "The Gibeonites become servants for the house of God (verses 23 and 27)."
+   ],
+   "key": [
+    3,
+    4,
+    9,
+    14,
+    15,
+    19,
+    21,
+    27
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Alma 37:37",
+     "Alma counsels his son to counsel with the Lord in all his doings."
+    ],
+    [
+     15,
+     20,
+     "2 Samuel 21:1-2",
+     "When Saul broke this oath by killing Gibeonites, a famine came on Israel."
+    ],
+    [
+     6,
+     11,
+     "Deuteronomy 20:15",
+     "The law allowed peace only with far-off cities, which is why the Gibeonites claimed to be from far away."
+    ],
+    [
+     21,
+     27,
+     "Deuteronomy 29:11",
+     "Hewers of wood and drawers of water were already named among those in Israel's covenant."
+    ]
+   ]
+  },
+  "10": {
+   "who": "The narrator, Joshua and the Lord.",
+   "to": "Israel, the Gibeonites, and the five Amorite kings of the south.",
+   "where": "Alarmed that Gibeon has made peace with Israel, Adoni-zedek king of Jerusalem leads five Amorite kings against it. Gibeon calls for help, and Joshua marches all night from Gilgal. The Lord throws the enemy into panic and sends great hailstones, and at Joshua's word the sun and moon stand still until the battle is won, a day quoted from the lost book of Jasher. The five kings hide in a cave at Makkedah and are executed. Joshua then takes the southern cities one after another.",
+   "expect": [
+    "More enemies die from hailstones than by the sword (verse 11).",
+    "Sun, stand still upon Gibeon (verses 12 to 13).",
+    "No day like it, when the Lord heeded a man's voice (verse 14).",
+    "The Lord fought for Israel, a repeated theme (verses 14 and 42)."
+   ],
+   "key": [
+    6,
+    8,
+    11,
+    12,
+    13,
+    14,
+    25,
+    42
+   ],
+   "links": [
+    [
+     12,
+     14,
+     "Helaman 12:14-15",
+     "Mormon explains that at God's word the earth goes back so the sun appears to stand still."
+    ],
+    [
+     13,
+     13,
+     "2 Samuel 1:18",
+     "The book of Jasher is cited again for David's lament, another lost record."
+    ],
+    [
+     10,
+     11,
+     "Isaiah 28:21",
+     "Isaiah recalls the Lord's wrath in the valley of Gibeon as His strange work."
+    ],
+    [
+     25,
+     25,
+     "Deuteronomy 31:6",
+     "Joshua passes on to his captains the charge Moses gave: be strong and of good courage."
+    ]
+   ]
+  },
+  "11": {
+   "who": "The narrator, recording the northern campaign.",
+   "to": "Joshua, Israel, and Jabin king of Hazor with his allies.",
+   "where": "Jabin, king of Hazor, the chief city of northern Canaan, gathers a vast coalition with horses and chariots by the waters of Merom. The Lord tells Joshua not to fear, and Israel strikes suddenly and wins. Joshua hamstrings the horses, burns the chariots and burns Hazor. The chapter sums up a long war in which Joshua takes the whole land and removes the giant Anakim from the hill country, leaving only a few in Philistine cities such as Gath. It ends with the land at rest from war.",
+   "expect": [
+    "Horses hamstrung and chariots burned, perhaps so Israel would trust the Lord and not horses (verses 6 and 9).",
+    "Joshua left nothing undone of what the Lord commanded Moses (verse 15).",
+    "Only Gibeon made peace; the rest hardened their hearts (verses 19 to 20).",
+    "The Anakim remain only in Gaza, Gath and Ashdod (verse 22)."
+   ],
+   "key": [
+    4,
+    6,
+    10,
+    15,
+    19,
+    20,
+    22,
+    23
+   ],
+   "links": [
+    [
+     22,
+     22,
+     "1 Samuel 17:4",
+     "Goliath, the giant David faced, came from Gath, one of the cities where the Anakim remained."
+    ],
+    [
+     21,
+     22,
+     "Numbers 13:33",
+     "The Anakim were the giants who frightened the spies forty years before."
+    ],
+    [
+     20,
+     20,
+     "Deuteronomy 2:30",
+     "The Lord hardened the spirit of Sihon in the same way before Israel's victory."
+    ],
+    [
+     6,
+     9,
+     "Psalms 20:7",
+     "Some trust in chariots and horses, but Israel is to remember the name of the Lord."
+    ]
+   ]
+  },
+  "12": {
+   "who": "The narrator, listing the defeated kings.",
+   "to": "Israel, recalling the victories under Moses and Joshua.",
+   "where": "This chapter is a roll call of conquest. It first recalls the two kings Moses defeated east of the Jordan, Sihon of Heshbon and Og of Bashan, whose lands went to Reuben, Gad and half of Manasseh. It then lists thirty-one kings west of the Jordan whom Joshua defeated, from Jericho and Ai to Hazor, Megiddo and Tirzah, each counted as one. The list ties the chapters of battle together and prepares for the division of the land that fills the next part of the book.",
+   "expect": [
+    "Sihon and Og, the eastern kings, recalled first (verses 1 to 6).",
+    "The western campaigns summed up by region (verses 7 to 8).",
+    "A list of thirty-one kings, each marked one (verses 9 to 24)."
+   ],
+   "key": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10,
+    24
+   ],
+   "links": [
+    [
+     1,
+     6,
+     "Psalms 136:17-20",
+     "Israel's hymn praises God for slaying Sihon and Og, for His mercy endures forever."
+    ],
+    [
+     4,
+     6,
+     "Numbers 21:33-35",
+     "The account of Og's defeat at Edrei under Moses."
+    ],
+    [
+     10,
+     12,
+     "Joshua 10:23",
+     "The kings of Jerusalem, Hebron, Jarmuth, Lachish and Eglon were the five taken from the cave."
+    ],
+    [
+     7,
+     8,
+     "1 Nephi 17:32",
+     "Nephi summarizes how the Lord made Israel mighty to drive out the people of the land."
+    ]
+   ]
+  },
+  "13": {
+   "who": "The Lord speaking to the aged Joshua, then the narrator describing the eastern tribes' land.",
+   "to": "Joshua, and the tribes of Reuben, Gad and half of Manasseh.",
+   "where": "Joshua is now old, and much land is still unconquered, especially the Philistine coast and the north toward Lebanon. The Lord tells him to divide the land by lot anyway, trusting that He will drive out the rest. The chapter then records the territory Moses had already given east of the Jordan to Reuben, Gad and half of Manasseh, in the former kingdoms of Sihon and Og. Twice it notes that Levi received no land, because the Lord and His offerings were their inheritance.",
+   "expect": [
+    "Very much land remains to be possessed (verses 1 to 6).",
+    "Some peoples, the Geshurites and Maachathites, were never driven out (verse 13).",
+    "Levi's inheritance is the Lord Himself (verses 14 and 33).",
+    "Balaam the soothsayer is noted among the slain (verse 22)."
+   ],
+   "key": [
+    1,
+    6,
+    7,
+    8,
+    13,
+    14,
+    22,
+    33
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "Numbers 18:20",
+     "The Lord told Aaron He Himself would be his part and inheritance in Israel."
+    ],
+    [
+     22,
+     22,
+     "Numbers 31:8",
+     "Balaam was slain with the kings of Midian in Moses' day."
+    ],
+    [
+     1,
+     6,
+     "Judges 1:27-28",
+     "After Joshua, the tribes still failed to drive out many of the Canaanites."
+    ],
+    [
+     8,
+     12,
+     "Psalms 136:17-20",
+     "The lands of Sihon and Og are celebrated in Israel's song of thanks."
+    ]
+   ]
+  },
+  "14": {
+   "who": "The narrator, then Caleb speaking to Joshua.",
+   "to": "Joshua and the tribe of Judah at Gilgal.",
+   "where": "The division of the land west of the Jordan begins at Gilgal under Eleazar the priest, Joshua and the tribal heads, by lot as Moses commanded. Before Judah's lot is described, Caleb steps forward. Forty-five years earlier he and Joshua were the two faithful spies, and Moses promised him the land he had walked. Now eighty-five and as strong as ever, Caleb asks for the hill country where the giant Anakim lived, trusting the Lord to help him drive them out. Joshua blesses him and gives him Hebron.",
+   "expect": [
+    "The land divided by lot as the Lord commanded (verse 2).",
+    "Caleb wholly followed the Lord, a phrase repeated three times (verses 8, 9 and 14).",
+    "At eighty-five Caleb's strength is unchanged (verses 10 to 11).",
+    "Give me this mountain, a request of faith (verse 12)."
+   ],
+   "key": [
+    1,
+    2,
+    6,
+    8,
+    9,
+    11,
+    12,
+    14
+   ],
+   "links": [
+    [
+     6,
+     9,
+     "Numbers 14:24",
+     "The Lord promised Caleb the land because he had another spirit and followed Him fully."
+    ],
+    [
+     9,
+     9,
+     "Deuteronomy 1:36",
+     "Moses repeats the promise of land to Caleb, who wholly followed the Lord."
+    ],
+    [
+     12,
+     15,
+     "Numbers 13:33",
+     "The same giants that terrified the ten spies are the ones Caleb now asks to face."
+    ],
+    [
+     13,
+     15,
+     "Judges 1:10-15",
+     "Judges retells the taking of Hebron and Debir under Caleb."
+    ]
+   ]
+  },
+  "15": {
+   "who": "The narrator, recording Judah's inheritance.",
+   "to": "The tribe of Judah and Caleb's family.",
+   "where": "Judah receives the first and largest lot in the south, from the Dead Sea to the Mediterranean and from the wilderness of Zin up to the valley of Hinnom beside Jerusalem. In the middle of the boundary lists comes a short story: Caleb drives out the three sons of Anak from Hebron and offers his daughter Achsah to whoever takes Debir. Othniel, later Israel's first judge, wins her, and she asks her father for springs of water. The chapter lists over a hundred towns and ends noting that the Jebusites of Jerusalem remained.",
+   "expect": [
+    "Judah's borders traced on all four sides (verses 1 to 12).",
+    "Achsah boldly asks her father for a blessing of springs (verses 18 to 19).",
+    "Many later famous towns, such as Azekah, Lachish and En-gedi (verses 35, 39 and 62).",
+    "Jerusalem's Jebusites are not driven out (verse 63)."
+   ],
+   "key": [
+    1,
+    8,
+    13,
+    14,
+    16,
+    17,
+    19,
+    63
+   ],
+   "links": [
+    [
+     13,
+     19,
+     "Judges 1:10-15",
+     "Judges retells Caleb's conquest of Hebron and Debir and Achsah's request."
+    ],
+    [
+     17,
+     17,
+     "Judges 3:9",
+     "Othniel, who won Achsah, became the first judge to deliver Israel."
+    ],
+    [
+     63,
+     63,
+     "2 Samuel 5:6-7",
+     "David finally took Jerusalem from the Jebusites and made it the city of David."
+    ],
+    [
+     8,
+     8,
+     "Jeremiah 7:31",
+     "The valley of the son of Hinnom later became a place of child sacrifice."
+    ]
+   ]
+  },
+  "16": {
+   "who": "The narrator, recording the inheritance of Joseph's sons.",
+   "to": "The tribe of Ephraim, with its brother tribe Manasseh.",
+   "where": "The second major lot goes to the children of Joseph, in the fertile central hill country north of Benjamin, from the Jordan near Jericho to the sea. This chapter traces the outer border of Joseph and then the border of Ephraim, which includes some towns inside Manasseh's land. It ends on a note of failure: Ephraim did not drive out the Canaanites of Gezer but made them pay tribute. Ephraim would become the leading tribe of the northern kingdom, so much so that its name later stands for all of northern Israel.",
+   "expect": [
+    "Joseph's lot runs from the Jordan to the sea through Bethel (verses 1 to 3).",
+    "Ephraim and Manasseh, Joseph's two sons, both inherit (verse 4).",
+    "Ephraim's towns scattered within Manasseh (verse 9).",
+    "The Canaanites of Gezer stay as forced laborers (verse 10)."
+   ],
+   "key": [
+    1,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "links": [
+    [
+     4,
+     5,
+     "Genesis 48:19-20",
+     "Jacob blessed Ephraim above Manasseh, saying the younger would be greater."
+    ],
+    [
+     10,
+     10,
+     "1 Kings 9:16",
+     "Gezer remained Canaanite until Pharaoh took it and gave it to Solomon's wife."
+    ],
+    [
+     1,
+     4,
+     "2 Nephi 3:4-5",
+     "Lehi tells Joseph his family descends from Joseph, heirs to the covenants made with him."
+    ]
+   ]
+  },
+  "17": {
+   "who": "The narrator, with Zelophehad's daughters and the house of Joseph speaking to Joshua.",
+   "to": "The tribe of Manasseh and the house of Joseph.",
+   "where": "Manasseh's lot is described, with Machir's family already holding Gilead and Bashan east of the Jordan. The daughters of Zelophehad remind Eleazar and Joshua of the Lord's promise through Moses, and they receive land among their uncles. Manasseh, like Ephraim, fails to drive out the Canaanites of strong valley cities such as Megiddo and Beth-shean. When Joseph's tribes complain that their land is too small, Joshua tells them to clear the forested hill country and trust they can overcome even iron chariots.",
+   "expect": [
+    "Five daughters claim the inheritance promised them (verses 3 to 4).",
+    "The Canaanites would dwell in the land, and Manasseh could not remove them (verse 12).",
+    "Joseph's complaint and Joshua's challenge to clear the forest (verses 14 to 15).",
+    "Iron chariots are no excuse to give up (verse 18)."
+   ],
+   "key": [
+    1,
+    3,
+    4,
+    12,
+    13,
+    14,
+    17,
+    18
+   ],
+   "links": [
+    [
+     3,
+     4,
+     "Numbers 27:1-7",
+     "Moses brought the daughters' case to the Lord, who said they spoke right."
+    ],
+    [
+     1,
+     2,
+     "Alma 10:3",
+     "Amulek traces Lehi's family to Manasseh, son of Joseph."
+    ],
+    [
+     11,
+     13,
+     "Judges 1:27-28",
+     "Judges repeats that Manasseh did not drive out the people of Beth-shean, Taanach and Megiddo."
+    ],
+    [
+     16,
+     18,
+     "Judges 1:19",
+     "Judah too could not drive out the valley people because of their iron chariots."
+    ]
+   ]
+  },
+  "18": {
+   "who": "The narrator and Joshua.",
+   "to": "The seven tribes still without land, especially Benjamin.",
+   "where": "Israel gathers at Shiloh, in Ephraim's hill country, and sets up the tabernacle there, where it will stay through the days of the judges until Samuel's youth. Seven tribes still have no inheritance, and Joshua rebukes them for being slack. He sends three men from each tribe to survey the land and write it down in seven parts, then casts lots before the Lord. The first lot goes to Benjamin, a narrow strip between Judah and Ephraim that includes Jericho, Bethel, Gibeon and Jerusalem.",
+   "expect": [
+    "The tabernacle set up at Shiloh (verse 1).",
+    "How long will you be slack to possess the land? (verse 3).",
+    "Surveyors write the land into a book in seven parts (verses 4 to 9).",
+    "Levi's inheritance is the priesthood of the Lord (verse 7)."
+   ],
+   "key": [
+    1,
+    3,
+    6,
+    7,
+    9,
+    10,
+    11,
+    28
+   ],
+   "links": [
+    [
+     1,
+     1,
+     "1 Samuel 1:3",
+     "Elkanah's family worshipped yearly at the tabernacle in Shiloh in Samuel's day."
+    ],
+    [
+     1,
+     1,
+     "Jeremiah 7:12",
+     "Jeremiah later points to the ruins of Shiloh as a warning to Jerusalem."
+    ],
+    [
+     3,
+     3,
+     "Doctrine and Covenants 58:27",
+     "The Lord asks His people to be anxiously engaged in a good cause of their own free will."
+    ],
+    [
+     7,
+     7,
+     "Numbers 18:20",
+     "The Lord Himself is the portion and inheritance of the priests."
+    ]
+   ]
+  },
+  "19": {
+   "who": "The narrator, recording the last six lots.",
+   "to": "The tribes of Simeon, Zebulun, Issachar, Asher, Naphtali and Dan, and Joshua himself.",
+   "where": "The lots at Shiloh continue. Simeon receives towns inside Judah's large territory, so that Simeon later blends into Judah. Zebulun, Issachar, Asher and Naphtali receive the north, around the Sea of Galilee, the Jezreel valley and the coast near Tyre. Dan's land near the coast proves too small, and part of the tribe moves north and seizes Leshem. Last of all, the people give Joshua the town he asks for, Timnath-serah in Ephraim. The division of the land is finished before the Lord at Shiloh.",
+   "expect": [
+    "Simeon's inheritance lies within Judah (verses 1 and 9).",
+    "Zebulun and Naphtali in Galilee, a region later honored by Jesus' ministry (verses 10 to 16 and 32 to 39).",
+    "Dan moves north and renames Leshem (verse 47).",
+    "Joshua receives his own city last (verses 49 to 50)."
+   ],
+   "key": [
+    1,
+    9,
+    10,
+    32,
+    47,
+    49,
+    50,
+    51
+   ],
+   "links": [
+    [
+     1,
+     9,
+     "Genesis 49:7",
+     "Jacob foretold that Simeon would be divided and scattered in Israel."
+    ],
+    [
+     47,
+     47,
+     "Judges 18:27-29",
+     "Judges tells the full story of Dan's conquest of Laish, renamed Dan."
+    ],
+    [
+     10,
+     39,
+     "Matthew 4:13-15",
+     "Jesus dwelt in Capernaum in the borders of Zebulun and Naphtali, fulfilling Isaiah."
+    ],
+    [
+     49,
+     50,
+     "Joshua 24:30",
+     "Joshua was later buried in his inheritance at Timnath-serah."
+    ]
+   ]
+  },
+  "20": {
+   "who": "The Lord, speaking to Joshua.",
+   "to": "The children of Israel and the strangers among them.",
+   "where": "With the land divided, the Lord tells Joshua to appoint the cities of refuge that Moses had commanded. A person who kills someone unintentionally can flee to one, state the case to the elders at the gate, and live there safe from the avenger of blood until a trial and until the death of the high priest. Six cities are named, three west of the Jordan (Kedesh, Shechem and Hebron) and three east (Bezer, Ramoth and Golan), spread so that refuge is within reach from anywhere in Israel.",
+   "expect": [
+    "Refuge is for those who kill unawares and unwittingly (verse 3).",
+    "The elders at the gate hear the case and receive the person (verse 4).",
+    "Release comes at the death of the high priest (verse 6).",
+    "Refuge is open to the stranger as well as the Israelite (verse 9)."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "links": [
+    [
+     1,
+     9,
+     "Deuteronomy 19:2-7",
+     "Moses had commanded the three cities and explained who could flee there."
+    ],
+    [
+     6,
+     6,
+     "Numbers 35:25",
+     "The slayer stays in the city of refuge until the anointed high priest dies."
+    ],
+    [
+     3,
+     3,
+     "Hebrews 6:18",
+     "Hebrews speaks of believers who have fled for refuge to lay hold on the hope set before them."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 115:6",
+     "The Lord calls the stakes of Zion a defense and a refuge from the storm."
+    ]
+   ]
+  },
+  "21": {
+   "who": "The narrator, with the heads of the Levites.",
+   "to": "The Levites and the tribes who give them cities.",
+   "where": "At Shiloh the Levite leaders remind Eleazar and Joshua that Moses commanded cities for them. By lot the families of Kohath, Gershon and Merari receive forty-eight cities with pasture lands scattered through every tribe, so that teachers of the law live among all Israel. The priests, sons of Aaron, receive thirteen cities in Judah, Simeon and Benjamin, including Hebron and Anathoth. The chapter closes the whole division with a joyful summary: the Lord gave the land and rest, and not one of His good promises failed.",
+   "expect": [
+    "Levite cities spread through all the tribes (verses 4 to 7).",
+    "Hebron given to the priests, while Caleb keeps its fields (verses 11 to 13).",
+    "Forty-eight cities in all (verse 41).",
+    "Not one good thing the Lord had promised failed (verses 43 to 45)."
+   ],
+   "key": [
+    2,
+    3,
+    8,
+    13,
+    41,
+    43,
+    44,
+    45
+   ],
+   "links": [
+    [
+     41,
+     41,
+     "Numbers 35:7",
+     "Moses commanded that the Levites receive forty-eight cities with their suburbs."
+    ],
+    [
+     45,
+     45,
+     "1 Kings 8:56",
+     "Solomon blesses the Lord because not one word of His good promise had failed."
+    ],
+    [
+     43,
+     45,
+     "Doctrine and Covenants 1:38",
+     "The Lord declares that His word shall all be fulfilled, by His voice or His servants'."
+    ],
+    [
+     18,
+     18,
+     "Jeremiah 1:1",
+     "Jeremiah came from the priests of Anathoth, one of these priestly cities."
+    ],
+    [
+     11,
+     13,
+     "1 Chronicles 6:55-57",
+     "Chronicles repeats the gift of Hebron to the priests and its fields to Caleb."
+    ]
+   ]
+  },
+  "22": {
+   "who": "Joshua, Phinehas the priest and the eastern tribes.",
+   "to": "Reuben, Gad and half of Manasseh, and the rest of Israel.",
+   "where": "Their duty done, the eastern tribes are sent home by Joshua with praise and a charge to love and serve the Lord. On the way they build a large altar by the Jordan. The other tribes, fearing rebellion like the sin at Peor or Achan's trespass, gather to make war, but first send Phinehas and ten leaders to ask why. The eastern tribes explain that the altar is not for sacrifice but a witness, so their children will never be told they have no part in the Lord. War is averted, and the altar is named Ed, witness.",
+   "expect": [
+    "Joshua's charge to love the Lord, walk in His ways and cleave to Him (verse 5).",
+    "Memories of Peor and Achan fuel the alarm (verses 17 and 20).",
+    "The altar is a witness for future children, not for sacrifice (verses 24 to 28).",
+    "A hasty conflict resolved by honest talk (verses 30 to 33)."
+   ],
+   "key": [
+    2,
+    5,
+    10,
+    16,
+    20,
+    27,
+    31,
+    34
+   ],
+   "links": [
+    [
+     17,
+     17,
+     "Numbers 25:3",
+     "At Peor Israel joined themselves to Baal and the Lord's anger was kindled."
+    ],
+    [
+     20,
+     20,
+     "Joshua 7:1",
+     "Achan's trespass in the accursed thing brought wrath on all Israel."
+    ],
+    [
+     26,
+     28,
+     "Genesis 31:48",
+     "Laban and Jacob raised a heap of stones as a witness between them."
+    ],
+    [
+     30,
+     33,
+     "Alma 61:9",
+     "Pahoran answers Moroni's harsh accusation without anger, and unity is preserved."
+    ]
+   ]
+  },
+  "23": {
+   "who": "Joshua, old and near death.",
+   "to": "All Israel, with its elders, heads, judges and officers.",
+   "where": "A long time after the land has rest, the aged Joshua gathers Israel's leaders for a farewell address, probably at Shechem or Shiloh. He reminds them that the Lord fought for them and will drive out the nations that remain, if they keep the law, avoid the remaining nations' gods, and do not intermarry with them. Otherwise those nations will become snares and thorns. Joshua says he is going the way of all the earth and testifies that not one of the Lord's promises has failed, warning that His threatened judgments are just as sure.",
+   "expect": [
+    "Turn not aside to the right hand or to the left (verse 6).",
+    "One man of Israel shall chase a thousand (verse 10).",
+    "Remaining nations will become snares, traps and thorns (verses 12 to 13).",
+    "Not one thing has failed of all the Lord's good promises (verse 14)."
+   ],
+   "key": [
+    3,
+    6,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16
+   ],
+   "links": [
+    [
+     14,
+     14,
+     "2 Nephi 1:14",
+     "Lehi too tells his sons he will soon go the way of all the earth."
+    ],
+    [
+     14,
+     14,
+     "1 Kings 2:2",
+     "David uses the same words in his final charge to Solomon."
+    ],
+    [
+     10,
+     10,
+     "Leviticus 26:8",
+     "The covenant promised that a few of Israel would put many enemies to flight."
+    ],
+    [
+     12,
+     13,
+     "Judges 2:3",
+     "The Lord later says the nations will be thorns in Israel's sides, as Joshua warned."
+    ]
+   ]
+  },
+  "24": {
+   "who": "Joshua, speaking for the Lord, and the people answering.",
+   "to": "All the tribes of Israel gathered at Shechem.",
+   "where": "At Shechem, where Abraham first built an altar in Canaan, Joshua gathers the tribes for a final covenant. Speaking for the Lord, he retells Israel's history from Terah's idolatry beyond the river through the Exodus and conquest, stressing that the land was a gift they did not earn. He then calls them to choose whom they will serve, declaring that he and his house will serve the Lord. The people promise three times, Joshua writes the covenant and sets up a stone witness. The book ends with three burials: Joshua, Joseph's bones and Eleazar.",
+   "expect": [
+    "Abraham's fathers served other gods beyond the river (verse 2).",
+    "A land you did not labor for, and cities you did not build (verse 13).",
+    "Choose you this day whom ye will serve (verse 15).",
+    "A great stone set up as a witness that heard the Lord's words (verses 26 to 27)."
+   ],
+   "key": [
+    2,
+    3,
+    13,
+    14,
+    15,
+    22,
+    24,
+    31
+   ],
+   "links": [
+    [
+     15,
+     15,
+     "Alma 30:8",
+     "The Book of Mormon quotes this call to choose this day whom ye will serve."
+    ],
+    [
+     2,
+     2,
+     "Abraham 1:5-6",
+     "Abraham records that his fathers turned to worship the gods of the heathen."
+    ],
+    [
+     32,
+     32,
+     "Genesis 50:25",
+     "Joseph made Israel swear to carry his bones up from Egypt, a promise kept here."
+    ],
+    [
+     31,
+     31,
+     "Judges 2:7",
+     "Judges repeats that Israel served the Lord all the days of Joshua and the elders after him."
+    ],
+    [
+     25,
+     25,
+     "Mosiah 5:5",
+     "King Benjamin's people likewise covenant to do God's will all their days."
+    ]
+   ]
   }
  },
  "insights": {},
  "podcasts": {
   "episodes": [],
   "items": {}
- },
- "updated": "2026-12-02"
+ }
 }
