@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "2 Kings",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "The story of the divided kingdoms to their end: Elisha's miracles, Israel's exile to Assyria, Judah's good and evil kings, and Jerusalem's fall to Babylon.",
   "facts": [
@@ -1272,7 +1272,17 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "2 Kings 5": [
+   {
+    "text": "Autumn Dickson groups Naaman's cleansing in the Jordan (verse 14) with the brass serpent, the tree cast into the bitter waters of Marah and Elisha's salt in Jericho's spring: in each case the healing came from the Lord, not from the ordinary thing He used. She takes hope that He can likewise work through imperfect people.",
+    "title": "Come, Follow Me with FAIR: Christmas, Part 2",
+    "author": "Autumn Dickson",
+    "source": "Come, Follow Me with FAIR",
+    "url": "https://www.fairlatterdaysaints.org/blog/2026/12/24/come-follow-me-with-fair-christmas-part-2-autumn-dickson-2"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

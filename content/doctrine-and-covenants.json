@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Doctrine and Covenants",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "A collection of modern revelations, most given through Joseph Smith, that guided the restored Church of Jesus Christ as it was organized, gathered its people and built temples.",
   "facts": [
@@ -5493,7 +5493,7 @@
   "121": {
    "who": "Joseph Smith, writing a prayer and the Lord's answer within a longer letter from prison.",
    "to": "The Church, especially Bishop Edward Partridge and the scattered Saints in Illinois.",
-   "where": "Liberty Jail, Clay County, Missouri, March 20, 1839. Joseph and companions had been held through the winter in a cold, dark cell while the Saints were driven from Missouri. The section opens with a raw cry asking where God is, and the Lord answers that the affliction will be but a small moment. It moves on to knowledge yet to be revealed, then to why many are called but few chosen, and ends with the gentle, persuasive way priesthood power must be used. Some of the best loved counsel in modern scripture came out of this low place.",
+   "where": "Liberty Jail, Clay County, Missouri, from a letter Joseph wrote over several days beginning March 20, 1839. Joseph and companions had been held through the winter in a cold, dark cell while the Saints were driven from Missouri. The section opens with a raw cry asking where God is, and the Lord answers that the affliction will be but a small moment. It moves on to knowledge yet to be revealed, then to why many are called but few chosen, and ends with the gentle, persuasive way priesthood power must be used. Some of the best loved counsel in modern scripture came out of this low place.",
    "expect": [
     "An honest prayer asking how long the Saints must suffer (verses 1 to 6).",
     "The Lord's tender answer: a small moment, and exaltation if endured well (verses 7 to 8).",
@@ -6364,7 +6364,72 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Doctrine and Covenants 76": [
+   {
+    "text": "J. B. Haws weighs the claim that Emanuel Swedenborg's writings shaped this vision and concludes the Bible is the better explanation. He notes that the vision grew out of John 5:29 (verses 15 to 19), echoes Paul's sun, moon and stars in 1 Corinthians 15:40 to 42, and borrows phrases like church of the Firstborn from Hebrews 12:23, none of which Swedenborg used. He also points out that the word telestial never appears in Swedenborg.",
+    "title": "Joseph Smith, Emanuel Swedenborg, and Section 76: Importance of the Bible in Latter-day Revelation",
+    "author": "J. B. Haws",
+    "source": "Religious Studies Center, The Doctrine and Covenants: Revelations in Context (2008)",
+    "url": "https://rsc.byu.edu/doctrine-covenants-revelations-context/joseph-smith-emanuel-swedenborg-section-76-importance-bible-latter-day-revelation"
+   },
+   {
+    "text": "Shon D. Hopkin reads section 76 as teaching that salvation itself comes only by Christ's grace, while the degree of glory reflects works that His grace makes possible (verses 42 to 43 and 111). He argues this nearly universal salvation, with only the sons of perdition left unredeemed, turns the usual heaven or hell divide on its head, and he contrasts the innumerable telestial heirs of verse 109 with the few who find the narrow way in Matthew 7:14.",
+    "title": "Salvation by Grace, Rewards of Degree by Works: The Soteriology of Doctrine and Covenants 76",
+    "author": "Shon D. Hopkin",
+    "source": "Religious Studies Center, Let Us Reason Together (2016)",
+    "url": "https://rsc.byu.edu/let-us-reason-together/salvation-grace-rewards-degree-works"
+   }
+  ],
+  "Doctrine and Covenants 88": [
+   {
+    "text": "Scripture Central explains that Joseph Smith sent this revelation to W. W. Phelps in Missouri on January 11, 1833, calling it an olive leaf plucked from the Tree of Paradise, a message of peace. The KnoWhy notes historians' view that the name fits a call for unity and healing with the Missouri leaders, and recalls the olive leaf Noah's dove brought back in Genesis 8:11 as a sign that the flood was receding.",
+    "title": "Why Is Doctrine and Covenants 88 Called the Olive Leaf?",
+    "author": "Scripture Central",
+    "source": "KnoWhy #805",
+    "url": "https://scripturecentral.org/knowhy/why-is-doctrine-and-covenants-88-called-the-olive-leaf"
+   },
+   {
+    "text": "Samuel Morris Brown argues that the light of Christ passages in verses 6 to 13 reread the prologue of John, where Christ is the true Light that lighteth every man (John 1:9). He points to verse 50, where the Lord says I am the true light that is in you, and observes that verse 13 places God in the bosom of eternity, a picture of light filling all things and governing them as the power of God.",
+    "title": "The (True) Light of Christ in Joseph Smith's Revelations",
+    "author": "Samuel Morris Brown",
+    "source": "Religious Studies Center, How and What You Worship (2022)",
+    "url": "https://rsc.byu.edu/how-what-you-worship/true-light-christ-joseph-smiths-revelations"
+   }
+  ],
+  "Doctrine and Covenants 121": [
+   {
+    "text": "Ryan J. Wessel notes that sections 121 to 123 are excerpts, about a third of a roughly 7,450 word letter Joseph dictated in Liberty Jail in March 1839, selected by Orson Pratt for the 1876 edition. Verses 1 to 33 come from the first part and verse 34 onward from a part dictated days later. He shows that the surrounding text explains phrases like if you do these things in verse 26, which points back to a plea for honesty, sobriety and meekness left out of the canon.",
+    "title": "The Textual Context of Doctrine and Covenants 121-23",
+    "author": "Ryan J. Wessel",
+    "source": "Religious Educator 13, no. 1 (2012)",
+    "url": "https://rsc.byu.edu/vol-13-no-1-2012/textual-context-doctrine-covenants-121-23"
+   },
+   {
+    "text": "Scripture Central reads the opening cry, O God, where art thou (verse 1), within a letter that did much more than lament: Joseph also kept the scattered Saints connected, recounted a failed escape, warned against secret bands like the Danites, and pointed the Saints toward new homes in Illinois and Iowa. It notes that Joseph told the Saints persecution would bind their hearts together, and that only excerpts of this long letter became sections 121 to 123.",
+    "title": "Why Did Joseph Write His Famous Letter from Liberty Jail?",
+    "author": "Scripture Central",
+    "source": "KnoWhy #621",
+    "url": "https://scripturecentral.org/knowhy/why-did-joseph-write-his-famous-letter-from-liberty-jail"
+   }
+  ],
+  "Doctrine and Covenants 138": [
+   {
+    "text": "George S. Tate reads this vision against three settings: Joseph F. Smith's grief after his son Hyrum Mack died in January 1918 and Hyrum's widow Ida in September, the millions lost in the First World War, and the 1918 influenza. He argues that the vision's hosts of the dead (verses 11 and 18), its picture of the righteous dead continuing their labors (verse 57), and its promise of bodies restored spoke directly to a grieving world.",
+    "title": "The Great World of the Spirits of the Dead: Death, the Great War, and the 1918 Influenza Pandemic as Context for Doctrine and Covenants 138",
+    "author": "George S. Tate",
+    "source": "BYU Studies 46:1",
+    "url": "https://byustudies.byu.edu/article/the-great-world-of-the-spirits-of-the-dead-death-the-great-war-and-the-1918-influenza-pandemic-as-context-for-doctrine-and-covenants-138"
+   },
+   {
+    "text": "Scripture Central notes that President Smith, ill for months, dictated the vision to his son Joseph Fielding Smith after October 1918 conference; it was accepted by the First Presidency and the Twelve, and he died about six weeks later. The KnoWhy observes that seeing his martyred father Hyrum among the noble and great (verse 53) would have been deeply personal, and that the vision was canonized in 1976 and moved into the Doctrine and Covenants in 1981.",
+    "title": "Why Did the Lord Show Joseph F. Smith a Vision of the Salvation of the Dead?",
+    "author": "Scripture Central",
+    "source": "KnoWhy #827",
+    "url": "https://scripturecentral.org/knowhy/why-did-the-lord-show-joseph-f-smith-a-vision-of-the-salvation-of-the-dead"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

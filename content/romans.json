@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Romans",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "Paul's fullest explanation of the gospel: all have sinned, and all may be made right with God through faith in Jesus Christ and His grace.",
   "facts": [
@@ -911,9 +911,60 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Romans 8": [
+   {
+    "text": "Elder Tad R. Callister reads heirs of God, and joint-heirs with Christ (verses 16 to 17) as a statement of our literal identity as God's spirit children, pairing it with Acts 17:28 to 29 and Hebrews 12:9. He takes joint heirs to mean sharing in all that Christ Himself will share, not a lesser inheritance.",
+    "title": "Our Identity and Our Destiny",
+    "author": "Tad R. Callister",
+    "source": "Religious Educator 14, no. 1 (2013)",
+    "url": "https://rsc.byu.edu/vol-14-no-1-2013/our-identity-our-destiny"
+   },
+   {
+    "text": "Clyde J. Williams notes that the Joseph Smith Translation changes subject to vanity in verse 20 to subject to tribulation. He argues Paul would not have spoken of God approving vanity, while afflictions, unlike vanity, can refine believers.",
+    "title": "The JST and the New Testament Epistles",
+    "author": "Clyde J. Williams",
+    "source": "Religious Studies Center, The Joseph Smith Translation (1985)",
+    "url": "https://rsc.byu.edu/joseph-smith-translation/jst-new-testament-epistles"
+   }
+  ]
+ },
  "podcasts": {
-  "episodes": [],
-  "items": {}
+  "episodes": [
+   {
+    "podcast": "Follow Him",
+    "title": "New Testament: EPISODE 34 - Romans 7-16 - Favorites",
+    "guest": "Hosts Hank Smith and John Bytheway",
+    "url": "https://followhim.co/show-note/2-30/"
+   }
+  ],
+  "items": {
+   "Romans 8": [
+    [
+     26,
+     26,
+     "When we do not know what to pray for, the Spirit helps our weakness, so an imperfect prayer still opens us to being taught and healed.",
+     "John Bytheway",
+     0,
+     "0:24"
+    ],
+    [
+     28,
+     28,
+     "God is skilled at making hard things work together for good for those who love Him.",
+     "John Bytheway",
+     0,
+     "2:46"
+    ],
+    [
+     35,
+     35,
+     "Nothing separates us from Christ's love, so no one is too unworthy to pray.",
+     "Hank Smith",
+     0,
+     "2:54"
+    ]
+   ]
+  }
  }
 }

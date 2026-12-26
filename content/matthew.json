@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Matthew",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "The Gospel that shows Jesus as the promised King and Messiah, fulfilling the law and the prophets.",
   "facts": [
@@ -1465,6 +1465,13 @@
     "author": "FAIR",
     "source": "FAIR Come, Follow Me 2027",
     "url": "https://www.fairlatterdaysaints.org/come-follow-me-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Jonn Claybaugh contrasts Matthew's genealogy, which follows the royal line through Solomon (verses 6 to 7) and skips some kings, with Luke's, which runs through David's son Nathan (Luke 3:31). Some scholars think Matthew gives Joseph's line and Luke gives Mary's, but Claybaugh notes that not all agree, and that the meaning of Matthew's three sets of fourteen (verse 17) is uncertain.",
+    "title": "Come, Follow Me: New Testament Study and Teaching Helps (2027), December 28 to January 3, Matthew 1; Luke 1",
+    "author": "Jonn Claybaugh",
+    "source": "Interpreter Foundation",
+    "url": "https://interpreterfoundation.org/new-testament-study-and-teaching-helps-2027-matthew-1-luke-1"
    }
   ],
   "Matthew 2": [
@@ -1474,6 +1481,31 @@
     "author": "FAIR",
     "source": "FAIR Come, Follow Me 2027",
     "url": "https://www.fairlatterdaysaints.org/scripture-study-resources/new-testament/week-2-we-have-come-to-worship-him"
+   }
+  ],
+  "Matthew 3": [
+   {
+    "text": "John W. Welch connects Jesus's words about fulfilling all righteousness (verse 15) with Nephi's explanation in 2 Nephi 31:4-11, which treats the phrase as full obedience to the Father and gives several reasons why the sinless Son was baptized.",
+    "title": "Matthew 1-4",
+    "author": "John W. Welch",
+    "source": "Scripture Central, New Testament Minute: Matthew",
+    "url": "https://scripturecentral.org/archive/books/book-chapter/matthew-1-4"
+   },
+   {
+    "text": "Welch observes that Matthew gives the Father's words in the third person (\"This is my beloved Son,\" verse 17), while Mark and Luke have the Father speak to Jesus directly, which makes Matthew's version a public witness to John and the onlookers. He also points to Joseph Smith Translation changes, such as John openly saying he is the one Isaiah foretold (verse 3).",
+    "title": "Matthew 1-4",
+    "author": "John W. Welch",
+    "source": "Scripture Central, New Testament Minute: Matthew",
+    "url": "https://scripturecentral.org/archive/books/book-chapter/matthew-1-4"
+   }
+  ],
+  "Matthew 5": [
+   {
+    "text": "Alexia Kay reads \"Ye are the light of the world\" (verse 14) alongside Jesus's words \"I am the light of the world\" in John 8:12: disciples first receive His light and then let it shine. She argues that verse 16 does not wait for us to be extraordinary or thriving, because the light we share is His.",
+    "title": "Christlike Light",
+    "author": "Alexia Kay",
+    "source": "FAIR blog",
+    "url": "https://www.fairlatterdaysaints.org/blog/2026/12/24/christlike-light"
    }
   ]
  },
@@ -1496,6 +1528,18 @@
     "title": "New Testament: Episode 03 - Matthew 2; Luke 2 - Part 2",
     "guest": "Dr. Bradley R. Wilcox, associate professor of Ancient Scripture at BYU and member of the Young Men General Presidency",
     "url": "https://followhim.co/show-note/new-testament-episode-03-matthew-2-luke-2-part-2/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "New Testament: Episode 05 - Matthew 3; Mark 1; Luke 3 - Part 1",
+    "guest": "Dr. Shon Hopkin",
+    "url": "https://followhim.co/show-note/new-testament-episode-05-matthew-3-mark-1-luke-3-part-1/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "New Testament: Episode 05 - Matthew 3; Mark 1; Luke 3 - Part 2",
+    "guest": "Dr. Shon Hopkin",
+    "url": "https://followhim.co/show-note/new-testament-episode-05-matthew-3-mark-1-luke-3-part-2/"
    }
   ],
   "items": {
@@ -1605,6 +1649,48 @@
      "Bradley R. Wilcox",
      2,
      "05:36"
+    ]
+   ],
+   "Matthew 3": [
+    [
+     1,
+     2,
+     "Dr. Hopkin explains that the Greek word behind \"repent\" means a change of mind, and frames repentance as hopeful, joyful change rather than shame.",
+     "Shon Hopkin",
+     3,
+     "39:57"
+    ],
+    [
+     3,
+     4,
+     "John's clothing and diet: locusts were acceptable food under the law, and John's look recalls Elijah. The panel discusses Elias as a forerunner who prepares the way.",
+     "Shon Hopkin",
+     3,
+     "50:12"
+    ],
+    [
+     7,
+     10,
+     "John tells the Pharisees and Sadducees that descent from Abraham will not save them, since God can raise children from stones. Dr. Hopkin contrasts lineage with discipleship.",
+     "Shon Hopkin",
+     4,
+     "09:57"
+    ],
+    [
+     13,
+     15,
+     "Why was the sinless Jesus baptized? The panel reads \"fulfil all righteousness\" as Jesus's submission to the Father's will.",
+     "Shon Hopkin",
+     4,
+     "20:19"
+    ],
+    [
+     16,
+     17,
+     "The dove and the Father's voice: Dr. Hopkin links the dove to Noah's flood and to Jonah, whose name means dove, and the panel notes all three members of the Godhead are present.",
+     "Shon Hopkin",
+     4,
+     "42:08"
     ]
    ]
   }

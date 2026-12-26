@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Mark",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "The shortest, fastest moving Gospel: Jesus as the Son of God who serves, heals and gives His life.",
   "facts": [
@@ -855,7 +855,24 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Mark 1": [
+   {
+    "text": "Julie M. Smith notes that Mark 1:1 has no verb and no article in Greek, so it may work as a heading for the whole book. \"Beginning\" could mean a starting point in time, the basics of the good news, or a pattern for readers to follow.",
+    "title": "Beginnings (Mark 1)",
+    "author": "Julie M. Smith",
+    "source": "BYU Studies, BYU New Testament Commentary: The Gospel according to Mark",
+    "url": "https://byustudies.byu.edu/online-book/the-gospel-according-to-mark/beginnings-chapter-1-106"
+   },
+   {
+    "text": "Smith argues that \"opened\" is too gentle for the Greek verb in verse 10, which means the heavens were torn apart. Mark uses the same verb when the temple veil is torn at Jesus's death (Mark 15:38), so she suggests reading his death in light of his baptism.",
+    "title": "Beginnings (Mark 1)",
+    "author": "Julie M. Smith",
+    "source": "BYU Studies, BYU New Testament Commentary: The Gospel according to Mark",
+    "url": "https://byustudies.byu.edu/online-book/the-gospel-according-to-mark/beginnings-chapter-1-106"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Isaiah",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "The prophet Jesus and the Nephites quote most: judgment and hope for Israel, a suffering Servant, and a Redeemer who gathers His people.",
   "facts": [
@@ -2541,7 +2541,7 @@
   "53": {
    "who": "Isaiah, speaking for a people who come to recognize the suffering Servant.",
    "to": "All who need redemption; Latter-day Saints, with Abinadi and the New Testament, read it as a prophecy of Jesus Christ.",
-   "where": "Likely addressed to the exiles about 540 BC, this is the fourth and greatest Servant Song, which begins at Isaiah 52:13. The speakers confess that they misjudged the Servant: he grew up like a fragile shoot in dry ground, was despised and rejected, and they thought God was punishing him. In truth he carried their griefs, was wounded for their sins, and went silently like a lamb to the slaughter. He died among the wicked and was buried with the rich, yet he will see his seed and justify many. Abinadi quoted the whole chapter to King Noah's priests (Mosiah 14) and explained it as the Atonement of Christ.",
+   "where": "This is the fourth and greatest Servant Song, which begins at Isaiah 52:13. The speakers confess that they misjudged the Servant: he grew up like a fragile shoot in dry ground, was despised and rejected, and they thought God was punishing him. In truth he carried their griefs, was wounded for their sins, and went silently like a lamb to the slaughter. He died among the wicked and was buried with the rich, yet he will see his seed and justify many. Many scholars date chapters 40 to 55 to the exile, while others date much of it to Isaiah's own day, and the Book of Mormon shows these words were already on the brass plates before 600 BC. Abinadi quoted the whole chapter to King Noah's priests (Mosiah 14) and explained it as the Atonement of Christ.",
    "expect": [
     "Despised and rejected of men, a man of sorrows, acquainted with grief (verse 3).",
     "Wounded for our transgressions, and with his stripes we are healed (verses 4 and 5).",
@@ -3282,6 +3282,22 @@
     "author": "Neal Rappleye",
     "source": "Scripture Central (blog)",
     "url": "https://scripturecentral.org/blog/swallowing-up-death-in-isaiah-1-corinthians-and-the-book-of-mormon"
+   }
+  ],
+  "Isaiah 53": [
+   {
+    "text": "Shon D. Hopkin compares this chapter with Abinadi's quotation in Mosiah 14 and finds the Nephite text turns several singular words plural: iniquities in verse 6, transgressions in verse 8 and sins in verse 12. He argues this stresses that the Servant bore specific, personal sins, and that Abinadi's no evil in place of no violence (verse 9) fits a Hebrew word that can carry both meanings.",
+    "title": "Isaiah 52-53 and Mosiah 13-14",
+    "author": "Shon D. Hopkin",
+    "source": "Religious Studies Center, Abinadi: He Came Among Them in Disguise (2018)",
+    "url": "https://rsc.byu.edu/abinadi/isaiah-52-53-mosiah-13-14"
+   },
+   {
+    "text": "Scripture Central notes that ancient Jewish Aramaic paraphrases, the targums, also read this Servant song as messianic, so Christians were not alone in that view. Drawing on Margaret Barker, it suggests the song may echo King Hezekiah's near death and recovery around 701 BC, with Christ as the complete fulfillment, and observes that the Book of Mormon places the chapter on the brass plates before the exile.",
+    "title": "Why Did Isaiah Prophesy of a Suffering Messiah?",
+    "author": "Scripture Central",
+    "source": "KnoWhy #648",
+    "url": "https://scripturecentral.org/knowhy/why-did-isaiah-prophesy-of-a-suffering-messiah"
    }
   ]
  },

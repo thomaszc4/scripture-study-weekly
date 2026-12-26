@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Hebrews",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "A sermon in letter form showing that Jesus Christ is greater than angels, Moses and the Levitical priesthood, and urging believers not to turn back.",
   "facts": [
@@ -705,7 +705,24 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Hebrews 11": [
+   {
+    "text": "Clyde J. Williams notes that the Joseph Smith Translation reads the assurance of things hoped for in verse 1, which he says gives the true sense of the Greek word behind substance. He also points out that the JST changes verse 40 to say that without sufferings they could not be made perfect, and quotes Robert J. Matthews that Joseph still used the familiar King James wording when teaching about the dead.",
+    "title": "The JST and the New Testament Epistles",
+    "author": "Clyde J. Williams",
+    "source": "Religious Studies Center, The Joseph Smith Translation (1985)",
+    "url": "https://rsc.byu.edu/joseph-smith-translation/jst-new-testament-epistles"
+   },
+   {
+    "text": "Jeffrey W. Carter argues that the faith in this chapter is trust in God's promises more than belief that God exists. He points to Sarah judging him faithful who had promised (verse 11) and to the faithful who died not having received the promises yet embraced them from afar (verse 13).",
+    "title": "Belief in a Promise: The Power of Faith",
+    "author": "Jeffrey W. Carter",
+    "source": "Religious Educator 13, no. 3 (2012)",
+    "url": "https://rsc.byu.edu/archived/volume-13-number-3-2012/belief-promise-power-faith"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

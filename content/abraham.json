@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Abraham",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "A record of the patriarch Abraham, translated by Joseph Smith from Egyptian papyri, telling of his deliverance from idolatry, God's covenant with him, his vision of the stars and premortal spirits, and the creation.",
   "facts": [
@@ -314,7 +314,24 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Abraham 3": [
+   {
+    "text": "Kerry Muhlestein suggests the astronomy of this chapter is best read as a teaching tool for Egyptians, since the Lord shows it to Abraham before ye go into Egypt (verse 15). In Egyptian thought what encircles governs, so a chain of bodies leading up to Kolob near God's throne (verses 3 to 9) quietly taught that Pharaoh was not the highest ruler, and the same pattern is then applied to spirits, with the Lord more intelligent than them all (verse 19).",
+    "title": "Encircling Astronomy and the Egyptians: An Approach to Abraham 3",
+    "author": "Kerry Muhlestein",
+    "source": "Religious Studies Center, By Study and by Faith (2009)",
+    "url": "https://rsc.byu.edu/study-faith/encircling-astronomy-egyptians-approach-abraham-3"
+   },
+   {
+    "text": "Stephen O. Smoot, John Gee, Kerry Muhlestein and John S. Thompson weigh proposals for the name Kolob, including a Semitic root for heart or center that fits the chapter's wordplay on nearness (verses 3, 9 and 16), and a link to the star Sirius that they say should be accepted cautiously. They argue that Kolob governing the sun, which rules the day, may answer Egyptian ideas about the sun god Re.",
+    "title": "Kolob, the Governing One",
+    "author": "Stephen O. Smoot, John Gee, Kerry Muhlestein and John S. Thompson",
+    "source": "BYU Studies 61:4",
+    "url": "https://byustudies.byu.edu/article/kolob-the-governing-one"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

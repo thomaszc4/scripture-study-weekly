@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Moses",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "Visions and writings of Moses, restored through Joseph Smith's inspired revision of Genesis, that open with God showing Moses His purposes and retell the creation, the Fall and the world before the Flood.",
   "facts": [
@@ -492,7 +492,42 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Moses 6": [
+   {
+    "text": "Jeffrey M. Bradshaw argues that the Qumran Book of Giants resembles Moses 6 and 7 more closely than any other single ancient Enoch text. Its most striking link is a name: Mahijah, who comes to Enoch asking who he is (verse 40), parallels Mahaway, the messenger the wicked giants send to Enoch to learn what their dreams of coming destruction mean. Bradshaw also sees a possible ironic echo in the phrase \"wild man\" (verse 38), though he states most of these parallels tentatively.",
+    "title": "Moses 6-7 and the Book of Giants: Remarkable Witnesses of Enoch's Ministry",
+    "author": "Jeffrey M. Bradshaw",
+    "source": "Interpreter Foundation (reprint from Tracing Ancient Threads in the Book of Moses)",
+    "url": "https://interpreterfoundation.org/reprint-moses-6-7-and-the-book-of-giants-remarkable-witnesses-of-enochs-ministry"
+   }
+  ],
+  "Moses 7": [
+   {
+    "text": "Bradshaw pairs Enoch standing at \"the place Mahujah\" (verse 2) with a second journey Mahaway makes to Enoch in the Book of Giants, and suggests Moses may even help sort out the order of the broken Qumran fragments. He lists further shared themes in this chapter, such as Enoch clothed with glory (verses 3 to 4), enemies defeated and the roar of lions (verse 13), and the earth crying out against wickedness (verse 48), presenting them as suggestive resemblances rather than proof.",
+    "title": "Moses 6-7 and the Book of Giants: Remarkable Witnesses of Enoch's Ministry",
+    "author": "Jeffrey M. Bradshaw",
+    "source": "Interpreter Foundation (reprint from Tracing Ancient Threads in the Book of Moses)",
+    "url": "https://interpreterfoundation.org/reprint-moses-6-7-and-the-book-of-giants-remarkable-witnesses-of-enochs-ministry"
+   }
+  ],
+  "Moses 1": [
+   {
+    "text": "Mark J. Johnson reads Moses 1 as ancient heavenly ascent literature: Moses is caught up into a high mountain (verse 1) and returns to earth (verse 9), then a second ascent (verses 24 to 41) mirrors the first. Between them, he argues, the clash with Satan (verses 12 to 23) follows the steps of an ancient covenant lawsuit, with the repeated formula I can judge between thee and God (verses 15 and 18) and Satan finally cast out in the name of the Only Begotten (verse 21).",
+    "title": "The Lost Prologue: Reading Moses Chapter One as an Ancient Text",
+    "author": "Mark J. Johnson",
+    "source": "Interpreter: A Journal of Latter-day Saint Faith and Scholarship 36 (2020)",
+    "url": "https://interpreterfoundation.org/journal/the-lost-prologue-reading-moses-chapter-one-as-an-ancient-text"
+   },
+   {
+    "text": "Daniel L. Belnap sees Moses changed through three encounters: with God (verses 1 to 11), with Satan (12 to 23) and with God again (24 to 41). He argues that Moses' question where is thy glory (verse 13) shows how knowing he is a son of God let him see through a counterfeit, and that Satan's terrifying display in verse 20 was meant to produce fear, which Belnap calls one of the adversary's most effective tools.",
+    "title": "\"Where Is Thy Glory?\" Moses 1, the Nature of Truth, and the Plan of Salvation",
+    "author": "Daniel L. Belnap",
+    "source": "Religious Educator 10, no. 2 (2009)",
+    "url": "https://rsc.byu.edu/vol-10-no-2-2009/where-thy-glory-moses-1-nature-truth-plan-salvation"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}

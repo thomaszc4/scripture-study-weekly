@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Luke",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "overview": {
   "tagline": "A careful, orderly account of the Savior's life that shows His compassion for the poor, the outsider and the overlooked.",
   "facts": [
@@ -1289,6 +1289,34 @@
     "author": "FAIR",
     "source": "FAIR Come, Follow Me 2027",
     "url": "https://www.fairlatterdaysaints.org/come-follow-me-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Jonn Claybaugh notes that the angel's instruction that John drink \"neither wine nor strong drink\" (verse 15) suggests he was to be raised as a Nazarite, consecrated to the Lord's service under the vow described in Numbers 6:2-8.",
+    "title": "Come, Follow Me: New Testament Study and Teaching Helps (2027), December 28 to January 3, Matthew 1; Luke 1",
+    "author": "Jonn Claybaugh",
+    "source": "Interpreter Foundation",
+    "url": "https://interpreterfoundation.org/new-testament-study-and-teaching-helps-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Claybaugh suggests that Zacharias's question \"Whereby shall I know this?\" (verse 18) may have been a request for a confirming sign rather than simple disbelief. He also points out that Joseph Smith identified Gabriel (verse 19) with Noah, citing Teachings of the Prophet Joseph Smith, page 157.",
+    "title": "Come, Follow Me: New Testament Study and Teaching Helps (2027), December 28 to January 3, Matthew 1; Luke 1",
+    "author": "Jonn Claybaugh",
+    "source": "Interpreter Foundation",
+    "url": "https://interpreterfoundation.org/new-testament-study-and-teaching-helps-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Claybaugh notes that Elisabeth, called Mary's \"cousin\" in the King James text (verse 36), was an older relative and not necessarily a cousin in today's sense. When Mary went \"with haste\" into the hill country of Judea (verse 39), she was traveling about 90 miles from Nazareth.",
+    "title": "Come, Follow Me: New Testament Study and Teaching Helps (2027), December 28 to January 3, Matthew 1; Luke 1",
+    "author": "Jonn Claybaugh",
+    "source": "Interpreter Foundation",
+    "url": "https://interpreterfoundation.org/new-testament-study-and-teaching-helps-2027-matthew-1-luke-1"
+   },
+   {
+    "text": "Talking Scripture frames this chapter as two preparations: John the Baptist prepares the world for Jesus, while Mary prepares Jesus for the world. The episode then treats the qualities of Elisabeth, Zacharias and Mary as patterns for anyone who watches over others.",
+    "title": "NT Ep 1 | Matthew 1; Luke 1, Come Follow Me 2027 (Dec 28 to Jan 3)",
+    "author": "Talking Scripture",
+    "source": "Talking Scripture podcast",
+    "url": "https://www.ldsscriptureteachings.org/2026/12/ep-184-matthew1luke1-come-follow-me-january2-8/"
    }
   ],
   "Luke 2": [
@@ -1305,6 +1333,29 @@
     "author": "FAIR",
     "source": "FAIR Come, Follow Me 2027",
     "url": "https://www.fairlatterdaysaints.org/scripture-study-resources/new-testament/week-2-we-have-come-to-worship-him"
+   }
+  ],
+  "Luke 3": [
+   {
+    "text": "S. Kent Brown reads Luke's list of rulers and high priests (verses 1 and 2) as careful historical anchoring that places John's ministry around AD 27 to 29. He notes that the word of God comes to John in the wilderness, not to the leaders in Jerusalem.",
+    "title": "Luke Chapter 3",
+    "author": "S. Kent Brown",
+    "source": "BYU Studies, BYU New Testament Commentary: The Testimony of Luke",
+    "url": "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+   },
+   {
+    "text": "Brown observes that Luke quotes Isaiah 40:3-5 more fully than Matthew or Mark, ending with \"all flesh shall see the salvation of God\" (verse 6), which fits Luke's stress on a gospel for everyone. He adds that the Joseph Smith Translation expands this passage to describe the Messiah's ministry reaching the Gentiles.",
+    "title": "Luke Chapter 3",
+    "author": "S. Kent Brown",
+    "source": "BYU Studies, BYU New Testament Commentary: The Testimony of Luke",
+    "url": "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+   },
+   {
+    "text": "Only Luke mentions that Jesus was praying at his baptism (verse 21). Brown notes that Luke tucks the baptisms into minor clauses and puts the opening of heaven in the main clause, shifting the focus to revelation and to Jesus himself.",
+    "title": "Luke Chapter 3",
+    "author": "S. Kent Brown",
+    "source": "BYU Studies, BYU New Testament Commentary: The Testimony of Luke",
+    "url": "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
    }
   ]
  },
@@ -1333,6 +1384,12 @@
     "title": "New Testament: Episode 03 - Matthew 2; Luke 2 - Part 2",
     "guest": "Dr. Bradley R. Wilcox, associate professor of Ancient Scripture at BYU and member of the Young Men General Presidency",
     "url": "https://followhim.co/show-note/new-testament-episode-03-matthew-2-luke-2-part-2/"
+   },
+   {
+    "podcast": "Follow Him",
+    "title": "New Testament: Episode 05 - Matthew 3; Mark 1; Luke 3 - Part 2",
+    "guest": "Dr. Shon Hopkin",
+    "url": "https://followhim.co/show-note/new-testament-episode-05-matthew-3-mark-1-luke-3-part-2/"
    }
   ],
   "items": {
@@ -1490,6 +1547,16 @@
      "Bradley R. Wilcox",
      3,
      "33:03"
+    ]
+   ],
+   "Luke 3": [
+    [
+     4,
+     5,
+     "John Bytheway reads Luke's quotation of Isaiah 40 about valleys filled and mountains made low, and notes the gentler, inviting tone of John's call to repent.",
+     "John Bytheway",
+     4,
+     "51:33"
     ]
    ]
   }
