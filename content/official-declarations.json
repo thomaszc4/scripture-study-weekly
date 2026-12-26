@@ -1,0 +1,140 @@
+{
+ "schema": 1,
+ "book": "Official Declarations",
+ "updated": "2026-12-25",
+ "overview": {
+  "tagline": "Two official statements at the end of the Doctrine and Covenants: the 1890 Manifesto that ended plural marriage, and the 1978 revelation extending the priesthood and temple blessings to all worthy members.",
+  "facts": [
+   [
+    "Declaration 1",
+    "Issued September 24, 1890; accepted October 6, 1890"
+   ],
+   [
+    "Declaration 2",
+    "Revelation June 1, 1978; sustained September 30, 1978"
+   ],
+   [
+    "Presidents",
+    "Wilford Woodruff (1) and Spencer W. Kimball (2)"
+   ]
+  ],
+  "setting": "The Doctrine and Covenants closes with two official declarations rather than numbered sections. The first came in 1890, after decades of federal laws against plural marriage, including the Edmunds-Tucker Act of 1887 that disincorporated the Church and allowed its property to be seized, a law the Supreme Court upheld in May 1890. President Wilford Woodruff issued a statement, now called the Manifesto, and the Church accepted it in general conference. The second came in 1978, when President Spencer W. Kimball, his counselors and the Apostles received a revelation in the Salt Lake Temple that the priesthood and temple blessings were for every worthy member regardless of race. It was presented to the Church and sustained that September. Both show the Church acting on revelation received by the First Presidency and the Twelve and accepted by the common consent of the members.",
+  "themes": [
+   "Continuing revelation through the First Presidency and the Twelve",
+   "Common consent: the members sustaining what the leaders present",
+   "The gospel and its blessings offered to every nation and people",
+   "Obeying the law of the land while keeping covenants"
+  ],
+  "structure": [
+   [
+    1,
+    1,
+    "Official Declaration 1",
+    "The Manifesto of 1890 and President Woodruff's later explanations of why he acted."
+   ],
+   [
+    2,
+    2,
+    "Official Declaration 2",
+    "The 1978 revelation on the priesthood, as announced and then sustained in general conference."
+   ]
+  ],
+  "expect": [
+   "Look for how each declaration was presented to the Church and sustained by vote.",
+   "Notice the reasons given: the Lord showing what would follow if a practice continued, and the Lord confirming that all worthy members may receive every blessing."
+  ],
+  "sources": [
+   {
+    "title": "The Manifesto: Insight Into Official Declaration 1",
+    "who": "Scripture Central",
+    "url": "https://scripturecentral.org/archive/books/book-chapter/manifesto-insight-official-declaration-1"
+   },
+   {
+    "title": "Official Declaration 2",
+    "who": "Religious Studies Center, BYU",
+    "url": "https://rsc.byu.edu/sperry-symposium-classics-doctrine-covenants/official-declaration-2"
+   }
+  ]
+ },
+ "chapters": {
+  "1": {
+   "who": "President Wilford Woodruff, with later excerpts from his own addresses explaining the decision.",
+   "to": "The members of the Church and the public, during a time of federal laws against plural marriage.",
+   "where": "September 24, 1890. Federal laws had pressed against plural marriage for decades, and the Edmunds-Tucker Act of 1887 had disincorporated the Church and allowed its property to be seized; in May 1890 the Supreme Court upheld that law. President Woodruff later explained that the Lord had shown him what would happen if the practice did not stop, including temple ordinances ceasing. He issued the Manifesto, and at general conference on October 6, 1890, after Orson F. Whitney read it, Lorenzo Snow moved that the Church accept it as authoritative and binding, and the vote was unanimous.",
+   "expect": [
+    "A pledge to submit to the laws of the land concerning marriage and to use his influence for members to do the same.",
+    "An end to the practice of plural marriage, declared to the Church and the public.",
+    "President Woodruff's later explanation that he acted because the Lord showed him what the alternative would bring."
+   ],
+   "key": [],
+   "links": [
+    [
+     0,
+     0,
+     "Jacob 2:27-30",
+     "Jacob teaches that one wife is the Lord's standard unless He commands otherwise, the principle behind both the practice and its end."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 124:49",
+     "When enemies hinder a work the Lord has commanded, He may require it no more and accept the people's offerings."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 58:21",
+     "The Lord tells the Saints not to break the laws of the land, a principle the Manifesto applies."
+    ],
+    [
+     0,
+     0,
+     "Articles of Faith 1:12",
+     "Latter-day Saints believe in obeying, honoring and sustaining the law, as the Manifesto pledges to do."
+    ]
+   ]
+  },
+  "2": {
+   "who": "The First Presidency under President Spencer W. Kimball, announcing a revelation received with the Twelve.",
+   "to": "The Church throughout the world, and at general conference on September 30, 1978, the members who sustained it.",
+   "where": "1978. On Thursday, June 1, in the Salt Lake Temple, President Spencer W. Kimball prayed at the altar with his counselors and ten of the Apostles, and the revelation came that every faithful, worthy man in the Church may receive the priesthood, regardless of race, with all the temple blessings that follow for worthy members. The First Presidency announced it in early June. At the general conference of September 30, 1978, President N. Eldon Tanner presented it, and the members sustained it unanimously as the word and will of the Lord.",
+   "expect": [
+    "That the revelation came as President Kimball prayed in the temple with the Apostles, and was received through the power of the Holy Ghost.",
+    "The blessing extended to every worthy member, with the temple ordinances that follow.",
+    "The vote of the Church sustaining the revelation in general conference."
+   ],
+   "key": [],
+   "links": [
+    [
+     0,
+     0,
+     "2 Nephi 26:33",
+     "Nephi teaches that the Lord denies none who come to Him, black and white, and that all are alike unto God."
+    ],
+    [
+     0,
+     0,
+     "Acts 10:34-35",
+     "After his vision, Peter learns that God is no respecter of persons, the same lesson of an earlier opening of the gospel."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 133:37",
+     "The gospel is to be preached to every nation, kindred, tongue and people."
+    ],
+    [
+     0,
+     0,
+     "Doctrine and Covenants 1:2",
+     "The voice of the Lord is unto all people, with none excluded."
+    ]
+   ]
+  }
+ },
+ "insights": {},
+ "podcasts": {
+  "episodes": [],
+  "items": {}
+ }
+}

@@ -38,6 +38,15 @@ date changes, so **always update the book's date in `index.json` when you change
   with `0, 0` for the whole chapter. The reference uses the full book name exactly as in the standard works; every reference must exist.
   Book names may include an apostrophe or the em dash used in "Joseph Smith—Matthew" and "Joseph Smith—History" (version 0.21 and later);
   their files are `solomon-s-song.json`, `joseph-smith-matthew.json` and `joseph-smith-history.json`.
+- "Official Declarations" (version 0.22 and later) has a file like any book, `official-declarations.json`, with chapters "1" and "2".
+  The extension carries no text for them, so their "key" lists stay empty and their links use `0, 0`.
+- `evidences.json` (version 0.22 and later) lists Book of Mormon evidences: `{"schema": 1, "updated": "YYYY-MM-DD", "items": [...]}`.
+  Each item is `{"id", "title", "category", "refs", "text", "strength", "author", "source", "url"}`. "category" is one of:
+  Language and Hebraisms, Names, Old World geography and culture, New World archaeology and culture, Law, ritual and kingship,
+  Literary structure, Text and translation, Witnesses and history. "refs" holds 1 to 8 references ("Alma 46:12-13").
+  "text" says what was found and why people see it as support, in our own words and at the source's own level of confidence;
+  "strength" notes any serious dispute the source mentions. Give each new item the next free id ("ev240" and so on) and
+  set the top-level "evidences" date in `index.json` whenever the file changes, or the extension won't download it again.
 - Podcast items are `[first verse, last verse, summary, speaker, episode number in this file's list, timestamp or ""]`.
 - Links are kept only on these sites: churchofjesuschrist.org, followhim.co, rsc.byu.edu, scripturecentral.org,
   scriptures.byu.edu, byustudies.byu.edu, mi.byu.edu, fairlatterdaysaints.org, ldsscriptureteachings.org,
