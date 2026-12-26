@@ -45,7 +45,8 @@ date changes, so **always update the book's date in `index.json` when you change
   Language and Hebraisms, Names, Old World geography and culture, New World archaeology and culture, Law, ritual and kingship,
   Literary structure, Text and translation, Witnesses and history. "refs" holds 1 to 8 references ("Alma 46:12-13").
   "text" says what was found and why people see it as support, in our own words and at the source's own level of confidence;
-  "strength" notes any serious dispute the source mentions. Give each new item the next free id ("ev240" and so on) and
+  "strength" notes any serious dispute the source mentions. Read each source page before adding an item, use only the sites listed above,
+  never call anything proof, check every reference against the text, and add only findings not already in the file. Give each new item the next free id (one past the highest "evNNN" in the file) and
   set the top-level "evidences" date in `index.json` whenever the file changes, or the extension won't download it again.
 - Podcast items are `[first verse, last verse, summary, speaker, episode number in this file's list, timestamp or ""]`.
 - Links are kept only on these sites: churchofjesuschrist.org, followhim.co, rsc.byu.edu, scripturecentral.org,
