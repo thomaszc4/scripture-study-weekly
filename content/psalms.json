@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "book": "Psalms",
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "overview": {
   "tagline": "Israel's hymnbook and prayer book: 150 songs of praise, lament, trust and hope, many pointing to the Messiah.",
   "facts": [
@@ -6639,7 +6639,17 @@
    ]
   }
  },
- "insights": {},
+ "insights": {
+  "Psalms 73": [
+   {
+    "text": "Matthew L. Bowen argues that verses 23 to 24 describe a sequence: God grasps the psalmist by the right hand, guides him, and afterward receives him to glory. He notes that the Hebrew verb for receive is the same one used when God took Enoch (Genesis 5:24), and he reads the handclasp and reception as temple language that can point to death, translation or resurrection. He then traces echoes of this phrasing through the Book of Mormon.",
+    "title": "Received to Glory: Psalm 73:23-24 and the Language of Divine Reception in the Book of Mormon",
+    "author": "Matthew L. Bowen",
+    "source": "Interpreter: A Journal of Latter-day Saint Faith and Scholarship",
+    "url": "https://interpreterfoundation.org/journal/received-to-glory-psalm-7323-24-and-the-language-of-divine-reception-in-the-book-of-mormon"
+   }
+  ]
+ },
  "podcasts": {
   "episodes": [],
   "items": {}
